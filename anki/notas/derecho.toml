@@ -1,0 +1,595 @@
+mazo = "Empresa y derecho::Derecho informático"
+
+[fuentes]
+T1 = "#APUNTES UNI/4Cuarto/Derecho Informático/Tema1/TEMA 1.pdf"
+L2 = "#APUNTES UNI/4Cuarto/Derecho Informático/Tema2/LECCIÓN 2.pdf"
+LB = "#APUNTES UNI/4Cuarto/Derecho Informático/Tema2/LECCIÓN 2BIS.pdf"
+GE = "#APUNTES UNI/4Cuarto/Derecho Informático/Tema2/ENTIDADES DE GESTIÓN DE LOS DERECHOS DE AUTOR.pdf"
+TR = "#APUNTES UNI/4Cuarto/Derecho Informático/Tema2/ACUERDO DPI Y COMERCIO.pdf"
+L3 = "#APUNTES UNI/4Cuarto/Derecho Informático/Tema3/LECCIÓN 3.pdf"
+L4 = "#APUNTES UNI/4Cuarto/Derecho Informático/Tema4/LECCIÓN 4.pdf"
+LS = "#APUNTES UNI/4Cuarto/Derecho Informático/Tema4/LEY COMERCIO ELECTRÓNICO.pdf"
+L5 = "#APUNTES UNI/4Cuarto/Derecho Informático/Tema5/LECCIÓN 5.pdf"
+PD = "#APUNTES UNI/4Cuarto/Derecho Informático/Tema5/PROTECCIÓN DE DATOS.pdf"
+LO = "#APUNTES UNI/4Cuarto/Derecho Informático/Tema5/ley protección datos 2018.pdf"
+RG = "#APUNTES UNI/4Cuarto/Derecho Informático/Tema6/REGLAMENTO UE PROTECCIÓN DE DATOS.pdf"
+L6 = "Examenes/Aspectos legales y profesionales/LECCION_6.pdf"
+TC = "Examenes/Aspectos legales y profesionales/teoriaCompleta.pdf"
+X1 = "Examenes/Aspectos legales y profesionales/Examen_aspectosLegales_1.jpeg"
+X2 = "Examenes/Aspectos legales y profesionales/Examen_aspectos_legales_2.jpeg"
+Q1 = "Examenes/Aspectos legales y profesionales/CUESTIONARIO/Pregunta1.PNG"
+Q3 = "Examenes/Aspectos legales y profesionales/CUESTIONARIO/Pregunta3.PNG"
+Q4 = "Examenes/Aspectos legales y profesionales/CUESTIONARIO/Pregunta4.PNG"
+Q6 = "Examenes/Aspectos legales y profesionales/CUESTIONARIO/Pregunta6.PNG"
+Q9 = "Examenes/Aspectos legales y profesionales/CUESTIONARIO/Pregunta9.PNG"
+
+[[nota]]
+id = "derecho-001"
+tema = "software"
+p = '''En la UE, ¿qué figura protege un programa de ordenador como tal: la patente o el derecho de autor (<i>copyright</i>)?'''
+r = '''El derecho de autor. El software «como tal» está excluido de las patentes.'''
+fuente = "L2"
+pag = 5
+cita = '''software ha sido excluido del ámbito de protección'''
+examen = '''Q9 | Pregunta 9'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-8328">Ley 24/2015 de Patentes, art. 4</a>.'''
+
+[[nota]]
+id = "derecho-002"
+tema = "software"
+p = '''El software «como tal» no se patenta. ¿Cuándo puede entonces aparecer un programa en una patente?'''
+r = '''Cuando forma parte de un procedimiento o invención completos que sí son patentables.'''
+fuente = "L2"
+pag = 5
+cita = '''un procedimiento completo en el que una parte'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-8328">Ley 24/2015 de Patentes, art. 4</a>: la exclusión solo afecta a la solicitud que se refiera exclusivamente al programa.'''
+
+[[nota]]
+id = "derecho-003"
+tema = "software"
+p = '''En Estados Unidos se conceden patentes relacionadas con software. ¿Significa eso que allí el derecho de autor no lo protege?'''
+r = '''No. El acuerdo ADPIC (<i>TRIPS</i>) obliga a los miembros de la OMC a proteger los programas como obras literarias.'''
+fuente = "TR"
+pag = 6
+cita = '''como obras literarias en virtud del Convenio de Berna'''
+
+[[nota]]
+id = "derecho-004"
+tema = "software"
+p = '''Ves una aplicación, te gusta la idea y programas otra parecida desde cero, sin copiar nada. ¿Infringes su derecho de autor?'''
+r = '''En principio no: se protege la expresión (código, documentación…), no la idea.'''
+fuente = "TR"
+pag = 6
+cita = '''abarcará las expresiones pero no las ideas'''
+
+[[nota]]
+id = "derecho-005"
+tema = "software"
+p = '''¿Qué requisito exige la Ley de Propiedad Intelectual para proteger un programa?'''
+r = '''Que sea original: una creación intelectual propia de su autor, no una copia.'''
+fuente = "L2"
+pag = 9
+cita = '''sin que sea copia ni'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930">LPI, art. 96.2</a>.'''
+
+[[nota]]
+id = "derecho-006"
+tema = "software"
+p = '''¿Hay que registrar un programa para tener derechos de autor sobre él?'''
+r = '''No. Nacen por el solo hecho de crearlo; el registro es voluntario y sirve como prueba.'''
+fuente = "LB"
+pag = 4
+cita = '''corresponde al autor por el solo hecho'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930">LPI, arts. 1, 101 y 145</a>.'''
+
+[[nota]]
+id = "derecho-007"
+tema = "software"
+p = '''Un empleado escribe un programa dentro de sus funciones y el contrato no dice nada. ¿De quién son los derechos de explotación?'''
+r = '''De la empresa, en exclusiva, tanto del código fuente como del objeto.'''
+fuente = "L2"
+pag = 11
+cita = '''titularidad de los derechos económicos son'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930">LPI, art. 97.4</a>.'''
+
+[[nota]]
+id = "derecho-008"
+tema = "software"
+p = '''Tu empresa tiene los derechos de explotación del programa que escribiste como empleado. Según la asignatura, ¿qué derechos conservas tú?'''
+r = '''Los morales, como que se reconozca tu autoría.'''
+fuente = "L2"
+pag = 11
+cita = '''Los derechos morales son'''
+
+[[nota]]
+id = "derecho-009"
+tema = "software"
+p = '''Vendes los derechos de explotación de tu programa. ¿Puedes impedir que el comprador saque la versión 2.0?'''
+r = '''No, salvo que lo hayáis pactado.'''
+fuente = "L2"
+pag = 13
+cita = '''oponerse a que el cesionario titular de derechos'''
+examen = '''X1 | Pregunta 1'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930">LPI, art. 100.4</a>.'''
+
+[[nota]]
+id = "derecho-010"
+tema = "software"
+p = '''Una licencia prohíbe hacer copias de seguridad del programa. ¿Es válida esa cláusula?'''
+r = '''No, si la copia es necesaria para que el usuario legítimo pueda utilizarlo.'''
+fuente = "TC"
+pag = 47
+cita = '''copia de seguridad se debe poder realizar siempre'''
+examen = '''X2 | Pregunta 2'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930">LPI, art. 100.2</a>.'''
+
+[[nota]]
+id = "derecho-011"
+tema = "software"
+p = '''¿Por qué «software libre» (<i>free software</i>) no equivale a «software gratis»?'''
+r = '''Porque «libre» se refiere al permiso para usarlo, modificarlo y distribuirlo, y eso puede hacerse cobrando.'''
+fuente = "L2"
+pag = 15
+cita = '''literal o con modificaciones, gratis o'''
+
+[[nota]]
+id = "derecho-012"
+tema = "propiedad-intelectual"
+p = '''Compras el único ejemplar de un cuadro. ¿Puedes vender camisetas con su imagen?'''
+r = '''No por el mero hecho de comprarlo. La propiedad del soporte no incluye los derechos sobre la obra.'''
+fuente = "LB"
+pag = 3
+cita = '''confundirse la titularidad o derecho sobre la obra'''
+
+[[nota]]
+id = "derecho-013"
+tema = "propiedad-intelectual"
+p = '''¿Cuáles son los cuatro derechos exclusivos de explotación de una obra?'''
+r = '''Reproducción, distribución, comunicación pública y transformación.'''
+fuente = "LB"
+pag = 5
+cita = '''Derecho de comunicación pública'''
+examen = '''X1 | Pregunta 2'''
+
+[[nota]]
+id = "derecho-014"
+tema = "propiedad-intelectual"
+p = '''¿Qué diferencia hay entre los derechos de reproducción y de distribución?'''
+r = '''Reproducir es hacer ejemplares de la obra; distribuir es ponerlos a disposición del público en un soporte físico.'''
+fuente = "LB"
+pag = 6
+cita = '''incorporación de la obra a un soporte físico que'''
+examen = '''X2 | Pregunta 3'''
+
+[[nota]]
+id = "derecho-015"
+tema = "propiedad-intelectual"
+p = '''Traducir un programa de Java a Python exige permiso del titular. ¿Qué derecho de explotación está en juego?'''
+r = '''El de transformación.'''
+fuente = "LB"
+pag = 6
+cita = '''derecho exclusivo de modificar o transformar una'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930">LPI, art. 99.b</a>: incluye la traducción y adaptación de programas.'''
+
+[[nota]]
+id = "derecho-016"
+tema = "propiedad-intelectual"
+p = '''¿Cuánto duran, como regla general, los derechos de explotación de una obra en España?'''
+r = '''Toda la vida del autor y 70 años después de su muerte.'''
+fuente = "LB"
+pag = 7
+cita = '''durarán toda la vida y setenta años post'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930">LPI, art. 26</a>.'''
+
+[[nota]]
+id = "derecho-017"
+tema = "propiedad-intelectual"
+p = '''¿Qué diferencia hay entre los derechos morales y los de explotación cuando el autor quiere venderlos?'''
+r = '''Los de explotación se pueden ceder. Los morales son irrenunciables e inalienables.'''
+fuente = "LB"
+pag = 8
+cita = '''irrenunciable, inalienable, su finalidad es'''
+examen = '''Q3 | Pregunta 3'''
+
+[[nota]]
+id = "derecho-018"
+tema = "propiedad-intelectual"
+p = '''¿Qué hace una entidad de gestión de derechos de autor, como SGAE o CEDRO?'''
+r = '''Gestiona los derechos patrimoniales por cuenta de muchos autores, sin ánimo de lucro.'''
+fuente = "LB"
+pag = 10
+cita = '''explotación y otros de carácter patrimonial, por'''
+examen = '''Q1 | Pregunta 1'''
+
+[[nota]]
+id = "derecho-019"
+tema = "bases-de-datos"
+p = '''Una base de datos puede tener dos protecciones jurídicas. ¿Qué protege cada una?'''
+r = '''El derecho de autor protege la selección o disposición original de los contenidos; el derecho <i>sui generis</i>, la inversión del fabricante.'''
+fuente = "L3"
+pag = 15
+cita = '''A la inversión realizada por el creador'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930">LPI, arts. 12 y 133</a>.'''
+
+[[nota]]
+id = "derecho-020"
+tema = "bases-de-datos"
+p = '''Una guía telefónica ordenada alfabéticamente no es una creación original. ¿Puede estar protegida igualmente?'''
+r = '''Sí, por el derecho <i>sui generis</i>, si reunir o verificar los datos exigió una inversión sustancial.'''
+fuente = "L3"
+pag = 14
+cita = '''económica que defienda la inversión'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930">LPI, art. 133</a>.'''
+
+[[nota]]
+id = "derecho-021"
+tema = "bases-de-datos"
+p = '''¿Qué puede prohibir el fabricante de una base de datos gracias al derecho <i>sui generis</i>?'''
+r = '''La extracción y la reutilización de todo el contenido o de una parte sustancial.'''
+fuente = "L3"
+pag = 17
+cita = '''de datos puede prohibir la extracción y'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930">LPI, art. 133</a>. El derecho dura 15 años (art. 136).'''
+
+[[nota]]
+id = "derecho-022"
+tema = "bases-de-datos"
+p = '''En la explotación de una base de datos, ¿qué aporta el creador y qué aporta el distribuidor?'''
+r = '''El creador fija el contenido, lo mantiene y lo actualiza. El distribuidor la comercializa y paga el precio pactado.'''
+fuente = "L3"
+pag = 5
+cita = '''del distribuidor, la mantendrá y actualizará'''
+examen = '''X1 | Pregunta 3'''
+
+[[nota]]
+id = "derecho-023"
+tema = "bases-de-datos"
+p = '''¿Por qué el contrato entre el distribuidor de una base de datos y sus usuarios suele ser de adhesión?'''
+r = '''Porque se contrata en masa: las mismas condiciones para todos, sin negociarlas.'''
+fuente = "L3"
+pag = 7
+cita = '''consecuencia de la contratación en masa'''
+
+[[nota]]
+id = "derecho-024"
+tema = "comercio-electronico"
+p = '''Pulsas «Comprar» en una web automatizada y el aviso tarda una hora en llegar al vendedor. ¿Cuándo hubo consentimiento?'''
+r = '''Al pulsar: con dispositivos automáticos, basta con que se manifieste la aceptación.'''
+fuente = "L4"
+pag = 4
+cita = '''momento en que se MANIFIESTA la aceptación'''
+examen = '''Q6 | Pregunta 6'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763">Código Civil, art. 1262</a>.'''
+
+[[nota]]
+id = "derecho-025"
+tema = "comercio-electronico"
+p = '''Aceptas una oferta por correo electrónico escrito a una persona que está en otra ciudad. ¿Cuándo hay consentimiento?'''
+r = '''Cuando el oferente conoce la aceptación, o no puede ignorarla de buena fe.'''
+fuente = "L4"
+pag = 5
+cita = '''se aplican las normas de contratación entre'''
+examen = '''X2 | Pregunta 5'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763">Código Civil, art. 1262</a>.'''
+
+[[nota]]
+id = "derecho-026"
+tema = "comercio-electronico"
+p = '''¿Desde qué tres ópticas influyen los medios de comunicación en la contratación electrónica?'''
+r = '''Inmediatez, calidad del diálogo y seguridad.'''
+fuente = "L4"
+pag = 5
+cita = '''Desde el punto de vista de la calidad del diálogo'''
+examen = '''X2 | Pregunta 5'''
+
+[[nota]]
+id = "derecho-027"
+tema = "comercio-electronico"
+p = '''Un consumidor de Salamanca compra en la web de una empresa de Valencia. ¿Dónde se presume celebrado el contrato?'''
+r = '''En Salamanca, la residencia habitual del consumidor.'''
+fuente = "LS"
+pag = 19
+cita = '''se presumirán celebrados en el lugar en que éste tenga su residencia habitual'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758">LSSI, art. 29</a>. Entre empresas, y sin pacto, se presume el lugar del prestador.'''
+
+[[nota]]
+id = "derecho-028"
+tema = "comercio-electronico"
+p = '''¿Puede una empresa enviarte publicidad por correo electrónico sin tu permiso?'''
+r = '''No, salvo que ya seas cliente y anuncie productos propios similares a los que contrataste.'''
+fuente = "LS"
+pag = 16
+cita = '''Queda prohibido el envío de comunicaciones publicitarias o promocionales'''
+examen = '''Q4 | Pregunta 4'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758">LSSI, art. 21</a>. Incluso entonces debe dejarte darte de baja.'''
+
+[[nota]]
+id = "derecho-029"
+tema = "comercio-electronico"
+p = '''Un usuario sube contenido ilícito a un foro. ¿Cuándo queda exento de responsabilidad quien aloja el foro (<i>hosting</i>)?'''
+r = '''Si no tenía conocimiento efectivo del contenido o si, al tenerlo, lo retiró con diligencia.'''
+fuente = "LS"
+pag = 14
+cita = '''No tengan conocimiento efectivo de que la actividad o la información almacenada es'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758">LSSI, art. 16</a>. En la UE lo regula hoy el <a href="https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-81573">Reglamento de Servicios Digitales (DSA), art. 6</a>, que sustituyó a los artículos 12 a 15 de la Directiva de comercio electrónico.'''
+
+[[nota]]
+id = "derecho-030"
+tema = "comercio-electronico"
+p = '''¿Cuándo pierde un operador de red la exención de responsabilidad por los datos que transmite?'''
+r = '''Cuando origina la transmisión, modifica los datos o selecciona los datos o a sus destinatarios.'''
+fuente = "L4"
+pag = 11
+cita = '''transmisión, si no selecciona al destinatario y'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758">LSSI, art. 14</a>.'''
+
+[[nota]]
+id = "derecho-031"
+tema = "comercio-electronico"
+p = '''¿Qué diferencia hay entre la ciberocupación (<i>cybersquatting</i>) y el secuestro inverso de un dominio?'''
+r = '''En la ciberocupación, alguien registra una marca ajena para lucrarse. En el secuestro inverso, el dueño de una marca intenta quitar el dominio a quien lo obtuvo de buena fe.'''
+fuente = "TC"
+pag = 107
+cita = '''intenta quitar el nombre de dominio al que lo ha'''
+
+[[nota]]
+id = "derecho-032"
+tema = "comercio-electronico"
+p = '''Dos empresas con derecho al mismo nombre piden el mismo dominio <code>.es</code>. ¿Cuál se lo lleva?'''
+r = '''La que lo solicitó primero.'''
+fuente = "L4"
+pag = 9
+cita = '''se sigue basando en el criterio de prioridad'''
+
+[[nota]]
+id = "derecho-033"
+tema = "contratos"
+p = '''¿Qué caracteriza a un contrato de adhesión?'''
+r = '''Una parte impone las condiciones y la otra solo puede aceptarlas o no contratar.'''
+fuente = "T1"
+pag = 9
+cita = '''impuestas por la otra (gran empresa)'''
+examen = '''X1 | Pregunta 4'''
+
+[[nota]]
+id = "derecho-034"
+tema = "contratos"
+p = '''Una cláusula redactada por el proveedor es ambigua. ¿A favor de quién no puede interpretarse?'''
+r = '''Del proveedor: la duda no favorece a quien causó la oscuridad.'''
+fuente = "L5"
+pag = 5
+cita = '''situaciones abusivas. Art. 1288 Cc'''
+examen = '''X2 | Pregunta 6'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763">Código Civil, art. 1288</a>.'''
+
+[[nota]]
+id = "derecho-035"
+tema = "contratos"
+p = '''Un contrato con un consumidor incluye una cláusula abusiva. ¿Se anula el contrato entero?'''
+r = '''No necesariamente: se elimina la cláusula y el resto sigue vigente si puede subsistir sin ella.'''
+fuente = "L5"
+pag = 15
+cita = '''Evitar las cláusulas abusivas que tienden a limitar la responsabilidad'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555">Ley General de Consumidores, art. 83</a>.'''
+
+[[nota]]
+id = "derecho-036"
+tema = "contratos"
+p = '''El anuncio de un portátil promete tres años de soporte, pero el contrato no lo menciona. ¿Puede exigirlo un consumidor?'''
+r = '''Sí. Lo que promete la publicidad es exigible aunque no figure en el contrato.'''
+fuente = "L5"
+pag = 12
+cita = '''Es obligatorio un asesoramiento previo y unas'''
+examen = '''X1 | Pregunta 4'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555">Ley General de Consumidores, art. 61</a>.'''
+
+[[nota]]
+id = "derecho-037"
+tema = "contratos"
+p = '''¿Qué diferencia hay entre un contrato de actividad y uno de resultado al encargar software?'''
+r = '''En el de actividad, el proveedor se compromete a trabajar con diligencia; en el de resultado, a entregar lo acordado.'''
+fuente = "L5"
+pag = 4
+cita = '''contrato de actividad o en un contrato de resultado'''
+
+[[nota]]
+id = "derecho-038"
+tema = "contratos"
+p = '''¿Qué incluye un contrato informático «llave en mano» (<i>turnkey</i>)?'''
+r = '''Hardware, software y servicios como el mantenimiento y la formación del usuario.'''
+fuente = "TC"
+pag = 133
+cita = '''hardware como el software, así como determinados servicios de'''
+
+[[nota]]
+id = "derecho-039"
+tema = "contratos"
+p = '''¿En qué se diferencian el saneamiento por evicción y el saneamiento por vicios ocultos?'''
+r = '''En la evicción, un tercero con mejor derecho te quita lo comprado. En los vicios ocultos, lo comprado tiene defectos que no se veían.'''
+fuente = "L5"
+pag = 6
+cita = '''saneamiento por evicción'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763">Código Civil, arts. 1475 y 1485</a>.'''
+
+[[nota]]
+id = "derecho-040"
+tema = "contratos"
+p = '''¿Qué cede una empresa cuando externaliza (<i>outsourcing</i>) su informática?'''
+r = '''La gestión de sus sistemas de información, a un tercero especializado.'''
+fuente = "L5"
+pag = 10
+cita = '''gestión de los sistemas de información de una'''
+
+[[nota]]
+id = "derecho-041"
+tema = "proteccion-de-datos"
+p = '''¿Es un dato personal la dirección de correo de una empresa, como <code>info@empresa.es</code>?'''
+r = '''En principio no: los datos personales se refieren a una persona física identificada o identificable.'''
+fuente = "RG"
+pag = 33
+cita = '''toda información sobre una persona física identificada o identificable'''
+
+[[nota]]
+id = "derecho-042"
+tema = "proteccion-de-datos"
+p = '''¿Qué diferencia hay entre el responsable (<i>controller</i>) y el encargado (<i>processor</i>) del tratamiento?'''
+r = '''El responsable decide los fines y los medios; el encargado trata los datos por cuenta del responsable.'''
+fuente = "RG"
+pag = 33
+cita = '''que trate datos personales por cuenta del responsab'''
+
+[[nota]]
+id = "derecho-043"
+tema = "proteccion-de-datos"
+p = '''Una web trae ya marcada la casilla «Acepto el uso de mis datos». ¿Es un consentimiento válido?'''
+r = '''No. El consentimiento debe ser libre, específico, informado e inequívoco, mediante una acción afirmativa.'''
+fuente = "RG"
+pag = 34
+cita = '''toda manifestación de voluntad libre, específica, informada e inequívoca'''
+examen = '''X1 | Pregunta 5'''
+
+[[nota]]
+id = "derecho-044"
+tema = "proteccion-de-datos"
+p = '''Diste tu consentimiento con un clic y para retirarlo te exigen una carta certificada. ¿Por qué incumple el RGPD (<i>GDPR</i>)?'''
+r = '''Porque retirar el consentimiento debe ser tan fácil como darlo.'''
+fuente = "RG"
+pag = 37
+cita = '''Será tan fácil retirar el consentimiento como darlo'''
+
+[[nota]]
+id = "derecho-045"
+tema = "proteccion-de-datos"
+p = '''¿A partir de qué edad puede un menor consentir por sí mismo el tratamiento de sus datos en España?'''
+r = '''A partir de los 14 años.'''
+fuente = "LO"
+pag = 15
+cita = '''fundarse en su consentimiento cuando sea mayor de catorce años'''
+examen = '''X1 | Pregunta 5'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673">LOPDGDD, art. 7</a>, vigente en diciembre de 2026. Hay un <a href="https://www.osborneclarke.com/es/insights/espana-busca-proteger-los-menores-en-el-entorno-digital-claves-del-proyecto-de-ley">proyecto de ley</a> para subirla a 16.'''
+
+[[nota]]
+id = "derecho-046"
+tema = "proteccion-de-datos"
+p = '''El RGPD añadió dos tipos de datos a las categorías especiales. ¿Cuáles?'''
+r = '''Los genéticos y los biométricos que identifican a una persona.'''
+fuente = "PD"
+pag = 15
+cita = '''sobre sexualidad, se añaden los DATOS GENÉTICOS y los DATOS'''
+examen = '''X1 | Pregunta 5'''
+
+[[nota]]
+id = "derecho-047"
+tema = "proteccion-de-datos"
+p = '''Una app de linterna pide tu fecha de nacimiento. ¿Qué principio del RGPD incumple?'''
+r = '''La minimización de datos: solo se tratan los necesarios para el fin.'''
+fuente = "RG"
+pag = 35
+cita = '''limitados a lo necesario en relación con los fines para los que son tratados'''
+
+[[nota]]
+id = "derecho-048"
+tema = "proteccion-de-datos"
+p = '''¿Qué diferencia hay entre la privacidad desde el diseño (<i>by design</i>) y por defecto (<i>by default</i>)?'''
+r = '''Desde el diseño: se incorpora al crear el sistema. Por defecto: sin tocar nada, solo se tratan los datos necesarios.'''
+fuente = "PD"
+pag = 15
+cita = '''principios de naturaleza preventiva'''
+examen = '''X1 | Pregunta 5'''
+ampliar = '''<a href="https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807">RGPD, art. 25</a>.'''
+
+[[nota]]
+id = "derecho-049"
+tema = "proteccion-de-datos"
+p = '''¿Qué te permite el derecho a la portabilidad de los datos?'''
+r = '''Recibir los datos que diste a un servicio en un formato estructurado y de uso común, para llevarlos a otro.'''
+fuente = "RG"
+pag = 45
+cita = '''en un formato estructurado, de uso común y lectura mecánica'''
+examen = '''X1 | Pregunta 5'''
+
+[[nota]]
+id = "derecho-050"
+tema = "proteccion-de-datos"
+p = '''¿Es obligatorio tener un delegado de protección de datos (<i>DPO</i>)?'''
+r = '''Solo en algunos casos: organismos públicos, observación sistemática a gran escala o tratamiento a gran escala de datos especiales, entre otros.'''
+fuente = "RG"
+pag = 55
+cita = '''designarán un delegado de protección de datos siempre que'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673">LOPDGDD, art. 34</a>: añade una lista de entidades obligadas.'''
+
+[[nota]]
+id = "derecho-051"
+tema = "proteccion-de-datos"
+p = '''¿Cuándo hay que hacer una evaluación de impacto (<i>DPIA</i>): antes o después de empezar a tratar los datos?'''
+r = '''Antes, cuando el tratamiento pueda entrañar un alto riesgo para las personas.'''
+fuente = "RG"
+pag = 53
+cita = '''tratamiento realizará, antes del tratamiento, una evaluación del impacto'''
+
+[[nota]]
+id = "derecho-052"
+tema = "proteccion-de-datos"
+p = '''Te roban una base de datos de clientes. ¿En qué plazo debes avisar a la autoridad de protección de datos?'''
+r = '''A más tardar 72 horas después de conocer la brecha, salvo que el riesgo para las personas sea improbable.'''
+fuente = "RG"
+pag = 17
+cita = '''a más tardar 72 horas después de que haya tenido constancia de ella'''
+ampliar = '''Vigente en diciembre de 2026. La UE negocia <a href="https://www.addleshawgoddard.com/en/insights/insights-briefings/2026/data-protection/eu-digital-omnibus-european-council-adopts-its-position/">ampliarlo a 96 horas</a>.'''
+
+[[nota]]
+id = "derecho-053"
+tema = "proteccion-de-datos"
+p = '''¿Cuál es la multa máxima del RGPD para una empresa?'''
+r = '''20 millones de euros o el 4 % de su facturación mundial anual, lo que sea mayor.'''
+fuente = "RG"
+pag = 83
+cita = '''de una cuantía equivalente al 4 % como máximo del volumen de negocio total anual global'''
+
+[[nota]]
+id = "derecho-054"
+tema = "proteccion-de-datos"
+p = '''Ejerces el derecho al olvido ante Google y lo acepta. ¿Desaparece la noticia de la web del periódico?'''
+r = '''No. Google quita el enlace de los resultados al buscar tu nombre; la página original sigue publicada.'''
+fuente = "LO"
+pag = 52
+cita = '''de las listas de resultados que se obtuvieran tras una búsqueda efectuada a partir de su'''
+
+[[nota]]
+id = "derecho-055"
+tema = "proteccion-de-datos"
+p = '''¿Puede un banco denegarte un préstamo solo porque lo dice un algoritmo?'''
+r = '''En principio no: tienes derecho a no ser objeto de decisiones importantes basadas únicamente en un tratamiento automatizado.'''
+fuente = "RG"
+pag = 46
+cita = '''no ser objeto de una decisión basada únicamente en el tratamiento'''
+ampliar = '''Hay excepciones, como el consentimiento explícito (<a href="https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807">RGPD, art. 22</a>).'''
+
+[[nota]]
+id = "derecho-056"
+tema = "proteccion-de-datos"
+p = '''Te incluyen por error en un fichero de morosos que nadie llega a consultar. ¿Se ha vulnerado algún derecho?'''
+r = '''Sí, el derecho al honor: basta con que terceros pudieran conocerlo.'''
+fuente = "PD"
+pag = 29
+cita = '''basta con la posibilidad de conocimiento por un público'''
+
+[[nota]]
+id = "derecho-057"
+tema = "delitos"
+p = '''Alguien se salta la contraseña de un servidor ajeno, mira y se va sin tocar nada. ¿Es delito en España?'''
+r = '''Sí. El acceso no autorizado vulnerando medidas de seguridad se castiga aunque no cause daños.'''
+fuente = "L6"
+pag = 4
+cita = '''se castiga la mera entrada en el sistema'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444">Código Penal, art. 197 bis</a> (las diapositivas citan el antiguo 197.3).'''
+
+[[nota]]
+id = "derecho-058"
+tema = "delitos"
+p = '''Un ataque de denegación de servicio (<i>DoS</i>) no borra ningún dato. ¿Puede ser delito de daños informáticos?'''
+r = '''Sí: también se castiga obstaculizar o interrumpir gravemente un sistema ajeno.'''
+fuente = "L6"
+pag = 5
+cita = '''impiden que un sistema pueda funcionar'''
+ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444">Código Penal, art. 264 bis</a>.'''

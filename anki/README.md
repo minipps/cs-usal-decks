@@ -34,7 +34,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] Bases de datos (147/150)
 - [x] Señales y sistemas (77/80)
 - [x] Fundamentos físicos (62/70)
-- [ ] Derecho informático (60): check against current law
+- [x] Derecho informático (58/60)
 - [ ] OGE (40)
 - [ ] FSI (70): slides for Tema 1 only
 - [ ] Programación: Prog I+II (35), Prog III + IGU (30), Avanzada + iOS (25), Animación (10)
@@ -129,3 +129,6 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | SyS `tema4_2017_b.pdf`, p. 1 (slides) | A unipolar signal has the states +V and −V | +V and 0; that one is polar |
 | FF `Tema_2_FF_SemiConduct_Alumnos.pdf`, p. 23 (slides) | Type N semiconductors have more free holes | Type P |
 | FF `Tema_2_FF_SemiConduct_Alumnos.pdf`, p. 40 (slides) | The hole current uses μn, n and Dn | μp, p and Dp |
+| Derecho `Preguntas examen.pdf` p1 | Exploitation rights have no time limit | They last for the author's life plus 70 years (LPI art. 26); it is the main moral rights that don't expire |
+| Derecho `PROTECCIÓN DE DATOS.pdf` p16 | The data protection officer isn't mandatory | Mandatory in the cases of GDPR art. 37 and LOPDGDD art. 34 |
+| Derecho `LECCIÓN 2.pdf` p4 | The USA and Japan protect software with patents | Also with copyright, as TRIPS art. 10 requires |
