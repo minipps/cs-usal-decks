@@ -15,7 +15,9 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] **Ingeniería del software I+II** (180/200)
   - Strategy, Command and the other GoF patterns the slides only name have no cards
 - [x] Estadística (120/120)
-- [ ] Álgebra computacional (110)
+- [x] Álgebra computacional (110/110)
+  - The corpus has no teacher's theory for diagonalisation or Boolean algebra, so those cards link a public reference
+  - Graph representations and algorithm costs are left for Estructuras de datos
 - [ ] Informática teórica (150)
 - [ ] Gestión de proyectos (110)
 - [ ] IPO (40)
@@ -71,3 +73,10 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | 04_Teoria_de_Colas, p. 20 (teacher's) | M\|M\|s\|k: the sum in L runs up to k | Up to s − 1 |
 | 04_Teoria_de_Colas, p. 24 (teacher's) | Non-preemptive priority: A uses ρ and cμ | λ/μ and sμ |
 | RESUMEN ESTADÍSTICA (own notes) | The probability of a type II error is the confidence level | It's β |
+| UniUruguayCodigos, p. 4 (course notes) | A code that detects one error is "1-corrector" | 1-detector |
+| UniUruguayCodigos, p. 29 (course notes) | Basis of the Hamming code: 1101100 and 11010001 | 1001100 and 1101001 |
+| EjemplosSimplex, p. 5 (teacher's) | x(t) = (3+3t, t, 0, 1+7t, 12+3t), with cost −9 − 11t | (2+3t, t, 0, 1+7t, 12+9t), with cost −6 − 11t |
+| Resumen T1, p. 2 (own notes) | The independence proof assumes the vectors are independent | It should assume they are dependent |
+| Resumen T2, p. 4 (own notes) | d(C) = d if and only if rg(H) = m − d | d is the smallest number of dependent columns of H |
+| Resumen T3, p. 3 (own notes) | In the simplex, the largest W leaves and the smallest ratio enters | The other way round |
+| Resumen T4, p. 2 and p. 3 (own notes) | The number of odd-degree "aristas" is even; a path through every vertex is "euleriano" | "Vértices"; "hamiltoniano" |

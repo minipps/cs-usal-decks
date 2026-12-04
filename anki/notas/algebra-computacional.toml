@@ -1,0 +1,1051 @@
+mazo = "Matemáticas::Álgebra computacional"
+
+[fuentes]
+R1 = "#APUNTES UNI/1Primero/Algebra Computacional/Resumen T1.pdf"
+R3 = "#APUNTES UNI/1Primero/Algebra Computacional/Resumen T3.pdf"
+R4 = "#APUNTES UNI/1Primero/Algebra Computacional/Resumen T4.pdf"
+R5 = "#APUNTES UNI/1Primero/Algebra Computacional/Resumen T5.docx"
+U = "#APUNTES UNI/1Primero/Algebra Computacional/UniUruguayCodigos.pdf"
+G = "#APUNTES UNI/1Primero/Algebra Computacional/GrafosUCM.ppt"
+V = "#APUNTES UNI/1Primero/Algebra Computacional/GrafosUVA.pdf"
+D = "#APUNTES UNI/1Primero/Algebra Computacional/Djikstra.pdf"
+S = "#APUNTES UNI/1Primero/Algebra Computacional/EjemplosSimplex.pdf"
+S2 = "#APUNTES UNI/1Primero/Algebra Computacional/PROBLEMA 19_17_20.pdf"
+PL = "#APUNTES UNI/1Primero/Algebra Computacional/lista 2problemas programacion lineal 2018_19.pdf"
+PB = "#APUNTES UNI/1Primero/Algebra Computacional/lista nueva problemas boole 2018_2019.pdf"
+PD = "#EJERCICIOS/Primero/Algebra Computacional/PROB_DIAG_2018_19.pdf"
+PC = "#EJERCICIOS/Primero/Algebra Computacional/PROB_CODIGOS_2018-19.pdf"
+PG = "#EJERCICIOS/Primero/Algebra Computacional/lista problemas grafos 2018_19.pdf"
+
+[[nota]]
+id = "algebra-computacional-001"
+tema = "cuerpos-finitos"
+p = '''¿Cuándo es \(\mathbb Z_n\) un cuerpo (<i>field</i>)?'''
+r = '''Solo cuando \(n\) es primo.'''
+fuente = "PD"
+pag = 1
+cita = '''es cuerpo si y solo si n es un número primo'''
+
+[[nota]]
+id = "algebra-computacional-002"
+tema = "cuerpos-finitos"
+p = '''¿Por qué \(\mathbb Z_4\) no es un cuerpo?'''
+r = '''Porque el 2 no tiene inverso: sus múltiplos son solo 0 y 2, nunca 1.'''
+fuente = "PD"
+pag = 1
+cita = '''A la vista de estas tablas, responde a las siguientes preguntas'''
+
+[[nota]]
+id = "algebra-computacional-003"
+tema = "cuerpos-finitos"
+p = '''Calcula \(4 \cdot 2^{-1}\) en \(\mathbb Z_5\).'''
+r = '''2. El inverso de 2 es 3, porque \(2\cdot 3 = 6 = 1\), y \(4 \cdot 3 = 12 = 2\).'''
+fuente = "PD"
+pag = 1
+cita = '''calcula las siguientes operaciones'''
+
+[[nota]]
+id = "algebra-computacional-004"
+tema = "diagonalizacion"
+p = '''¿Qué es un vector propio (<i>eigenvector</i>) de \(f\)?'''
+r = '''Un vector no nulo \(e\) al que \(f\) solo multiplica por un escalar: \(f(e) = \lambda e\). Ese \(\lambda\) es el valor propio (<i>eigenvalue</i>).'''
+fuente = "R1"
+pag = 1
+cita = '''Se dice que un escalar λ es valor propio de un vector no nulo'''
+ampliar = '''https://textbooks.math.gatech.edu/ila/diagonalization.html'''
+
+[[nota]]
+id = "algebra-computacional-005"
+tema = "diagonalizacion"
+p = '''¿Por qué los valores propios de \(A\) son las raíces de \(\det(A - x\,\mathrm{Id})\)?'''
+r = '''Porque \(A - \lambda\,\mathrm{Id}\) debe anular algún vector no nulo, y eso pasa justo cuando su determinante es 0.'''
+fuente = "R1"
+pag = 3
+cita = '''un valor λ es valor propio de f si y solo si λ es raíz de'''
+ampliar = '''https://textbooks.math.gatech.edu/ila/diagonalization.html'''
+
+[[nota]]
+id = "algebra-computacional-006"
+tema = "diagonalizacion"
+p = '''¿Qué es el subespacio propio (<i>eigenspace</i>) de \(\lambda\)?'''
+r = '''\(\ker(f - \lambda\,\mathrm{Id})\): los vectores propios de \(\lambda\) junto con el 0.'''
+fuente = "R1"
+pag = 2
+cita = '''Se llama subespacio propio asociado al valor propio'''
+ampliar = '''https://textbooks.math.gatech.edu/ila/diagonalization.html'''
+
+[[nota]]
+id = "algebra-computacional-007"
+tema = "diagonalizacion"
+p = '''¿Cambia el polinomio característico al cambiar de base?'''
+r = '''No. Las matrices de \(f\) en dos bases son semejantes (\(P^{-1}AP\)) y tienen el mismo polinomio.'''
+fuente = "R1"
+pag = 3
+cita = '''El polinomio característico no depende la base escogida'''
+ampliar = '''https://textbooks.math.gatech.edu/ila/diagonalization.html'''
+
+[[nota]]
+id = "algebra-computacional-008"
+tema = "diagonalizacion"
+p = '''¿Qué relación hay entre los valores propios y la traza y el determinante?'''
+r = '''La traza es su suma y el determinante su producto, contando multiplicidades. Sirve para comprobar cálculos.'''
+fuente = "PD"
+pag = 2
+cita = '''coinciden, respectivamente con el producto y con la suma de sus valores propios'''
+
+[[nota]]
+id = "algebra-computacional-009"
+tema = "diagonalizacion"
+p = '''\(A\) es \(2\times2\) con traza 3 y determinante 2. ¿Cuáles son sus valores propios?'''
+r = '''1 y 2, porque suman 3 y su producto es 2.'''
+fuente = "PD"
+pag = 2
+cita = '''coinciden, respectivamente con el producto y con la suma de sus valores propios'''
+examen = '''PD | Problema 35'''
+
+[[nota]]
+id = "algebra-computacional-010"
+tema = "diagonalizacion"
+p = '''¿Qué significa que \(A\) sea diagonalizable (<i>diagonalizable</i>)?'''
+r = '''Que existe una base de vectores propios. Equivale a \(P^{-1}AP = D\) diagonal.'''
+fuente = "R1"
+pag = 3
+cita = '''si y solo si E tiene una base de vectores propios de f'''
+ampliar = '''https://textbooks.math.gatech.edu/ila/diagonalization.html'''
+
+[[nota]]
+id = "algebra-computacional-011"
+tema = "diagonalizacion"
+p = '''En \(D = P^{-1}AP\), ¿qué contienen las columnas de \(P\) y la diagonal de \(D\)?'''
+r = '''\(P\) tiene los vectores propios y \(D\) sus valores propios, en el mismo orden.'''
+fuente = "PD"
+pag = 2
+cita = '''determina, en caso afirmativo, una matriz de paso P y'''
+ampliar = '''https://textbooks.math.gatech.edu/ila/diagonalization.html'''
+
+[[nota]]
+id = "algebra-computacional-012"
+tema = "diagonalizacion"
+p = '''¿Qué dos condiciones debe cumplir \(A\) para ser diagonalizable sobre \(K\)?'''
+r = '''Que todas las raíces del polinomio característico estén en \(K\), y que la dimensión de cada subespacio propio sea la multiplicidad de su raíz.'''
+fuente = "R1"
+pag = 4
+cita = '''Criterio de diagonalización'''
+ampliar = '''https://textbooks.math.gatech.edu/ila/diagonalization.html'''
+
+[[nota]]
+id = "algebra-computacional-013"
+tema = "diagonalizacion"
+p = '''Una matriz \(3\times3\) tiene 3 valores propios distintos. ¿Es diagonalizable?'''
+r = '''Sí, siempre. Vectores propios de valores distintos son linealmente independientes, así que hay una base.'''
+fuente = "R1"
+pag = 1
+cita = '''Vectores propios asociados a valores propios distintos son L.I'''
+ampliar = '''https://textbooks.math.gatech.edu/ila/diagonalization.html'''
+
+[[nota]]
+id = "algebra-computacional-014"
+tema = "diagonalizacion"
+p = '''¿Tener un valor propio repetido impide diagonalizar?'''
+r = '''No. La identidad tiene un solo valor propio y ya es diagonal. Solo hay que mirar la dimensión de su subespacio.'''
+fuente = "R1"
+pag = 3
+cita = '''Esto es útil para multiplicidad 1'''
+ampliar = '''https://textbooks.math.gatech.edu/ila/diagonalization.html'''
+
+[[nota]]
+id = "algebra-computacional-015"
+tema = "diagonalizacion"
+p = '''¿Es diagonalizable \(\begin{pmatrix}1&1\\0&1\end{pmatrix}\)?'''
+r = '''No. El valor propio 1 es doble, pero su subespacio propio tiene dimensión 1.'''
+fuente = "R1"
+pag = 3
+cita = '''cuya multiplicidad como raíz del polinomio es m'''
+ampliar = '''https://textbooks.math.gatech.edu/ila/diagonalization.html'''
+
+[[nota]]
+id = "algebra-computacional-016"
+tema = "diagonalizacion"
+p = '''¿Por qué el giro de 90°, \(\begin{pmatrix}0&-1\\1&0\end{pmatrix}\), no diagonaliza sobre \(\mathbb R\) pero sí sobre \(\mathbb C\)?'''
+r = '''Su polinomio es \(x^2+1\), sin raíces reales. En \(\mathbb C\) tiene dos distintas, \(\pm i\).'''
+fuente = "R1"
+pag = 3
+cita = '''Tendrá siempre n raíces complejas'''
+ampliar = '''https://textbooks.math.gatech.edu/ila/diagonalization.html'''
+
+[[nota]]
+id = "algebra-computacional-017"
+tema = "diagonalizacion"
+p = '''¿Es diagonalizable la derivada \(T(p) = p'\) en los polinomios de grado \(\le 2\)?'''
+r = '''No. Su único valor propio es 0 (triple) y el subespacio propio son solo las constantes.'''
+fuente = "PD"
+pag = 2
+cita = '''Considera las aplicaciones lineales T,S'''
+
+[[nota]]
+id = "algebra-computacional-018"
+tema = "diagonalizacion"
+p = '''¿Cómo se calcula \(A^{275}\) si \(A = PDP^{-1}\)?'''
+r = '''\(A^{275} = P D^{275} P^{-1}\), y la potencia de \(D\) es la de cada elemento de su diagonal.'''
+fuente = "R1"
+pag = 4
+cita = '''Las potencias de una matriz diagonal son las potencias de cada término'''
+examen = '''PD | Problema 35'''
+ampliar = '''https://textbooks.math.gatech.edu/ila/diagonalization.html'''
+
+[[nota]]
+id = "algebra-computacional-019"
+tema = "diagonalizacion"
+p = '''Conociendo \(A = PDP^{-1}\), ¿cómo se halla una \(B\) con \(B^3 = A\)?'''
+r = '''\(B = P\sqrt[3]{D}\,P^{-1}\), con la raíz cúbica de cada elemento de la diagonal.'''
+fuente = "PD"
+pag = 4
+cita = '''y calcular una matriz B tal que B'''
+
+[[nota]]
+id = "algebra-computacional-020"
+tema = "diagonalizacion"
+p = '''¿Cómo se encuentra el término general de \(a_{n+1} = 3a_n + 3b_n\), \(b_{n+1} = 5a_n + b_n\)?'''
+r = '''Se escribe \(v_{n+1} = A v_n\), así que \(v_n = A^n v_0\), y se calcula \(A^n\) diagonalizando.'''
+fuente = "PD"
+pag = 4
+cita = '''Halla el término general de las sucesiones'''
+
+[[nota]]
+id = "algebra-computacional-021"
+tema = "diagonalizacion"
+p = '''Cada año siguen donando sangre el 80 % de los donantes y empiezan a donar el 30 % del resto. ¿A qué proporción tiende?'''
+r = '''Al 60 %. En equilibrio \(d = 0{,}8d + 0{,}3(1-d)\), un vector propio de valor propio 1.'''
+fuente = "PD"
+pag = 4
+cita = '''siguen siéndolo al siguiente'''
+examen = '''PD | Problema 41'''
+
+[[nota]]
+id = "algebra-computacional-022"
+tema = "diagonalizacion"
+p = '''¿Para qué valor de \(c\) no es diagonalizable \(\begin{pmatrix}4&0&0\\0&-3&1\\0&0&c\end{pmatrix}\)?'''
+r = '''Solo \(c = -3\): queda doble con subespacio propio de dimensión 1. Con \(c=4\) también hay uno doble, pero de dimensión 2.'''
+fuente = "PD"
+pag = 4
+cita = '''Determina todos los valores del parámetro real'''
+
+[[nota]]
+id = "algebra-computacional-023"
+tema = "codigos"
+p = '''¿En qué se diferencian la teoría de códigos y la criptografía?'''
+r = '''La primera protege el mensaje de los errores del canal. La segunda, de que lo lean otros.'''
+fuente = "U"
+pag = 3
+cita = '''enviar un mensaje con la mayor eficiencia y verosimilitud posibles'''
+
+[[nota]]
+id = "algebra-computacional-024"
+tema = "codigos"
+p = '''¿Por qué añadir un bit de paridad (<i>parity bit</i>) permite detectar un error pero no corregirlo?'''
+r = '''Un error cambia la paridad y se nota. Pero varias palabras del código quedan igual de cerca y no se sabe cuál se envió.'''
+fuente = "U"
+pag = 4
+cita = '''no se puede decidir cuál fue la palabra código enviada'''
+
+[[nota]]
+id = "algebra-computacional-025"
+tema = "codigos"
+p = '''¿Qué es la distancia de Hamming (<i>Hamming distance</i>) entre dos palabras?'''
+r = '''El número de posiciones en que difieren. \(d(10221, 12211) = 2\).'''
+fuente = "U"
+pag = 6
+cita = '''como el número de coordenadas en que x e y difieren'''
+
+[[nota]]
+id = "algebra-computacional-026"
+tema = "codigos"
+p = '''¿Qué es la distancia mínima de un código?'''
+r = '''La menor distancia entre dos de sus palabras distintas. Determina cuántos errores detecta y corrige.'''
+fuente = "U"
+pag = 7
+cita = '''la menor distancia no-nula entre sus palabras código'''
+
+[[nota]]
+id = "algebra-computacional-027"
+tema = "codigos"
+p = '''Un código tiene distancia mínima \(d\). ¿Cuántos errores detecta y cuántos corrige?'''
+r = '''Detecta \(d-1\) y corrige \(\left\lfloor \frac{d-1}{2} \right\rfloor\).'''
+fuente = "U"
+pag = 14
+cita = '''están completamente determinadas por su distancia mínima'''
+
+[[nota]]
+id = "algebra-computacional-028"
+tema = "codigos"
+p = '''¿Cuántos errores detecta y cuántos corrige {000000, 111111, 000111, 111000}?'''
+r = '''Su distancia mínima es 3: detecta 2 y corrige 1.'''
+fuente = "U"
+pag = 14
+cita = '''están completamente determinadas por su distancia mínima'''
+examen = '''PC | Problema 8 a'''
+
+[[nota]]
+id = "algebra-computacional-029"
+tema = "codigos"
+p = '''Para corregir 2 errores, ¿qué distancia mínima hace falta?'''
+r = '''5, porque \(d \ge 2t+1\).'''
+fuente = "U"
+pag = 14
+cita = '''Sea C ⊂ An un código con distancia mínima'''
+
+[[nota]]
+id = "algebra-computacional-030"
+tema = "codigos"
+p = '''¿Por qué un código de distancia 4 no corrige más errores que uno de distancia 3?'''
+r = '''Porque con 2 errores la palabra recibida puede quedar a medio camino entre dos del código. Solo gana en detección.'''
+fuente = "U"
+pag = 15
+cita = '''Esto sirve cuando la distancia mínima de C es par'''
+
+[[nota]]
+id = "algebra-computacional-031"
+tema = "codigos"
+p = '''¿Qué es un código lineal (<i>linear code</i>)?'''
+r = '''Un subespacio vectorial de \(\mathbb F_q^n\): la suma de dos palabras del código también está en él.'''
+fuente = "U"
+pag = 8
+cita = '''Un código lineal q-ario de longitud n y rango k es un subespacio'''
+
+[[nota]]
+id = "algebra-computacional-032"
+tema = "codigos"
+p = '''¿Es lineal el código binario {000, 101, 100, 001}? ¿Y {00, 01, 10}?'''
+r = '''El primero sí: contiene el 000 y todas las sumas. El segundo no: \(01+10=11\) no está.'''
+fuente = "U"
+pag = 8
+cita = '''son lineales, mientras que'''
+examen = '''PC | Problema 3 a'''
+
+[[nota]]
+id = "algebra-computacional-033"
+tema = "codigos"
+p = '''¿Por qué es más fácil hallar la distancia mínima de un código lineal?'''
+r = '''Porque es el menor peso (número de símbolos no nulos) de sus palabras no nulas. No hay que comparar todos los pares.'''
+fuente = "U"
+pag = 8
+cita = '''nos dice que si el código es lineal'''
+
+[[nota]]
+id = "algebra-computacional-034"
+tema = "codigos"
+p = '''¿Cuántas palabras tiene un código binario \([7,4]\) y qué indican 7 y 4?'''
+r = '''\(2^4=16\). 7 es la longitud de las palabras y 4 los bits de información.'''
+fuente = "U"
+pag = 12
+cita = '''es un código lineal con parámetros'''
+ampliar = '''También en la p. 8: el tamaño de un código \([n,k]\) es \(q^k\)'''
+
+[[nota]]
+id = "algebra-computacional-035"
+tema = "codigos"
+p = '''¿Para qué sirve la matriz generadora (<i>generator matrix</i>) \(G\) de un código?'''
+r = '''Para codificar: el mensaje \(u\) se convierte en \(uG\). Sus filas son una base del código.'''
+fuente = "U"
+pag = 19
+cita = '''da una forma fácil de codificar palabras'''
+
+[[nota]]
+id = "algebra-computacional-036"
+tema = "codigos"
+p = '''En las hojas de clase, \(G\) tiene más filas que columnas. ¿Es un error?'''
+r = '''No. Ahí el mensaje es un vector columna y se codifica como \(Gu\). Es la traspuesta de la \(G\) que se usa en los libros.'''
+fuente = "PC"
+pag = 1
+cita = '''Encontrar una matriz generadora G de dicho código'''
+
+[[nota]]
+id = "algebra-computacional-037"
+tema = "codigos"
+p = '''¿Qué ventaja tiene un código sistemático (<i>systematic</i>)?'''
+r = '''El mensaje aparece tal cual en la palabra codificada, seguido de los dígitos de control. Decodificar sin errores es leerlo.'''
+fuente = "U"
+pag = 20
+cita = '''En esta situación, codificar y decodificar es trivial'''
+
+[[nota]]
+id = "algebra-computacional-038"
+tema = "codigos"
+p = '''¿Para qué sirve la matriz de control de paridad (<i>parity-check matrix</i>) \(H\)?'''
+r = '''Para saber si una palabra pertenece al código: \(x\) pertenece si y solo si \(Hx = 0\).'''
+fuente = "U"
+pag = 22
+cita = '''Las ecuaciones anteriores son equivalentes al sistema'''
+
+[[nota]]
+id = "algebra-computacional-039"
+tema = "codigos"
+p = '''Si \(G = (I_k \mid A)\), ¿cuál es una matriz de control \(H\)?'''
+r = '''\(H = (-A^{T} \mid I_{n-k})\). En binario, el signo da igual.'''
+fuente = "U"
+pag = 23
+cita = '''está en forma estándar, entonces H'''
+
+[[nota]]
+id = "algebra-computacional-040"
+tema = "codigos"
+p = '''¿Cómo se lee la distancia mínima en la matriz de control \(H\)?'''
+r = '''Es el menor número de columnas de \(H\) linealmente dependientes.'''
+fuente = "U"
+pag = 23
+cita = '''columnas linealmente dependientes, pero cualquier conjunto de'''
+
+[[nota]]
+id = "algebra-computacional-041"
+tema = "codigos"
+p = '''¿Qué debe cumplir \(H\) para que un código binario corrija un error?'''
+r = '''No tener columnas nulas ni repetidas. Así \(d \ge 3\).'''
+fuente = "U"
+pag = 29
+cita = '''Como cualquier par de columnas de H son linealmente independientes'''
+
+[[nota]]
+id = "algebra-computacional-042"
+tema = "codigos"
+p = '''¿Qué es el síndrome (<i>syndrome</i>) de una palabra recibida, y qué significa que sea 0?'''
+r = '''\(Hx\). Si es 0, la palabra está en el código: no hubo errores, o no se pueden detectar.'''
+fuente = "U"
+pag = 25
+cita = '''Notar que x ∈ L si y sólo si'''
+
+[[nota]]
+id = "algebra-computacional-043"
+tema = "codigos"
+p = '''¿Por qué el síndrome no depende de la palabra enviada, solo del error?'''
+r = '''Porque \(H(c+e) = Hc + He = He\), ya que \(Hc = 0\).'''
+fuente = "U"
+pag = 25
+cita = '''x e y tienen el mismo síndrome si y sólo si'''
+
+[[nota]]
+id = "algebra-computacional-044"
+tema = "codigos"
+p = '''¿Cómo se corrige una palabra usando la tabla de síndromes?'''
+r = '''Se calcula su síndrome, se busca el líder (el error de menor peso con ese síndrome) y se le resta a la palabra.'''
+fuente = "U"
+pag = 26
+cita = '''calculamos su síndrome s(x) y buscamos en la tabla'''
+examen = '''PC | Problema 24'''
+
+[[nota]]
+id = "algebra-computacional-045"
+tema = "codigos"
+p = '''En un código binario llega una palabra con un solo error. ¿Cómo indica el síndrome la posición?'''
+r = '''Coincide con la columna de \(H\) de la posición errónea.'''
+fuente = "U"
+pag = 29
+cita = '''la representación binaria ordenada de los números del 1 al 7'''
+examen = '''PC | Problema 35 c'''
+
+[[nota]]
+id = "algebra-computacional-046"
+tema = "codigos"
+p = '''¿Cómo se construye la matriz de control de un código de Hamming binario de orden \(r\)?'''
+r = '''Poniendo como columnas todas las palabras no nulas de \(r\) bits. La longitud es \(2^r-1\).'''
+fuente = "U"
+pag = 29
+cita = '''Este es el llamado código de Hamming binario de orden r'''
+
+[[nota]]
+id = "algebra-computacional-047"
+tema = "codigos"
+p = '''¿Cuántos errores corrige un código de Hamming?'''
+r = '''Uno, porque su distancia mínima es 3.'''
+fuente = "U"
+pag = 29
+cita = '''mensajes y corrige 1 error'''
+
+[[nota]]
+id = "algebra-computacional-048"
+tema = "codigos"
+p = '''¿Qué es un código perfecto (<i>perfect code</i>)?'''
+r = '''Uno en que las bolas centradas en sus palabras no se solapan y cubren todo el espacio. Cada palabra recibida tiene una única más cercana.'''
+fuente = "U"
+pag = 12
+cita = '''son todas disjuntas entre sí y cubren todo el espacio'''
+
+[[nota]]
+id = "algebra-computacional-049"
+tema = "codigos"
+p = '''¿Por qué el código de Hamming \([7,4]\) es perfecto?'''
+r = '''Cada bola de radio 1 tiene \(1+7=8\) palabras, y \(16\cdot 8 = 128 = 2^7\): cubren todo.'''
+fuente = "U"
+pag = 12
+cita = '''es un código perfecto'''
+
+[[nota]]
+id = "algebra-computacional-050"
+tema = "codigos"
+p = '''¿Qué limita la cota de Singleton (<i>Singleton bound</i>)?'''
+r = '''La distancia de un código \([n,k]\): \(d \le n-k+1\). Más distancia exige más dígitos de control.'''
+fuente = "U"
+pag = 23
+cita = '''La primera es muy sencilla y se la conoce como cota de Singleton'''
+
+[[nota]]
+id = "algebra-computacional-051"
+tema = "codigos"
+p = '''¿Qué es la tasa de información (<i>code rate</i>) de un código \([n,k]\)?'''
+r = '''\(k/n\): la parte de los símbolos transmitidos que lleva mensaje.'''
+fuente = "U"
+pag = 6
+cita = '''Esta tasa da una idea del porcentaje de dígitos que guardan la información'''
+
+[[nota]]
+id = "algebra-computacional-052"
+tema = "codigos"
+p = '''¿Qué es decodificar por distancia mínima, y cuándo falla?'''
+r = '''Elegir la palabra del código más cercana a la recibida. Falla si hubo demasiados errores o hay empate.'''
+fuente = "U"
+pag = 9
+cita = '''Otra forma igualmente válida es asignarle a x la palabra código c que sea más cercana'''
+
+[[nota]]
+id = "algebra-computacional-053"
+tema = "codigos"
+p = '''Un código repite cada palabra de 3 bits tres veces y llega 001000001. ¿Qué palabra se envió, probablemente?'''
+r = '''001. Por mayoría en cada posición, lo más cercano es 001001001, con un error.'''
+fuente = "PC"
+pag = 2
+cita = '''Indicar la(s) palabra(s) del código transmitidas más probables'''
+
+[[nota]]
+id = "algebra-computacional-054"
+tema = "codigos"
+p = '''En el ISBN-10, \(\sum_{i=1}^{10} i\,x_i \equiv 0 \pmod{11}\). ¿Por qué el último dígito puede ser una X?'''
+r = '''Porque módulo 11 puede salir 10, y hay que escribirlo con un solo carácter.'''
+fuente = "PC"
+pag = 1
+cita = '''El ISBN es un código bibliográfico'''
+
+[[nota]]
+id = "algebra-computacional-055"
+tema = "programacion-lineal"
+p = '''¿Qué es la región factible (<i>feasible region</i>) de un problema de programación lineal?'''
+r = '''El conjunto de puntos que cumplen todas las restricciones.'''
+fuente = "R3"
+pag = 1
+cita = '''se llama región factible S al subconjunto de'''
+ampliar = '''https://webspace.maths.qmul.ac.uk/felix.fischer/teaching/opt/notes/notes5.pdf'''
+
+[[nota]]
+id = "algebra-computacional-056"
+tema = "programacion-lineal"
+p = '''Si un problema lineal en forma estándar tiene óptimo, ¿dónde basta buscarlo?'''
+r = '''En los vértices de la región factible: al menos uno es óptimo.'''
+fuente = "R3"
+pag = 2
+cita = '''si existe óptimo se alcanza en al menos'''
+ampliar = '''https://webspace.maths.qmul.ac.uk/felix.fischer/teaching/opt/notes/notes5.pdf'''
+
+[[nota]]
+id = "algebra-computacional-057"
+tema = "programacion-lineal"
+p = '''¿Para qué se añade una variable de holgura (<i>slack variable</i>)?'''
+r = '''Para convertir una desigualdad en igualdad: \(2x_1 + 3x_2 \le 10\) pasa a \(2x_1 + 3x_2 + x_3 = 10\), con \(x_3 \ge 0\).'''
+fuente = "S2"
+pag = 1
+cita = '''Introducir 2 variables de holgura'''
+
+[[nota]]
+id = "algebra-computacional-058"
+tema = "programacion-lineal"
+p = '''¿Cómo se pasa \(x_1 + 3x_2 \ge 5\) a forma estándar?'''
+r = '''Restando la variable de holgura: \(x_1 + 3x_2 - x_4 = 5\), con \(x_4 \ge 0\).'''
+fuente = "S2"
+pag = 1
+cita = '''Introducir 2 variables de holgura'''
+
+[[nota]]
+id = "algebra-computacional-059"
+tema = "programacion-lineal"
+p = '''¿Cómo se convierte un problema de maximizar en uno de minimizar?'''
+r = '''Cambiando el signo de la función: \(\max F = -\min(-F)\).'''
+fuente = "S"
+pag = 2
+cita = '''El problema en forma estándar es, minimizar'''
+
+[[nota]]
+id = "algebra-computacional-060"
+tema = "programacion-lineal"
+p = '''Una variable \(x\) puede ser negativa. ¿Cómo se lleva a forma estándar?'''
+r = '''Escribiéndola como diferencia de dos no negativas: \(x = x' - x''\).'''
+fuente = "PL"
+pag = 2
+cita = '''Expresa en forma estándar'''
+
+[[nota]]
+id = "algebra-computacional-061"
+tema = "programacion-lineal"
+p = '''¿Qué es una solución factible básica (<i>basic feasible solution</i>)?'''
+r = '''La que se obtiene anulando las variables no básicas, si el resto sale no negativo. Corresponde a un vértice.'''
+fuente = "S"
+pag = 2
+cita = '''no cualquier elección inicial de B proporciona una solución factible básica'''
+ampliar = '''https://webspace.maths.qmul.ac.uk/felix.fischer/teaching/opt/notes/notes5.pdf'''
+
+[[nota]]
+id = "algebra-computacional-062"
+tema = "programacion-lineal"
+p = '''Al minimizar con el símplex, ¿cómo se sabe que la solución ya es óptima?'''
+r = '''Cuando ningún \(z_k - c_k\) es positivo.'''
+fuente = "S"
+pag = 2
+cita = '''lo que indica que la solución considerada no se puede mejorar'''
+
+[[nota]]
+id = "algebra-computacional-063"
+tema = "programacion-lineal"
+p = '''Al minimizar con el símplex, ¿qué variable entra en la base?'''
+r = '''La de mayor \(z_k - c_k\) positivo.'''
+fuente = "S2"
+pag = 1
+cita = '''Coordenadas de W positivas'''
+
+[[nota]]
+id = "algebra-computacional-064"
+tema = "programacion-lineal"
+p = '''En el símplex, ¿cómo se elige la variable que sale de la base?'''
+r = '''La del menor cociente entre el término independiente y su elemento en la columna que entra, usando solo elementos positivos.'''
+fuente = "S2"
+pag = 1
+cita = '''No se puede hacer la división cuando el elemento de la columna es negativo o cero'''
+
+[[nota]]
+id = "algebra-computacional-065"
+tema = "programacion-lineal"
+p = '''¿Por qué en el símplex sale la variable de menor cociente y no otra?'''
+r = '''Porque es la primera que llega a 0. Con otra, alguna variable se haría negativa y la solución no sería factible.'''
+fuente = "S2"
+pag = 1
+cita = '''Cocientes de los términos independientes entre los elementos de la columna asociada'''
+
+[[nota]]
+id = "algebra-computacional-066"
+tema = "programacion-lineal"
+p = '''¿Qué indica un \(z_k - c_k = 0\) en una variable no básica de la solución óptima?'''
+r = '''Que puede haber más soluciones óptimas. Si al meterla en la base se llega a otro vértice, también lo es todo el segmento entre ambos.'''
+fuente = "S2"
+pag = 3
+cita = '''Es óptima la solución, pero por tener W una coordenada 0'''
+
+[[nota]]
+id = "algebra-computacional-067"
+tema = "programacion-lineal"
+p = '''¿Cómo detecta el símplex que un problema no está acotado (<i>unbounded</i>)?'''
+r = '''Hay una variable que mejora el coste, pero su columna no tiene ningún elemento positivo. Puede crecer sin límite.'''
+fuente = "S"
+pag = 5
+cita = '''Esto quiere decir que el problema es no acotado'''
+
+[[nota]]
+id = "algebra-computacional-068"
+tema = "programacion-lineal"
+p = '''¿Qué diferencia hay entre un problema imposible y uno no acotado?'''
+r = '''En el imposible, la región factible está vacía. En el no acotado hay puntos factibles, pero siempre hay uno mejor.'''
+fuente = "S2"
+pag = 5
+cita = '''LA REGIÓN FACTIBLE ES VACÍA'''
+
+[[nota]]
+id = "algebra-computacional-069"
+tema = "grafos"
+p = '''¿En qué se diferencian un grafo simple, un multigrafo y un pseudografo?'''
+r = '''El simple no repite aristas. El multigrafo permite aristas paralelas, y el pseudografo, además, lazos.'''
+fuente = "R4"
+pag = 1
+cita = '''donde A es una familia de aristas'''
+tags = ["sin-contrastar"]
+
+[[nota]]
+id = "algebra-computacional-070"
+tema = "grafos"
+p = '''¿Qué dice el teorema del apretón de manos (<i>handshaking lemma</i>)?'''
+r = '''Que la suma de los grados es el doble del número de aristas, porque cada arista cuenta en sus dos extremos.'''
+fuente = "G"
+pag = 12
+cita = '''la suma de los grados de todos los vértices es igual a 2 veces el número de aristas'''
+
+[[nota]]
+id = "algebra-computacional-071"
+tema = "grafos"
+p = '''¿Existe un grafo con grados 3, 2, 2, 3 y 1?'''
+r = '''No. Suman 11, y la suma de grados siempre es par.'''
+fuente = "G"
+pag = 12
+cita = '''la suma de los grados de todos los vértices es igual a 2 veces el número de aristas'''
+examen = '''PG | Problema 6 c'''
+
+[[nota]]
+id = "algebra-computacional-072"
+tema = "grafos"
+p = '''¿Cuántas aristas tiene el grafo completo \(K_n\)?'''
+r = '''\(\dfrac{n(n-1)}{2}\): cada vértice se une con los otros \(n-1\), y cada arista se cuenta dos veces.'''
+fuente = "G"
+pag = 14
+cita = '''al grafo de n vértices conectados de todas las formas posibles'''
+examen = '''PG | Problema 9'''
+
+[[nota]]
+id = "algebra-computacional-073"
+tema = "grafos"
+p = '''En la matriz de adyacencia de un grafo simple no dirigido, ¿qué vale la diagonal y por qué es simétrica?'''
+r = '''La diagonal vale 0, porque no hay lazos. Es simétrica porque una arista une en los dos sentidos.'''
+fuente = "G"
+pag = 17
+cita = '''En el caso de un grafo no dirigido la matriz será simétrica'''
+
+[[nota]]
+id = "algebra-computacional-074"
+tema = "grafos"
+p = '''¿Qué cuenta el elemento \((i,j)\) de \(M^k\), siendo \(M\) la matriz de adyacencia?'''
+r = '''Los caminos de longitud \(k\) de \(i\) a \(j\), aunque repitan vértices.'''
+fuente = "PG"
+pag = 3
+cita = '''Encuentra el número de caminos entre c y d en el grafo siguiente, de longitud'''
+
+[[nota]]
+id = "algebra-computacional-075"
+tema = "grafos"
+p = '''¿Cuándo son isomorfos dos grafos?'''
+r = '''Cuando hay una biyección entre sus vértices que conserva las aristas: son el mismo grafo con otros nombres.'''
+fuente = "G"
+pag = 47
+cita = '''preservando la estructura de las aristas'''
+
+[[nota]]
+id = "algebra-computacional-076"
+tema = "grafos"
+p = '''¿Cómo se demuestra que dos grafos no son isomorfos?'''
+r = '''Encontrando algo que no compartan: número de vértices o aristas, grados, ciclos de cierta longitud…'''
+fuente = "G"
+pag = 49
+cita = '''Hay que buscar alguna característica que diferencie la estructura de los dos grafos'''
+
+[[nota]]
+id = "algebra-computacional-077"
+tema = "grafos"
+p = '''Si dos grafos tienen los mismos grados, ¿son isomorfos?'''
+r = '''No necesariamente. Un hexágono y dos triángulos separados tienen 6 vértices de grado 2.'''
+fuente = "G"
+pag = 49
+cita = '''Distinto número de ciclos de una longitud dada'''
+
+[[nota]]
+id = "algebra-computacional-078"
+tema = "grafos"
+p = '''¿Qué es un grafo bipartito (<i>bipartite</i>) y cómo se reconoce?'''
+r = '''Sus vértices se pintan con dos colores sin que ninguna arista una dos iguales. Equivale a no tener ciclos de longitud impar.'''
+fuente = "G"
+pag = 38
+cita = '''no tiene ciclos de longitud impar'''
+
+[[nota]]
+id = "algebra-computacional-079"
+tema = "grafos"
+p = '''¿En qué se diferencian un circuito euleriano (<i>Eulerian</i>) y un ciclo hamiltoniano (<i>Hamiltonian</i>)?'''
+r = '''El euleriano pasa una vez por cada arista. El hamiltoniano, una vez por cada vértice.'''
+fuente = "G"
+pag = 45
+cita = '''si existe un ciclo que recorre todos sus vértices'''
+
+[[nota]]
+id = "algebra-computacional-080"
+tema = "grafos"
+p = '''¿Cuándo tiene un circuito euleriano un grafo conexo?'''
+r = '''Cuando todos sus vértices tienen grado par.'''
+fuente = "G"
+pag = 43
+cita = '''no tiene vértices de grado impar'''
+
+[[nota]]
+id = "algebra-computacional-081"
+tema = "grafos"
+p = '''¿Por qué un circuito euleriano exige grados pares?'''
+r = '''Porque cada vez que se entra en un vértice hay que salir por otra arista, así que se gastan de dos en dos.'''
+fuente = "G"
+pag = 43
+cita = '''no tiene vértices de grado impar'''
+
+[[nota]]
+id = "algebra-computacional-082"
+tema = "grafos"
+p = '''¿Cuándo se puede recorrer cada arista una vez sin acabar donde se empezó?'''
+r = '''Cuando el grafo es conexo y tiene exactamente dos vértices de grado impar. Son el principio y el final.'''
+fuente = "G"
+pag = 44
+cita = '''vértices de grado impar se llama'''
+examen = '''PG | Problema 22'''
+
+[[nota]]
+id = "algebra-computacional-083"
+tema = "grafos"
+p = '''¿Para qué \(n \ge 3\) tiene \(K_n\) un circuito euleriano?'''
+r = '''Para \(n\) impar, porque cada vértice tiene grado \(n-1\).'''
+fuente = "PG"
+pag = 4
+cita = '''Determinar los valores de n para los que el grafo completo'''
+
+[[nota]]
+id = "algebra-computacional-084"
+tema = "grafos"
+p = '''¿Hay un criterio sencillo para saber si un grafo es hamiltoniano, como el de los grados pares?'''
+r = '''No se conoce ninguno que valga para todos. Solo hay condiciones suficientes, como las de Dirac y Ore.'''
+fuente = "G"
+pag = 46
+cita = '''No existe un método sencillo'''
+
+[[nota]]
+id = "algebra-computacional-085"
+tema = "grafos"
+p = '''¿Qué dice el teorema de Dirac sobre grafos hamiltonianos?'''
+r = '''Que un grafo simple con \(n \ge 3\) vértices, todos de grado \(\ge n/2\), es hamiltoniano.'''
+fuente = "R4"
+pag = 4
+cita = '''Teorema de Dirac'''
+ampliar = '''https://en.wikipedia.org/wiki/Ore%27s_theorem'''
+
+[[nota]]
+id = "algebra-computacional-086"
+tema = "grafos"
+p = '''¿Qué dice el teorema de Ore sobre grafos hamiltonianos?'''
+r = '''Que un grafo simple con \(n \ge 3\) vértices es hamiltoniano si \(g(u)+g(v) \ge n\) para cada par no adyacente.'''
+fuente = "R4"
+pag = 4
+cita = '''no adyacente de un grafo con más de 3 vértices'''
+ampliar = '''https://en.wikipedia.org/wiki/Ore%27s_theorem'''
+
+[[nota]]
+id = "algebra-computacional-087"
+tema = "grafos"
+p = '''El ciclo de 6 vértices no cumple las condiciones de Dirac ni de Ore. ¿Es hamiltoniano?'''
+r = '''Sí, él mismo es el ciclo. Las condiciones son suficientes, no necesarias.'''
+fuente = "R4"
+pag = 4
+cita = '''un grafo que incumpla los dos puede ser hamiltoniano'''
+ampliar = '''https://en.wikipedia.org/wiki/Ore%27s_theorem'''
+
+[[nota]]
+id = "algebra-computacional-088"
+tema = "grafos"
+p = '''¿Cuántas aristas tiene un árbol de \(n\) vértices?'''
+r = '''\(n-1\). Si se quita una deja de ser conexo, y si se añade otra aparece un ciclo.'''
+fuente = "G"
+pag = 57
+cita = '''Al añadir una arista nueva siempre se obtiene un ciclo'''
+
+[[nota]]
+id = "algebra-computacional-089"
+tema = "grafos"
+p = '''¿Por qué en un árbol hay un único camino entre dos vértices?'''
+r = '''Porque dos caminos distintos formarían un ciclo, y un árbol no tiene.'''
+fuente = "D"
+pag = 5
+cita = '''existe un único camino de u a v en T'''
+
+[[nota]]
+id = "algebra-computacional-090"
+tema = "grafos"
+p = '''¿Qué es un árbol recubridor mínimo (<i>minimum spanning tree</i>)?'''
+r = '''Un árbol que une todos los vértices de un grafo con la menor suma de pesos posible.'''
+fuente = "G"
+pag = 58
+cita = '''la suma de pesos de las aristas del árbol sea lo más pequeña posible'''
+
+[[nota]]
+id = "algebra-computacional-091"
+tema = "grafos"
+p = '''¿Qué vértice elige el algoritmo de Dijkstra en cada paso?'''
+r = '''El de menor distancia provisional entre los que aún no son definitivos. Después actualiza las de sus vecinos.'''
+fuente = "D"
+pag = 2
+cita = '''sea mínima entre los vértices v que no están en'''
+
+[[nota]]
+id = "algebra-computacional-092"
+tema = "grafos"
+p = '''¿Por qué Dijkstra no funciona con pesos negativos?'''
+r = '''Porque da por definitiva la distancia del vértice más cercano, y un peso negativo posterior podría mejorarla.'''
+fuente = "V"
+pag = 8
+cita = '''Tiene como requisito que no existan longitudes/costes negativos'''
+
+[[nota]]
+id = "algebra-computacional-093"
+tema = "grafos"
+p = '''¿Cuándo conviene Floyd en lugar de Dijkstra?'''
+r = '''Cuando se quieren las distancias entre todos los pares de vértices. Dijkstra las da desde un solo origen.'''
+fuente = "V"
+pag = 7
+cita = '''obtenemos todas las rutas óptimas entre todos los vértices del grafo'''
+
+[[nota]]
+id = "algebra-computacional-094"
+tema = "boole"
+p = '''¿Qué ley distributiva cumple un álgebra de Boole que no cumplen los números?'''
+r = '''La de la suma respecto al producto: \(a + bc = (a+b)(a+c)\).'''
+fuente = "R5"
+pag = 1
+cita = '''Cada operación distribuye a la otra'''
+ampliar = '''https://en.wikipedia.org/wiki/Boolean_algebra_(structure)'''
+
+[[nota]]
+id = "algebra-computacional-095"
+tema = "boole"
+p = '''¿Cómo se simplifica \(a + ab\) en un álgebra de Boole?'''
+r = '''Queda \(a\), porque \(a + ab = a(1+b) = a\).'''
+fuente = "R5"
+pag = 1
+cita = '''Simplificación: a * (a + b) = a'''
+ampliar = '''https://en.wikipedia.org/wiki/Boolean_algebra_(structure)'''
+
+[[nota]]
+id = "algebra-computacional-096"
+tema = "boole"
+p = '''¿Cómo se simplifica \(a + \bar a b\)?'''
+r = '''Queda \(a + b\), porque \((a+\bar a)(a+b) = a+b\).'''
+fuente = "PB"
+pag = 1
+cita = '''Simplificar por métodos algebraicos, las siguientes funciones'''
+ampliar = '''https://en.wikipedia.org/wiki/Boolean_algebra_(structure)'''
+
+[[nota]]
+id = "algebra-computacional-097"
+tema = "boole"
+p = '''¿Qué dicen las leyes de De Morgan?'''
+r = '''\(\overline{a+b} = \bar a\,\bar b\) y \(\overline{ab} = \bar a + \bar b\).'''
+fuente = "PB"
+pag = 1
+cita = '''Implementar con el operador NAND'''
+ampliar = '''https://en.wikipedia.org/wiki/Boolean_algebra_(structure)'''
+
+[[nota]]
+id = "algebra-computacional-098"
+tema = "boole"
+p = '''En el álgebra de Boole de las partes de un conjunto \(X\), ¿qué hacen de suma, producto, 0 y 1?'''
+r = '''La unión, la intersección, \(\varnothing\) y \(X\).'''
+fuente = "PB"
+pag = 1
+cita = '''es un álgebra de Boole con las operaciones unión'''
+
+[[nota]]
+id = "algebra-computacional-099"
+tema = "boole"
+p = '''En el álgebra de Boole de los divisores de 30, ¿cuál es el complementario de 6?'''
+r = '''\(30/6 = 5\): su m.c.d. es 1 y su m.c.m. es 30.'''
+fuente = "PB"
+pag = 1
+cita = '''de todos los divisores naturales del número 30'''
+
+[[nota]]
+id = "algebra-computacional-100"
+tema = "boole"
+p = '''¿Por qué los divisores de 12 no forman un álgebra de Boole?'''
+r = '''Porque \(12 = 2^2\cdot3\) repite un primo, y el 2 no tiene complementario: \(\operatorname{mcd}(2,6) = 2 \ne 1\).'''
+fuente = "PB"
+pag = 1
+cita = '''descomposición en primos tiene sólo factores con exponente 1'''
+ampliar = '''https://en.wikipedia.org/wiki/Boolean_algebra_(structure)'''
+
+[[nota]]
+id = "algebra-computacional-101"
+tema = "boole"
+p = '''¿Qué es un minitérmino (<i>minterm</i>)?'''
+r = '''Un producto con todas las variables, negadas o no. Vale 1 para una sola combinación de entradas.'''
+fuente = "PB"
+pag = 2
+cita = '''Simplifica mediante diagramas de Karnaugh para minitérminos'''
+ampliar = '''https://courses.cs.washington.edu/courses/cse370/10wi/pdfs/lectures/04-CanonicalForms.pdf'''
+
+[[nota]]
+id = "algebra-computacional-102"
+tema = "boole"
+p = '''¿Cómo se obtiene de la tabla de verdad una función como suma de minitérminos?'''
+r = '''Se suma un minitérmino por cada fila en que la función vale 1, negando las variables que valen 0.'''
+fuente = "PB"
+pag = 2
+cita = '''A partir de las siguientes tablas de verdad'''
+ampliar = '''https://courses.cs.washington.edu/courses/cse370/10wi/pdfs/lectures/04-CanonicalForms.pdf'''
+
+[[nota]]
+id = "algebra-computacional-103"
+tema = "boole"
+p = '''Si \(F(A,B,C) = \sum m(1,3,5,6,7)\), ¿cómo se escribe como producto de maxitérminos?'''
+r = '''\(\prod M(0,2,4)\): los índices que faltan.'''
+fuente = "PB"
+pag = 3
+cita = '''Simplificar la siguiente función'''
+ampliar = '''https://courses.cs.washington.edu/courses/cse370/10wi/pdfs/lectures/04-CanonicalForms.pdf'''
+
+[[nota]]
+id = "algebra-computacional-104"
+tema = "boole"
+p = '''¿Por qué un mapa de Karnaugh ordena las columnas 00, 01, 11, 10?'''
+r = '''Para que las celdas vecinas difieran en una sola variable. Así, al agruparlas, esa variable se elimina.'''
+fuente = "PB"
+pag = 2
+cita = '''Utiliza los diagramas de Karnaugh para simplificar las expresiones'''
+ampliar = '''https://physics.umd.edu/~drew/spr07/Karnaugh%20Maps%20-%20Rules%20of%20Simplification.htm'''
+
+[[nota]]
+id = "algebra-computacional-105"
+tema = "boole"
+p = '''¿Qué tamaños pueden tener los grupos de un mapa de Karnaugh?'''
+r = '''Potencias de 2 (1, 2, 4, 8…), en rectángulos lo más grandes posible. Pueden dar la vuelta por los bordes.'''
+fuente = "PB"
+pag = 2
+cita = '''Utiliza los diagramas de Karnaugh para simplificar las expresiones'''
+ampliar = '''https://physics.umd.edu/~drew/spr07/Karnaugh%20Maps%20-%20Rules%20of%20Simplification.htm'''
+
+[[nota]]
+id = "algebra-computacional-106"
+tema = "boole"
+p = '''En un mapa de Karnaugh de 4 variables, ¿cuántas variables le quedan al término de un grupo de 4 celdas?'''
+r = '''2. Cada vez que se duplica el grupo se elimina una variable.'''
+fuente = "PB"
+pag = 2
+cita = '''Simplifica mediante diagramas de Karnaugh para minitérminos'''
+ampliar = '''https://physics.umd.edu/~drew/spr07/Karnaugh%20Maps%20-%20Rules%20of%20Simplification.htm'''
+
+[[nota]]
+id = "algebra-computacional-107"
+tema = "boole"
+p = '''¿Qué se hace con los términos indiferentes (<i>don't care</i>) en un mapa de Karnaugh?'''
+r = '''Se toman como 1 solo si ayudan a formar un grupo mayor. No es obligatorio cubrirlos.'''
+fuente = "PB"
+pag = 3
+cita = '''con términos indiferentes'''
+ampliar = '''https://physics.umd.edu/~drew/spr07/Karnaugh%20Maps%20-%20Rules%20of%20Simplification.htm'''
+
+[[nota]]
+id = "algebra-computacional-108"
+tema = "boole"
+p = '''¿Por qué basta con puertas NAND para construir cualquier circuito?'''
+r = '''Porque con ellas se hacen NOT (\(\overline{aa} = \bar a\)), AND (negando una NAND) y OR (por De Morgan).'''
+fuente = "PB"
+pag = 1
+cita = '''Implementar con el operador NAND'''
+ampliar = '''https://courses.cs.washington.edu/courses/cse370/10wi/pdfs/lectures/04-CanonicalForms.pdf'''
+
+[[nota]]
+id = "algebra-computacional-109"
+tema = "boole"
+p = '''¿Qué expresión mínima vale 1 cuando al menos dos de \(A, B, C\) valen 1?'''
+r = '''\(AB + BC + AC\)'''
+fuente = "PB"
+pag = 3
+cita = '''sólo se encienda la luz de dicha habitación si lo desea la mayoría'''
+
+[[nota]]
+id = "algebra-computacional-110"
+tema = "boole"
+p = '''¿Qué expresión vale 1 cuando dos bits \(x\) e \(y\) son iguales?'''
+r = '''\(xy + \bar x\,\bar y\), la negación de XOR.'''
+fuente = "PB"
+pag = 3
+cita = '''detecta cuando X e Y son iguales'''
