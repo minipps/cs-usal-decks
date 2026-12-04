@@ -33,7 +33,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] Administración de sistemas (30/30)
 - [x] Bases de datos (147/150)
 - [x] Señales y sistemas (77/80)
-- [ ] Fundamentos físicos (70)
+- [x] Fundamentos físicos (62/70)
 - [ ] Derecho informático (60): check against current law
 - [ ] OGE (40)
 - [ ] FSI (70): slides for Tema 1 only
@@ -127,3 +127,5 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | SyS `tema3_2017_final.pdf`, p. 12 (slides) | 100BASE-TX uses all 4 pairs | Two pairs, as `tema4_2017_d.pdf` p. 16 says |
 | SyS `tema4_2017_a.pdf`, p. 6 (slides) | Sampling at exactly 2B is enough | It must be more than 2B |
 | SyS `tema4_2017_b.pdf`, p. 1 (slides) | A unipolar signal has the states +V and −V | +V and 0; that one is polar |
+| FF `Tema_2_FF_SemiConduct_Alumnos.pdf`, p. 23 (slides) | Type N semiconductors have more free holes | Type P |
+| FF `Tema_2_FF_SemiConduct_Alumnos.pdf`, p. 40 (slides) | The hole current uses μn, n and Dn | μp, p and Dp |

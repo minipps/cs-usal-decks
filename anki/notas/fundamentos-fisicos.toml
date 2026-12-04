@@ -1,0 +1,613 @@
+mazo = "Física y señales::Fundamentos físicos"
+
+[fuentes]
+Q = "#APUNTES UNI/1Primero/Fundamentos Físicos/Cuaderno_v1.1.pdf"
+T1 = "#APUNTES UNI/1Primero/Fundamentos Físicos/Tema_1_EM_TEORIA_alumnos_15-16.pdf"
+T2 = "#APUNTES UNI/1Primero/Fundamentos Físicos/Tema_2_FF_SemiConduct_Alumnos.pdf"
+T3 = "#APUNTES UNI/1Primero/Fundamentos Físicos/Tema3_Dispos_15-16_alumnos.pdf"
+T4 = "#APUNTES UNI/1Primero/Fundamentos Físicos/Tema 4_MJ_15-16_Alumnos_Sin_CMOS.pdf"
+T5 = "#APUNTES UNI/1Primero/Fundamentos Físicos/Tema_5_Figuras_Alumnos.pdf"
+X = "#APUNTES UNI/1Primero/Fundamentos Físicos/Examen Primera Convocatoria.docx"
+
+[[nota]]
+id = "fisica-001"
+tema = "electricidad"
+p = '''Se duplica la distancia entre dos cargas. ¿Cómo cambia la fuerza entre ellas?'''
+r = '''Se reduce a la cuarta parte.'''
+fuente = "T1"
+pag = 7
+cita = '''La fuerza varía inversamente proporcional al cuadrado de la distancia'''
+visual = true
+
+[[nota]]
+id = "fisica-002"
+tema = "electricidad"
+p = '''¿Qué diferencia hay entre el campo eléctrico y el potencial eléctrico en un punto?'''
+r = '''El campo es la fuerza por unidad de carga. El potencial, la energía por unidad de carga.'''
+fuente = "T1"
+pag = 13
+cita = '''cambio en energía potencial por unidad de carga'''
+visual = true
+
+[[nota]]
+id = "fisica-003"
+tema = "electricidad"
+p = '''En un cable, ¿hacia dónde se mueven los electrones respecto a la corriente?'''
+r = '''En sentido contrario: por convenio, la corriente va en el sentido de las cargas positivas.'''
+fuente = "T1"
+pag = 12
+cita = '''los electrones se mueven en sentido opuesto a la corriente'''
+visual = true
+
+[[nota]]
+id = "fisica-004"
+tema = "electricidad"
+p = '''¿Cómo cambia la resistencia de un cable si se hace el doble de largo? ¿Y si se duplica su sección?'''
+r = '''Con el doble de longitud se duplica. Con el doble de sección se reduce a la mitad: \(R = \rho L / S\).'''
+fuente = "Q"
+pag = 26
+cita = '''disponemos de una muestra de longitud L'''
+
+[[nota]]
+id = "fisica-005"
+tema = "electricidad"
+p = '''¿Qué potencia disipa una resistencia de 10 Ω por la que pasan 2 A?'''
+r = '''40 W: \(P = I^2 R\).'''
+fuente = "T1"
+pag = 16
+cita = '''La energía disipada en un circuito eléctrico resistivo'''
+visual = true
+
+[[nota]]
+id = "fisica-006"
+tema = "electricidad"
+p = '''¿Por qué baja la tensión de una batería real al pedirle más corriente?'''
+r = '''Porque tiene una resistencia interna \(r\), en la que se pierden \(I r\) voltios.'''
+fuente = "T1"
+pag = 24
+cita = '''la tensión generada depende de la corriente que circule'''
+visual = true
+
+[[nota]]
+id = "fisica-007"
+tema = "electricidad"
+p = '''¿Qué tienen en común dos resistencias en serie? ¿Y dos en paralelo?'''
+r = '''En serie, la corriente. En paralelo, la tensión.'''
+fuente = "Q"
+pag = 8
+cita = '''En el caso de resistencias en serie la corriente que circula por ellas es la misma'''
+
+[[nota]]
+id = "fisica-008"
+tema = "electricidad"
+p = '''¿Qué resistencia equivale a 3 Ω y 6 Ω en paralelo?'''
+r = '''2 Ω: \(\frac{3 \cdot 6}{3+6}\). Siempre es menor que la más pequeña.'''
+fuente = "Q"
+pag = 8
+cita = '''El valor total de la resistencia equivalente en paralelo es'''
+
+[[nota]]
+id = "fisica-009"
+tema = "electricidad"
+p = '''¿Qué ley de conservación hay detrás de cada ley de Kirchhoff?'''
+r = '''Detrás de la de corrientes, la de la carga. Detrás de la de tensiones, la de la energía.'''
+fuente = "Q"
+pag = 10
+cita = '''es consecuencia del principio de conservación de carga'''
+
+[[nota]]
+id = "fisica-010"
+tema = "electricidad"
+p = '''Al resolver un circuito sale una corriente de −2 A. ¿Está mal?'''
+r = '''No: va en sentido contrario al que dibujaste.'''
+fuente = "Q"
+pag = 13
+cita = '''obtendremos una corriente negativa en vez de positiva'''
+
+[[nota]]
+id = "fisica-011"
+tema = "electricidad"
+p = '''¿Qué dice el teorema de Thévenin?'''
+r = '''Que un circuito lineal visto desde dos puntos equivale a una fuente de tensión en serie con una resistencia.'''
+fuente = "Q"
+pag = 12
+cita = '''puede sustituirse por una sola fuente de voltaje ideal'''
+examen = '''X | Pregunta 1'''
+
+[[nota]]
+id = "fisica-012"
+tema = "electricidad"
+p = '''¿Cómo se calculan la tensión y la resistencia de Thévenin entre dos puntos?'''
+r = '''La tensión, con los dos puntos en circuito abierto. La resistencia, cortocircuitando las fuentes de tensión y quitando las de corriente.'''
+fuente = "Q"
+pag = 12
+cita = '''las fuentes de tensión en el circuito se cortocircuitan'''
+examen = '''X | Pregunta 1'''
+
+[[nota]]
+id = "fisica-013"
+tema = "electricidad"
+p = '''Una fuente de 12 V alimenta 3 Ω y 6 Ω en serie. ¿Cuál es el equivalente de Thévenin entre los extremos de la de 6 Ω?'''
+r = '''8 V y 2 Ω: \(12 \cdot \frac{6}{9}\) y \(3 \parallel 6\).'''
+fuente = "T1"
+pag = 30
+cita = '''Calcular el equivalente Thévenin del circuito de la figura'''
+visual = true
+examen = '''X | Pregunta 1'''
+
+[[nota]]
+id = "fisica-014"
+tema = "electricidad"
+p = '''¿Cómo se pasa del equivalente de Thévenin al de Norton?'''
+r = '''La resistencia es la misma, y la corriente es \(I_N = V_{Th} / R_{Th}\).'''
+fuente = "Q"
+pag = 13
+cita = '''se calcula igual que la resistencia'''
+
+[[nota]]
+id = "fisica-015"
+tema = "electricidad"
+p = '''¿Cuándo compensa usar Thévenin en lugar de resolver el circuito entero?'''
+r = '''Cuando solo cambia un elemento, como la resistencia conectada a la salida: el resto se resuelve una vez.'''
+fuente = "Q"
+pag = 11
+cita = '''simplificar los cálculos'''
+
+[[nota]]
+id = "fisica-016"
+tema = "electricidad"
+p = '''¿Cómo se comporta un condensador en corriente continua, una vez cargado?'''
+r = '''Como un circuito abierto: no deja pasar corriente.'''
+fuente = "Q"
+pag = 14
+cita = '''no permite la circulación de corriente'''
+
+[[nota]]
+id = "fisica-017"
+tema = "electricidad"
+p = '''Dos condensadores de 4 µF están en serie a 24 V. ¿Qué carga tiene cada uno?'''
+r = '''48 µC: en serie equivalen a 2 µF, y los dos tienen la misma carga.'''
+fuente = "T1"
+pag = 40
+cita = '''Dos condensadores (C1 y C2) idénticos, de capacidad 4 µF cada uno'''
+visual = true
+
+[[nota]]
+id = "fisica-018"
+tema = "electricidad"
+p = '''Se duplica la tensión de un condensador. ¿Cuánta energía guarda?'''
+r = '''Cuatro veces más: \(U = \frac{1}{2} C V^2\).'''
+fuente = "T1"
+pag = 34
+cita = '''La energía almacenada en el condensador es'''
+visual = true
+
+[[nota]]
+id = "fisica-019"
+tema = "electricidad"
+p = '''¿Por qué no induce corriente un imán quieto junto a una espira?'''
+r = '''Porque hace falta que cambie el flujo magnético que la atraviesa (ley de Faraday).'''
+fuente = "T1"
+pag = 42
+cita = '''El campo magnético del imán variable en el tiempo crea en el anillo un voltaje'''
+visual = true
+
+[[nota]]
+id = "fisica-020"
+tema = "electricidad"
+p = '''¿Por qué se usa corriente alterna en la red eléctrica?'''
+r = '''Porque es fácil de generar, y los transformadores pueden cambiar su tensión para llevarla lejos.'''
+fuente = "T1"
+pag = 44
+cita = '''Se puede modificar el valor de la tensión fácilmente mediante transformadores'''
+visual = true
+
+[[nota]]
+id = "fisica-021"
+tema = "semiconductores"
+p = '''¿Qué diferencia a un metal, un semiconductor y un aislante según sus bandas de energía?'''
+r = '''En el metal se solapan. En el semiconductor hay una separación pequeña (<i>gap</i>), y en el aislante, una grande.'''
+fuente = "T2"
+pag = 12
+cita = '''Separadas (0.5-4 eV) SEMICONDUCTOR'''
+visual = true
+
+[[nota]]
+id = "fisica-022"
+tema = "semiconductores"
+p = '''¿Qué es un hueco en un semiconductor?'''
+r = '''El sitio que deja un electrón al soltarse de un enlace. Se mueve como una carga positiva.'''
+fuente = "T2"
+pag = 13
+cita = '''Al liberarse un electrón deja un "hueco"'''
+visual = true
+
+[[nota]]
+id = "fisica-023"
+tema = "semiconductores"
+p = '''Al calentarse, un metal conduce peor y un semiconductor puro conduce mejor. ¿Por qué?'''
+r = '''En el semiconductor se liberan más portadores. En el metal ya están libres, y se mueven peor.'''
+fuente = "T2"
+pag = 6
+cita = '''Incremento en los portadores de carga'''
+visual = true
+
+[[nota]]
+id = "fisica-024"
+tema = "semiconductores"
+p = '''¿Con qué se dopa el silicio para hacerlo de tipo N? ¿Y de tipo P?'''
+r = '''N: con átomos de 5 electrones de valencia, como el fósforo.<br>P: con átomos de 3, como el boro.'''
+fuente = "T2"
+pag = 25
+cita = '''Impurezas del grupo V de la tabla periódica'''
+visual = true
+examen = '''X | Pregunta 2'''
+
+[[nota]]
+id = "fisica-025"
+tema = "semiconductores"
+p = '''¿Tiene carga neta un semiconductor de tipo N?'''
+r = '''No: cada electrón que aporta una impureza deja un ion positivo.'''
+fuente = "Q"
+pag = 28
+cita = '''la suma de las cargas negativas debe ser igual a la suma de las cargas positivas'''
+
+[[nota]]
+id = "fisica-026"
+tema = "semiconductores"
+p = '''El silicio tiene \(n_i = 10^{10}\) cm⁻³ y se dopa con \(10^{16}\) donadores por cm³. ¿Cuántos electrones y huecos hay?'''
+r = '''\(n \approx 10^{16}\) y \(p = n_i^2/n \approx 10^4\) por cm³.'''
+fuente = "Q"
+pag = 29
+cita = '''debe ser prácticamente igual a la de impurezas'''
+examen = '''X | Pregunta 2'''
+
+[[nota]]
+id = "fisica-027"
+tema = "semiconductores"
+p = '''¿De qué depende la conductividad de un semiconductor?'''
+r = '''De cuántos portadores hay y de su movilidad: \(\sigma = q(n\mu_n + p\mu_p)\).'''
+fuente = "Q"
+pag = 27
+cita = '''a partir de la movilidad y de la concentración'''
+examen = '''X | Pregunta 2'''
+
+[[nota]]
+id = "fisica-028"
+tema = "semiconductores"
+p = '''¿Qué mide la movilidad de un portador?'''
+r = '''La facilidad con la que se mueve: su velocidad media por unidad de campo eléctrico.'''
+fuente = "Q"
+pag = 26
+cita = '''la facilidad que tienen los portadores de carga'''
+examen = '''X | Pregunta 2'''
+
+[[nota]]
+id = "fisica-029"
+tema = "semiconductores"
+p = '''¿Qué causa la corriente de arrastre? ¿Y la de difusión?'''
+r = '''La de arrastre, un campo eléctrico. La de difusión, que haya más portadores en un sitio que en otro.'''
+fuente = "T2"
+pag = 40
+cita = '''Origen de la corriente de arrastre: presencia de un campo eléctrico'''
+visual = true
+
+[[nota]]
+id = "fisica-030"
+tema = "semiconductores"
+p = '''¿Por qué conduce mejor un semiconductor iluminado?'''
+r = '''Porque cada fotón absorbido crea un electrón libre y un hueco.'''
+fuente = "Q"
+pag = 29
+cita = '''absorbido genera un par'''
+
+[[nota]]
+id = "fisica-031"
+tema = "diodos"
+p = '''¿Qué es un diodo?'''
+r = '''Una unión de semiconductores P y N que deja pasar la corriente en un solo sentido.'''
+fuente = "T3"
+pag = 3
+cita = '''Consiste en un semiconductor en el que la impurificación no es homogénea'''
+visual = true
+examen = '''X | Pregunta 3'''
+
+[[nota]]
+id = "fisica-032"
+tema = "diodos"
+p = '''¿Por qué no circula corriente por una unión PN sin tensión aplicada?'''
+r = '''Porque la difusión y el arrastre de portadores se compensan.'''
+fuente = "T3"
+pag = 4
+cita = '''Equilibrio: difusión = arrastre'''
+visual = true
+examen = '''X | Pregunta 3'''
+
+[[nota]]
+id = "fisica-033"
+tema = "diodos"
+p = '''¿Por qué conduce un diodo en polarización directa?'''
+r = '''Porque la tensión reduce el campo de la unión, y la difusión supera al arrastre.'''
+fuente = "T3"
+pag = 4
+cita = '''disminuye el campo de equilibrio'''
+visual = true
+examen = '''X | Pregunta 3'''
+
+[[nota]]
+id = "fisica-034"
+tema = "diodos"
+p = '''¿En qué se diferencian la primera y la segunda aproximación de un diodo?'''
+r = '''En la primera es un interruptor ideal. En la segunda, además, pierde una tensión fija al conducir (unos 0,7 V en silicio).'''
+fuente = "Q"
+pag = 44
+cita = '''lo podemos reemplazar por una fuente de'''
+examen = '''X | Pregunta 3'''
+
+[[nota]]
+id = "fisica-035"
+tema = "diodos"
+p = '''¿Por qué emite luz un LED, y qué determina su color?'''
+r = '''Porque los electrones pierden energía al recombinarse con huecos. El color depende del <i>gap</i>: \(h\nu = E_g\).'''
+fuente = "T3"
+pag = 26
+cita = '''Este proceso se denomina Electroluminiscencia'''
+visual = true
+
+[[nota]]
+id = "fisica-036"
+tema = "diodos"
+p = '''¿Cómo detecta la luz un fotodiodo?'''
+r = '''Se polariza en inversa: su corriente aumenta con la luz que recibe.'''
+fuente = "T3"
+pag = 35
+cita = '''la corriente inversa aumenta con el flujo de fotones incidente'''
+visual = true
+
+[[nota]]
+id = "fisica-037"
+tema = "transistores"
+p = '''¿Con qué se controla un MOSFET? ¿Y un transistor bipolar (BJT)?'''
+r = '''El MOSFET, con la tensión de puerta. El BJT, con la corriente de base.'''
+fuente = "Q"
+pag = 40
+cita = '''el control no viene dado por una tensión'''
+
+[[nota]]
+id = "fisica-038"
+tema = "transistores"
+p = '''¿Por qué no entra corriente por la puerta (<i>gate</i>) de un MOSFET?'''
+r = '''Porque una capa de óxido la aísla del semiconductor.'''
+fuente = "Q"
+pag = 38
+cita = '''impide el paso de corriente entre el metal y el semiconductor'''
+
+[[nota]]
+id = "fisica-039"
+tema = "transistores"
+p = '''¿Qué es la tensión umbral de un MOSFET?'''
+r = '''La que debe superar la puerta para que se forme el canal y pueda conducir.'''
+fuente = "Q"
+pag = 38
+cita = '''superior (positiva o negativa, dependiendo del tipo de transistor)'''
+
+[[nota]]
+id = "fisica-040"
+tema = "transistores"
+p = '''¿Qué regiones de un MOSFET se usan en circuitos digitales? ¿Y para amplificar?'''
+r = '''En digitales, corte y triodo (óhmica). Para amplificar, saturación.'''
+fuente = "Q"
+pag = 39
+cita = '''Las regiones de corte y triodo son útiles en aplicaciones digitales'''
+
+[[nota]]
+id = "fisica-041"
+tema = "transistores"
+p = '''¿Significa lo mismo «saturación» en un MOSFET y en un BJT?'''
+r = '''No: la saturación del BJT equivale a la región triodo del MOSFET.'''
+fuente = "Q"
+pag = 41
+cita = '''resistencia en esa región'''
+
+[[nota]]
+id = "fisica-042"
+tema = "transistores"
+p = '''Un MOSFET de canal N tiene \(V_T = 1\) V, \(V_{GS} = 3\) V y \(V_{DS} = 5\) V. ¿En qué región trabaja?'''
+r = '''En saturación: \(V_{DS} \ge V_{GS} - V_T = 2\) V.'''
+fuente = "Q"
+pag = 40
+cita = '''Condición canal n'''
+examen = '''X | Pregunta 4'''
+
+[[nota]]
+id = "fisica-043"
+tema = "transistores"
+p = '''Un MOSFET en saturación tiene \(K = 1\) mA/V², \(V_T = 1\) V y \(V_{GS} = 3\) V. ¿Qué corriente conduce?'''
+r = '''4 mA: \(I_D = K(V_{GS} - V_T)^2\).'''
+fuente = "Q"
+pag = 40
+cita = '''La corriente en cada caso se puede calcular de manera ideal'''
+examen = '''X | Pregunta 4'''
+
+[[nota]]
+id = "fisica-044"
+tema = "transistores"
+p = '''¿Qué es el punto de operación estacionario de un MOSFET?'''
+r = '''La corriente \(I_D\) y la tensión \(V_{DS}\) que tiene en un circuito concreto.'''
+fuente = "Q"
+pag = 42
+cita = '''es el punto de trabajo de un transistor en las'''
+examen = '''X | Pregunta 4'''
+
+[[nota]]
+id = "fisica-045"
+tema = "transistores"
+p = '''¿Cómo se obtiene gráficamente el punto de operación de un transistor?'''
+r = '''Es el corte entre la recta de carga del circuito y la curva del transistor para su \(V_{GS}\).'''
+fuente = "Q"
+pag = 44
+cita = '''buscando el punto de corte con la curva'''
+examen = '''X | Pregunta 4'''
+
+[[nota]]
+id = "fisica-046"
+tema = "conmutacion"
+p = '''Un MOSFET se usa como interruptor. ¿A qué equivale apagado? ¿Y encendido?'''
+r = '''Apagado, a un circuito abierto. Encendido, a una resistencia muy pequeña.'''
+fuente = "Q"
+pag = 62
+cita = '''En OFF, consideramos que entre drenador y fuente hay un circuito abierto'''
+
+[[nota]]
+id = "fisica-047"
+tema = "conmutacion"
+p = '''En un inversor con un MOSFET de canal N, ¿por qué la salida es baja cuando la entrada es alta?'''
+r = '''Porque el transistor conduce y une la salida con tierra.'''
+fuente = "Q"
+pag = 64
+cita = '''en un circuito inversor una señal de entrada baja'''
+
+[[nota]]
+id = "fisica-048"
+tema = "conmutacion"
+p = '''Por un MOSFET encendido, con 0,1 Ω, pasan 4 A. ¿Qué potencia disipa?'''
+r = '''1,6 W: \(I^2 R = 16 \cdot 0{,}1\).'''
+fuente = "T4"
+pag = 15
+cita = '''Calcular la potencia disipada en el dispositivo MOSFET'''
+visual = true
+
+[[nota]]
+id = "fisica-049"
+tema = "conmutacion"
+p = '''¿Qué limita la frecuencia a la que puede conmutar un transistor?'''
+r = '''El tiempo que tarda en encenderse y apagarse: \(f_{max} = \frac{1}{t_{ON} + t_{OFF}}\).'''
+fuente = "Q"
+pag = 64
+cita = '''Estos tiempos determinan'''
+
+[[nota]]
+id = "fisica-050"
+tema = "logica-cmos"
+p = '''¿Qué es el ruido electrónico?'''
+r = '''Una perturbación no deseada de la señal, que puede cambiar la salida de un circuito.'''
+fuente = "T5"
+pag = 15
+cita = '''cualquier perturbación involuntaria que puede originar un cambio no deseado'''
+examen = '''X | Pregunta 6'''
+
+[[nota]]
+id = "fisica-051"
+tema = "logica-cmos"
+p = '''¿Por qué tolera mejor el ruido un circuito digital que uno analógico?'''
+r = '''Porque cada bit es un rango de tensiones: un cambio pequeño no altera el valor.'''
+fuente = "Q"
+pag = 78
+cita = '''al trabajar con rangos de tensión y no con valores'''
+examen = '''X | Pregunta 6'''
+
+[[nota]]
+id = "fisica-052"
+tema = "logica-cmos"
+p = '''¿Qué es el margen de ruido de una puerta lógica?'''
+r = '''El ruido que puede sumarse a una salida sin que la siguiente puerta la interprete mal.'''
+fuente = "Q"
+pag = 78
+cita = '''Cuanto mayor sea el margen de ruido'''
+examen = '''X | Pregunta 6'''
+
+[[nota]]
+id = "fisica-053"
+tema = "logica-cmos"
+p = '''Una puerta da al menos 2,4 V en alto, y la siguiente necesita 2,25 V. ¿Qué margen de ruido hay?'''
+r = '''0,15 V: \(V_{OH} - V_{IH}\).'''
+fuente = "Q"
+pag = 89
+cita = '''Determinar los niveles de ruido para los estados alto y bajo'''
+examen = '''X | Pregunta 6'''
+
+[[nota]]
+id = "fisica-054"
+tema = "logica-cmos"
+p = '''Una puerta da al menos 2,2 V en alto, y la siguiente necesita 2,5 V. ¿Se pueden conectar?'''
+r = '''No: la segunda podría no reconocer el nivel alto.'''
+fuente = "Q"
+pag = 95
+cita = '''Las puertas no son compatibles'''
+examen = '''X | Pregunta 6'''
+
+[[nota]]
+id = "fisica-055"
+tema = "logica-cmos"
+p = '''¿Qué es el <i>fan-out</i> de una puerta lógica?'''
+r = '''El número máximo de entradas que puede alimentar su salida.'''
+fuente = "T5"
+pag = 17
+cita = '''Existe un número máximo de entradas de carga que una cierta puerta puede'''
+
+[[nota]]
+id = "fisica-056"
+tema = "logica-cmos"
+p = '''¿Por qué apenas consume un inversor CMOS cuando no cambia?'''
+r = '''Porque uno de sus dos transistores está siempre cortado, y no hay camino entre la alimentación y tierra.'''
+fuente = "Q"
+pag = 79
+cita = '''idealmente, una puerta CMOS no'''
+
+[[nota]]
+id = "fisica-057"
+tema = "logica-cmos"
+p = '''Se baja a la mitad la tensión de un circuito CMOS, a la misma frecuencia. ¿Cuánto baja su consumo dinámico?'''
+r = '''A la cuarta parte: es proporcional a \(f C V^2\).'''
+fuente = "Q"
+pag = 80
+cita = '''donde f es la frecuencia de operación'''
+
+[[nota]]
+id = "fisica-058"
+tema = "logica-cmos"
+p = '''¿Qué mide el producto velocidad-potencia de una familia lógica?'''
+r = '''El retardo por el consumo. Cuanto menor, mejor.'''
+fuente = "Q"
+pag = 80
+cita = '''que es el producto del tiempo promedio de'''
+
+[[nota]]
+id = "fisica-059"
+tema = "logica-cmos"
+p = '''En una puerta CMOS, ¿qué transistores conectan la salida con la alimentación, y cuáles con tierra?'''
+r = '''Con la alimentación, los de canal P. Con tierra, los de canal N.'''
+fuente = "Q"
+pag = 80
+cita = '''en condiciones normales se encuentra situado entre la salida y la'''
+examen = '''X | Pregunta 5'''
+
+[[nota]]
+id = "fisica-060"
+tema = "logica-cmos"
+p = '''En una puerta CMOS, ¿por qué nunca deben conducir a la vez las redes de canal P y de canal N?'''
+r = '''Porque unirían la alimentación con tierra: un cortocircuito.'''
+fuente = "Q"
+pag = 81
+cita = '''Ello garantiza que no haya'''
+examen = '''X | Pregunta 5'''
+
+[[nota]]
+id = "fisica-061"
+tema = "logica-cmos"
+p = '''¿Cómo se conectan los transistores de una puerta NAND CMOS de dos entradas?'''
+r = '''Los dos de canal N en serie, hacia tierra. Los dos de canal P en paralelo, hacia la alimentación.'''
+fuente = "Q"
+pag = 82
+cita = '''serie en el pull down se conectan en paralelo en el pull up, y viceversa'''
+examen = '''X | Pregunta 5'''
+
+[[nota]]
+id = "fisica-062"
+tema = "logica-cmos"
+p = '''¿Cuántos transistores tiene una puerta AND CMOS de dos entradas, y por qué más que una NAND?'''
+r = '''6: los 4 de una NAND y los 2 de un inversor.'''
+fuente = "T5"
+pag = 11
+cita = '''Es el resultado de añadir a la salida de una puerta'''
+examen = '''X | Pregunta 5'''
