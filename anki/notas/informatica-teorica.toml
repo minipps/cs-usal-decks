@@ -1,0 +1,1180 @@
+mazo = "Teoría y algoritmos::Informática teórica"
+
+[fuentes]
+T1 = "#APUNTES UNI/2Segundo/Informática Teórica/ITGII2020_Tema1.pdf"
+T21 = "#APUNTES UNI/2Segundo/Informática Teórica/2018_ITGII_Tema2parte1.pdf"
+T22 = "#APUNTES UNI/2Segundo/Informática Teórica/ITGII2020_Tema2_Parte2.pdf"
+T23 = "#APUNTES UNI/2Segundo/Informática Teórica/ITGII2020_Tema2parte3.pdf"
+T3A = "#APUNTES UNI/2Segundo/Informática Teórica/ITGII2020_Tema3_AP.pdf"
+T3B = "#APUNTES UNI/2Segundo/Informática Teórica/ITGII2020_Tema3_parte2.pdf"
+T3C = "#APUNTES UNI/2Segundo/Informática Teórica/ITGII2020_Tema3_partefinal.pdf"
+T4 = "#APUNTES UNI/2Segundo/Informática Teórica/ITGII2020_Tema4.pdf"
+T5 = "#APUNTES UNI/2Segundo/Informática Teórica/ITGII2020_Tema5.pdf"
+J = "#APUNTES UNI/2Segundo/Informática Teórica/Teorias_automatas.pdf"
+C = "#APUNTES UNI/2Segundo/Informática Teórica/TALF_UColombia_RodrigodeCastro.pdf"
+E = "#APUNTES UNI/2º CURSO/2º CUATRI/INFORMATICA TEORICA/0exam_exjulio07.pdf"
+
+[[nota]]
+id = "informatica-teorica-001"
+tema = "lenguajes-y-gramaticas"
+p = '''¿En qué se diferencian la computabilidad y la complejidad?'''
+r = '''La computabilidad estudia qué problemas se pueden resolver con un algoritmo. La complejidad, cuántos recursos cuesta resolverlos.'''
+fuente = "T1"
+pag = 4
+cita = '''La teoría de la complejidad computacional se centra en estudiar'''
+
+[[nota]]
+id = "informatica-teorica-002"
+tema = "lenguajes-y-gramaticas"
+p = '''¿Qué diferencia hay entre la palabra vacía \(\varepsilon\) y el lenguaje vacío \(\varnothing\)?'''
+r = '''\(\varepsilon\) es una palabra de longitud 0. \(\varnothing\) es un lenguaje sin palabras, distinto de \(\{\varepsilon\}\), que tiene una.'''
+fuente = "T1"
+pag = 10
+cita = '''Palabra sin símbolos'''
+
+[[nota]]
+id = "informatica-teorica-003"
+tema = "lenguajes-y-gramaticas"
+p = '''Sobre un alfabeto, ¿qué es \(\Sigma^*\)?'''
+r = '''El conjunto de todas las palabras que se pueden formar con él, incluida la vacía. Siempre es infinito numerable.'''
+fuente = "T1"
+pag = 10
+cita = '''Conjunto de todas las posibles palabras definidas sobre un'''
+
+[[nota]]
+id = "informatica-teorica-004"
+tema = "lenguajes-y-gramaticas"
+p = '''¿Cuántos lenguajes hay sobre un alfabeto, y por qué importa?'''
+r = '''Infinitos no numerables, porque son los subconjuntos de \(\Sigma^*\). Máquinas hay solo numerables, así que no llegan para todos.'''
+fuente = "T4"
+pag = 30
+cita = '''Hay infinitos problemas de decisión NO DECIDIBLES'''
+
+[[nota]]
+id = "informatica-teorica-005"
+tema = "lenguajes-y-gramaticas"
+p = '''¿Qué diferencia hay entre \(L^*\) y \(L^+\)?'''
+r = '''\(L^*\) siempre incluye la palabra vacía. \(L^+\) solo si ya está en \(L\).'''
+fuente = "T1"
+pag = 14
+cita = '''Cierre positivo (o clausura positiva)'''
+
+[[nota]]
+id = "informatica-teorica-006"
+tema = "lenguajes-y-gramaticas"
+p = '''¿Es lo mismo \(a^n b^n\) que \((ab)^n\)?'''
+r = '''No. Para \(n=2\), la primera es \(aabb\) y la segunda \(abab\).'''
+fuente = "T1"
+pag = 11
+cita = '''Exponenciación o potencia de una palabra'''
+
+[[nota]]
+id = "informatica-teorica-007"
+tema = "lenguajes-y-gramaticas"
+p = '''¿De qué cuatro partes consta una gramática formal?'''
+r = '''Símbolos terminales, símbolos no terminales, un axioma (<i>start symbol</i>) y reglas de producción.'''
+fuente = "T1"
+pag = 15
+cita = '''Axioma o símbolo inicial de la gramática'''
+
+[[nota]]
+id = "informatica-teorica-008"
+tema = "lenguajes-y-gramaticas"
+p = '''¿Qué diferencia hay entre una forma sentencial y una sentencia?'''
+r = '''Ambas se derivan del axioma, pero la sentencia solo contiene símbolos terminales.'''
+fuente = "T1"
+pag = 16
+cita = '''Forma sentencial de elementos terminales'''
+
+[[nota]]
+id = "informatica-teorica-009"
+tema = "lenguajes-y-gramaticas"
+p = '''¿Qué lenguaje genera \(S ::= aSb \mid ab\)?'''
+r = '''\(\{a^n b^n,\ n \ge 1\}\): cada paso añade una \(a\) y una \(b\).'''
+fuente = "T1"
+pag = 19
+cita = '''Ejemplos de gramáticas formales'''
+
+[[nota]]
+id = "informatica-teorica-010"
+tema = "lenguajes-y-gramaticas"
+p = '''¿Qué es una gramática ambigua (<i>ambiguous</i>)?'''
+r = '''La que genera alguna sentencia con dos o más árboles de derivación.'''
+fuente = "T1"
+pag = 17
+cita = '''La que genera alguna sentencia ambigua'''
+
+[[nota]]
+id = "informatica-teorica-011"
+tema = "lenguajes-y-gramaticas"
+p = '''¿Cuándo es ambiguo un lenguaje, y no solo una gramática?'''
+r = '''Cuando todas sus gramáticas posibles son ambiguas. Que una lo sea no basta.'''
+fuente = "T1"
+pag = 17
+cita = '''El que tiene ambiguas todas las posibles'''
+
+[[nota]]
+id = "informatica-teorica-012"
+tema = "lenguajes-y-gramaticas"
+p = '''¿Por qué es ambigua \(E ::= n \mid E + E \mid E * E\)?'''
+r = '''Porque \(n+n*n\) tiene dos árboles: uno suma primero y otro multiplica primero.'''
+fuente = "T1"
+pag = 16
+cita = '''Aquella que tiene dos o más árboles de derivación distintos'''
+
+[[nota]]
+id = "informatica-teorica-013"
+tema = "lenguajes-y-gramaticas"
+p = '''¿Cómo se evita la ambigüedad de las expresiones aritméticas?'''
+r = '''Con un no terminal por nivel de precedencia: expresión, término y factor. Así la multiplicación queda más abajo en el árbol.'''
+fuente = "J"
+pag = 98
+cita = '''obligando a que la multiplicación se realice antes que la suma'''
+
+[[nota]]
+id = "informatica-teorica-014"
+tema = "lenguajes-y-gramaticas"
+p = '''¿Por qué hace falta recursividad en una gramática?'''
+r = '''Porque es lo único que permite generar infinitas palabras con un número finito de reglas.'''
+fuente = "T1"
+pag = 20
+cita = '''La recursividad'''
+
+[[nota]]
+id = "informatica-teorica-015"
+tema = "lenguajes-y-gramaticas"
+p = '''¿Cuáles son los cuatro tipos de gramática de la jerarquía de Chomsky?'''
+r = '''3 regulares, 2 independientes del contexto, 1 dependientes del contexto y 0 sin restricciones.'''
+fuente = "T1"
+pag = 17
+cita = '''Establece cuatro tipos de gramáticas formales'''
+
+[[nota]]
+id = "informatica-teorica-016"
+tema = "lenguajes-y-gramaticas"
+p = '''¿Qué autómata reconoce cada tipo de la jerarquía de Chomsky?'''
+r = '''Tipo 3: autómata finito. Tipo 2: de pila. Tipo 1: linealmente acotado. Tipo 0: máquina de Turing.'''
+fuente = "T4"
+pag = 36
+cita = '''Jerarquía de los lenguajes (Chomsky)'''
+
+[[nota]]
+id = "informatica-teorica-017"
+tema = "lenguajes-y-gramaticas"
+p = '''¿Cómo se distingue una regla de tipo 2 de una de tipo 1?'''
+r = '''En la de tipo 2, la parte izquierda es un solo no terminal. En la de tipo 1 puede haber un contexto alrededor: \(xAy ::= xvy\).'''
+fuente = "T1"
+pag = 18
+cita = '''Gramática tipo 2 o independiente de contexto'''
+
+[[nota]]
+id = "informatica-teorica-018"
+tema = "lenguajes-y-gramaticas"
+p = '''Si una gramática es de tipo 0, ¿lo es también su lenguaje?'''
+r = '''No necesariamente. El tipo del lenguaje es el de su gramática más sencilla.'''
+fuente = "T1"
+pag = 18
+cita = '''El tipo de un lenguaje es el de su gramática más sencilla'''
+
+[[nota]]
+id = "informatica-teorica-019"
+tema = "automatas-finitos"
+p = '''¿Qué distingue a un autómata finito determinista (AFD, <i>DFA</i>) de uno no determinista (AFN, <i>NFA</i>)?'''
+r = '''En el AFD, cada estado y símbolo llevan a un único estado. En el AFN pueden llevar a varios o a ninguno.'''
+fuente = "T21"
+pag = 10
+cita = '''Autómata finito no determinista (I)'''
+
+[[nota]]
+id = "informatica-teorica-020"
+tema = "automatas-finitos"
+p = '''¿Cuándo acepta una palabra un AFN?'''
+r = '''Cuando al menos uno de los caminos posibles termina en un estado final.'''
+fuente = "T21"
+pag = 11
+cita = '''Cadenas que llevan de estado inicial a algún estado final'''
+
+[[nota]]
+id = "informatica-teorica-021"
+tema = "automatas-finitos"
+p = '''¿Reconocen los AFN más lenguajes que los AFD?'''
+r = '''No. Todo AFN tiene un AFD equivalente, aunque puede necesitar muchos más estados.'''
+fuente = "T21"
+pag = 12
+cita = '''Obtención de un AFD equivalente a un AFN'''
+
+[[nota]]
+id = "informatica-teorica-022"
+tema = "automatas-finitos"
+p = '''Al convertir un AFN de \(n\) estados en AFD, ¿cuántos estados pueden salir como mucho?'''
+r = '''\(2^n\), porque cada estado del AFD es un subconjunto de los del AFN.'''
+fuente = "T21"
+pag = 12
+cita = '''los nuevos estados son los subconjuntos'''
+
+[[nota]]
+id = "informatica-teorica-023"
+tema = "automatas-finitos"
+p = '''Al convertir un AFN en AFD, ¿qué subconjuntos son estados finales?'''
+r = '''Los que contienen al menos un estado final del AFN.'''
+fuente = "T21"
+pag = 12
+cita = '''Paso necesario para hacerlo'''
+
+[[nota]]
+id = "informatica-teorica-024"
+tema = "automatas-finitos"
+p = '''¿Qué es el cierre-\(\varepsilon\) (<i>epsilon closure</i>) de un estado?'''
+r = '''Los estados alcanzables desde él sin leer ningún símbolo, incluido él mismo.'''
+fuente = "T21"
+pag = 15
+cita = '''El cierre de un estado es el conjunto de los estados accesibles'''
+
+[[nota]]
+id = "informatica-teorica-025"
+tema = "automatas-finitos"
+p = '''¿Para qué sirven las transiciones vacías, si se pueden eliminar?'''
+r = '''Para construir autómatas más fácilmente, uniendo otros más pequeños. No añaden potencia.'''
+fuente = "T21"
+pag = 16
+cita = '''Eliminación de transiciones vacías'''
+
+[[nota]]
+id = "informatica-teorica-026"
+tema = "automatas-finitos"
+p = '''¿Qué dos pasos hay que dar para minimizar un AFD?'''
+r = '''Eliminar los estados inaccesibles desde el inicial y fusionar los equivalentes.'''
+fuente = "T21"
+pag = 8
+cita = '''Eliminar los estados no accesibles desde'''
+
+[[nota]]
+id = "informatica-teorica-027"
+tema = "automatas-finitos"
+p = '''¿Cuándo son equivalentes dos estados de un AFD?'''
+r = '''Cuando, con cualquier palabra, los dos llegan a estado final o ninguno llega.'''
+fuente = "T21"
+pag = 7
+cita = '''Dos estados p y q son equivalentes en longitud'''
+
+[[nota]]
+id = "informatica-teorica-028"
+tema = "automatas-finitos"
+p = '''¿Con qué dos clases empieza el algoritmo de minimización de un AFD?'''
+r = '''Con los estados finales y los no finales. Luego se separan los que van a clases distintas con algún símbolo.'''
+fuente = "T21"
+pag = 7
+cita = '''dos estados p y q de la misma clase en'''
+
+[[nota]]
+id = "informatica-teorica-029"
+tema = "automatas-finitos"
+p = '''¿Cuántos estados necesita un AFD para «número par de ceros e impar de unos»?'''
+r = '''4: uno por cada combinación de paridades.'''
+fuente = "T21"
+pag = 5
+cita = '''Obtener autómatas finitos para los lenguajes de cadenas'''
+
+[[nota]]
+id = "informatica-teorica-030"
+tema = "automatas-finitos"
+p = '''¿Cuántos estados necesita un AFD para «cadenas de 0 y 1 con más de dos ceros»?'''
+r = '''4: ha visto 0, 1, 2 o más de 2 ceros. Solo el último es final.'''
+fuente = "E"
+pag = 1
+cita = '''tienen más de dos ceros'''
+examen = '''E | Problema 2'''
+
+[[nota]]
+id = "informatica-teorica-031"
+tema = "automatas-finitos"
+p = '''¿Cómo se obtiene un autómata para el complementario de un lenguaje regular?'''
+r = '''Se toma su AFD completo y se intercambian los estados finales y los no finales.'''
+fuente = "T21"
+pag = 13
+cita = '''acepte el lenguaje complementario'''
+
+[[nota]]
+id = "informatica-teorica-032"
+tema = "automatas-finitos"
+p = '''¿Por qué no vale intercambiar los estados finales en un AFN para obtener el complementario?'''
+r = '''Porque una palabra puede tener un camino a estado final y otro que no, y los dos autómatas la aceptarían.'''
+fuente = "T21"
+pag = 13
+cita = '''es no determinista ¿se construye igual?'''
+
+[[nota]]
+id = "informatica-teorica-033"
+tema = "lenguajes-regulares"
+p = '''¿Con qué tres representaciones se puede definir un lenguaje regular?'''
+r = '''Con un autómata finito, una expresión regular o una gramática regular. Son equivalentes.'''
+fuente = "T22"
+pag = 1
+cita = '''Las tres representaciones son equivalentes'''
+
+[[nota]]
+id = "informatica-teorica-034"
+tema = "lenguajes-regulares"
+p = '''¿Qué dice el teorema de Kleene?'''
+r = '''Que un lenguaje lo acepta un autómata finito si y solo si tiene una expresión regular.'''
+fuente = "T22"
+pag = 5
+cita = '''Todo lenguaje aceptado por un autómata finito puede representarse con'''
+
+[[nota]]
+id = "informatica-teorica-035"
+tema = "lenguajes-regulares"
+p = '''¿Qué tres operaciones básicas se usan en una expresión regular?'''
+r = '''Unión (|), concatenación y cierre (*). El cierre tiene la mayor precedencia y la unión la menor.'''
+fuente = "T22"
+pag = 3
+cita = '''La precedencia de operadores'''
+
+[[nota]]
+id = "informatica-teorica-036"
+tema = "lenguajes-regulares"
+p = '''¿Son iguales \((r|s)^*\) y \(r^*|s^*\)?'''
+r = '''No. La primera permite mezclar (\(rs\)) y la segunda solo repetir una de las dos.'''
+fuente = "T22"
+pag = 4
+cita = '''CIERRE no es distributivo respecto a las otras operaciones'''
+
+[[nota]]
+id = "informatica-teorica-037"
+tema = "lenguajes-regulares"
+p = '''Da una expresión regular para las cadenas de 0 y 1 que no contienen 11.'''
+r = '''\((0|10)^*(\varepsilon|1)\): cada 1 va seguido de un 0, salvo quizá el último.'''
+fuente = "T22"
+pag = 7
+cita = '''Y la expresión regular es'''
+
+[[nota]]
+id = "informatica-teorica-038"
+tema = "lenguajes-regulares"
+p = '''¿Cómo se pasa de un autómata finito a una expresión regular?'''
+r = '''Eliminando estados intermedios y poniendo expresiones en los arcos, hasta dejar el inicial y el final.'''
+fuente = "T22"
+pag = 6
+cita = '''Repetir hasta dejar solo el estado inicial y el final'''
+
+[[nota]]
+id = "informatica-teorica-039"
+tema = "lenguajes-regulares"
+p = '''Al eliminar un estado con entrada \(r\), bucle \(s\) y salida \(t\), ¿qué etiqueta lleva el nuevo arco?'''
+r = '''\(rs^*t\)'''
+fuente = "T22"
+pag = 6
+cita = '''si hay bucle s en el estado que se elimina el arco es'''
+
+[[nota]]
+id = "informatica-teorica-040"
+tema = "lenguajes-regulares"
+p = '''¿Cómo construye el método de Thompson un autómata a partir de una expresión regular?'''
+r = '''Parte de los autómatas de cada símbolo y los une con transiciones vacías según la operación.'''
+fuente = "T22"
+pag = 8
+cita = '''Considerar los autómatas de las expresiones básicas'''
+
+[[nota]]
+id = "informatica-teorica-041"
+tema = "lenguajes-regulares"
+p = '''¿Qué es la derivada (<i>derivative</i>) de una expresión regular respecto a un símbolo \(a\)?'''
+r = '''La expresión de lo que puede venir después de leer \(a\). La de \(a^+b^+\) respecto a \(a\) es \(a^*b^+\).'''
+fuente = "T22"
+pag = 13
+cita = '''La derivada de una expresión regular r respecto a un'''
+
+[[nota]]
+id = "informatica-teorica-042"
+tema = "lenguajes-regulares"
+p = '''¿Qué ventaja tiene el método de las derivadas frente al de Thompson?'''
+r = '''Da directamente un autómata determinista, sin transiciones vacías que eliminar.'''
+fuente = "T22"
+pag = 13
+cita = '''Este autómata es determinista'''
+
+[[nota]]
+id = "informatica-teorica-043"
+tema = "lenguajes-regulares"
+p = '''¿Cómo se convierte un autómata finito en una gramática regular?'''
+r = '''Cada estado es un no terminal, cada transición \(q \xrightarrow{a} p\) da la regla \(q ::= a\,p\), y cada estado final, \(q ::= \varepsilon\).'''
+fuente = "T22"
+pag = 16
+cita = '''es un autómata finito de un lenguaje L la'''
+
+[[nota]]
+id = "informatica-teorica-044"
+tema = "lenguajes-regulares"
+p = '''¿Puede una gramática regular mezclar reglas \(A ::= aB\) y \(A ::= Ba\)?'''
+r = '''No. Todas deben ser lineales por el mismo lado. Mezclándolas se puede generar \(a^n b^n\), que no es regular.'''
+fuente = "T22"
+pag = 16
+cita = '''conjunto finito de reglas lineales (todas a izquierdas o todas a'''
+
+[[nota]]
+id = "informatica-teorica-045"
+tema = "lenguajes-regulares"
+p = '''¿Es regular todo lenguaje finito?'''
+r = '''Sí. Basta la expresión regular que une todas sus palabras.'''
+fuente = "T23"
+pag = 1
+cita = '''Todos los lenguajes finitos son regulares'''
+
+[[nota]]
+id = "informatica-teorica-046"
+tema = "lenguajes-regulares"
+p = '''¿En qué idea se basa el lema de bombeo (<i>pumping lemma</i>) para lenguajes regulares?'''
+r = '''Una palabra más larga que el número de estados repite alguno. Ese ciclo se puede recorrer las veces que se quiera.'''
+fuente = "T23"
+pag = 3
+cita = '''dos veces por algún mismo estado'''
+
+[[nota]]
+id = "informatica-teorica-047"
+tema = "lenguajes-regulares"
+p = '''¿Qué tres condiciones cumple la descomposición \(w = uvx\) del lema de bombeo?'''
+r = '''\(v\) no es vacía, \(|uv| \le k\), y \(u v^i x\) está en el lenguaje para todo \(i \ge 0\).'''
+fuente = "T23"
+pag = 2
+cita = '''hay una parte “bombeable” v no vacía'''
+
+[[nota]]
+id = "informatica-teorica-048"
+tema = "lenguajes-regulares"
+p = '''Un lenguaje cumple el lema de bombeo. ¿Es regular?'''
+r = '''No se puede asegurar. El lema solo sirve para demostrar que un lenguaje no es regular.'''
+fuente = "J"
+pag = 83
+cita = '''en ningún caso este lema'''
+
+[[nota]]
+id = "informatica-teorica-049"
+tema = "lenguajes-regulares"
+p = '''¿Por qué \(\{0^n 1^n\}\) no es regular?'''
+r = '''En \(0^k1^k\), la parte bombeable está entre los primeros ceros. Al repetirla hay más ceros que unos.'''
+fuente = "T23"
+pag = 4
+cita = '''En los primeros k símbolos buscamos un ciclo'''
+
+[[nota]]
+id = "informatica-teorica-050"
+tema = "lenguajes-regulares"
+p = '''¿Es regular \(\{a^n b^n,\ n \le 100\}\)?'''
+r = '''Sí, porque es finito.'''
+fuente = "T3C"
+pag = 5
+cita = '''Razonar de qué tipo son los lenguajes siguientes'''
+
+[[nota]]
+id = "informatica-teorica-051"
+tema = "lenguajes-regulares"
+p = '''¿Bajo qué operaciones son cerrados los lenguajes regulares?'''
+r = '''Unión, concatenación, cierre, complemento, intersección y sustitución.'''
+fuente = "T23"
+pag = 5
+cita = '''Los lenguajes regulares forman un conjunto cerrado bajo las'''
+
+[[nota]]
+id = "informatica-teorica-052"
+tema = "lenguajes-regulares"
+p = '''¿Cómo se decide si un autómata finito no acepta ninguna palabra?'''
+r = '''Eliminando los estados inaccesibles desde el inicial. Si no queda ningún final, el lenguaje es vacío.'''
+fuente = "T23"
+pag = 7
+cita = '''Si no queda ningún estado final'''
+
+[[nota]]
+id = "informatica-teorica-053"
+tema = "lenguajes-regulares"
+p = '''¿Cómo se decide si un autómata finito acepta infinitas palabras?'''
+r = '''Se quitan los estados inaccesibles y los que no llegan a un final. Si queda algún ciclo, es infinito.'''
+fuente = "T23"
+pag = 7
+cita = '''Si queda algún ciclo'''
+
+[[nota]]
+id = "informatica-teorica-054"
+tema = "lenguajes-regulares"
+p = '''¿Qué hace un analizador léxico (<i>lexer</i>)?'''
+r = '''Agrupa los caracteres del programa en componentes con significado (<i>tokens</i>), como identificadores u operadores. Descarta espacios y comentarios.'''
+fuente = "T23"
+pag = 8
+cita = '''los agrupa en unidades con'''
+
+[[nota]]
+id = "informatica-teorica-055"
+tema = "lenguajes-regulares"
+p = '''¿Qué genera <code>lex</code> a partir de una lista de expresiones regulares?'''
+r = '''El código C de un analizador léxico que ejecuta una acción por cada patrón reconocido.'''
+fuente = "T23"
+pag = 10
+cita = '''Herramienta para generación de analizadores léxicos'''
+
+[[nota]]
+id = "informatica-teorica-056"
+tema = "automatas-de-pila"
+p = '''¿Qué le falta a un autómata finito para reconocer \(a^n b^n\)?'''
+r = '''Memoria para contar las \(a\). El autómata de pila (<i>pushdown automaton</i>) la añade.'''
+fuente = "T3A"
+pag = 3
+cita = '''El análisis en este nivel necesita un modelo computacional más'''
+
+[[nota]]
+id = "informatica-teorica-057"
+tema = "automatas-de-pila"
+p = '''¿De qué depende una transición de un autómata de pila?'''
+r = '''Del estado, del símbolo leído (o ninguno) y de la cima de la pila.'''
+fuente = "T3A"
+pag = 4
+cita = '''Cambia de estado, consume el símbolo a de la'''
+
+[[nota]]
+id = "informatica-teorica-058"
+tema = "automatas-de-pila"
+p = '''¿Cómo reconoce \(a^n b^n\) un autómata de pila?'''
+r = '''Apila un símbolo por cada \(a\) y desapila uno por cada \(b\). Acepta si la pila acaba como al principio.'''
+fuente = "T3A"
+pag = 6
+cita = '''El análisis de la cadena aabb se representará mediante la secuencia'''
+
+[[nota]]
+id = "informatica-teorica-059"
+tema = "automatas-de-pila"
+p = '''¿De qué dos formas puede aceptar una palabra un autómata de pila?'''
+r = '''Llegando a un estado final o vaciando la pila. Los no deterministas reconocen los mismos lenguajes de ambas formas.'''
+fuente = "T3A"
+pag = 7
+cita = '''Ambas definiciones son equivalentes'''
+
+[[nota]]
+id = "informatica-teorica-060"
+tema = "automatas-de-pila"
+p = '''Un autómata de pila llega a un estado final con entrada sin leer. ¿Acepta la palabra?'''
+r = '''No. También hay que haber consumido la palabra entera.'''
+fuente = "T3A"
+pag = 7
+cita = '''Cadenas que llevan del estado inicial a un final'''
+
+[[nota]]
+id = "informatica-teorica-061"
+tema = "automatas-de-pila"
+p = '''¿Qué dos condiciones hacen determinista a un autómata de pila?'''
+r = '''Como mucho una transición por estado, símbolo y cima. Y si hay transición vacía, ninguna que lea un símbolo con esa misma cima.'''
+fuente = "T3A"
+pag = 7
+cita = '''si un par estado/cima permite transición vacía'''
+
+[[nota]]
+id = "informatica-teorica-062"
+tema = "automatas-de-pila"
+p = '''¿Se puede convertir siempre un autómata de pila no determinista en determinista?'''
+r = '''No, a diferencia de los autómatas finitos. Los no deterministas aceptan más lenguajes.'''
+fuente = "T3A"
+pag = 8
+cita = '''se acepta una clase de'''
+
+[[nota]]
+id = "informatica-teorica-063"
+tema = "automatas-de-pila"
+p = '''¿Por qué \(\{wcw^R\}\) se reconoce de forma determinista y \(\{ww^R\}\) no?'''
+r = '''Porque la \(c\) marca la mitad. Sin ella, hay que adivinar cuándo empezar a desapilar.'''
+fuente = "T3A"
+pag = 8
+cita = '''comportamiento no determinista'''
+
+[[nota]]
+id = "informatica-teorica-064"
+tema = "gramaticas-independientes"
+p = '''¿Por qué se llaman «independientes del contexto» (<i>context-free</i>) las gramáticas de tipo 2?'''
+r = '''Porque un no terminal se puede sustituir siempre igual, sin importar lo que tenga alrededor.'''
+fuente = "T3B"
+pag = 2
+cita = '''Son independientes de contexto'''
+
+[[nota]]
+id = "informatica-teorica-065"
+tema = "gramaticas-independientes"
+p = '''¿Qué es un símbolo superfluo en una gramática?'''
+r = '''Un no terminal del que nunca se llega a una cadena con solo terminales, como \(C\) en \(C ::= Cb\).'''
+fuente = "T3B"
+pag = 3
+cita = '''no terminales que no derivan en sentencia'''
+
+[[nota]]
+id = "informatica-teorica-066"
+tema = "gramaticas-independientes"
+p = '''¿Qué es un símbolo inaccesible en una gramática?'''
+r = '''Uno que no aparece en ninguna derivación que empiece en el axioma.'''
+fuente = "T3B"
+pag = 3
+cita = '''Símbolos inaccesibles desde el axioma'''
+
+[[nota]]
+id = "informatica-teorica-067"
+tema = "gramaticas-independientes"
+p = '''¿Qué elimina una gramática bien formada, además de lo que quita una limpia?'''
+r = '''Las reglas \(A ::= \varepsilon\) (salvo en el axioma) y las de redenominación, \(A ::= B\).'''
+fuente = "T3B"
+pag = 7
+cita = '''Reglas de redenominación'''
+
+[[nota]]
+id = "informatica-teorica-068"
+tema = "gramaticas-independientes"
+p = '''¿Cómo se elimina la regla \(A ::= \varepsilon\) sin cambiar el lenguaje?'''
+r = '''Por cada regla con \(A\) a la derecha se añade otra igual sin ella: \(S ::= aAb\) añade \(S ::= ab\).'''
+fuente = "T3B"
+pag = 8
+cita = '''tenemos que buscar todas las reglas que tenían'''
+
+[[nota]]
+id = "informatica-teorica-069"
+tema = "gramaticas-independientes"
+p = '''¿Cómo se elimina la regla \(A ::= B\) sin cambiar el lenguaje?'''
+r = '''Sustituyéndola por todas las reglas de \(B\), puestas en \(A\).'''
+fuente = "T3B"
+pag = 8
+cita = '''por sustitución'''
+
+[[nota]]
+id = "informatica-teorica-070"
+tema = "gramaticas-independientes"
+p = '''¿Qué reglas permite la forma normal de Chomsky (<i>Chomsky normal form</i>)?'''
+r = '''\(A ::= BC\) y \(A ::= a\). También \(S ::= \varepsilon\), si la palabra vacía está en el lenguaje.'''
+fuente = "T3B"
+pag = 11
+cita = '''Gramática en Forma Normal de Chomsky'''
+
+[[nota]]
+id = "informatica-teorica-071"
+tema = "gramaticas-independientes"
+p = '''¿Qué ventaja tiene la forma normal de Chomsky?'''
+r = '''Que todos los árboles de derivación son binarios, lo que facilita los algoritmos y las demostraciones.'''
+fuente = "T3B"
+pag = 11
+cita = '''árboles de derivación binarios'''
+
+[[nota]]
+id = "informatica-teorica-072"
+tema = "gramaticas-independientes"
+p = '''En forma normal de Chomsky, ¿cuántos pasos tiene la derivación de una palabra de longitud \(n \ge 1\)?'''
+r = '''\(2n-1\): \(n-1\) para crear los \(n\) no terminales y \(n\) para convertirlos en terminales.'''
+fuente = "C"
+pag = 142
+cita = '''un árbol de derivación de una cadena de longitud'''
+
+[[nota]]
+id = "informatica-teorica-073"
+tema = "gramaticas-independientes"
+p = '''¿Cómo se pasa \(A ::= aBb\) a forma normal de Chomsky?'''
+r = '''Con nuevos no terminales: \(A ::= XY\), \(Y ::= BZ\), \(X ::= a\), \(Z ::= b\).'''
+fuente = "T3B"
+pag = 15
+cita = '''En ellas identificamos los terminales, creamos nuevos no terminales'''
+
+[[nota]]
+id = "informatica-teorica-074"
+tema = "gramaticas-independientes"
+p = '''¿Cómo son las reglas en la forma normal de Greibach (<i>Greibach normal form</i>)?'''
+r = '''Empiezan por un terminal, seguido solo de no terminales: \(A ::= aBC\).'''
+fuente = "T3B"
+pag = 11
+cita = '''el primer símbolo de la parte derecha de las reglas es un terminal'''
+
+[[nota]]
+id = "informatica-teorica-075"
+tema = "gramaticas-independientes"
+p = '''¿Qué decide el algoritmo CYK?'''
+r = '''Si una gramática en forma normal de Chomsky genera una palabra. Tarda un tiempo polinómico, usando programación dinámica.'''
+fuente = "C"
+pag = 142
+cita = '''Para resolver el problema de la pertenencia hay un algoritmo muy eficiente'''
+
+[[nota]]
+id = "informatica-teorica-076"
+tema = "gramaticas-independientes"
+p = '''¿Qué partes se bombean en el lema para lenguajes independientes del contexto?'''
+r = '''Dos a la vez: \(u v^i x y^i z\). En los regulares es solo una.'''
+fuente = "T3C"
+pag = 2
+cita = '''se pueden “bombear” a la vez'''
+
+[[nota]]
+id = "informatica-teorica-077"
+tema = "gramaticas-independientes"
+p = '''¿Por qué se pueden bombear dos partes en un lenguaje independiente del contexto?'''
+r = '''Porque un árbol muy profundo repite un no terminal en una rama. Lo que genera a ambos lados se puede repetir.'''
+fuente = "T3C"
+pag = 2
+cita = '''repite nodo en alguna rama de su árbol'''
+
+[[nota]]
+id = "informatica-teorica-078"
+tema = "gramaticas-independientes"
+p = '''¿Por qué un autómata de pila no puede reconocer \(a^n b^n c^n\)?'''
+r = '''Porque al comparar las \(a\) con las \(b\) vacía la pila y ya no puede contar las \(c\).'''
+fuente = "T3C"
+pag = 3
+cita = '''No se pueden analizar a la vez esas dos'''
+
+[[nota]]
+id = "informatica-teorica-079"
+tema = "gramaticas-independientes"
+p = '''¿Bajo qué operaciones no son cerrados los lenguajes independientes del contexto?'''
+r = '''Intersección y complemento. Sí lo son con unión, concatenación, cierre y reflexión.'''
+fuente = "T3C"
+pag = 3
+cita = '''no es cerrado bajo las operaciones de intersección y complemento'''
+
+[[nota]]
+id = "informatica-teorica-080"
+tema = "gramaticas-independientes"
+p = '''Da dos lenguajes independientes del contexto cuya intersección no lo sea.'''
+r = '''\(\{a^n b^n c^m\}\) y \(\{a^m b^n c^n\}\). Su intersección es \(\{a^n b^n c^n\}\).'''
+fuente = "T3C"
+pag = 3
+cita = '''independientes de contexto, sin embargo la intersección'''
+
+[[nota]]
+id = "informatica-teorica-081"
+tema = "gramaticas-independientes"
+p = '''¿Cómo se decide si una gramática independiente del contexto genera el lenguaje vacío?'''
+r = '''Comprobando si el axioma es superfluo, es decir, si no llega a ninguna cadena de terminales.'''
+fuente = "T3C"
+pag = 4
+cita = '''Un lenguaje independiente de contexto L será vacío si el axioma de su gramática es'''
+
+[[nota]]
+id = "informatica-teorica-082"
+tema = "gramaticas-independientes"
+p = '''¿Existe un algoritmo para saber si dos gramáticas independientes del contexto generan lo mismo?'''
+r = '''No. Para autómatas finitos sí existe.'''
+fuente = "T3C"
+pag = 4
+cita = '''Dados dos LIC ¿serán iguales?'''
+
+[[nota]]
+id = "informatica-teorica-083"
+tema = "gramaticas-independientes"
+p = '''¿Existe un algoritmo para saber si una gramática independiente del contexto es ambigua?'''
+r = '''No, es un problema indecidible.'''
+fuente = "C"
+pag = 99
+cita = '''No existe ningún algoritmo que permita determinar si una GIC'''
+
+[[nota]]
+id = "informatica-teorica-084"
+tema = "analisis-sintactico"
+p = '''¿Qué diferencia hay entre el análisis léxico y el sintáctico?'''
+r = '''El léxico reconoce componentes sueltos con autómatas finitos. El sintáctico (<i>parsing</i>) reconoce cómo se combinan, con autómatas de pila.'''
+fuente = "T3C"
+pag = 6
+cita = '''estructura de una cadena de componentes léxicos'''
+
+[[nota]]
+id = "informatica-teorica-085"
+tema = "analisis-sintactico"
+p = '''¿Por qué no basta una expresión regular para comprobar paréntesis anidados?'''
+r = '''Porque hay que recordar cuántos quedan abiertos, sin límite, y un autómata finito no puede.'''
+fuente = "T3A"
+pag = 3
+cita = '''Las estructuras sintácticas son lenguajes más complejos'''
+
+[[nota]]
+id = "informatica-teorica-086"
+tema = "analisis-sintactico"
+p = '''¿En qué se diferencian el análisis descendente (<i>top-down</i>) y el ascendente (<i>bottom-up</i>)?'''
+r = '''El descendente construye el árbol de la raíz a las hojas. El ascendente, al revés.'''
+fuente = "J"
+pag = 105
+cita = '''construir el árbol de derivación de manera ascendente'''
+
+[[nota]]
+id = "informatica-teorica-087"
+tema = "analisis-sintactico"
+p = '''¿Qué significan las siglas LL(1)?'''
+r = '''Lee de izquierda a derecha (L), deriva por la izquierda (L) y le basta con mirar 1 símbolo para elegir la regla.'''
+fuente = "J"
+pag = 99
+cita = '''la segunda L indica que en cada paso se construye la derivación por la'''
+
+[[nota]]
+id = "informatica-teorica-088"
+tema = "analisis-sintactico"
+p = '''¿Qué dos operaciones alterna un analizador LR?'''
+r = '''Desplazar (<i>shift</i>), que apila el siguiente símbolo, y reducir (<i>reduce</i>), que sustituye la parte derecha de una regla por la izquierda.'''
+fuente = "J"
+pag = 106
+cita = '''Esta acción se lleva a cabo cuando en el árbol aparece la parte'''
+
+[[nota]]
+id = "informatica-teorica-089"
+tema = "analisis-sintactico"
+p = '''¿Qué es más potente, LL(1) o LR(1)?'''
+r = '''LR(1): reconoce todos los lenguajes LL(1) y más. A cambio, es más difícil de construir a mano.'''
+fuente = "J"
+pag = 105
+cita = '''Son más potentes que los reconocedores'''
+
+[[nota]]
+id = "informatica-teorica-090"
+tema = "analisis-sintactico"
+p = '''¿Qué genera <code>yacc</code>?'''
+r = '''Un analizador sintáctico ascendente a partir de una gramática independiente del contexto.'''
+fuente = "J"
+pag = 161
+cita = '''existen herramientas que generan analizadores sintácticos'''
+
+[[nota]]
+id = "informatica-teorica-091"
+tema = "maquinas-de-turing"
+p = '''¿Qué añade una máquina de Turing (<i>Turing machine</i>) a un autómata finito?'''
+r = '''Una cinta ilimitada en la que puede leer, escribir y moverse en los dos sentidos.'''
+fuente = "T4"
+pag = 3
+cita = '''Memoria ilimitada de acceso libre'''
+
+[[nota]]
+id = "informatica-teorica-092"
+tema = "maquinas-de-turing"
+p = '''¿Qué hace una máquina de Turing en cada transición?'''
+r = '''Según el estado y el símbolo leído, cambia de estado, escribe un símbolo y mueve la cabeza o la deja quieta.'''
+fuente = "T4"
+pag = 4
+cita = '''nuevo estado, nuevo símbolo, desplazamiento de cabeza'''
+
+[[nota]]
+id = "informatica-teorica-093"
+tema = "maquinas-de-turing"
+p = '''¿Qué dice la tesis de Church-Turing?'''
+r = '''Que todo lo que se puede calcular con un algoritmo lo puede calcular una máquina de Turing.'''
+fuente = "T4"
+pag = 8
+cita = '''Cualquier procedimiento algorítmico tiene una máquina de Turing'''
+
+[[nota]]
+id = "informatica-teorica-094"
+tema = "maquinas-de-turing"
+p = '''¿Por qué la de Church-Turing es una tesis y no un teorema?'''
+r = '''Porque «algoritmo» es una idea intuitiva, sin definición formal con la que demostrarla. Nadie la ha refutado.'''
+fuente = "T4"
+pag = 8
+cita = '''afirmación que se acepta como válida'''
+
+[[nota]]
+id = "informatica-teorica-095"
+tema = "maquinas-de-turing"
+p = '''¿Puede calcular más una máquina de Turing con varias cintas que una con una sola?'''
+r = '''No, solo puede hacerlo más rápido.'''
+fuente = "T4"
+pag = 18
+cita = '''Su capacidad de computación es equivalente a la'''
+
+[[nota]]
+id = "informatica-teorica-096"
+tema = "maquinas-de-turing"
+p = '''¿Puede calcular más una máquina de Turing no determinista que una determinista?'''
+r = '''No. Una determinista puede simularla, aunque quizá tarde mucho más.'''
+fuente = "T4"
+pag = 22
+cita = '''Este modelo tiene la misma capacidad de computación'''
+
+[[nota]]
+id = "informatica-teorica-097"
+tema = "maquinas-de-turing"
+p = '''¿Qué es la máquina de Turing universal?'''
+r = '''Una que recibe como entrada otra máquina codificada y un dato, y simula su ejecución. Es la idea de un ordenador programable.'''
+fuente = "T4"
+pag = 23
+cita = '''Recibe como entrada'''
+
+[[nota]]
+id = "informatica-teorica-098"
+tema = "maquinas-de-turing"
+p = '''¿Para qué usa sus tres cintas la máquina de Turing universal?'''
+r = '''Para la máquina simulada (el programa), su cinta (los datos) y su estado actual.'''
+fuente = "T4"
+pag = 23
+cita = '''la primera cinta almacena la máquina a simular'''
+
+[[nota]]
+id = "informatica-teorica-099"
+tema = "maquinas-de-turing"
+p = '''¿Cómo reconoce \(a^n b^n\) una máquina de Turing?'''
+r = '''Marca la primera \(a\), busca y marca la primera \(b\), vuelve y repite. Acepta si acaba todo marcado.'''
+fuente = "T4"
+pag = 31
+cita = '''Repetir hasta que todo esté marcado'''
+
+[[nota]]
+id = "informatica-teorica-100"
+tema = "decidibilidad"
+p = '''¿Qué diferencia hay entre aceptar y decidir un lenguaje?'''
+r = '''En ambos casos la máquina acepta justo sus palabras. Si lo decide, además se para siempre. Si solo lo acepta, con otras puede no parar.'''
+fuente = "T4"
+pag = 29
+cita = '''Lenguaje aceptado por una MT que además siempre se'''
+
+[[nota]]
+id = "informatica-teorica-101"
+tema = "decidibilidad"
+p = '''¿En qué se diferencian un lenguaje recursivo y uno recursivamente enumerable?'''
+r = '''El recursivo (<i>decidable</i>) tiene una máquina que lo decide. El recursivamente enumerable, una que lo acepta.'''
+fuente = "T4"
+pag = 29
+cita = '''se denominan lenguajes Recursivamente Enumerables'''
+
+[[nota]]
+id = "informatica-teorica-102"
+tema = "decidibilidad"
+p = '''Si un lenguaje y su complementario son recursivamente enumerables, ¿qué se puede asegurar?'''
+r = '''Que los dos son recursivos. Ejecutando ambas máquinas a la vez, una acaba aceptando.'''
+fuente = "C"
+pag = 201
+cita = '''son RE. Demostración'''
+
+[[nota]]
+id = "informatica-teorica-103"
+tema = "decidibilidad"
+p = '''¿Es recursivamente enumerable el complementario de un lenguaje que lo es?'''
+r = '''No siempre. El de un lenguaje recursivo sí es recursivo.'''
+fuente = "T4"
+pag = 33
+cita = '''NO es cerrado para el complemento'''
+
+[[nota]]
+id = "informatica-teorica-104"
+tema = "decidibilidad"
+p = '''¿Qué es la función característica de un lenguaje?'''
+r = '''La que vale 1 para sus palabras y 0 para las demás. Es computable si y solo si el lenguaje es recursivo.'''
+fuente = "T4"
+pag = 30
+cita = '''Función característica de un lenguaje L'''
+examen = '''E | Problema 2'''
+
+[[nota]]
+id = "informatica-teorica-105"
+tema = "decidibilidad"
+p = '''¿Qué es el problema de la parada (<i>halting problem</i>)?'''
+r = '''Saber si una máquina dada se parará con una entrada dada. No hay ningún algoritmo que lo resuelva siempre.'''
+fuente = "T4"
+pag = 38
+cita = '''El problema de parada no es decidible'''
+
+[[nota]]
+id = "informatica-teorica-106"
+tema = "decidibilidad"
+p = '''¿Por qué no se resuelve el problema de la parada ejecutando el programa?'''
+r = '''Porque, mientras no para, no se sabe si está en un bucle infinito o si le falta tiempo.'''
+fuente = "J"
+pag = 143
+cita = '''si la máquina ha entrado en un bucle'''
+
+[[nota]]
+id = "informatica-teorica-107"
+tema = "decidibilidad"
+p = '''El problema de la parada no es decidible. ¿Es recursivamente enumerable?'''
+r = '''Sí. Se simula la máquina y se acepta si se para.'''
+fuente = "T4"
+pag = 23
+cita = '''simular cualquier otra'''
+
+[[nota]]
+id = "informatica-teorica-108"
+tema = "decidibilidad"
+p = '''¿Qué es el lenguaje de diagonalización y por qué ninguna máquina lo acepta?'''
+r = '''El de las palabras \(w_i\) que no acepta la máquina \(M_i\). Cualquier máquina \(M_i\) se equivoca con su propia \(w_i\).'''
+fuente = "T4"
+pag = 35
+cita = '''No puede existir una máquina de Turing que acepte el'''
+
+[[nota]]
+id = "informatica-teorica-109"
+tema = "decidibilidad"
+p = '''¿Cómo se demuestra por reducción que un problema es indecidible?'''
+r = '''Suponiendo que se puede resolver y usándolo para resolver otro que ya se sabe indecidible, como el de la parada.'''
+fuente = "C"
+pag = 222
+cita = '''es necesario diseñar un algoritmo'''
+
+[[nota]]
+id = "informatica-teorica-110"
+tema = "decidibilidad"
+p = '''Para demostrar que B es indecidible sabiendo que A lo es, ¿qué se reduce a qué?'''
+r = '''A se reduce a B: si se pudiera resolver B, se podría resolver A.'''
+fuente = "C"
+pag = 222
+cita = '''Cuando se emplea este razonamiento'''
+
+[[nota]]
+id = "informatica-teorica-111"
+tema = "decidibilidad"
+p = '''¿De qué tipo es \(\{wcwcwc\}\), con \(w \in \{a,b\}^*\)?'''
+r = '''De tipo 1. Una pila no puede comparar copias iguales, pero una máquina de Turing lo decide sin salir del espacio de la entrada.'''
+fuente = "T4"
+pag = 33
+cita = '''la máquina solo necesita el espacio que inicialmente ocupa el'''
+examen = '''E | Problema 1'''
+
+[[nota]]
+id = "informatica-teorica-112"
+tema = "funciones-recursivas"
+p = '''¿Cuáles son las tres funciones iniciales de las funciones recursivas?'''
+r = '''Cero, sucesor (\(\sigma(x) = x+1\)) y las proyecciones, que devuelven uno de sus argumentos.'''
+fuente = "T5"
+pag = 4
+cita = '''Son funciones elementales sobre números naturales'''
+
+[[nota]]
+id = "informatica-teorica-113"
+tema = "funciones-recursivas"
+p = '''¿Cómo se define la suma por recursividad primitiva?'''
+r = '''\(s(x,0) = x\) y \(s(x,y+1) = s(x,y)+1\).'''
+fuente = "T5"
+pag = 6
+cita = '''es la función suma'''
+
+[[nota]]
+id = "informatica-teorica-114"
+tema = "funciones-recursivas"
+p = '''¿Qué operación separa las funciones recursivas parciales de las primitivas?'''
+r = '''La minimalización, que busca el menor \(y\) con \(f(x,y) = 0\).'''
+fuente = "T5"
+pag = 7
+cita = '''primitiva y minimalización'''
+
+[[nota]]
+id = "informatica-teorica-115"
+tema = "funciones-recursivas"
+p = '''¿Por qué una función definida por minimalización puede no tener valor?'''
+r = '''Porque quizá ningún \(y\) cumpla \(f(x,y) = 0\), y la búsqueda no acabaría nunca.'''
+fuente = "T5"
+pag = 18
+cita = '''solo está definida para'''
+
+[[nota]]
+id = "informatica-teorica-116"
+tema = "funciones-recursivas"
+p = '''¿Qué relación hay entre las funciones recursivas parciales y las máquinas de Turing?'''
+r = '''Calculan exactamente lo mismo.'''
+fuente = "T5"
+pag = 10
+cita = '''Toda función recursiva parcial se puede computar con una'''
+
+[[nota]]
+id = "informatica-teorica-117"
+tema = "funciones-recursivas"
+p = '''¿De qué tipo es la función \(suma3(x,y,z) = x+y+z\)?'''
+r = '''Recursiva primitiva: se obtiene componiendo la suma, que ya lo es, consigo misma.'''
+fuente = "E"
+pag = 1
+cita = '''justificar de qué tipo es'''
+examen = '''E | Problema 3'''
+
+[[nota]]
+id = "informatica-teorica-118"
+tema = "funciones-recursivas"
+p = '''¿Qué tres instrucciones bastan para programar cualquier algoritmo con números naturales?'''
+r = '''Incrementar una variable, decrementarla y repetir mientras no sea cero.'''
+fuente = "T5"
+pag = 13
+cita = '''Todos los algoritmos se pueden programar en este lenguaje'''
+
+[[nota]]
+id = "informatica-teorica-119"
+tema = "funciones-recursivas"
+p = '''En un lenguaje con solo <code>incr</code>, <code>decr</code> y <code>while x≠0</code>, ¿cómo se pone una variable a cero?'''
+r = '''Decrementándola en un bucle mientras no sea cero.'''
+fuente = "T5"
+pag = 16
+cita = '''Solución funciones iniciales'''
+
+[[nota]]
+id = "informatica-teorica-120"
+tema = "complejidad"
+p = '''¿Qué miden la complejidad temporal y la espacial en una máquina de Turing?'''
+r = '''El número de pasos y el número de celdas de cinta que usa.'''
+fuente = "T5"
+pag = 22
+cita = '''número de celdas utilizadas para el cómputo'''
+
+[[nota]]
+id = "informatica-teorica-121"
+tema = "complejidad"
+p = '''Si un algoritmo hace \(T(n)\) pasos, ¿qué se sabe de las celdas que usa?'''
+r = '''Que son como mucho \(T(n)+1\), porque en cada paso se mueve una celda.'''
+fuente = "J"
+pag = 158
+cita = '''evidente que puede inspeccionar un máximo de'''
+
+[[nota]]
+id = "informatica-teorica-122"
+tema = "complejidad"
+p = '''¿Qué diferencia hay entre la complejidad de un algoritmo y la de un problema?'''
+r = '''La del problema es la de su mejor algoritmo posible, que quizá no se conozca.'''
+fuente = "T5"
+pag = 28
+cita = '''en ocasiones no es fácil encontrar el algoritmo óptimo'''
+
+[[nota]]
+id = "informatica-teorica-123"
+tema = "complejidad"
+p = '''¿Por qué comparar dos cadenas cuesta \(n^2\) con una cinta y \(n\) con dos?'''
+r = '''Con una cinta hay que ir y volver por cada símbolo. Con dos, se leen las dos cadenas a la vez.'''
+fuente = "T5"
+pag = 31
+cita = '''Si se considera la MT de dos cintas'''
+
+[[nota]]
+id = "informatica-teorica-124"
+tema = "complejidad"
+p = '''¿Qué es la clase P?'''
+r = '''Los problemas de decisión que una máquina determinista resuelve en tiempo polinómico.'''
+fuente = "T5"
+pag = 32
+cita = '''que las máquinas de Turing deterministas pueden resolver en tiempo'''
+
+[[nota]]
+id = "informatica-teorica-125"
+tema = "complejidad"
+p = '''¿Qué es la clase NP?'''
+r = '''Los problemas de decisión cuyas soluciones se comprueban en tiempo polinómico. NP no significa «no polinómico», sino «polinómico no determinista».'''
+fuente = "T5"
+pag = 32
+cita = '''se puede comprobar en tiempo polinómico si una'''
+
+[[nota]]
+id = "informatica-teorica-126"
+tema = "complejidad"
+p = '''¿Están todos los problemas de P en NP?'''
+r = '''Sí. Lo que no se sabe es si todos los de NP están en P.'''
+fuente = "J"
+pag = 160
+cita = '''todavía no tiene solución'''
+
+[[nota]]
+id = "informatica-teorica-127"
+tema = "complejidad"
+p = '''¿Qué es un problema NP-completo (<i>NP-complete</i>)?'''
+r = '''Uno de NP al que se pueden reducir todos los demás de NP en tiempo polinómico.'''
+fuente = "J"
+pag = 160
+cita = '''si todos los demás problemas de la clase NP'''
+
+[[nota]]
+id = "informatica-teorica-128"
+tema = "complejidad"
+p = '''¿Qué pasaría si se encontrara un algoritmo polinómico para un problema NP-completo?'''
+r = '''Que P = NP: todos los problemas de NP tendrían uno.'''
+fuente = "J"
+pag = 160
+cita = '''NP-completo habríamos demostrado que'''
+
+[[nota]]
+id = "informatica-teorica-129"
+tema = "complejidad"
+p = '''¿Qué pregunta el problema SAT?'''
+r = '''Si se pueden dar valores de verdad a las variables de una fórmula lógica para que sea cierta. Es NP-completo.'''
+fuente = "J"
+pag = 160
+cita = '''Ejemplos de problemas NP-completos'''

@@ -18,7 +18,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] Álgebra computacional (110/110)
   - The corpus has no teacher's theory for diagonalisation or Boolean algebra, so those cards link a public reference
   - Graph representations and algorithm costs are left for Estructuras de datos
-- [ ] Informática teórica (150)
+- [x] Informática teórica (129/150)
 - [ ] Gestión de proyectos (110)
 - [ ] IPO (40)
 - [ ] Estructuras de datos y algoritmos (150)
@@ -80,3 +80,6 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | Resumen T2, p. 4 (own notes) | d(C) = d if and only if rg(H) = m − d | d is the smallest number of dependent columns of H |
 | Resumen T3, p. 3 (own notes) | In the simplex, the largest W leaves and the smallest ratio enters | The other way round |
 | Resumen T4, p. 2 and p. 3 (own notes) | The number of odd-degree "aristas" is even; a path through every vertex is "euleriano" | "Vértices"; "hamiltoniano" |
+| ITGII2020_Tema2parte3, p. 3 (teacher's) | A language that satisfies the pumping lemma is regular | Unknown: the lemma only proves that a language isn't regular |
+| Informática Teórica T2.docx, p. 1 (own notes) | Two states are equivalent if f(p,w) = f(q,w) | If both results are final or neither is |
+| Informática Teórica T2.docx, p. 4 (own notes) | Infinite if it accepts a word with n ≤ length ≤ 2n | n ≤ length < 2n |
