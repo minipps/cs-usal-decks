@@ -1,0 +1,286 @@
+mazo = "Sistemas::Administración"
+
+[fuentes]
+FS = "#APUNTES UNI/3Tercero/Segundo Cuatri/AdSys/Sistema de Ficheros.pdf"
+AR = "#APUNTES UNI/3Tercero/Segundo Cuatri/AdSys/T3 Arranque_ParadaD10.pdf"
+US = "#APUNTES UNI/3Tercero/Segundo Cuatri/AdSys/Gestion_Usuarios18.pdf"
+QU = "#APUNTES UNI/3Tercero/Segundo Cuatri/AdSys/Quotas19.pdf"
+BK = "#APUNTES UNI/3Tercero/Segundo Cuatri/AdSys/backup.pdf"
+PR = "#APUNTES UNI/3Tercero/Segundo Cuatri/AdSys/Procesos.pdf"
+LG = "#APUNTES UNI/3Tercero/Segundo Cuatri/AdSys/log2_19.pdf"
+SG = "#APUNTES UNI/3Tercero/Segundo Cuatri/AdSys/seguridad_2021.pdf"
+
+[[nota]]
+id = "administracion-001"
+tema = "ficheros"
+p = '''En Unix, ¿dónde se guarda el nombre de un archivo?'''
+r = '''En el directorio que lo contiene. El i-nodo guarda todo lo demás.'''
+fuente = "FS"
+pag = 50
+cita = '''en la entrada correspondiente del directorio al que pertenece'''
+
+[[nota]]
+id = "administracion-002"
+tema = "ficheros"
+p = '''¿Cómo se recupera de un apagón un sistema de ficheros con registro (<i>journaling</i>)?'''
+r = '''Repite las operaciones que había apuntado en el registro antes de hacerlas, sin revisar todo el disco.'''
+fuente = "FS"
+pag = 40
+cita = '''manteniendo un registro que describe las operaciones a realizar antes que sean'''
+
+[[nota]]
+id = "administracion-003"
+tema = "ficheros"
+p = '''¿Por qué conviene poner <code>/home</code> en otra partición?'''
+r = '''Para separar los datos de los usuarios del sistema: si falla una partición, la otra no se ve afectada.'''
+fuente = "SG"
+pag = 38
+cita = '''solo los datos de la partición afectada deberán ser remplazados'''
+
+[[nota]]
+id = "administracion-004"
+tema = "ficheros"
+p = '''¿Qué permite el permiso de ejecución (<code>x</code>) en un directorio?'''
+r = '''Atravesarlo, es decir, acceder a lo que contiene. Para listar los nombres hace falta <code>r</code>.'''
+fuente = "FS"
+pag = 53
+cita = '''significado diferente para ficheros y directorios'''
+ampliar = '''<a href="https://man7.org/linux/man-pages/man7/path_resolution.7.html">path_resolution(7)</a>'''
+
+[[nota]]
+id = "administracion-005"
+tema = "ficheros"
+p = '''¿Qué permisos da <code>chmod 640</code>?'''
+r = '''Lectura y escritura al propietario, lectura al grupo y nada al resto.'''
+fuente = "FS"
+pag = 61
+cita = '''Para cambiar los permisos hay dos formas de notación'''
+ampliar = '''<a href="https://man7.org/linux/man-pages/man1/chmod.1.html">chmod(1)</a>'''
+
+[[nota]]
+id = "administracion-006"
+tema = "ficheros"
+p = '''¿Qué hace el bit <i>setuid</i> en un ejecutable?'''
+r = '''Que se ejecute con los permisos de su dueño, no con los de quien lo lanza.'''
+fuente = "SG"
+pag = 28
+cita = '''ejecutar el programa con los permisos del dueño'''
+
+[[nota]]
+id = "administracion-007"
+tema = "ficheros"
+p = '''¿Funciona en Linux el bit <i>setuid</i> en un script?'''
+r = '''No: Linux lo ignora en los scripts.'''
+fuente = "SG"
+pag = 29
+cita = '''Esto es muy peligroso en caso de scripts'''
+ampliar = '''<a href="https://man7.org/linux/man-pages/man2/execve.2.html">execve(2)</a>. La diapositiva dice que sí funciona.'''
+
+[[nota]]
+id = "administracion-008"
+tema = "ficheros"
+p = '''¿Para qué sirve el bit <i>setgid</i> en un directorio compartido?'''
+r = '''Para que lo que se cree dentro pertenezca al grupo del directorio, no al grupo principal de quien lo crea.'''
+fuente = "SG"
+pag = 30
+cita = '''asignados automáticamente al grupo dueño del directorio padre'''
+
+[[nota]]
+id = "administracion-009"
+tema = "ficheros"
+p = '''En <code>/tmp</code> puede escribir cualquiera. ¿Qué impide que un usuario borre los archivos de otro?'''
+r = '''El <i>sticky bit</i>: solo pueden borrar un archivo su dueño, el del directorio y <code>root</code>.'''
+fuente = "SG"
+pag = 31
+cita = '''bien el propietario del directorio, o el propietario del fichero'''
+
+[[nota]]
+id = "administracion-010"
+tema = "usuarios"
+p = '''¿Por qué se guardan las contraseñas en <code>/etc/shadow</code> y no en <code>/etc/passwd</code>?'''
+r = '''Porque <code>/etc/passwd</code> tiene que poder leerlo cualquiera, y <code>/etc/shadow</code> solo lo lee <code>root</code>.'''
+fuente = "US"
+pag = 10
+cita = '''Debe tener permiso de lectura general'''
+
+[[nota]]
+id = "administracion-011"
+tema = "usuarios"
+p = '''Una contraseña cifrada empieza por <code>$y$</code> en <code>/etc/shadow</code>. ¿Qué indica ese prefijo?'''
+r = '''El algoritmo: yescrypt, uno de los recomendados hoy. <code>$6$</code> sería SHA-512.'''
+fuente = "US"
+pag = 23
+cita = '''representa el algoritmo de encriptación utilizado'''
+ampliar = '''<a href="https://manpages.debian.org/bookworm/libcrypt-dev/crypt.5.en.html">crypt(5)</a>. La diapositiva recomienda SHA-512.'''
+
+[[nota]]
+id = "administracion-012"
+tema = "usuarios"
+p = '''¿Para qué sirve <code>/etc/skel</code>?'''
+r = '''Sus archivos se copian en el directorio personal de cada usuario nuevo.'''
+fuente = "US"
+pag = 30
+cita = '''se guardan los esqueletos que se copian en cada usuario al crearlo'''
+
+[[nota]]
+id = "administracion-013"
+tema = "usuarios"
+p = '''¿Qué ventaja tiene LDAP frente a las cuentas locales cuando hay muchas máquinas?'''
+r = '''Los datos de los usuarios están en un solo sitio, y cada uno puede entrar en cualquier máquina.'''
+fuente = "US"
+pag = 48
+cita = '''tener una sola copia de los datos de los usuarios'''
+
+[[nota]]
+id = "administracion-014"
+tema = "usuarios"
+p = '''¿Por qué es peligroso que <code>root</code> tenga el directorio actual (<code>.</code>) en su <code>PATH</code>?'''
+r = '''Porque podría ejecutar sin saberlo un programa falso, como un <code>ls</code> que alguien haya dejado en ese directorio.'''
+fuente = "SG"
+pag = 44
+cita = '''colocar archivos que sustituyesen comandos del sistema'''
+
+[[nota]]
+id = "administracion-015"
+tema = "arranque"
+p = '''Al arrancar Linux, ¿para qué sirve <code>initramfs</code>?'''
+r = '''Es un sistema de ficheros en RAM con lo necesario para montar la partición raíz.'''
+fuente = "AR"
+pag = 21
+cita = '''se carga en memoria para luego cargar el verdadero sistema de ficheros'''
+
+[[nota]]
+id = "administracion-016"
+tema = "arranque"
+p = '''¿Por qué arranca más rápido <code>systemd</code> que System V?'''
+r = '''Porque inicia servicios en paralelo.'''
+fuente = "AR"
+pag = 35
+cita = '''permitiendo el arranque paralelo de servicios'''
+
+[[nota]]
+id = "administracion-017"
+tema = "arranque"
+p = '''¿Qué es un <i>target</i> de <code>systemd</code>?'''
+r = '''Un estado del sistema definido por un conjunto de servicios activos. Equivale a un nivel de ejecución (<i>runlevel</i>).'''
+fuente = "AR"
+pag = 44
+cita = '''El target es el equivalente al concepto de runlevel'''
+
+[[nota]]
+id = "administracion-018"
+tema = "arranque"
+p = '''¿Qué hace el sistema antes de apagarse que se pierde si se corta la corriente?'''
+r = '''Detener los procesos, escribir en disco los datos pendientes y desmontar los sistemas de ficheros.'''
+fuente = "AR"
+pag = 25
+cita = '''sincroniza los discos, desmonta los sistemas de ficheros'''
+
+[[nota]]
+id = "administracion-019"
+tema = "cuotas"
+p = '''En una cuota de disco, ¿en qué se diferencian el límite <i>soft</i> y el <i>hard</i>?'''
+r = '''El <i>soft</i> se puede superar durante un tiempo de gracia. El <i>hard</i>, nunca.'''
+fuente = "QU"
+pag = 11
+cita = '''sistema rechazará toda operación que supere una cuota dura'''
+
+[[nota]]
+id = "administracion-020"
+tema = "cuotas"
+p = '''¿Por qué limitan las cuotas también el número de i-nodos?'''
+r = '''Porque cada archivo usa uno: muchos archivos diminutos pueden agotarlos aunque sobre espacio.'''
+fuente = "QU"
+pag = 9
+cita = '''El número máximo de archivos'''
+
+[[nota]]
+id = "administracion-021"
+tema = "copias"
+p = '''¿En qué se diferencian una copia incremental y una diferencial?'''
+r = '''La incremental guarda lo cambiado desde la última copia de cualquier tipo. La diferencial, lo cambiado desde la última completa.'''
+fuente = "BK"
+pag = 15
+cita = '''La copia diferencial únicamente copia los archivos'''
+
+[[nota]]
+id = "administracion-022"
+tema = "copias"
+p = '''Copia completa el lunes y otra cada día hasta el jueves. ¿Cuántas copias hacen falta para restaurar el jueves?'''
+r = '''Cuatro si las diarias son incrementales. Dos si son diferenciales: la del lunes y la del jueves.'''
+fuente = "BK"
+pag = 14
+cita = '''ya sea de una copia completa o incremental'''
+
+[[nota]]
+id = "administracion-023"
+tema = "copias"
+p = '''¿Por qué debe estar lejos del original una copia de seguridad?'''
+r = '''Para que un mismo desastre, como un incendio, no destruya las dos.'''
+fuente = "BK"
+pag = 6
+cita = '''no sean los dos afectados por la misma contingencia'''
+
+[[nota]]
+id = "administracion-024"
+tema = "copias"
+p = '''Para repetir cada día la copia de una carpeta, ¿qué ventaja tiene <code>rsync</code> sobre <code>cp</code>?'''
+r = '''Solo copia lo que ha cambiado desde la última vez.'''
+fuente = "BK"
+pag = 32
+cita = '''solamente se copian aquellos que han sido modificados'''
+
+[[nota]]
+id = "administracion-025"
+tema = "tareas"
+p = '''¿En qué se diferencian <code>at</code> y <code>cron</code>?'''
+r = '''<code>at</code> ejecuta una tarea una vez, a una hora dada. <code>cron</code> la repite periódicamente.'''
+fuente = "PR"
+pag = 32
+cita = '''at nos permite lanzar una acción para más tarde'''
+
+[[nota]]
+id = "administracion-026"
+tema = "tareas"
+p = '''¿Cuándo se ejecuta una tarea de <code>cron</code> con <code>30 2 * * 1</code>?'''
+r = '''Los lunes a las 2:30. Los campos son minuto, hora, día del mes, mes y día de la semana.'''
+fuente = "PR"
+pag = 36
+cita = '''la hora en la que deben hacerlo se especifican en el fichero crontab'''
+ampliar = '''<a href="https://man7.org/linux/man-pages/man5/crontab.5.html">crontab(5)</a>'''
+
+[[nota]]
+id = "administracion-027"
+tema = "tareas"
+p = '''¿Para qué sirve <code>nohup</code>?'''
+r = '''Para que un proceso siga ejecutándose cuando el usuario cierra la sesión.'''
+fuente = "PR"
+pag = 32
+cita = '''permite dejarlos corriendo, a pesar de que el usuario se desconecte'''
+
+[[nota]]
+id = "administracion-028"
+tema = "registros"
+p = '''Tras un ataque, ¿por qué no hay que fiarse del todo de los registros (<i>logs</i>)?'''
+r = '''Porque el atacante puede haberlos modificado: suelen ser archivos de texto.'''
+fuente = "LG"
+pag = 11
+cita = '''hace que un atacante lo tenga muy fácil para ocultar ciertos'''
+
+[[nota]]
+id = "administracion-029"
+tema = "registros"
+p = '''¿Cómo se protegen los registros (<i>logs</i>) de un intruso que llegue a ser <code>root</code>?'''
+r = '''Enviándolos a otra máquina, para que no pueda borrar sus huellas.'''
+fuente = "LG"
+pag = 40
+cita = '''evitará que cualquier intruso elimine los rastros'''
+
+[[nota]]
+id = "administracion-030"
+tema = "registros"
+p = '''¿Para qué sirve <code>logrotate</code>?'''
+r = '''Para que los registros no llenen el disco: comprime los antiguos y borra los más viejos.'''
+fuente = "LG"
+pag = 42
+cita = '''evitar que los ficheros de log se descontrolen'''

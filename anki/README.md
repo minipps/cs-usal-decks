@@ -30,7 +30,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] Periféricos (40/40)
 - [x] Sistemas distribuidos (130/130)
 - [x] Sistemas operativos (67/70): almost no slides, mostly from the summary and solved questions
-- [ ] Administración de sistemas (30)
+- [x] Administración de sistemas (30/30)
 - [ ] Bases de datos (150)
 - [ ] Señales y sistemas (80)
 - [ ] Fundamentos físicos (70)
@@ -115,3 +115,6 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | `Resumen SSOOI.docx`, p. 12 (own notes) | A larger `nice` value gives more priority | Less priority |
 | `Preguntas largas.pdf`, p. 2 (student-solved) | `wait` adds one to a semaphore and `signal` subtracts one | The other way round |
 | `Preguntas cortas.pdf`, p. 5, question 39 (student-solved) | The TLB works thanks to the resident set | Thanks to locality |
+| AdSys `seguridad_2021.pdf`, p. 29 (slides) | The setuid bit works on shell scripts | Linux ignores it on scripts |
+| AdSys `backup.pdf`, p. 22 (slides) | `tar -cvf copia.tgz` makes a `.tgz` | It doesn't compress: that needs `-z` |
+| AdSys `Gestion_Usuarios18.pdf`, p. 7 (slides) | Normal users have UIDs above 500 | From 1000 in Debian |
