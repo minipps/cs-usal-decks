@@ -12,7 +12,8 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] **Cálculo** (129/160)
   - Uses the 2009-2014 tests in `pruebas_1.pdf` to `pruebas_3.pdf`
   - Fourier series are here, so Señales shouldn't repeat them
-- [ ] Ingeniería del software I+II (200)
+- [x] **Ingeniería del software I+II** (180/200)
+  - Strategy, Command and the other GoF patterns the slides only name have no cards
 - [ ] Estadística (120)
 - [ ] Álgebra computacional (110)
 - [ ] Informática teórica (150)
@@ -60,3 +61,5 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | Ecuaciones_diferenciales, p. 6 (teacher's) | −(y−1)² + 2(y−1)(x−2) = C(x−2) | −(y−1)² + 2(y−1)(x−2) + (x−2)² = C |
 | Ecuaciones_diferenciales, p. 7 (teacher's) | 3xy' − 2y = x³/y² becomes z' − 6z = x² | z' − 2z/x = x², so y³ = x³ + Cx² |
 | pruebas_3, p. 3 (official solution) | 2 ≤ 1 + x² < 2 | 1 ≤ 1 + x² < 2 |
+| UML - Vista estática, p. 36 (teacher's) | A generalization set is {incomplete, disjoint} by default | True up to UML 2.4.1. Since UML 2.5 it's {incomplete, overlapping} |
+| Examen_Test_Resuelto, question 21 (marked answers) | Only C is false | A is false too: class-scope operations are underlined, not in italics |

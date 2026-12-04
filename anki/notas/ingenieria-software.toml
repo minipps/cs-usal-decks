@@ -1,0 +1,1679 @@
+mazo = "Ingeniería del software::IS I+II"
+
+[fuentes]
+SW = "#APUNTES UNI/2Segundo/Ingenieria del Software I/1. Software-2020.pdf"
+IS = "#APUNTES UNI/2Segundo/Ingenieria del Software I/2. IS-2020.pdf"
+PR = "#APUNTES UNI/2Segundo/Ingenieria del Software I/3. Proceso-2020.pdf"
+ME = "#APUNTES UNI/2Segundo/Ingenieria del Software I/4. Metodología-2020.pdf"
+RQ = "#APUNTES UNI/2Segundo/Ingenieria del Software I/5. IngReq-2020.pdf"
+CU = "#APUNTES UNI/2Segundo/Ingenieria del Software I/6. CU-2020.pdf"
+PU = "#APUNTES UNI/2Segundo/Ingenieria del Software I/7. PU-2020.pdf"
+MD = "#APUNTES UNI/2Segundo/Ingenieria del Software I/8. Modelo de dominio-2020.pdf"
+UC = "#APUNTES UNI/2Segundo/Ingenieria del Software I/UML - Casos de uso-2020.pdf"
+VE = "#APUNTES UNI/2Segundo/Ingenieria del Software I/UML - Vista estática - 2020.pdf"
+L1 = "#APUNTES UNI/2Segundo/Ingenieria del Software I/IS_I Tema 1 - Introduccion a la IS.pdf"
+L3 = "#APUNTES UNI/2Segundo/Ingenieria del Software I/IS_I Tema 3 - Modelos de Proceso.pdf"
+L7 = "#APUNTES UNI/2Segundo/Ingenieria del Software I/IS_I Tema 7 - Análisis Orientado a Objetos.pdf"
+DI = "#APUNTES UNI/3Tercero/Primer Cuatri/IngSoftwareII/IS II Tema 1 - Diseño de software.pdf"
+U1 = "#APUNTES UNI/3Tercero/Primer Cuatri/IngSoftwareII/IS II Tema 2 - UML1 - (hasta diagramaActividad.pdf"
+U2 = "#APUNTES UNI/3Tercero/Primer Cuatri/IngSoftwareII/IS II Tema 2 - UML2 - (hasta maquina de estados.pdf"
+U3 = "#APUNTES UNI/3Tercero/Primer Cuatri/IngSoftwareII/IS II Tema 2 - UML - ultimaParte.pdf"
+PA = "#APUNTES UNI/3Tercero/Primer Cuatri/IngSoftwareII/IS II Tema 3 - Patrones.pdf"
+FO = "#APUNTES UNI/3Tercero/Primer Cuatri/IngSoftwareII/IS II Tema 4 - Técnicas formales de especificac.pdf"
+WE = "#APUNTES UNI/3Tercero/Primer Cuatri/IngSoftwareII/IS II Tema 6 - Ingeniería Web.pdf"
+IOC = "#APUNTES UNI/3Tercero/Primer Cuatri/IngSoftwareII/Inversión de Control.pdf"
+TEST = "#APUNTES UNI/2º CURSO/2º CUATRI/INGENIERIA SOFTWARE I/Examen_Test_Resuelto.pdf"
+E13 = "Examenes/Ingeniería del Software II/Examen_2013-02-06-Respuestas.pdf"
+E14E = "Examenes/Ingeniería del Software II/Examen_2014-01-22-Respuestas.pdf"
+E14F = "Examenes/Ingeniería del Software II/Examen_2014-02-06-Respuestas.pdf"
+E15E = "Examenes/Ingeniería del Software II/Examen_2015-01-21-Respuestas.pdf"
+E15F = "Examenes/Ingeniería del Software II/Examen_2015-02-5-Respuestas.pdf"
+
+
+[[nota]]
+id = "ingenieria-software-001"
+tema = "software-y-calidad"
+p = '''¿Por qué se dice que el software «no se estropea, se deteriora»?'''
+r = '''No sufre desgaste físico: lo que lo degrada son los <b>cambios</b> que se le van haciendo durante el mantenimiento, que introducen nuevos fallos.'''
+fuente = "SW"
+pag = 16
+cita = '''El software no se estropea, se deteriora'''
+
+[[nota]]
+id = "ingenieria-software-002"
+tema = "software-y-calidad"
+p = '''Además de los programas, ¿qué incluye la definición de software?'''
+r = '''Los procedimientos, la documentación asociada y los datos.'''
+fuente = "SW"
+pag = 15
+cita = '''Una colección organizada de programas de ordenador, procedimientos, documentación asociada y datos'''
+
+[[nota]]
+id = "ingenieria-software-003"
+tema = "software-y-calidad"
+p = '''¿Qué quiere decir Brooks con que «no hay bala de plata» (<i>no silver bullet</i>)?'''
+r = '''Que construir software es difícil por su propia naturaleza (complejidad, cambio continuo), así que ninguna técnica por sí sola eliminará esa dificultad.'''
+fuente = "SW"
+pag = 18
+cita = '''La construcción de software siempre será una tarea difícil'''
+
+[[nota]]
+id = "ingenieria-software-004"
+tema = "software-y-calidad"
+p = '''¿Qué distingue un factor de calidad <b>externo</b> de uno <b>interno</b>?'''
+r = '''El externo lo detectan los usuarios (usabilidad, fiabilidad). El interno solo lo perciben los ingenieros (modularidad, legibilidad).'''
+fuente = "SW"
+pag = 21
+cita = '''Solo los perciben los ingenieros del software'''
+examen = '''TEST | Pregunta 2'''
+
+[[nota]]
+id = "ingenieria-software-005"
+tema = "software-y-calidad"
+p = '''Si lo que importa al usuario es la calidad externa, ¿para qué cuidar la interna?'''
+r = '''Porque la calidad interna es el medio para conseguir la externa.'''
+fuente = "SW"
+pag = 21
+cita = '''Es el medio de conseguir la calidad externa'''
+
+[[nota]]
+id = "ingenieria-software-006"
+tema = "software-y-calidad"
+p = '''¿Qué diferencia hay entre portabilidad y reusabilidad?'''
+r = '''<b>Portabilidad</b>: llevar el mismo producto a otra plataforma.<br><b>Reusabilidad</b>: usar el software en un contexto distinto de aquel para el que se creó.'''
+fuente = "SW"
+pag = 22
+cita = '''Facilidad de transferir productos software a diferentes plataformas'''
+
+[[nota]]
+id = "ingenieria-software-007"
+tema = "software-y-calidad"
+p = '''¿Qué tres adjetivos definen el enfoque de la ingeniería del software según ISO/IEC/IEEE?'''
+r = '''Sistemático, disciplinado y cuantificable.'''
+fuente = "IS"
+pag = 4
+cita = '''La aplicación de un enfoque sistemático, disciplinado y cuantificable'''
+
+[[nota]]
+id = "ingenieria-software-008"
+tema = "software-y-calidad"
+p = '''¿Qué diferencia hay entre el modelo del dominio del <b>problema</b> y el del dominio de la <b>solución</b>?'''
+r = '''El primero describe los aspectos relevantes del mundo real. El segundo describe el sistema que se va a construir.'''
+fuente = "IS"
+pag = 7
+cita = '''Descripción de aquellos aspectos del sistema del mundo real que son relevantes para el problema'''
+
+[[nota]]
+id = "ingenieria-software-009"
+tema = "software-y-calidad"
+p = '''Un cambio de versión del sistema operativo obliga a modificar tu aplicación. ¿Qué tipo de mantenimiento es?'''
+r = '''Adaptativo: el software se ajusta a la evolución de su entorno.'''
+fuente = "L1"
+pag = 61
+cita = '''Adaptaciones requeridas por la evolución del entorno del software'''
+
+[[nota]]
+id = "ingenieria-software-010"
+tema = "software-y-calidad"
+p = '''¿En qué se diferencian el mantenimiento <b>perfectivo</b> y el <b>preventivo</b>?'''
+r = '''El perfectivo mejora el sistema porque cambian los requisitos del usuario. El preventivo mejora sus características internas para que sea más fácil de mantener.'''
+fuente = "L1"
+pag = 61
+cita = '''Las modificaciones debidas a los cambios de requisitos del usuario para mejorar el sistema'''
+
+[[nota]]
+id = "ingenieria-software-011"
+tema = "proceso-y-metodologia"
+p = '''¿Qué diferencia hay entre proceso, método y herramienta?'''
+r = '''El <b>proceso</b> es el marco de trabajo, el <b>método</b> indica cómo construir técnicamente el software y la <b>herramienta</b> da soporte automático a ambos.'''
+fuente = "PR"
+pag = 3
+cita = '''Indica cómo construir técnicamente el software'''
+
+[[nota]]
+id = "ingenieria-software-012"
+tema = "proceso-y-metodologia"
+p = '''¿En qué se diferencian el ciclo de vida y el ciclo de desarrollo?'''
+r = '''El ciclo de desarrollo acaba con la entrega del producto. El ciclo de vida sigue durante su explotación, hasta que deja de utilizarse.'''
+fuente = "PR"
+pag = 9
+cita = '''El período de tiempo que comienza con la decisión de desarrollar un producto software y finaliza cuando se ha entregado este'''
+
+[[nota]]
+id = "ingenieria-software-013"
+tema = "proceso-y-metodologia"
+p = '''¿Qué es un modelo de proceso software?'''
+r = '''Una representación abstracta de un proceso software, vista desde una perspectiva particular.'''
+fuente = "PR"
+pag = 10
+cita = '''Un modelo de proceso software es una representación abstracta de un proceso'''
+
+[[nota]]
+id = "ingenieria-software-014"
+tema = "proceso-y-metodologia"
+p = '''¿Por qué el modelo «codifica y mejora» (<i>code and fix</i>) sale caro de mantener?'''
+r = '''Porque, sin diseño previo, el código queda sin estructura ni documentación tras varias iteraciones.'''
+fuente = "PR"
+pag = 17
+cita = '''Caro de mantener por la falta de estructura y documentación'''
+
+[[nota]]
+id = "ingenieria-software-015"
+tema = "proceso-y-metodologia"
+p = '''¿Cuándo es adecuado el modelo en cascada (<i>waterfall</i>)?'''
+r = '''Cuando el desarrollo es conocido y sus requisitos son estables.'''
+fuente = "PR"
+pag = 19
+cita = '''Modelo satisfactorio solo en desarrollos conocidos y estables'''
+
+[[nota]]
+id = "ingenieria-software-016"
+tema = "proceso-y-metodologia"
+p = '''¿Por qué en el modelo en cascada los errores de requisitos se descubren tarde?'''
+r = '''Porque no hay una versión operativa del programa hasta las etapas finales.'''
+fuente = "PR"
+pag = 21
+cita = '''Hasta llegar a las etapas finales del desarrollo no habrá una versión operativa del programa'''
+
+[[nota]]
+id = "ingenieria-software-017"
+tema = "proceso-y-metodologia"
+p = '''¿Qué añade el modelo en V al modelo en cascada?'''
+r = '''Relaciona cada actividad de prueba con una de análisis o desarrollo.'''
+fuente = "L3"
+pag = 16
+cita = '''demuestra cómo se relacionan las actividades de prueba con las de análisis y desarrollo'''
+examen = '''TEST | Pregunta 6'''
+
+[[nota]]
+id = "ingenieria-software-018"
+tema = "proceso-y-metodologia"
+p = '''En el modelo en V, ¿qué valida o verifica cada nivel de pruebas?'''
+r = '''Las pruebas de aceptación validan los requisitos (análisis). Las de integración y de sistema verifican el diseño. Las unitarias comprueban el código.'''
+fuente = "L3"
+pag = 16
+cita = '''Validar requisitos'''
+examen = '''TEST | Pregunta 6'''
+
+[[nota]]
+id = "ingenieria-software-019"
+tema = "proceso-y-metodologia"
+p = '''¿Qué diferencia hay entre un prototipo desechable y uno evolutivo?'''
+r = '''El desechable se tira tras aclarar las dudas. El evolutivo se refina hasta convertirse en el sistema final.'''
+fuente = "PR"
+pag = 24
+cita = '''El prototipo es una versión rudimentaria del sistema que posteriormente es desechada'''
+
+[[nota]]
+id = "ingenieria-software-020"
+tema = "proceso-y-metodologia"
+p = '''¿Qué riesgo hay si al cliente le gusta demasiado el prototipo?'''
+r = '''Que quiera quedárselo como sistema final, aunque no se construyera con esa calidad.'''
+fuente = "PR"
+pag = 29
+cita = '''El cliente puede encontrar atractivo el prototipo y quedarse con el prototipo como sistema final'''
+
+[[nota]]
+id = "ingenieria-software-021"
+tema = "proceso-y-metodologia"
+p = '''¿Qué elemento distintivo introduce el modelo en espiral de Boehm?'''
+r = '''El análisis de riesgos en cada vuelta.'''
+fuente = "PR"
+pag = 34
+cita = '''Aparece el análisis de riesgo'''
+
+[[nota]]
+id = "ingenieria-software-022"
+tema = "proceso-y-metodologia"
+p = '''¿Cuáles son las cuatro regiones de tareas de la espiral original de Boehm?'''
+r = '''Planificación, análisis de riesgos, ingeniería y evaluación del cliente.'''
+fuente = "PR"
+pag = 34
+cita = '''Planificación, Análisis de riesgos, Ingeniería, Evaluación del cliente'''
+
+[[nota]]
+id = "ingenieria-software-023"
+tema = "proceso-y-metodologia"
+p = '''¿Por qué el modelo en espiral se considera un <b>metamodelo</b>?'''
+r = '''Porque puede incorporar otros modelos: reúne características del clásico y del de prototipos.'''
+fuente = "PR"
+pag = 34
+cita = '''Puede considerarse como un metamodelo de proceso'''
+
+[[nota]]
+id = "ingenieria-software-024"
+tema = "proceso-y-metodologia"
+p = '''Un desarrollo puede ser incremental, iterativo o ambas cosas. ¿Qué significa cada término?'''
+r = '''<b>Incremental</b>: el sistema se divide en partes y se entrega una tras otra.<br><b>Iterativo</b>: se repite el ciclo para refinar lo ya hecho.'''
+fuente = "PR"
+pag = 31
+cita = '''En el desarrollo incremental el sistema se divide en un conjunto de particiones'''
+
+[[nota]]
+id = "ingenieria-software-025"
+tema = "proceso-y-metodologia"
+p = '''¿Qué aporta una metodología que no da el ciclo de vida?'''
+r = '''El ciclo de vida dice <b>qué</b> hay que obtener. La metodología dice <b>cómo</b> obtenerlo.'''
+fuente = "ME"
+pag = 4
+cita = '''El ciclo de vida indica qué es lo que hay que obtener a lo largo del desarrollo del proyecto, pero no cómo'''
+
+[[nota]]
+id = "ingenieria-software-026"
+tema = "proceso-y-metodologia"
+p = '''¿En qué se diferencian las metodologías estructuradas de las orientadas a objetos al tratar datos y procesos?'''
+r = '''Las estructuradas los modelan por separado. Las orientadas a objetos los integran en el objeto.'''
+fuente = "ME"
+pag = 8
+cita = '''Se fundamentan en la integración de los dos aspectos de los sistemas de información: datos y procesos'''
+examen = '''TEST | Pregunta 8'''
+
+[[nota]]
+id = "ingenieria-software-027"
+tema = "proceso-y-metodologia"
+p = '''El paso de análisis a diseño, ¿es por elaboración o por transformación? Distingue el enfoque estructurado del orientado a objetos.'''
+r = '''En orientación a objetos es por <b>elaboración</b>: se refinan los mismos objetos. En el enfoque estructurado es por <b>transformación</b>: se pasa a modelos distintos.'''
+fuente = "ME"
+pag = 13
+cita = '''Por Transformación'''
+examen = '''TEST | Pregunta 8'''
+
+[[nota]]
+id = "ingenieria-software-028"
+tema = "proceso-y-metodologia"
+p = '''¿Cuáles son los cuatro valores del Manifiesto Ágil (<i>Agile Manifesto</i>)?'''
+r = '''Individuos e interacciones sobre procesos y herramientas.<br>Software que funciona sobre documentación exhaustiva.<br>Colaboración con el cliente sobre negociación de contratos.<br>Respuesta al cambio sobre seguir un plan.'''
+fuente = "ME"
+pag = 15
+cita = '''Working software over comprehensive documentation'''
+
+[[nota]]
+id = "ingenieria-software-029"
+tema = "proceso-y-metodologia"
+p = '''¿Dice el Manifiesto Ágil que la documentación y los planes no valen nada?'''
+r = '''No. Reconoce su valor, pero valora más los otros elementos.'''
+fuente = "ME"
+pag = 15
+cita = '''While there is value in the items on the right, we value the items on the left more'''
+
+[[nota]]
+id = "ingenieria-software-030"
+tema = "proceso-y-metodologia"
+p = '''¿Para qué equipos y requisitos está indicada la programación extrema (<i>Extreme Programming</i>)?'''
+r = '''Para equipos medianos o pequeños con requisitos imprecisos y cambiantes.'''
+fuente = "ME"
+pag = 17
+cita = '''Requisitos imprecisos y cambiantes'''
+
+[[nota]]
+id = "ingenieria-software-031"
+tema = "proceso-y-metodologia"
+p = '''En Scrum, ¿qué diferencia hay entre el <i>product owner</i> y el <i>Scrum Master</i>?'''
+r = '''El <i>product owner</i> gestiona y ordena las necesidades del producto. El <i>Scrum Master</i> vela por que se siga Scrum y resuelve impedimentos.'''
+fuente = "ME"
+pag = 22
+cita = '''Es la persona responsable de gestionar las necesidades que se quieren satisfacer'''
+
+[[nota]]
+id = "ingenieria-software-032"
+tema = "proceso-y-metodologia"
+p = '''En Scrum, ¿qué diferencia hay entre <i>product backlog</i> y <i>sprint backlog</i>?'''
+r = '''El primero contiene todos los requisitos priorizados. El segundo, solo lo que el equipo ha elegido para el sprint actual.'''
+fuente = "ME"
+pag = 23
+cita = '''El equipo de desarrollo selecciona las historias de usuario que se van a desarrollar en el sprint'''
+
+[[nota]]
+id = "ingenieria-software-033"
+tema = "proceso-y-metodologia"
+p = '''¿Quién hace de jefe de proyecto en un equipo Scrum?'''
+r = '''Nadie: el equipo de desarrollo es autogestionado y supervisa su propio trabajo.'''
+fuente = "ME"
+pag = 22
+cita = '''El mismo equipo supervisa su trabajo'''
+
+[[nota]]
+id = "ingenieria-software-034"
+tema = "proceso-unificado"
+p = '''¿Cuáles son las tres características principales del Proceso Unificado (<i>Unified Process</i>)?'''
+r = '''Está conducido por casos de uso, centrado en la arquitectura, y es iterativo e incremental.'''
+fuente = "PU"
+pag = 7
+cita = '''Es un proceso conducido por casos de uso'''
+examen = '''TEST | Pregunta 9'''
+
+[[nota]]
+id = "ingenieria-software-035"
+tema = "proceso-unificado"
+p = '''¿Cuáles son las cuatro fases del Proceso Unificado, en orden?'''
+r = '''Inicio, elaboración, construcción y transición.'''
+fuente = "PU"
+pag = 11
+cita = '''Cada ciclo consta de cuatro fases'''
+
+[[nota]]
+id = "ingenieria-software-036"
+tema = "proceso-unificado"
+p = '''¿En qué fase del Proceso Unificado se diseña la arquitectura y se detalla la mayoría de los casos de uso?'''
+r = '''En la elaboración.'''
+fuente = "PU"
+pag = 11
+cita = '''Se planifica el proyecto, se especifican en detalle la mayoría de los casos de uso y se diseña la arquitectura del sistema'''
+
+[[nota]]
+id = "ingenieria-software-037"
+tema = "proceso-unificado"
+p = '''En el Proceso Unificado, ¿qué diferencia hay entre una fase y una disciplina?'''
+r = '''Las fases se suceden en el tiempo. Las disciplinas (requisitos, análisis, diseño…) pueden solaparse y recorren todas las fases.'''
+fuente = "PU"
+pag = 16
+cita = '''Al contrario de lo que ocurre con las fases, las distintas actividades del equipo de desarrollo se pueden solapar en el tiempo'''
+
+[[nota]]
+id = "ingenieria-software-038"
+tema = "proceso-unificado"
+p = '''¿Verdadero o falso? Cada iteración del Proceso Unificado produce una versión para entregar al cliente.'''
+r = '''Falso. Produce una versión <b>ejecutable</b>, pero no orientada a la entrega.'''
+fuente = "PU"
+pag = 15
+cita = '''cuyo resultado es una versión ejecutable no orientada a la entrega'''
+examen = '''TEST | Pregunta 10'''
+
+[[nota]]
+id = "ingenieria-software-039"
+tema = "proceso-unificado"
+p = '''¿Qué diferencia hay entre un hito principal y uno secundario en el Proceso Unificado?'''
+r = '''El principal cierra una fase. El secundario cierra una iteración.'''
+fuente = "PU"
+pag = 14
+cita = '''Hitos principales al final de cada fase'''
+
+[[nota]]
+id = "ingenieria-software-040"
+tema = "proceso-unificado"
+p = '''Con <i>time-boxing</i>, ¿qué se hace si no da tiempo a terminar una iteración?'''
+r = '''Se dejan requisitos para la siguiente iteración. La fecha de fin no se mueve.'''
+fuente = "PU"
+pag = 36
+cita = '''En lugar de retrasar el final de una iteración se recomienda eliminar algunos de los requisitos'''
+
+[[nota]]
+id = "ingenieria-software-041"
+tema = "proceso-unificado"
+p = '''¿Cómo enlazan los casos de uso las disciplinas del Proceso Unificado?'''
+r = '''Sirven para capturar requisitos, se realizan en análisis y diseño, y de ellos se derivan los casos de prueba.'''
+fuente = "PU"
+pag = 27
+cita = '''Los casos de uso enlazan las disciplinas'''
+
+[[nota]]
+id = "ingenieria-software-042"
+tema = "requisitos"
+p = '''¿Por qué un error en los requisitos es tan caro si se descubre tras la entrega?'''
+r = '''Según Pressman, cambiar un requisito entonces cuesta entre 60 y 100 veces más que en las fases iniciales.'''
+fuente = "RQ"
+pag = 3
+cita = '''es entre 60 y 100 veces superior al coste que hubiera representado el mismo cambio durante las fases iniciales de desarrollo'''
+
+[[nota]]
+id = "ingenieria-software-043"
+tema = "requisitos"
+p = '''¿Qué diferencia hay entre un requisito funcional y uno no funcional?'''
+r = '''El funcional describe un servicio que ofrece el sistema. El no funcional describe una cualidad global o una restricción.'''
+fuente = "RQ"
+pag = 22
+cita = '''Definen las cualidades globales que el sistema ha de exhibir'''
+examen = '''TEST | Pregunta 31'''
+
+[[nota]]
+id = "ingenieria-software-044"
+tema = "requisitos"
+p = '''«El sistema ha de soportar al menos 20 transacciones por segundo». ¿Qué tipo de requisito es?'''
+r = '''No funcional, de rendimiento.'''
+fuente = "RQ"
+pag = 20
+cita = '''Requisito de rendimiento que especifica el rendimiento mínimo aceptable para ese sistema'''
+
+[[nota]]
+id = "ingenieria-software-045"
+tema = "requisitos"
+p = '''¿Por qué los requisitos no funcionales suelen ser más críticos que los funcionales?'''
+r = '''Porque afectan al sistema en conjunto: si falla uno, puede quedar inservible entero y no solo una función.'''
+fuente = "RQ"
+pag = 22
+cita = '''Suelen ser requisitos más críticos que los requisitos funcionales'''
+
+[[nota]]
+id = "ingenieria-software-046"
+tema = "requisitos"
+p = '''Sommerville divide los requisitos no funcionales en tres grupos. ¿Cuáles?'''
+r = '''De producto, de organización y externos.'''
+fuente = "RQ"
+pag = 23
+cita = '''Se derivan de las políticas y procedimientos existentes en la organización del cliente'''
+
+[[nota]]
+id = "ingenieria-software-047"
+tema = "requisitos"
+p = '''«El sistema no debe revelar datos personales de los clientes, por la ley de protección de datos». ¿Es un requisito no funcional de producto, de organización o externo?'''
+r = '''Externo: nace de la legislación, no del producto ni de la organización.'''
+fuente = "RQ"
+pag = 25
+cita = '''Requisito externo se deriva de la necesidad del sistema de cumplir la legislación vigente sobre protección de datos'''
+
+[[nota]]
+id = "ingenieria-software-048"
+tema = "requisitos"
+p = '''«El sistema debe ser rápido». ¿Qué propiedad de una buena especificación incumple?'''
+r = '''No es <b>verificable</b>: es ambiguo y no está definido de forma medible.'''
+fuente = "RQ"
+pag = 30
+cita = '''que no sea ambiguo y que se defina de forma mensurable'''
+
+[[nota]]
+id = "ingenieria-software-049"
+tema = "requisitos"
+p = '''¿Qué significa que un requisito sea trazable (<i>traceable</i>)?'''
+r = '''Que se conoce su origen y se puede seguir hacia atrás y hacia delante en los demás documentos.'''
+fuente = "RQ"
+pag = 31
+cita = '''Cada requisito puede seguirse hacia atrás y hacia delante'''
+
+[[nota]]
+id = "ingenieria-software-050"
+tema = "requisitos"
+p = '''¿Cuándo puede una especificación de requisitos imponer una decisión de diseño?'''
+r = '''Solo cuando el cliente lo pide explícitamente.'''
+fuente = "RQ"
+pag = 31
+cita = '''Solo deben admitirse requisitos que limiten la libertad de los diseñadores y programadores en el caso de que el cliente lo solicite explícitamente'''
+
+[[nota]]
+id = "ingenieria-software-051"
+tema = "requisitos"
+p = '''¿Qué diferencia hay entre consistencia interna y externa en una especificación de requisitos?'''
+r = '''<b>Interna</b>: sus requisitos no se contradicen entre sí.<br><b>Externa</b>: no contradicen documentos de nivel superior.'''
+fuente = "RQ"
+pag = 29
+cita = '''Es consistente internamente si y solo si no existen conflictos entre los requisitos que contiene'''
+
+[[nota]]
+id = "ingenieria-software-052"
+tema = "requisitos"
+p = '''¿Qué diferencia hay entre requisitos-C y requisitos-D?'''
+r = '''Los requisitos-C se dirigen a clientes y usuarios. Los requisitos-D, más detallados, a los desarrolladores.'''
+fuente = "RQ"
+pag = 27
+cita = '''Este documento debe contemplar tanto los requisitos'''
+
+[[nota]]
+id = "ingenieria-software-053"
+tema = "casos-de-uso"
+p = '''¿Qué es un actor en un diagrama de casos de uso (<i>use case diagram</i>)?'''
+r = '''Un <b>rol</b> que juega una entidad externa al interaccionar con el sistema. No es una persona concreta.'''
+fuente = "UC"
+pag = 14
+cita = '''Un actor es un clasificador que modela un tipo de rol que juega una entidad que interacciona con el sujeto pero que es externa a él'''
+
+[[nota]]
+id = "ingenieria-software-054"
+tema = "casos-de-uso"
+p = '''¿Puede una misma persona ser varios actores?'''
+r = '''Sí: una instancia física puede jugar distintos papeles.'''
+fuente = "UC"
+pag = 14
+cita = '''Una instancia física de un actor puede jugar diferentes papeles'''
+
+[[nota]]
+id = "ingenieria-software-055"
+tema = "casos-de-uso"
+p = '''¿Qué relación hay entre un caso de uso y un escenario?'''
+r = '''El escenario es una instancia del caso de uso: un camino concreto de ejecución.'''
+fuente = "UC"
+pag = 35
+cita = '''Un escenario es una instancia de un caso de uso'''
+
+[[nota]]
+id = "ingenieria-software-056"
+tema = "casos-de-uso"
+p = '''¿Qué diferencia hay entre «include» y «extend»?'''
+r = '''«include» inserta siempre un comportamiento común. «extend» añade comportamiento solo si se cumple una condición.'''
+fuente = "UC"
+pag = 27
+cita = '''La inclusión no es condicional'''
+
+[[nota]]
+id = "ingenieria-software-057"
+tema = "casos-de-uso"
+p = '''En «include» y en «extend», ¿qué caso de uso conoce al otro?'''
+r = '''En «include», el base conoce al incluido. En «extend», el extensor conoce al base, y el base no sabe nada de él.'''
+fuente = "UC"
+pag = 22
+cita = '''en un caso de uso base que no tiene conocimiento sobre él'''
+
+[[nota]]
+id = "ingenieria-software-058"
+tema = "casos-de-uso"
+p = '''¿Hacia dónde apunta la flecha en «include» y en «extend»?'''
+r = '''En «include», del base al incluido. En «extend», del extensor al base.'''
+fuente = "CU"
+pag = 12
+cita = '''La distinción principal entre los dos es la dirección de la relación'''
+
+[[nota]]
+id = "ingenieria-software-059"
+tema = "casos-de-uso"
+p = '''Tres casos de uso exigen identificarse. ¿«include» o «extend» para «Identificarse»?'''
+r = '''«include»: es comportamiento compartido que se ejecuta siempre.'''
+fuente = "CU"
+pag = 12
+cita = '''para el comportamiento que sea compartido por dos o más casos de uso'''
+
+[[nota]]
+id = "ingenieria-software-060"
+tema = "casos-de-uso"
+p = '''¿Qué es un punto de extensión (<i>extension point</i>) y a qué caso de uso pertenece?'''
+r = '''El lugar donde se inserta el comportamiento del extensor. Pertenece al caso de uso extendido.'''
+fuente = "UC"
+pag = 24
+cita = '''pertenecen al caso de uso extendido'''
+
+[[nota]]
+id = "ingenieria-software-061"
+tema = "casos-de-uso"
+p = '''¿Qué significa que el actor B herede del actor A?'''
+r = '''Que B puede comunicarse con los mismos casos de uso que A, y además con los suyos.'''
+fuente = "CU"
+pag = 10
+cita = '''Los actores descendientes heredan los roles y las relaciones con los casos de uso del actor antecesor'''
+
+[[nota]]
+id = "ingenieria-software-062"
+tema = "casos-de-uso"
+p = '''¿Por qué es mala práctica un caso de uso que represente un formulario, con sus botones como extensiones?'''
+r = '''Porque un caso de uso es un requisito atómico, no una descripción de la interfaz de usuario.'''
+fuente = "CU"
+pag = 7
+cita = '''Los casos de uso representan requisitos atómicos'''
+
+[[nota]]
+id = "ingenieria-software-063"
+tema = "casos-de-uso"
+p = '''¿Qué es un caso de uso CRUD y cómo se suele nombrar?'''
+r = '''Uno que agrupa crear, recuperar, actualizar y eliminar. Se nombra «Gestionar X».'''
+fuente = "CU"
+pag = 6
+cita = '''agrupar objetivos separados en un caso de uso CRUD'''
+
+[[nota]]
+id = "ingenieria-software-064"
+tema = "casos-de-uso"
+p = '''¿Son los casos de uso exclusivos de la orientación a objetos?'''
+r = '''No. Se usan en metodologías orientadas a objetos, pero no pertenecen estrictamente a ese enfoque.'''
+fuente = "CU"
+pag = 3
+cita = '''No pertenecen estrictamente al enfoque orientado a objetos'''
+
+[[nota]]
+id = "ingenieria-software-065"
+tema = "modelo-de-dominio"
+p = '''¿Qué representan las clases de un modelo de dominio (<i>domain model</i>)?'''
+r = '''Conceptos del mundo real, no clases software.'''
+fuente = "MD"
+pag = 4
+cita = '''Un modelo de dominio es una representación de las clases conceptuales del mundo real, no de componentes software'''
+
+[[nota]]
+id = "ingenieria-software-066"
+tema = "modelo-de-dominio"
+p = '''Al crear un modelo de dominio, ¿es mejor pecar de muchas clases o de pocas?'''
+r = '''De muchas: es mejor especificar en exceso, con clases de grano fino.'''
+fuente = "MD"
+pag = 8
+cita = '''Es mejor especificar en exceso un modelo de dominio con muchas clases conceptuales de grano fino que especificar por defecto'''
+
+[[nota]]
+id = "ingenieria-software-067"
+tema = "modelo-de-dominio"
+p = '''En un modelo de dominio dudas entre atributo y clase. ¿Qué eliges?'''
+r = '''Clase conceptual.'''
+fuente = "MD"
+pag = 16
+cita = '''En caso de duda es mejor definir algo como una clase conceptual en lugar de como un atributo'''
+
+[[nota]]
+id = "ingenieria-software-068"
+tema = "modelo-de-dominio"
+p = '''¿Qué dos reglas debe cumplir una subclase conceptual correcta?'''
+r = '''La del <b>100%</b> (cumple toda la definición de la superclase) y la de <b>es-un</b> (todos sus miembros lo son de la superclase).'''
+fuente = "MD"
+pag = 17
+cita = '''El 100% de la definición de la superclase conceptual se debe poder aplicar a la subclase'''
+
+[[nota]]
+id = "ingenieria-software-069"
+tema = "modelo-de-dominio"
+p = '''¿Por qué no conviene modelar «PagoAutorizado» y «PagoNoAutorizado» como subclases de Pago?'''
+r = '''Porque son estados que cambian, y la generalización es estática. Mejor asociar Pago con una jerarquía EstadoPago.'''
+fuente = "MD"
+pag = 23
+cita = '''No se debe modelar el estado de un concepto X como subclases de X'''
+
+[[nota]]
+id = "ingenieria-software-070"
+tema = "modelo-de-dominio"
+p = '''¿Cuándo es abstracta una clase conceptual A?'''
+r = '''Cuando toda instancia de A tiene que serlo también de alguna de sus subclases.'''
+fuente = "MD"
+pag = 20
+cita = '''A es una clase conceptual abstracta. Una instancia de A debe conformar con una de sus subclases'''
+
+[[nota]]
+id = "ingenieria-software-071"
+tema = "modelo-de-dominio"
+p = '''¿Qué diferencia hay entre agregación y composición (<i>aggregation</i> / <i>composition</i>)?'''
+r = '''En la composición, las partes pertenecen a un solo todo y no existen sin él. En la agregación pueden sobrevivirle o cambiar de agregado.'''
+fuente = "MD"
+pag = 31
+cita = '''El ciclo de vida de las partes depende del ciclo de vida del agregado'''
+
+[[nota]]
+id = "ingenieria-software-072"
+tema = "modelo-de-dominio"
+p = '''¿Qué multiplicidad puede tener el extremo del compuesto en una composición? ¿Por qué?'''
+r = '''1 o 0..1, porque una parte solo puede pertenecer a un compuesto a la vez.'''
+fuente = "VE"
+pag = 32
+cita = '''un objeto solo puede ser parte de un compuesto a la vez'''
+
+[[nota]]
+id = "ingenieria-software-073"
+tema = "uml-estructura"
+p = '''¿Es UML una metodología?'''
+r = '''No. Es un lenguaje de modelado, y puede usarse con cualquier proceso de desarrollo.'''
+fuente = "UC"
+pag = 4
+cita = '''UML no es un método, ni un proceso ni una metodología'''
+
+[[nota]]
+id = "ingenieria-software-074"
+tema = "uml-estructura"
+p = '''¿Qué diferencia hay entre los diagramas de clases y de objetos?'''
+r = '''El de clases describe tipos y sus relaciones. El de objetos muestra instancias y enlaces en un momento determinado.'''
+fuente = "VE"
+pag = 4
+cita = '''muestra las instancias de las clases y los enlaces específicos entre esas instancias en un momento determinado'''
+
+[[nota]]
+id = "ingenieria-software-075"
+tema = "uml-estructura"
+p = '''En UML, ¿qué visibilidad indican <code>+</code>, <code>#</code>, <code>-</code> y <code>~</code>?'''
+r = '''Pública, protegida, privada y de paquete.'''
+fuente = "VE"
+pag = 6
+cita = '''Visibilidad de Paquete'''
+
+[[nota]]
+id = "ingenieria-software-076"
+tema = "uml-estructura"
+p = '''En una clase UML, ¿qué significan un atributo subrayado y una operación en cursiva?'''
+r = '''El subrayado indica alcance de clase (<i>static</i>). La cursiva, una operación abstracta.'''
+fuente = "VE"
+pag = 9
+cita = '''Si la operación es abstracta se muestra en cursiva'''
+examen = '''TEST | Pregunta 21'''
+
+[[nota]]
+id = "ingenieria-software-077"
+tema = "uml-estructura"
+p = '''En UML, ¿qué significa una barra <code>/</code> delante de un atributo?'''
+r = '''Que es derivado: se calcula a partir de otros datos.'''
+fuente = "VE"
+pag = 6
+cita = '''indica que el atributo es derivado'''
+
+[[nota]]
+id = "ingenieria-software-078"
+tema = "uml-estructura"
+p = '''¿Qué diferencia hay entre asociación y dependencia en UML?'''
+r = '''La asociación describe enlaces entre objetos. La dependencia solo dice que un cambio en un elemento puede afectar a otro.'''
+fuente = "VE"
+pag = 16
+cita = '''Un cambio en el independiente afectará al dependiente'''
+
+[[nota]]
+id = "ingenieria-software-079"
+tema = "uml-estructura"
+p = '''¿Qué diferencia hay entre realizar una interfaz y depender de ella?'''
+r = '''Quien la realiza implementa todas sus operaciones. Quien depende de ella las usa.'''
+fuente = "VE"
+pag = 15
+cita = '''indica que la clase implementa todas las operaciones definidas en la interfaz'''
+examen = '''TEST | Pregunta 22'''
+
+[[nota]]
+id = "ingenieria-software-080"
+tema = "uml-estructura"
+p = '''¿Cómo se dibujan en UML la generalización, la realización y la dependencia?'''
+r = '''Generalización: línea continua con triángulo hueco.<br>Realización: línea discontinua con triángulo hueco.<br>Dependencia: línea discontinua con flecha.'''
+fuente = "VE"
+pag = 42
+cita = '''Línea discontinua con una punta de flecha triangular hueca'''
+
+[[nota]]
+id = "ingenieria-software-081"
+tema = "uml-estructura"
+p = '''¿Cuándo necesitas una clase asociación (<i>association class</i>)?'''
+r = '''Cuando cada enlace tiene datos propios, como el salario de una persona en una empresa.'''
+fuente = "VE"
+pag = 26
+cita = '''Se utilizan cuando cada enlace debe tener sus propios valores para los atributos'''
+
+[[nota]]
+id = "ingenieria-software-082"
+tema = "uml-estructura"
+p = '''¿Por qué una clase asociación entre A y B no equivale a una clase D asociada con A y con B?'''
+r = '''Porque la clase asociación no admite dos enlaces entre la misma pareja de objetos, y con D sí pueden repetirse.'''
+fuente = "VE"
+pag = 26
+cita = '''es un conjunto de tuplas y no tiene duplicados entre sus referencias a objetos'''
+
+[[nota]]
+id = "ingenieria-software-083"
+tema = "uml-estructura"
+p = '''¿Qué efecto tiene un calificador (<i>qualifier</i>) en la multiplicidad de una asociación?'''
+r = '''Reduce la del extremo opuesto: fijado el valor del calificador, quedan menos objetos posibles.'''
+fuente = "VE"
+pag = 24
+cita = '''Reduce la multiplicidad del rol opuesto al considerar el valor del calificador'''
+
+[[nota]]
+id = "ingenieria-software-084"
+tema = "uml-estructura"
+p = '''En una asociación ternaria entre A, B y C, ¿qué indica la multiplicidad junto a C?'''
+r = '''Cuántas instancias de C pueden asociarse con una <b>pareja</b> concreta de A y B.'''
+fuente = "VE"
+pag = 29
+cita = '''indica cuántas instancias de C pueden asociarse con una pareja cualquiera de instancias de A y B'''
+
+[[nota]]
+id = "ingenieria-software-085"
+tema = "uml-estructura"
+p = '''En una generalización UML, ¿qué diferencia hay entre {disjoint} y {overlapping}?'''
+r = '''Con {disjoint}, una instancia no puede pertenecer a dos hijos. Con {overlapping}, sí.'''
+fuente = "VE"
+pag = 36
+cita = '''Una instancia puede ser una instancia de dos o más hijos'''
+examen = '''TEST | Pregunta 28'''
+
+[[nota]]
+id = "ingenieria-software-086"
+tema = "uml-estructura"
+p = '''En una generalización UML, ¿qué significa {complete}?'''
+r = '''Que ya se han enumerado todos los hijos posibles.'''
+fuente = "VE"
+pag = 36
+cita = '''Todos los hijos posibles se han enumerado en el conjunto'''
+
+[[nota]]
+id = "ingenieria-software-087"
+tema = "uml-estructura"
+p = '''¿Qué restricciones tiene por defecto un conjunto de generalización (<i>generalization set</i>) en UML 2.5?'''
+r = '''{incomplete, overlapping}. Hasta UML 2.4.1 era {incomplete, disjoint}, que es lo que dicen las diapositivas.'''
+fuente = "VE"
+pag = 36
+cita = '''Por defecto: {incomplete, disjoint}'''
+ampliar = '''https://www.uml-diagrams.org/generalization.html'''
+
+[[nota]]
+id = "ingenieria-software-088"
+tema = "uml-estructura"
+p = '''¿Qué papel tienen las clases de entidad, interfaz y control (<i>entity, boundary, control</i>)?'''
+r = '''Entidad: información persistente.<br>Interfaz: interacción con los actores.<br>Control: coordinación entre las otras dos.'''
+fuente = "L7"
+pag = 60
+cita = '''Los objetos de control actúan como unión entre los objetos interfaz y entidad'''
+examen = '''TEST | Pregunta 34'''
+
+[[nota]]
+id = "ingenieria-software-089"
+tema = "uml-estructura"
+p = '''¿Qué ganas al separar las clases de interfaz de las de entidad?'''
+r = '''Aíslas los cambios de la interfaz de usuario, que es lo que cambia con más facilidad.'''
+fuente = "L7"
+pag = 58
+cita = '''Encapsula y aísla los cambios en la interfaz de usuario'''
+
+[[nota]]
+id = "ingenieria-software-090"
+tema = "uml-estructura"
+p = '''Entre paquetes UML, ¿qué diferencia hay entre «import» y «access»?'''
+r = '''«import» es una importación pública y «access» una privada: lo importado no es visible para terceros.'''
+fuente = "U1"
+pag = 53
+cita = '''para importación de un paquete público y'''
+
+[[nota]]
+id = "ingenieria-software-091"
+tema = "uml-estructura"
+p = '''¿Qué diferencia hay entre componente, artefacto y nodo en UML?'''
+r = '''<b>Componente</b>: unidad lógica sustituible.<br><b>Artefacto</b>: archivo físico que la manifiesta, como un <code>.jar</code>.<br><b>Nodo</b>: recurso de cómputo donde se despliega.'''
+fuente = "U3"
+pag = 12
+cita = '''Recurso computacional sobre el que se pueden desplegar los artefactos para su ejecución'''
+
+[[nota]]
+id = "ingenieria-software-092"
+tema = "uml-estructura"
+p = '''¿Qué permite sustituir un componente por otro?'''
+r = '''Que sus interfaces sean compatibles.'''
+fuente = "U3"
+pag = 3
+cita = '''basada en la compatibilidad de sus interfaces'''
+
+[[nota]]
+id = "ingenieria-software-093"
+tema = "uml-comportamiento"
+p = '''¿Qué diferencia hay entre los diagramas de secuencia y de comunicación?'''
+r = '''El de secuencia destaca el orden de los mensajes. El de comunicación, los enlaces entre los objetos.'''
+fuente = "U1"
+pag = 94
+cita = '''siendo secundario el orden de envío y recepción de mensajes'''
+
+[[nota]]
+id = "ingenieria-software-094"
+tema = "uml-comportamiento"
+p = '''En un diagrama de secuencia, ¿qué representan los dos ejes?'''
+r = '''El vertical, el tiempo. El horizontal, las líneas de vida de los objetos.'''
+fuente = "U1"
+pag = 86
+cita = '''La dimensión vertical es el eje de tiempos'''
+
+[[nota]]
+id = "ingenieria-software-095"
+tema = "uml-comportamiento"
+p = '''En un diagrama de secuencia, ¿qué diferencia hay entre los fragmentos <code>alt</code> y <code>opt</code>?'''
+r = '''<code>alt</code> elige entre varias alternativas. <code>opt</code> ejecuta un único comportamiento o ninguno.'''
+fuente = "U1"
+pag = 91
+cita = '''comportamiento opcional'''
+
+[[nota]]
+id = "ingenieria-software-096"
+tema = "uml-comportamiento"
+p = '''¿Para qué sirve el fragmento <code>ref</code> en un diagrama de secuencia?'''
+r = '''Para reutilizar una interacción definida en otro diagrama.'''
+fuente = "U1"
+pag = 93
+cita = '''Permite a múltiples interacciones referirse a una interacción que representa una porción común'''
+
+[[nota]]
+id = "ingenieria-software-097"
+tema = "uml-comportamiento"
+p = '''En un diagrama de actividad, ¿qué diferencia hay entre un nodo de decisión y un <i>fork</i>?'''
+r = '''La decisión envía el token por <b>una</b> salida. El <i>fork</i> lo copia a <b>todas</b>, que siguen en paralelo.'''
+fuente = "U1"
+pag = 112
+cita = '''Cada token que llega a un nodo de decisión puede atravesar sólo un arco de salida'''
+
+[[nota]]
+id = "ingenieria-software-098"
+tema = "uml-comportamiento"
+p = '''En un diagrama de actividad, ¿qué diferencia hay entre <i>merge</i> y <i>join</i>?'''
+r = '''<i>Merge</i> reúne flujos alternativos sin esperar. <i>Join</i> espera por defecto a todos los flujos concurrentes.'''
+fuente = "U1"
+pag = 112
+cita = '''Nodo de control al que llegan varios flujos alternativos'''
+
+[[nota]]
+id = "ingenieria-software-099"
+tema = "uml-comportamiento"
+p = '''Dos flujos concurrentes llegan a un <i>merge</i> en vez de a un <i>join</i>. ¿Qué pasa?'''
+r = '''La acción siguiente se ejecuta dos veces, una por cada token.'''
+fuente = "U1"
+pag = 112
+cita = '''Nodo que tiene como arcos de entrada múltiples flujos concurrentes y un solo arco de salida'''
+
+[[nota]]
+id = "ingenieria-software-100"
+tema = "uml-comportamiento"
+p = '''En un diagrama de actividad, ¿qué diferencia hay entre el final de actividad y el final de flujo?'''
+r = '''El de actividad detiene todos los flujos. El de flujo solo termina el que llega a él.'''
+fuente = "U1"
+pag = 113
+cita = '''nodo que detiene todos los flujos de una actividad'''
+
+[[nota]]
+id = "ingenieria-software-101"
+tema = "uml-comportamiento"
+p = '''¿Para qué sirven las particiones o calles (<i>swimlanes</i>) de un diagrama de actividad?'''
+r = '''Para agrupar acciones con algo en común, normalmente quién las realiza.'''
+fuente = "U1"
+pag = 128
+cita = '''Particiones utilizadas para identificar acciones que comparten características comunes'''
+
+[[nota]]
+id = "ingenieria-software-102"
+tema = "uml-comportamiento"
+p = '''¿Qué ocurre al producirse el evento de una región de actividad interrumpible?'''
+r = '''Termina toda la actividad de la región y el control pasa al nodo que maneja la interrupción.'''
+fuente = "U1"
+pag = 134
+cita = '''se termina toda la actividad de la región y se transfiere el control al nodo que maneja la interrupción'''
+examen = '''E14E | 22 de enero de 2014, pregunta 1'''
+
+[[nota]]
+id = "ingenieria-software-103"
+tema = "uml-comportamiento"
+p = '''¿Qué diferencia hay entre una región de expansión paralela y una iterativa?'''
+r = '''Ambas se ejecutan una vez por elemento de la colección: la paralela puede solaparlos y la iterativa va de uno en uno.'''
+fuente = "U1"
+pag = 132
+cita = '''La ejecución de los elementos de la colección de entrada se puede solapar en el tiempo'''
+
+[[nota]]
+id = "ingenieria-software-104"
+tema = "uml-comportamiento"
+p = '''¿Cuándo usar una máquina de estados (<i>state machine</i>) y no un diagrama de actividad?'''
+r = '''Cuando interesa cómo responde <b>un objeto</b> a eventos a lo largo de su vida. El de actividad describe el flujo de un proceso.'''
+fuente = "U2"
+pag = 2
+cita = '''Las máquinas de estados describen los estados que un objeto puede tener durante su ciclo de vida'''
+
+[[nota]]
+id = "ingenieria-software-105"
+tema = "uml-comportamiento"
+p = '''Lee esta transición: <code>reembolso(c) [saldo >= c] / pagar()</code>'''
+r = '''Si ocurre <code>reembolso</code> y el saldo alcanza, se ejecuta <code>pagar()</code> y se cambia de estado.'''
+fuente = "U2"
+pag = 8
+cita = '''Si el evento ocurre y la condición de guarda es verdadera la transición se dispara'''
+
+[[nota]]
+id = "ingenieria-software-106"
+tema = "uml-comportamiento"
+p = '''¿Qué diferencia hay entre una transición interna y una externa que vuelve al mismo estado?'''
+r = '''La interna no sale del estado, así que no ejecuta sus acciones <code>entry</code> y <code>exit</code>. La externa sí.'''
+fuente = "U2"
+pag = 8
+cita = '''no entran ni salen del estado origen, por lo que no se ejecutan sus acciones de entrada y salida'''
+examen = '''E15F | 5 de febrero de 2015, pregunta 1'''
+
+[[nota]]
+id = "ingenieria-software-107"
+tema = "uml-comportamiento"
+p = '''En un estado UML, ¿qué diferencia hay entre <code>entry</code>, <code>do</code> y <code>exit</code>?'''
+r = '''<code>entry</code> se ejecuta al entrar, <code>do</code> mientras se permanece y <code>exit</code> al salir.'''
+fuente = "U2"
+pag = 13
+cita = '''usada para especificar una actividad que se realiza mientras se está en ese estado'''
+
+[[nota]]
+id = "ingenieria-software-108"
+tema = "uml-comportamiento"
+p = '''Se pasa del estado X (<code>exit/p</code>) al estado Y (<code>entry/q</code>) con una transición de acción <code>d</code>. ¿En qué orden se ejecutan?'''
+r = '''<code>p</code>, <code>d</code>, <code>q</code>: salida, transición, entrada.'''
+fuente = "U2"
+pag = 16
+cita = '''Transición entre estados compuestos'''
+
+[[nota]]
+id = "ingenieria-software-109"
+tema = "uml-comportamiento"
+p = '''¿Qué hace un indicador de historia (H) en un estado compuesto?'''
+r = '''Al volver al estado compuesto, reanuda el último subestado que estaba activo.'''
+fuente = "U2"
+pag = 26
+cita = '''Se utilizan para memorizar el último subestado que estaba activo antes de abandonar el estado compuesto'''
+
+[[nota]]
+id = "ingenieria-software-110"
+tema = "uml-comportamiento"
+p = '''¿Qué diferencia hay entre los indicadores de historia H y H*?'''
+r = '''H recuerda solo el nivel de anidamiento inmediato. H* recuerda el subestado más interno, a cualquier profundidad.'''
+fuente = "U2"
+pag = 26
+cita = '''recuerdan el estado anidado más interno a cualquier profundidad'''
+
+[[nota]]
+id = "ingenieria-software-111"
+tema = "uml-comportamiento"
+p = '''¿Qué diferencia hay entre subestados disjuntos y ortogonales?'''
+r = '''De los disjuntos solo hay uno activo a la vez. Los ortogonales están activos a la vez, uno por región.'''
+fuente = "U2"
+pag = 17
+cita = '''puede estar activo más de un subestado concurrente'''
+
+[[nota]]
+id = "ingenieria-software-112"
+tema = "uml-comportamiento"
+p = '''¿Para qué sirve un estado de submáquina?'''
+r = '''Para reutilizar una máquina de estados dentro de otra.'''
+fuente = "U2"
+pag = 28
+cita = '''permite factorizar y reutilizar comportamientos comunes'''
+examen = '''E15E | 21 de enero de 2015, pregunta 1'''
+
+[[nota]]
+id = "ingenieria-software-113"
+tema = "principios-de-diseno"
+p = '''¿Qué diferencia hay entre abstracción y refinamiento en el diseño?'''
+r = '''Son complementarios: la abstracción oculta los detalles de bajo nivel y el refinamiento los va revelando.'''
+fuente = "DI"
+pag = 37
+cita = '''La abstracción y el refinamiento son conceptos complementarios'''
+
+[[nota]]
+id = "ingenieria-software-114"
+tema = "principios-de-diseno"
+p = '''Si dividir en módulos reduce el esfuerzo, ¿por qué no dividir sin límite?'''
+r = '''Porque cada módulo añade esfuerzo de integración.'''
+fuente = "DI"
+pag = 48
+cita = '''A medida que se incrementa el número de módulos el esfuerzo asociado con su integración también aumenta'''
+
+[[nota]]
+id = "ingenieria-software-115"
+tema = "principios-de-diseno"
+p = '''Según Parnas, ¿qué debe ocultar cada módulo?'''
+r = '''Una decisión de diseño, sobre todo si puede cambiar.'''
+fuente = "DI"
+pag = 51
+cita = '''Las decisiones de diseño sujetas a cambio deben ocultarse detrás de interfaces abstractas'''
+
+[[nota]]
+id = "ingenieria-software-116"
+tema = "principios-de-diseno"
+p = '''¿Qué diferencia hay entre cohesión y acoplamiento (<i>cohesion</i> / <i>coupling</i>)?'''
+r = '''La cohesión mide la relación entre los elementos de <b>un</b> módulo. El acoplamiento, la dependencia <b>entre</b> módulos.'''
+fuente = "DI"
+pag = 53
+cita = '''Estudia la medida de la relación que existe entre los elementos de un mismo módulo'''
+
+[[nota]]
+id = "ingenieria-software-117"
+tema = "principios-de-diseno"
+p = '''Ordena de mejor a peor: cohesión temporal, funcional, por coincidencia, secuencial.'''
+r = '''Funcional, secuencial, temporal, por coincidencia.'''
+fuente = "DI"
+pag = 54
+cita = '''Tipos de cohesión'''
+examen = '''TEST | Pregunta 36'''
+
+[[nota]]
+id = "ingenieria-software-118"
+tema = "principios-de-diseno"
+p = '''Un módulo <code>iniciar()</code> abre ficheros, pone contadores a cero y carga la configuración. ¿Qué cohesión tiene?'''
+r = '''Temporal: lo único que une esas tareas es que ocurren en el mismo momento.'''
+fuente = "DI"
+pag = 57
+cita = '''Las operaciones que se realizan durante la misma fase de la ejecución del programa se mantienen unidas'''
+
+[[nota]]
+id = "ingenieria-software-119"
+tema = "principios-de-diseno"
+p = '''Un módulo recibe un parámetro que decide si imprime, guarda o envía. ¿Qué cohesión tiene?'''
+r = '''Lógica: agrupa tareas de una misma categoría y un parámetro elige cuál se ejecuta.'''
+fuente = "DI"
+pag = 58
+cita = '''La actividad a ejecutar se determina normalmente por un parámetro de entrada'''
+
+[[nota]]
+id = "ingenieria-software-120"
+tema = "principios-de-diseno"
+p = '''¿Qué diferencia hay entre la cohesión secuencial y la de comunicación?'''
+r = '''En la secuencial, la salida de una parte es la entrada de la siguiente. En la de comunicación usan los mismos datos, pero el orden no importa.'''
+fuente = "DI"
+pag = 56
+cita = '''No importa el orden en la ejecución de las actividades'''
+
+[[nota]]
+id = "ingenieria-software-121"
+tema = "principios-de-diseno"
+p = '''¿Cuál es el peor tipo de acoplamiento y en qué consiste?'''
+r = '''El de contenido: un módulo usa o modifica los datos internos de otro.'''
+fuente = "DI"
+pag = 64
+cita = '''Se da cuando un módulo hace uso de datos o de información de control mantenidos dentro de los límites de otro módulo'''
+
+[[nota]]
+id = "ingenieria-software-122"
+tema = "principios-de-diseno"
+p = '''Dos módulos comparten una variable global. ¿Qué acoplamiento es y por qué es problemático?'''
+r = '''Común. Cualquiera de ellos puede cambiar el dato, así que es difícil localizar el origen de un fallo.'''
+fuente = "DI"
+pag = 64
+cita = '''El diagnóstico de problemas en estructuras con acoplamiento común es costoso en tiempo'''
+
+[[nota]]
+id = "ingenieria-software-123"
+tema = "principios-de-diseno"
+p = '''Pasas un objeto Cliente entero a una función que solo necesita su edad. ¿Qué acoplamiento es?'''
+r = '''Por estampado (<i>stamp coupling</i>). Pasar solo la edad lo dejaría en acoplamiento de datos.'''
+fuente = "DI"
+pag = 62
+cita = '''No es deseable si el módulo que recibe esa estructura de datos, necesita solo parte de los elementos'''
+
+[[nota]]
+id = "ingenieria-software-124"
+tema = "principios-de-diseno"
+p = '''¿Qué es el acoplamiento de control?'''
+r = '''Un módulo pasa a otro un parámetro que decide lo que este hace.'''
+fuente = "DI"
+pag = 63
+cita = '''Influencia de un módulo en la ejecución de otro'''
+
+[[nota]]
+id = "ingenieria-software-125"
+tema = "principios-de-diseno"
+p = '''¿Qué cinco principios forman SOLID?'''
+r = '''Responsabilidad única, abierto-cerrado, sustitución de Liskov, segregación de la interfaz e inversión de dependencias.'''
+fuente = "DI"
+pag = 33
+cita = '''Cada clase debería tener un único motivo para ser modificada'''
+
+[[nota]]
+id = "ingenieria-software-126"
+tema = "principios-de-diseno"
+p = '''¿Cómo puede un componente estar «abierto» y «cerrado» a la vez (<i>open-closed</i>)?'''
+r = '''Abierto a la extensión y cerrado a la modificación: se añade comportamiento sin tocar su código.'''
+fuente = "DI"
+pag = 29
+cita = '''Un componente debe ser abierto para la extensión pero cerrado para la modificación'''
+
+[[nota]]
+id = "ingenieria-software-127"
+tema = "principios-de-diseno"
+p = '''¿Qué exige el principio de sustitución de Liskov?'''
+r = '''Que una subclase pueda usarse donde se espera su clase base sin que el programa deje de funcionar bien.'''
+fuente = "DI"
+pag = 30
+cita = '''Las subclases deben poder sustituir a sus clases base'''
+
+[[nota]]
+id = "ingenieria-software-128"
+tema = "principios-de-diseno"
+p = '''<code>Cuadrado</code> hereda de <code>Rectángulo</code>, y cambiar su ancho cambia también su alto. ¿Qué principio SOLID rompe?'''
+r = '''El de Liskov: incumple el contrato de la clase base, que permitía cambiar el ancho sin tocar el alto.'''
+fuente = "DI"
+pag = 30
+cita = '''debe respetar cualquier contrato implícito entre la clase base y los componentes que la usan'''
+
+[[nota]]
+id = "ingenieria-software-129"
+tema = "principios-de-diseno"
+p = '''Una clase tiene que implementar métodos vacíos para cumplir una interfaz enorme. ¿Qué principio SOLID falla?'''
+r = '''El de segregación de la interfaz: son mejores varias interfaces específicas que una general.'''
+fuente = "DI"
+pag = 31
+cita = '''Es mejor tener muchas interfaces específicas del cliente que una sola de propósito general'''
+
+[[nota]]
+id = "ingenieria-software-130"
+tema = "principios-de-diseno"
+p = '''¿Qué pide el principio de inversión de dependencias?'''
+r = '''Depender de abstracciones, no de clases concretas.'''
+fuente = "DI"
+pag = 31
+cita = '''Dependa de las abstracciones, no de las concreciones'''
+
+[[nota]]
+id = "ingenieria-software-131"
+tema = "principios-de-diseno"
+p = '''¿Qué diferencia hay entre inversión de dependencias e inyección de dependencias?'''
+r = '''La inversión es un principio: depender de abstracciones. La inyección es una técnica: otro objeto te da tus dependencias en vez de crearlas tú.'''
+fuente = "IOC"
+pag = 1
+cita = '''en lugar de dejar que sea la propia clase B la que se encargue de crear el objeto'''
+
+[[nota]]
+id = "ingenieria-software-132"
+tema = "principios-de-diseno"
+p = '''¿Qué diferencia una biblioteca de un marco de trabajo (<i>framework</i>)?'''
+r = '''Tu código llama a la biblioteca. El <i>framework</i> llama a tu código: es la inversión de control.'''
+fuente = "IOC"
+pag = 1
+cita = '''El framework invocará nuestro código en lugar de realizar la operación contraria'''
+
+[[nota]]
+id = "ingenieria-software-133"
+tema = "principios-de-diseno"
+p = '''¿Qué diferencia hay entre un <i>framework</i> de caja blanca y uno de caja negra?'''
+r = '''El de caja blanca se extiende por herencia. El de caja negra, por composición y delegación.'''
+fuente = "PA"
+pag = 6
+cita = '''se extienden mediante composición y delegación'''
+
+[[nota]]
+id = "ingenieria-software-134"
+tema = "patrones-arquitectonicos-y-grasp"
+p = '''¿Qué elementos esenciales describen un patrón de diseño?'''
+r = '''Nombre, problema, solución y consecuencias.'''
+fuente = "PA"
+pag = 13
+cita = '''resultados, ventajas e inconvenientes de aplicar el patrón'''
+
+[[nota]]
+id = "ingenieria-software-135"
+tema = "patrones-arquitectonicos-y-grasp"
+p = '''¿Qué diferencia hay entre un patrón arquitectónico y uno de diseño?'''
+r = '''El arquitectónico organiza el sistema entero. El de diseño refina componentes, sin efecto en la estructura fundamental.'''
+fuente = "PA"
+pag = 22
+cita = '''De menor escala que los patrones arquitectónicos y sin efectos sobre la estructura fundamental'''
+
+[[nota]]
+id = "ingenieria-software-136"
+tema = "patrones-arquitectonicos-y-grasp"
+p = '''¿Por qué la herencia es reutilización de caja blanca y la composición de caja negra?'''
+r = '''Porque con la herencia la subclase ve el interior del padre. Con la composición solo se usa la interfaz del objeto.'''
+fuente = "PA"
+pag = 26
+cita = '''la nueva funcionalidad se logra ensamblando o componiendo objetos'''
+
+[[nota]]
+id = "ingenieria-software-137"
+tema = "patrones-arquitectonicos-y-grasp"
+p = '''¿Qué hace cada parte del patrón MVC (<i>Model-View-Controller</i>)?'''
+r = '''Modelo: datos y funcionalidad central.<br>Vista: muestra la información.<br>Controlador: recibe la entrada del usuario.'''
+fuente = "PA"
+pag = 32
+cita = '''Los componentes de vista presentan la información al usuario'''
+
+[[nota]]
+id = "ingenieria-software-138"
+tema = "patrones-arquitectonicos-y-grasp"
+p = '''En MVC, ¿cómo se enteran las vistas de que el modelo ha cambiado?'''
+r = '''El modelo notifica a las vistas registradas, como en el patrón Observer.'''
+fuente = "PA"
+pag = 33
+cita = '''Notificar a los componentes dependientes sobre cambio en los datos'''
+
+[[nota]]
+id = "ingenieria-software-139"
+tema = "patrones-arquitectonicos-y-grasp"
+p = '''En una arquitectura por capas (<i>layers</i>), ¿en qué sentido van las dependencias?'''
+r = '''De las capas altas a las bajas: una capa no depende de las que tiene encima.'''
+fuente = "PA"
+pag = 37
+cita = '''Cada capa es independiente de sus capas superiores'''
+
+[[nota]]
+id = "ingenieria-software-140"
+tema = "patrones-arquitectonicos-y-grasp"
+p = '''¿Qué coste puede tener una arquitectura por capas?'''
+r = '''Puede perder rendimiento, y es difícil diseñar bien las interfaces entre capas.'''
+fuente = "PA"
+pag = 38
+cita = '''El diseño de interfaces entre capas puede ser difícil'''
+
+[[nota]]
+id = "ingenieria-software-141"
+tema = "patrones-arquitectonicos-y-grasp"
+p = '''¿Qué problema resuelve el patrón DAO (<i>Data Access Object</i>)?'''
+r = '''Desacopla la lógica de negocio del acceso a datos, para poder cambiar la fuente de datos sin tocarla.'''
+fuente = "PA"
+pag = 44
+cita = '''Desacoplar la lógica de negocio de la lógica de acceso a datos'''
+
+[[nota]]
+id = "ingenieria-software-142"
+tema = "patrones-arquitectonicos-y-grasp"
+p = '''¿Cuándo no conviene el patrón <i>Pipes and Filters</i>?'''
+r = '''En aplicaciones interactivas: está pensado para procesar flujos de datos.'''
+fuente = "PA"
+pag = 56
+cita = '''No son apropiados para aplicaciones interactivas'''
+
+[[nota]]
+id = "ingenieria-software-143"
+tema = "patrones-arquitectonicos-y-grasp"
+p = '''¿Qué papel tiene el <i>broker</i> en el patrón Broker?'''
+r = '''Coordina la comunicación: localiza el servidor, le envía la petición y devuelve el resultado al cliente.'''
+fuente = "PA"
+pag = 59
+cita = '''Las tareas del broker incluyen la localización del servidor apropiado'''
+
+[[nota]]
+id = "ingenieria-software-144"
+tema = "patrones-arquitectonicos-y-grasp"
+p = '''Según el patrón GRASP Experto en información, ¿a qué clase le das una responsabilidad?'''
+r = '''A la que tiene la información necesaria para cumplirla.'''
+fuente = "PA"
+pag = 76
+cita = '''la clase que tiene la información necesaria para realizar la responsabilidad'''
+
+[[nota]]
+id = "ingenieria-software-145"
+tema = "patrones-arquitectonicos-y-grasp"
+p = '''Según el patrón GRASP Creador, ¿quién debería crear las líneas de una venta?'''
+r = '''La Venta, porque las contiene.'''
+fuente = "PA"
+pag = 79
+cita = '''B contiene objetos de A'''
+
+[[nota]]
+id = "ingenieria-software-146"
+tema = "patrones-arquitectonicos-y-grasp"
+p = '''Según GRASP, ¿puede una ventana ser el Controlador de los eventos del sistema?'''
+r = '''No. La ventana recibe el evento y lo delega en un controlador ajeno a la interfaz.'''
+fuente = "PA"
+pag = 87
+cita = '''Un controlador es un objeto que no pertenece a la interfaz de usuario'''
+
+[[nota]]
+id = "ingenieria-software-147"
+tema = "patrones-arquitectonicos-y-grasp"
+p = '''¿Qué propone el patrón GRASP Polimorfismo en lugar de un <code>switch</code> sobre el tipo?'''
+r = '''Dar una operación polimórfica a cada tipo cuyo comportamiento varía.'''
+fuente = "PA"
+pag = 91
+cita = '''No deben hacerse comprobaciones acerca del tipo del objeto'''
+
+[[nota]]
+id = "ingenieria-software-148"
+tema = "patrones-arquitectonicos-y-grasp"
+p = '''¿Qué es una Fabricación pura (<i>Pure Fabrication</i>) en GRASP?'''
+r = '''Una clase inventada, ajena al dominio, que se crea para mantener alta cohesión y bajo acoplamiento.'''
+fuente = "PA"
+pag = 94
+cita = '''Algo inventado para soportar alta cohesión, bajo acoplamiento y reutilización'''
+
+[[nota]]
+id = "ingenieria-software-149"
+tema = "patrones-arquitectonicos-y-grasp"
+p = '''¿Es siempre malo el acoplamiento alto?'''
+r = '''No. El problema es acoplarse a elementos <b>inestables</b>, no a los estables.'''
+fuente = "PA"
+pag = 84
+cita = '''No suele ser un problema el acoplamiento alto entre objetos estables'''
+
+[[nota]]
+id = "ingenieria-software-150"
+tema = "patrones-gof"
+p = '''¿Qué tres propósitos distinguen los patrones GoF (<i>Gang of Four</i>)?'''
+r = '''De creación, estructurales y de comportamiento.'''
+fuente = "PA"
+pag = 105
+cita = '''Las formas en las que las clases y objetos interaccionan y se distribuyen las responsabilidades'''
+examen = '''TEST | Pregunta 38'''
+
+[[nota]]
+id = "ingenieria-software-151"
+tema = "patrones-gof"
+p = '''¿Qué diferencia hay entre Factory Method y Abstract Factory?'''
+r = '''Factory Method crea <b>un</b> producto y deja que las subclases elijan la clase. Abstract Factory crea <b>familias</b> de productos relacionados.'''
+fuente = "PA"
+pag = 110
+cita = '''Proporciona una interfaz para crear familias de objetos relacionados o dependientes'''
+
+[[nota]]
+id = "ingenieria-software-152"
+tema = "patrones-gof"
+p = '''¿Qué es fácil y qué es difícil de ampliar con Abstract Factory?'''
+r = '''Es fácil cambiar de familia de productos. Es difícil añadir una nueva clase de producto, porque obliga a cambiar todas las fábricas.'''
+fuente = "PA"
+pag = 112
+cita = '''Es difícil soportar nuevas clases de productos'''
+
+[[nota]]
+id = "ingenieria-software-153"
+tema = "patrones-gof"
+p = '''Hay que montar un laberinto pieza a pieza y poder obtener versiones distintas con el mismo proceso. ¿Qué patrón usas?'''
+r = '''Builder.'''
+fuente = "PA"
+pag = 113
+cita = '''el mismo proceso de construcción puede crear diferentes representaciones'''
+examen = '''E14F | 6 de febrero de 2014, pregunta 2'''
+
+[[nota]]
+id = "ingenieria-software-154"
+tema = "patrones-gof"
+p = '''¿Qué garantiza el patrón Singleton?'''
+r = '''Que una clase tiene una única instancia, con un punto de acceso global.'''
+fuente = "PA"
+pag = 125
+cita = '''Asegurar que una clase tiene una única instancia y asegurar un acceso global'''
+
+[[nota]]
+id = "ingenieria-software-155"
+tema = "patrones-gof"
+p = '''¿Qué hace el patrón Adapter?'''
+r = '''Convierte la interfaz de una clase en la que espera el cliente.'''
+fuente = "PA"
+pag = 128
+cita = '''Convierte la interfaz de una clase en otra que el cliente espera'''
+
+[[nota]]
+id = "ingenieria-software-156"
+tema = "patrones-gof"
+p = '''¿Qué diferencia hay entre un adaptador de clases y uno de objetos?'''
+r = '''El de clases <b>hereda</b> de la clase adaptada. El de objetos <b>contiene</b> una instancia de ella.'''
+fuente = "PA"
+pag = 129
+cita = '''Un adaptador de objetos se basa en la composición de objetos'''
+examen = '''E15F | 5 de febrero de 2015, pregunta 2'''
+
+[[nota]]
+id = "ingenieria-software-157"
+tema = "patrones-gof"
+p = '''¿Cuándo prefieres un adaptador de objetos a uno de clases?'''
+r = '''Cuando hay que adaptar una clase <b>y sus subclases</b> sin heredar de cada una.'''
+fuente = "PA"
+pag = 131
+cita = '''Permite adaptar una clase y sus subclases'''
+
+[[nota]]
+id = "ingenieria-software-158"
+tema = "patrones-gof"
+p = '''¿Qué ventaja da Composite al cliente?'''
+r = '''Puede tratar igual un objeto simple que un grupo de objetos.'''
+fuente = "PA"
+pag = 132
+cita = '''Permite a los clientes tratar de manera uniforme a los objetos elementales y a los compuestos'''
+
+[[nota]]
+id = "ingenieria-software-159"
+tema = "patrones-gof"
+p = '''Hay varios tipos de control de juego y varias consolas, y ambos pueden crecer. ¿Qué patrón evita una clase por combinación?'''
+r = '''Bridge: separa la abstracción (control) de la implementación (consola).'''
+fuente = "PA"
+pag = 135
+cita = '''Desacopla una abstracción de su implementación de forma que ambas puedan variar de forma independiente'''
+examen = '''E14E | 22 de enero de 2014, pregunta 2'''
+
+[[nota]]
+id = "ingenieria-software-160"
+tema = "patrones-gof"
+p = '''¿Qué diferencia hay entre Adapter y Bridge?'''
+r = '''Adapter hace encajar interfaces ya existentes e incompatibles. Bridge separa desde el diseño una abstracción de su implementación.'''
+fuente = "PA"
+pag = 137
+cita = '''Evitar un enlace permanente entre una abstracción y su implementación'''
+
+[[nota]]
+id = "ingenieria-software-161"
+tema = "patrones-gof"
+p = '''¿Qué ventaja tiene Decorator frente a la herencia?'''
+r = '''Añade y quita responsabilidades en tiempo de ejecución, objeto a objeto.'''
+fuente = "PA"
+pag = 140
+cita = '''se pueden añadir y eliminar responsabilidades en tiempo de ejecución'''
+
+[[nota]]
+id = "ingenieria-software-162"
+tema = "patrones-gof"
+p = '''Decorator y Proxy envuelven un objeto con su misma interfaz. ¿En qué se diferencian?'''
+r = '''En el propósito: Decorator <b>añade</b> responsabilidades y Proxy <b>controla el acceso</b>.'''
+fuente = "PA"
+pag = 144
+cita = '''Proporciona un representante o sustituto (surrogate) de un objeto para controlar el acceso a este'''
+
+[[nota]]
+id = "ingenieria-software-163"
+tema = "patrones-gof"
+p = '''¿Cuáles son los cuatro usos típicos de Proxy?'''
+r = '''Remoto: representa un objeto de otro espacio de direcciones.<br>Virtual: crea objetos costosos solo cuando hacen falta.<br>De protección: controla el acceso.<br>Referencia inteligente: hace operaciones extra al acceder.'''
+fuente = "PA"
+pag = 146
+cita = '''crea objetos costosos sobre demanda'''
+examen = '''E15E | 21 de enero de 2015, pregunta 2'''
+
+[[nota]]
+id = "ingenieria-software-164"
+tema = "patrones-gof"
+p = '''Un editor no carga una imagen pesada hasta que hay que mostrarla. ¿Qué patrón es?'''
+r = '''Proxy virtual.'''
+fuente = "PA"
+pag = 146
+cita = '''Un proxy virtual puede realizar optimizaciones tales como crear un objeto por encargo'''
+examen = '''E15E | 21 de enero de 2015, pregunta 2'''
+
+[[nota]]
+id = "ingenieria-software-165"
+tema = "patrones-gof"
+p = '''¿Impide Facade usar directamente las clases del subsistema?'''
+r = '''No. Ofrece una entrada sencilla, pero no bloquea el resto.'''
+fuente = "PA"
+pag = 143
+cita = '''No se impide a las aplicaciones clientes el uso de las clases del subsistema'''
+
+[[nota]]
+id = "ingenieria-software-166"
+tema = "patrones-gof"
+p = '''¿Qué oculta el patrón Iterator?'''
+r = '''La representación interna de la colección que se recorre.'''
+fuente = "PA"
+pag = 147
+cita = '''sin exponer su representación interna'''
+
+[[nota]]
+id = "ingenieria-software-167"
+tema = "patrones-gof"
+p = '''¿Qué diferencia hay entre Facade y Mediator?'''
+r = '''Facade simplifica el acceso <b>desde fuera</b> a un subsistema. Mediator coordina cómo se comunican <b>entre sí</b> unos objetos.'''
+fuente = "PA"
+pag = 150
+cita = '''Define un objeto que encapsula como interaccionan un conjunto de objetos'''
+
+[[nota]]
+id = "ingenieria-software-168"
+tema = "patrones-gof"
+p = '''En el patrón Observer, ¿qué ocurre cuando cambia el sujeto?'''
+r = '''El sujeto llama a <code>actualizar()</code> en cada observador, y cada uno le pide el nuevo estado.'''
+fuente = "PA"
+pag = 154
+cita = '''se notifique y se actualicen todos los objetos que dependen de él'''
+examen = '''E13 | 6 de febrero de 2013, pregunta 1'''
+
+[[nota]]
+id = "ingenieria-software-169"
+tema = "patrones-gof"
+p = '''Di una ventaja y un inconveniente del patrón Observer.'''
+r = '''Ventaja: el sujeto no necesita saber quiénes son sus observadores.<br>Inconveniente: puede provocar actualizaciones inesperadas.'''
+fuente = "PA"
+pag = 159
+cita = '''Actualizaciones inesperadas'''
+examen = '''E13 | 6 de febrero de 2013, pregunta 1'''
+
+[[nota]]
+id = "ingenieria-software-170"
+tema = "patrones-gof"
+p = '''Las operaciones de una clase están llenas de <code>switch</code> según el estado del objeto. ¿Qué patrón aplicas?'''
+r = '''State: cada estado pasa a ser una clase con su propio comportamiento.'''
+fuente = "PA"
+pag = 162
+cita = '''Localiza el comportamiento dependiente al estado y lo divide entre diferentes estados'''
+
+[[nota]]
+id = "ingenieria-software-171"
+tema = "especificacion-formal-y-web"
+p = '''¿Qué diferencia hay entre invariante, precondición y postcondición?'''
+r = '''La invariante se cumple siempre. La precondición, antes de la operación. La postcondición, al terminarla.'''
+fuente = "FO"
+pag = 4
+cita = '''es una condición que es cierta durante toda la ejecución del sistema'''
+
+[[nota]]
+id = "ingenieria-software-172"
+tema = "especificacion-formal-y-web"
+p = '''¿Para qué sirve OCL (<i>Object Constraint Language</i>) si ya existe UML?'''
+r = '''Para expresar con precisión restricciones sobre el modelo que los diagramas no pueden mostrar.'''
+fuente = "FO"
+pag = 25
+cita = '''OCL es un lenguaje formal utilizado para describir expresiones sobre modelos UML'''
+
+[[nota]]
+id = "ingenieria-software-173"
+tema = "especificacion-formal-y-web"
+p = '''¿Puede una expresión OCL modificar el sistema?'''
+r = '''No. Devuelve un valor, pero no cambia el estado.'''
+fuente = "FO"
+pag = 26
+cita = '''La evaluación de una expresión OCL devuelve un valor, pero no cambia el estado del sistema'''
+
+[[nota]]
+id = "ingenieria-software-174"
+tema = "especificacion-formal-y-web"
+p = '''En una postcondición OCL, ¿qué significa <code>saldo@pre</code>?'''
+r = '''El valor de <code>saldo</code> al comienzo de la operación.'''
+fuente = "FO"
+pag = 28
+cita = '''indica el valor de un atributo o asociación al comienzo de la ejecución de la operación'''
+
+[[nota]]
+id = "ingenieria-software-175"
+tema = "especificacion-formal-y-web"
+p = '''En OCL, ¿qué diferencia hay entre <code>select</code> y <code>collect</code>?'''
+r = '''<code>select</code> filtra los elementos de la colección. <code>collect</code> calcula un valor para cada uno.'''
+fuente = "FO"
+pag = 35
+cita = '''calcula un valor para cada elemento de una colección dando como resultado otra colección'''
+
+[[nota]]
+id = "ingenieria-software-176"
+tema = "especificacion-formal-y-web"
+p = '''En OCL, ¿qué diferencia hay entre Set, Bag y Sequence?'''
+r = '''Set no admite duplicados. Bag sí. Sequence admite duplicados y además está ordenada.'''
+fuente = "FO"
+pag = 33
+cita = '''bolsa cuyos elementos están ordenados'''
+
+[[nota]]
+id = "ingenieria-software-177"
+tema = "especificacion-formal-y-web"
+p = '''Escribe en OCL: «todos los clientes de un programa tienen 18 años o más».'''
+r = '''<code>context Programa inv:<br>self.cliente->forAll(c | c.edad >= 18)</code>'''
+fuente = "FO"
+pag = 36
+cita = '''especifica una condición que debe ocurrir para todos los elementos de una colección'''
+
+[[nota]]
+id = "ingenieria-software-178"
+tema = "especificacion-formal-y-web"
+p = '''En OOWS, ¿qué es un contexto navegacional?'''
+r = '''Una vista parcial del sistema, con los datos y la funcionalidad que un usuario necesita para una actividad.'''
+fuente = "WE"
+pag = 33
+cita = '''Representa una vista parcial del sistema adecuada para una determinada actividad'''
+examen = '''E15E | 21 de enero de 2015, pregunta 3'''
+
+[[nota]]
+id = "ingenieria-software-179"
+tema = "especificacion-formal-y-web"
+p = '''En OOWS, ¿qué diferencia hay entre un contexto de exploración y uno de secuencia?'''
+r = '''Al de exploración se llega desde cualquier punto de la aplicación. Al de secuencia, solo siguiendo un camino de navegación.'''
+fuente = "WE"
+pag = 35
+cita = '''Son accesibles desde cualquier ubicación en la aplicación'''
+examen = '''E14F | 6 de febrero de 2014, pregunta 3'''
+
+[[nota]]
+id = "ingenieria-software-180"
+tema = "especificacion-formal-y-web"
+p = '''En OOWS, ¿qué diferencia hay entre una relación de contexto y una de dependencia contextual?'''
+r = '''Ambas muestran datos relacionados, pero solo la de contexto permite navegar a otro contexto.'''
+fuente = "WE"
+pag = 42
+cita = '''Define un vínculo navegacional entre contextos'''
+examen = '''E15F | 5 de febrero de 2015, pregunta 3'''
