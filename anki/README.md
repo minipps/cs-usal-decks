@@ -27,7 +27,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] Seguridad (105/110)
 - [x] Arquitectura (115/120)
 - [x] Computadores I+II (90/90)
-- [ ] Periféricos (40)
+- [x] Periféricos (40/40)
 - [ ] Sistemas distribuidos (130)
 - [ ] Sistemas operativos (70): almost no slides, see the plan
 - [ ] Administración de sistemas (30)

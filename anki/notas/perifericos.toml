@@ -1,0 +1,379 @@
+mazo = "Hardware::Periféricos"
+
+[fuentes]
+IO = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T1/1.15. Control de E-S.pdf"
+SP = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T1/1.13. E-S digital en serie y en paralelo.pdf"
+BN = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T1/1.14. Buses normalizados.pdf"
+MC = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T2/2.01. Sistemas de medición y control - Introduc.pdf"
+SE = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T2/2.02. Sensores.pdf"
+AC = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T2/2.03. Actuadores.pdf"
+PR = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T2/2.08. Acondicionamiento de señales - Protección.pdf"
+AR = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T2/2.09. Arquitecturas de entrada y salida de seña.pdf"
+MI = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T3/T3 - Microcontroladores y sistemas empotrados.pdf"
+TE = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T4/4-01 - Teclados.pdf"
+VI = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T4/4-03 - Visualizadores.pdf"
+VD = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T4/4-06 - Vídeo.pdf"
+RA = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T4/4-07 - Dispositivos señaladores.pdf"
+AL = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T5/Periféricos de almacenamiento de información (c.pdf"
+
+[[nota]]
+id = "perifericos-001"
+tema = "control-es"
+p = '''En la E/S programada, ¿qué ventaja tiene consultar un periférico de vez en cuando (<i>polling</i>) frente a esperar en un bucle?'''
+r = '''Que el programa puede hacer otras cosas mientras el periférico no está listo.'''
+fuente = "IO"
+pag = 40
+cita = '''el programa pasa a realizar otras operaciones'''
+
+[[nota]]
+id = "perifericos-002"
+tema = "control-es"
+p = '''En una interrupción por nivel, ¿qué pasa si la rutina no hace que el dispositivo retire la señal?'''
+r = '''Al terminar, se vuelve a atender la misma interrupción.'''
+fuente = "IO"
+pag = 60
+cita = '''deberá hacer que el dispositivo desactive la interrupción'''
+
+[[nota]]
+id = "perifericos-003"
+tema = "control-es"
+p = '''Una interrupción por flanco llega y desaparece con el procesador ocupado. ¿Se pierde?'''
+r = '''No. Queda anotada como pendiente.'''
+fuente = "IO"
+pag = 61
+cita = '''aunque la señal de interrupción haya desaparecido en ese momento'''
+
+[[nota]]
+id = "perifericos-004"
+tema = "control-es"
+p = '''Si varios dispositivos comparten una interrupción encadenados (<i>daisy chain</i>), ¿cuál tiene prioridad?'''
+r = '''El más cercano al procesador.'''
+fuente = "IO"
+pag = 74
+cita = '''se hace de forma que tiene mayor prioridad el dispositivo que esté'''
+
+[[nota]]
+id = "perifericos-005"
+tema = "control-es"
+p = '''¿Qué conviene hacer si una rutina de interrupción es lenta?'''
+r = '''Dejar en ella solo lo urgente y pasar el resto al programa principal.'''
+fuente = "IO"
+pag = 84
+cita = '''llevarse a cabo en la “rutina de atención a interrupción”'''
+
+[[nota]]
+id = "perifericos-006"
+tema = "control-es"
+p = '''¿Cuándo interviene el procesador en una transferencia por DMA?'''
+r = '''Al prepararla y al terminar.'''
+fuente = "IO"
+pag = 88
+cita = '''salvo en la inicialización y final'''
+
+[[nota]]
+id = "perifericos-007"
+tema = "control-es"
+p = '''¿En qué se diferencian el DMA por bloques y el DMA por robo de ciclo (<i>cycle stealing</i>)?'''
+r = '''El primero ocupa el bus hasta acabar. El segundo lo usa de vez en cuando, para una palabra cada vez.'''
+fuente = "IO"
+pag = 103
+cita = '''roba al procesador uno o varios ciclos máquina'''
+
+[[nota]]
+id = "perifericos-008"
+tema = "control-es"
+p = '''En un puerto paralelo, ¿qué avisan las señales Strobe y Acknowledge?'''
+r = '''Strobe, que el dato ya está puesto. Acknowledge, que ya se ha recogido.'''
+fuente = "SP"
+pag = 6
+cita = '''indica que el dato ya ha sido tomado'''
+
+[[nota]]
+id = "perifericos-009"
+tema = "comunicacion"
+p = '''¿Por qué se suele preferir hoy la transmisión en serie a la paralela?'''
+r = '''Porque necesita menos líneas y ya es muy rápida.'''
+fuente = "SP"
+pag = 3
+cita = '''la transmisión serie tiende a preferirse'''
+
+[[nota]]
+id = "perifericos-010"
+tema = "comunicacion"
+p = '''¿Por qué los buses paralelos rápidos tienen que ser cortos?'''
+r = '''Porque a alta velocidad las señales se distorsionan con la distancia.'''
+fuente = "BN"
+pag = 16
+cita = '''se presentan fenómenos que distorsionan las señales'''
+
+[[nota]]
+id = "perifericos-011"
+tema = "comunicacion"
+p = '''¿Para qué sirve el bit de inicio (<i>start bit</i>) en una comunicación asíncrona?'''
+r = '''Para que el receptor sepa cuándo empieza cada palabra.'''
+fuente = "SP"
+pag = 29
+cita = '''para indicar el comienzo de las palabras'''
+
+[[nota]]
+id = "perifericos-012"
+tema = "comunicacion"
+p = '''¿Qué tienen que acordar dos equipos para comunicarse en serie sin compartir el reloj?'''
+r = '''La velocidad de transmisión.'''
+fuente = "SP"
+pag = 24
+cita = '''es decir, si se acuerda de antemano la velocidad de transmisión'''
+
+[[nota]]
+id = "perifericos-013"
+tema = "comunicacion"
+p = '''¿Cuántos bytes por segundo caben en una línea asíncrona de 9600 bit/s, con un bit de inicio y uno de parada?'''
+r = '''960, porque cada byte ocupa 10 bits.'''
+fuente = "SP"
+pag = 33
+cita = '''se transmiten 10 bits por cada 8 bits de datos'''
+
+[[nota]]
+id = "perifericos-014"
+tema = "comunicacion"
+p = '''¿En qué se diferencian PCI y PCI Express?'''
+r = '''En PCI los dispositivos comparten el bus. En PCI Express cada uno tiene su conexión.'''
+fuente = "BN"
+pag = 36
+cita = '''se diferencia del bus PCI en que no utiliza un bus compartido'''
+
+[[nota]]
+id = "perifericos-015"
+tema = "comunicacion"
+p = '''¿Cómo elige el maestro con qué esclavo habla en I2C? ¿Y en SPI?'''
+r = '''En I2C envía su dirección. En SPI activa su línea de selección.'''
+fuente = "BN"
+pag = 45
+cita = '''selección de esclavo) para seleccionar un esclavo individual'''
+
+[[nota]]
+id = "perifericos-016"
+tema = "comunicacion"
+p = '''¿Por qué SPI puede enviar y recibir a la vez y I2C no?'''
+r = '''Porque SPI tiene una línea de datos por sentido e I2C solo tiene una.'''
+fuente = "BN"
+pag = 45
+cita = '''en ambas direcciones simultáneamente'''
+
+[[nota]]
+id = "perifericos-017"
+tema = "sensores-actuadores"
+p = '''¿Qué hace un sistema de control en lazo cerrado que no hace uno en lazo abierto?'''
+r = '''Mide el resultado y corrige la diferencia con lo que se pedía.'''
+fuente = "MC"
+pag = 11
+cita = '''comparando la salida del sistema con lo que se requiere'''
+
+[[nota]]
+id = "perifericos-018"
+tema = "sensores-actuadores"
+p = '''¿Qué mide un codificador (<i>encoder</i>) incremental? ¿Y uno absoluto?'''
+r = '''El incremental, cuánto ha cambiado la posición. El absoluto, la posición.'''
+fuente = "SE"
+pag = 15
+cita = '''que detectan cambios en la posición'''
+
+[[nota]]
+id = "perifericos-019"
+tema = "sensores-actuadores"
+p = '''¿Por qué un codificador incremental tiene dos pistas desplazadas entre sí?'''
+r = '''Para saber el sentido de giro, según qué pista cambia antes.'''
+fuente = "SE"
+pag = 18
+cita = '''Este offset permite conocer el sentido de giro'''
+
+[[nota]]
+id = "perifericos-020"
+tema = "sensores-actuadores"
+p = '''¿Por qué muchos codificadores absolutos usan código Gray en vez de binario?'''
+r = '''Porque entre dos posiciones vecinas solo cambia un bit, y el error de lectura es como mucho de una posición.'''
+fuente = "SE"
+pag = 19
+cita = '''de los distintos sensores'''
+ampliar = '''<a href="https://demonstrations.wolfram.com/GrayCodesErrorReductionWithEncoders/">Wolfram</a>. La diapositiva muestra uno en binario'''
+
+[[nota]]
+id = "perifericos-021"
+tema = "sensores-actuadores"
+p = '''¿Por qué un sensor piezoeléctrico no sirve para medir una presión constante?'''
+r = '''Porque la carga que genera se va perdiendo.'''
+fuente = "SE"
+pag = 29
+cita = '''no tenga mucho tiempo para su descarga espontánea o fuga'''
+
+[[nota]]
+id = "perifericos-022"
+tema = "sensores-actuadores"
+p = '''¿Por qué puede un motor paso a paso (<i>stepper</i>) funcionar sin sensor de posición?'''
+r = '''Porque gira un ángulo fijo con cada pulso, así que basta con contarlos.'''
+fuente = "AC"
+pag = 19
+cita = '''en movimiento mecánico con desplazamiento angular fijo'''
+
+[[nota]]
+id = "perifericos-023"
+tema = "sensores-actuadores"
+p = '''¿Qué pasa si se arranca un motor paso a paso demasiado rápido?'''
+r = '''Que pierde pasos.'''
+fuente = "AC"
+pag = 26
+cita = '''que es la velocidad a la que se les puede arrancar'''
+
+[[nota]]
+id = "perifericos-024"
+tema = "sensores-actuadores"
+p = '''¿Qué parte de una señal PWM indica a un servo su posición?'''
+r = '''La anchura de los pulsos.'''
+fuente = "AC"
+pag = 17
+cita = '''La posición rotacional depende directamente de la anchura de los pulsos'''
+
+[[nota]]
+id = "perifericos-025"
+tema = "sensores-actuadores"
+p = '''¿Por qué desconectar un motor puede dañar el circuito que lo controla?'''
+r = '''Porque su bobina intenta mantener la corriente y provoca un pico de tensión.'''
+fuente = "PR"
+pag = 10
+cita = '''provoca una diferencia de potencial entre los terminales del interruptor abierto'''
+
+[[nota]]
+id = "perifericos-026"
+tema = "sensores-actuadores"
+p = '''¿Cómo se digitalizan varias señales con un solo conversor A/D?'''
+r = '''Con un multiplexor analógico, que las conecta por turnos.'''
+fuente = "AR"
+pag = 3
+cita = '''todas las señales pueden compartir un único CAD'''
+
+[[nota]]
+id = "perifericos-027"
+tema = "sensores-actuadores"
+p = '''¿En qué se diferencian un microprocesador y un microcontrolador?'''
+r = '''El microcontrolador incluye también la memoria y la E/S en el mismo chip.'''
+fuente = "MI"
+pag = 11
+cita = '''Un microcontrolador es un microcomputador integrado en un solo circuito'''
+
+[[nota]]
+id = "perifericos-028"
+tema = "dispositivos"
+p = '''¿Cuántas líneas necesita un teclado matricial de 64 teclas?'''
+r = '''16: 8 filas y 8 columnas.'''
+fuente = "TE"
+pag = 4
+cita = '''la manera más fácil de conectarlas es en configuración matricial'''
+
+[[nota]]
+id = "perifericos-029"
+tema = "dispositivos"
+p = '''¿Por qué espera el teclado unos milisegundos al detectar una pulsación?'''
+r = '''Porque el contacto rebota (<i>bounce</i>) y parecerían varias.'''
+fuente = "TE"
+pag = 11
+cita = '''para que termine el rebote (debounce)'''
+
+[[nota]]
+id = "perifericos-030"
+tema = "dispositivos"
+p = '''¿Por qué envía el teclado un código al pulsar una tecla y otro al soltarla?'''
+r = '''Para poder combinar teclas, como Ctrl + C.'''
+fuente = "TE"
+pag = 16
+cita = '''permite que las teclas se usen en combinación'''
+
+[[nota]]
+id = "perifericos-031"
+tema = "dispositivos"
+p = '''¿Cómo controla un píxel LCD la luz que deja pasar?'''
+r = '''La tensión cambia cómo gira el cristal líquido la luz polarizada, y un segundo filtro bloquea más o menos.'''
+fuente = "VI"
+pag = 15
+cita = '''bloquea la luz total o parcialmente'''
+
+[[nota]]
+id = "perifericos-032"
+tema = "dispositivos"
+p = '''¿Cómo detecta el movimiento un ratón óptico?'''
+r = '''Compara imágenes seguidas de la superficie.'''
+fuente = "RA"
+pag = 11
+cita = '''buscando cambios en el patrón de luces y sombras'''
+
+[[nota]]
+id = "perifericos-033"
+tema = "dispositivos"
+p = '''¿En qué se diferencian los sensores de imagen CMOS y CCD?'''
+r = '''En CMOS cada píxel convierte su carga en tensión. En CCD lo hace un conversor común.'''
+fuente = "VD"
+pag = 12
+cita = '''En los sensores CMOS, existe un conversor por píxel'''
+
+[[nota]]
+id = "perifericos-034"
+tema = "dispositivos"
+p = '''¿En qué se diferencian el vídeo entrelazado (1080i) y el progresivo (1080p)?'''
+r = '''El entrelazado actualiza por turnos las líneas pares y las impares. El progresivo, todas a la vez.'''
+fuente = "VD"
+pag = 3
+cita = '''La pantalla se refresca separadamente para cada campo'''
+
+[[nota]]
+id = "perifericos-035"
+tema = "almacenamiento"
+p = '''¿Por qué las pistas exteriores de un disco duro tienen más sectores?'''
+r = '''Porque son más largas, y así se aprovecha mejor el disco.'''
+fuente = "AL"
+pag = 45
+cita = '''El número de sectores disminuye al acercarse al interior'''
+
+[[nota]]
+id = "perifericos-036"
+tema = "almacenamiento"
+p = '''¿Por qué van sellados los discos duros?'''
+r = '''Porque una mota de polvo es mucho mayor que el hueco entre la cabeza y el disco.'''
+fuente = "AL"
+pag = 34
+cita = '''que la distancia a la que vuelan las cabezas en un disco'''
+
+[[nota]]
+id = "perifericos-037"
+tema = "almacenamiento"
+p = '''¿Por qué un SSD accede antes que un disco duro a datos dispersos?'''
+r = '''Porque no tiene que mover una cabeza ni esperar a que gire el disco.'''
+fuente = "AL"
+pag = 73
+cita = '''No hay que esperar a que un cabezal de lectura/escritura'''
+
+[[nota]]
+id = "perifericos-038"
+tema = "almacenamiento"
+p = '''¿Por qué un SSD no sobrescribe un dato en su sitio?'''
+r = '''Porque antes tendría que borrar el bloque entero. Escribe el dato nuevo en otra parte.'''
+fuente = "AL"
+pag = 72
+cita = '''los archivos se guardan en una retícula de celdas flash NAND'''
+ampliar = '''<a href="https://faculty.kutztown.edu/schwesin/spring2022/csc343/lectures/SSD.pdf">Universidad de Kutztown</a>'''
+
+[[nota]]
+id = "perifericos-039"
+tema = "almacenamiento"
+p = '''Un CD de audio se lee a velocidad lineal constante. ¿Dónde gira más rápido?'''
+r = '''En el interior, porque allí cada vuelta es más corta.'''
+fuente = "AL"
+pag = 58
+cita = '''Hay que ajustar la velocidad de rotación del disco'''
+
+[[nota]]
+id = "perifericos-040"
+tema = "almacenamiento"
+p = '''¿Por qué los códigos de grabación magnética suelen incluir información de reloj?'''
+r = '''Porque el disco no gira exactamente igual al leer que al grabar.'''
+fuente = "AL"
+pag = 17
+cita = '''que permite regenerar el reloj de escritura'''
