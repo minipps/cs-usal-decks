@@ -1,5 +1,17 @@
 mazo = "Matemáticas::Álgebra lineal"
 
+[fuentes]
+T1 = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+T2 = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+T3 = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema3.pdf"
+T4 = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema4.pdf"
+TE = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Teoria.pdf"
+EU = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/euclidea.pdf"
+B1 = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Bloque 1 Espacios Vectoriales.pdf"
+B2 = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Bloque 2 Apliccaciones Lineales.pdf"
+PR = "#EJERCICIOS/Primero/Algebra Líneal y Geometría/Problemas1819.pdf"
+CO = "#EJERCICIOS/Primero/Algebra Líneal y Geometría/EjerciciosConjuntos.pdf"
+
 # --- Tema 1: espacios vectoriales ---
 
 [[nota]]
@@ -7,7 +19,7 @@ id = "algebra-lineal-001"
 tema = "subespacios"
 p = '''¿Qué única condición basta comprobar para que un subconjunto no vacío \(V \subseteq E\) sea subespacio vectorial (<i>subspace</i>)?'''
 r = '''Que sea cerrado por combinaciones lineales: \(\lambda v + \mu v' \in V\) para todo \(v, v' \in V\) y \(\lambda, \mu \in k\).'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+fuente = "T1"
 pag = 2
 cita = "si es cerrado por combinaciones lineales, es decir"
 
@@ -16,27 +28,27 @@ id = "algebra-lineal-002"
 tema = "subespacios"
 p = '''En \(\mathbb{R}^n\), los vectores con \(\sum x_i = 0\) forman un subespacio, pero los que cumplen \(\sum x_i = 5\) no. ¿Cuál es la forma más rápida de verlo?'''
 r = '''El segundo conjunto no contiene el vector \(0\), y todo subespacio lo contiene.'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+fuente = "T1"
 pag = 2
 cita = "si es cerrado por combinaciones lineales, es decir"
-examen = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf | Problema 3.2"
+examen = "T1 | Problema 3.2"
 
 [[nota]]
 id = "algebra-lineal-003"
 tema = "subespacios"
 p = '''\(\mathbb{Q}^n\) contiene el \(0\) y es cerrado por sumas. ¿Por qué no es un subespacio de \(\mathbb{R}^n\) sobre \(\mathbb{R}\)?'''
 r = '''No es cerrado por escalares reales: \(\sqrt{2}\,(1, 0, \dots, 0) \notin \mathbb{Q}^n\).'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+fuente = "T1"
 pag = 2
 cita = "si es cerrado por combinaciones lineales, es decir"
-examen = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf | Problema 3.2"
+examen = "T1 | Problema 3.2"
 
 [[nota]]
 id = "algebra-lineal-004"
 tema = "bases-y-dimension"
 p = '''¿Qué ecuación se plantea para saber si \(e_1, \dots, e_n\) son linealmente independientes, y qué solución debe tener?'''
 r = '''\(\lambda_1 e_1 + \dots + \lambda_n e_n = 0\), cuya única solución debe ser \(\lambda_1 = \dots = \lambda_n = 0\).'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+fuente = "T1"
 pag = 3
 cita = "necesariamente los escalares de la combinación lineal son cero"
 
@@ -45,7 +57,7 @@ id = "algebra-lineal-005"
 tema = "bases-y-dimension"
 p = '''¿Por qué el vector \(0\) no puede formar parte de una base?'''
 r = '''Porque \(1 \cdot 0 = 0\) ya es una combinación lineal nula con un escalar no nulo, así que cualquier familia que lo contenga es linealmente dependiente.'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+fuente = "T1"
 pag = 3
 cita = "puede formar parte de una familia de vectores linealmente independientes"
 
@@ -54,7 +66,7 @@ id = "algebra-lineal-006"
 tema = "bases-y-dimension"
 p = '''En una base, todo vector se escribe de modo único como combinación lineal. ¿Qué propiedad de la base da la existencia y cuál la unicidad?'''
 r = '''<b>Existencia:</b> los vectores generan \(E\).<br><b>Unicidad:</b> son linealmente independientes.'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+fuente = "T1"
 pag = 3
 cita = "cualquier vector de E se puede expresar de modo único como combinación lineal de ellos"
 
@@ -63,7 +75,7 @@ id = "algebra-lineal-007"
 tema = "bases-y-dimension"
 p = '''¿Qué permite hacer el teorema de Steinitz con \(r\) vectores linealmente independientes y una base de \(E\)?'''
 r = '''Sustituir \(r\) vectores de la base por ellos y obtener otra base de \(E\).'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+fuente = "T1"
 pag = 5
 cita = "Se pueden sustituir r vectores de la base"
 
@@ -72,7 +84,7 @@ id = "algebra-lineal-008"
 tema = "bases-y-dimension"
 p = '''¿Cómo se deduce de Steinitz que dos bases, de \(n\) y \(m\) vectores, tienen el mismo número de elementos?'''
 r = '''Se aplica dos veces, intercambiando los papeles: la segunda es independiente, luego \(m \le n\); la primera también, luego \(n \le m\).'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+fuente = "T1"
 pag = 6
 cita = "Todas las bases de un k-espacio vectorial tienen el mismo número de elementos"
 
@@ -81,7 +93,7 @@ id = "algebra-lineal-009"
 tema = "bases-y-dimension"
 p = '''Tienes exactamente \(n\) vectores en un espacio de dimensión \(n\). ¿Qué basta comprobar para saber que son una base?'''
 r = '''Solo una de las dos condiciones: que sean linealmente independientes <b>o</b> que generen. La otra se cumple automáticamente.'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+fuente = "T1"
 pag = 6
 cita = "vectores linealmente independientes forman una base"
 
@@ -90,7 +102,7 @@ id = "algebra-lineal-010"
 tema = "bases-y-dimension"
 p = '''Si \(E' \subseteq E\) es un subespacio y ambos tienen la misma dimensión finita, ¿qué se concluye?'''
 r = '''\(E' = E\).'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+fuente = "T1"
 pag = 6
 cita = "subespacio vectorial con dim"
 
@@ -99,7 +111,7 @@ id = "algebra-lineal-011"
 tema = "bases-y-dimension"
 p = '''¿Cuánto vale la dimensión de \(\mathbb{C}\) como espacio vectorial, y de qué depende?'''
 r = '''Depende del cuerpo base: \(\dim_{\mathbb{R}} \mathbb{C} = 2\) (base \(\{1, i\}\)) y \(\dim_{\mathbb{C}} \mathbb{C} = 1\).'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+fuente = "T1"
 pag = 4
 cita = "Los números complejos {1, i} forman una base"
 
@@ -108,7 +120,7 @@ id = "algebra-lineal-012"
 tema = "suma-de-subespacios"
 p = '''La unión de dos subespacios no suele ser un subespacio. ¿Cuál es el menor subespacio que contiene a ambos?'''
 r = '''Su suma: \(E_1 + E_2 = \{u + v : u \in E_1,\ v \in E_2\}\).'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+fuente = "T1"
 pag = 11
 cita = "es el mínimo subespacio que contiene a"
 
@@ -117,7 +129,7 @@ id = "algebra-lineal-013"
 tema = "suma-de-subespacios"
 p = '''Fórmula de Grassmann: \(\dim(E_1 + E_2) = \;?\)'''
 r = '''\(\dim E_1 + \dim E_2 - \dim(E_1 \cap E_2)\)'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+fuente = "T1"
 pag = 11
 cita = "Se verifica la siguiente fórmula de dimensión"
 
@@ -126,7 +138,7 @@ id = "algebra-lineal-014"
 tema = "suma-de-subespacios"
 p = '''¿Por qué dos planos distintos de \(\mathbb{R}^3\) que pasan por el origen se cortan siempre en una recta?'''
 r = '''Al ser distintos, su suma es todo \(\mathbb{R}^3\). Por Grassmann, la intersección tiene dimensión \(2 + 2 - 3 = 1\).'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+fuente = "T1"
 pag = 11
 cita = "Se verifica la siguiente fórmula de dimensión"
 
@@ -135,7 +147,7 @@ id = "algebra-lineal-015"
 tema = "suma-de-subespacios"
 p = '''¿Qué dos condiciones hacen que \(E_1\) y \(E_2\) sean subespacios suplementarios (<i>complementary</i>) de \(E\)?'''
 r = '''\(E_1 + E_2 = E\) y \(E_1 \cap E_2 = \{0\}\), es decir, \(E = E_1 \oplus E_2\).'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+fuente = "T1"
 pag = 12
 cita = "son suplementarios si"
 
@@ -144,7 +156,7 @@ id = "algebra-lineal-016"
 tema = "suma-de-subespacios"
 p = '''Si \(E = E_1 \oplus E_2\), ¿por qué es única la descomposición \(e = u + v\), con \(u \in E_1\) y \(v \in E_2\)?'''
 r = '''Si también \(e = u' + v'\), entonces \(u - u' = v' - v\) está en \(E_1 \cap E_2 = \{0\}\). Luego \(u = u'\) y \(v = v'\).'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+fuente = "T1"
 pag = 12
 cita = "se expresa de modo único como suma de uno de"
 
@@ -153,7 +165,7 @@ id = "algebra-lineal-017"
 tema = "suma-de-subespacios"
 p = '''¿Es único el suplementario de un plano que pasa por el origen en \(\mathbb{R}^3\)?'''
 r = '''No. Sirve cualquier recta por el origen que no esté contenida en el plano.'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+fuente = "T1"
 pag = 13
 cita = "es otro subespacio suplementario del plano"
 
@@ -162,7 +174,7 @@ id = "algebra-lineal-018"
 tema = "suma-de-subespacios"
 p = '''¿Cómo se descompone una matriz cuadrada real \(A\) en suma de una simétrica y una hemisimétrica (<i>skew-symmetric</i>)?'''
 r = '''\(A = \tfrac{1}{2}(A + A^t) + \tfrac{1}{2}(A - A^t)\)'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+fuente = "T1"
 pag = 13
 cita = "toda matriz cuadrada A descompone de modo único"
 
@@ -173,7 +185,7 @@ id = "algebra-lineal-019"
 tema = "aplicaciones-lineales"
 p = '''¿Qué única igualdad resume que \(T: E \to E'\) es lineal?'''
 r = '''\(T(\lambda e + \mu v) = \lambda T(e) + \mu T(v)\) para todo \(e, v \in E\) y \(\lambda, \mu \in k\).'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+fuente = "T2"
 pag = 1
 cita = "si es compatible con la suma y producto por escalares"
 
@@ -182,7 +194,7 @@ id = "algebra-lineal-020"
 tema = "aplicaciones-lineales"
 p = '''¿Cuál es la forma más rápida de ver que \(T(x, y, z) = (x + z + 2,\ y - z)\) no es lineal?'''
 r = '''\(T(0, 0, 0) = (2, 0) \neq (0, 0)\), y toda aplicación lineal lleva el \(0\) al \(0\).'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+fuente = "T2"
 pag = 2
 cita = "la imagen del vector cero es el vector cero"
 
@@ -191,7 +203,7 @@ id = "algebra-lineal-021"
 tema = "aplicaciones-lineales"
 p = '''Si \(T(0) = 0\), ¿es \(T\) necesariamente lineal?'''
 r = '''No. Por ejemplo, \(T(x, y, z) = (x + y,\ z^2)\) cumple \(T(0) = 0\), pero \(T(\lambda e) \neq \lambda T(e)\) en general.'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+fuente = "T2"
 pag = 2
 cita = "No es lineal ya que"
 
@@ -200,7 +212,7 @@ id = "algebra-lineal-022"
 tema = "nucleo-e-imagen"
 p = '''¿Cómo se sabe si una aplicación lineal es inyectiva mirando solo su núcleo (<i>kernel</i>)?'''
 r = '''Es inyectiva si y solo si \(\ker T = \{0\}\).'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+fuente = "T2"
 pag = 4
 cita = "es inyectiva si y sólo si ker T"
 
@@ -209,7 +221,7 @@ id = "algebra-lineal-023"
 tema = "nucleo-e-imagen"
 p = '''Si \(T: E \to E'\) es lineal y \(E\) tiene dimensión finita, ¿qué fórmula relaciona \(\dim E\) con el núcleo y la imagen (<i>rank–nullity</i>)?'''
 r = '''\(\dim E = \dim \ker T + \dim \operatorname{Im} T\)'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+fuente = "T2"
 pag = 3
 cita = "se verifica la fórmula de dimensión"
 
@@ -218,7 +230,7 @@ id = "algebra-lineal-024"
 tema = "nucleo-e-imagen"
 p = '''¿Por qué no existe ninguna aplicación lineal inyectiva \(\mathbb{R}^4 \to \mathbb{R}^3\)?'''
 r = '''La imagen tiene dimensión \(\le 3\), así que \(\dim \ker T \ge 4 - 3 = 1\) y el núcleo no es \(\{0\}\).'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+fuente = "T2"
 pag = 3
 cita = "se verifica la fórmula de dimensión"
 
@@ -227,7 +239,7 @@ id = "algebra-lineal-025"
 tema = "nucleo-e-imagen"
 p = '''Si \(\dim E = \dim E'\) (finita) y \(T: E \to E'\) es lineal e inyectiva, ¿qué más se puede afirmar?'''
 r = '''Que también es epiyectiva (<i>surjective</i>), y por tanto un isomorfismo.'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Bloque 2 Apliccaciones Lineales.pdf"
+fuente = "B2"
 pag = 3
 cita = "inyectiva si y solo si es epiyectiva"
 ampliar = "Se deduce de la fórmula de dimensión (Tema2.pdf, p. 3)"
@@ -237,7 +249,7 @@ id = "algebra-lineal-026"
 tema = "matrices-y-cambio-de-base"
 p = '''¿Qué contiene la columna \(j\) de la matriz asociada a \(T: E \to E'\)?'''
 r = '''Las coordenadas de \(T(e_j)\) respecto de la base de \(E'\).'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+fuente = "T2"
 pag = 6
 cita = "Las columnas de A son las coordenadas de los vectores"
 
@@ -246,7 +258,7 @@ id = "algebra-lineal-027"
 tema = "matrices-y-cambio-de-base"
 p = '''Si \(A\) es la matriz de \(T: E \to E'\), ¿cómo se obtienen \(\dim \operatorname{Im} T\) y \(\dim \ker T\) a partir de su rango?'''
 r = '''\(\dim \operatorname{Im} T = \operatorname{rg} A\)<br>\(\dim \ker T = \dim E - \operatorname{rg} A\)'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+fuente = "T2"
 pag = 6
 cita = "su dimensión coincide con el rango de la matriz A"
 
@@ -255,7 +267,7 @@ id = "algebra-lineal-028"
 tema = "matrices-y-cambio-de-base"
 p = '''\(f\) tiene matriz \(A\) y \(g\) tiene matriz \(B\). ¿Cuál es la matriz de \(g \circ f\)?'''
 r = '''\(B \cdot A\): la aplicación que actúa primero va a la derecha.'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+fuente = "T2"
 pag = 7
 cita = "es la matriz producto B · A"
 
@@ -264,7 +276,7 @@ id = "algebra-lineal-029"
 tema = "matrices-y-cambio-de-base"
 p = '''La matriz de cambio de base \(B\) tiene por columnas los vectores de la base nueva en función de la antigua. ¿Cómo se pasa de coordenadas antiguas \(x\) a nuevas \(\bar{x}\)?'''
 r = '''Con la <b>inversa</b>: \(\bar{x} = B^{-1} x\). La propia \(B\) va al revés: \(x = B \bar{x}\).'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+fuente = "T2"
 pag = 8
 cita = "Fórmula del cambio de base para vectores"
 
@@ -273,6 +285,669 @@ id = "algebra-lineal-030"
 tema = "matrices-y-cambio-de-base"
 p = '''Un endomorfismo tiene matriz \(A\). ¿Cuál es su matriz \(\bar{A}\) en una base nueva, si \(B\) es la matriz de cambio de base?'''
 r = '''\(\bar{A} = B^{-1} A B\)'''
-fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+fuente = "T2"
 pag = 9
 cita = "Fórmula de cambio de base para endomorfismos"
+
+# --- Conjuntos y aplicaciones ---
+
+[[nota]]
+id = "algebra-lineal-031"
+tema = "conjuntos"
+p = '''Si \(g \circ f\) es inyectiva, ¿cuál de las dos, \(f\) o \(g\), tiene que serlo también?'''
+r = '''\(f\), la que actúa primero: si \(f(a) = f(b)\), entonces \(g(f(a)) = g(f(b))\) y \(a = b\).'''
+fuente = "CO"
+pag = 1
+cita = "es inyectiva, entonces f es inyectiva"
+
+[[nota]]
+id = "algebra-lineal-032"
+tema = "conjuntos"
+p = '''Si \(g \circ f\) es epiyectiva (<i>surjective</i>), ¿cuál de las dos, \(f\) o \(g\), tiene que serlo también?'''
+r = '''\(g\), la que actúa la última: todo lo que alcanza \(g \circ f\) lo alcanza \(g\).'''
+fuente = "CO"
+pag = 1
+cita = "es epiyectiva, entonces g es epiyectiva"
+
+[[nota]]
+id = "algebra-lineal-033"
+tema = "conjuntos"
+p = '''La antiimagen (<i>preimage</i>) respeta las intersecciones. ¿Y la imagen directa \(f(A \cap B)\)?'''
+r = '''No siempre. Con \(f(x) = x^2\), \(A = [-1, 0]\) y \(B = [0, 1]\): \(f(A \cap B) = \{0\}\), pero \(f(A) \cap f(B) = [0, 1]\).'''
+fuente = "CO"
+pag = 1
+cita = "Sea f : X → Y una aplicación y sean"
+
+# --- Espacios vectoriales: ampliación ---
+
+[[nota]]
+id = "algebra-lineal-034"
+tema = "espacios-vectoriales"
+p = '''En un espacio vectorial, si \(\lambda e = 0\), ¿qué se deduce?'''
+r = '''Que \(\lambda = 0\) o \(e = 0\).'''
+fuente = "T1"
+pag = 2
+cita = "Si λe = 0, entonces o λ = 0 o e = 0"
+
+[[nota]]
+id = "algebra-lineal-035"
+tema = "bases-y-dimension"
+p = '''En dimensión finita, ¿cómo se llega a una base partiendo de un sistema de generadores, y cómo partiendo de vectores independientes?'''
+r = '''De generadores se <b>quitan</b> vectores sobrantes.<br>A vectores independientes se les <b>añaden</b> los que falten.'''
+fuente = "T1"
+pag = 5
+cita = "se puede ampliar hasta formar una base de E"
+
+[[nota]]
+id = "algebra-lineal-036"
+tema = "bases-y-dimension"
+p = '''¿Pueden ser linealmente independientes 5 vectores de \(\mathbb{R}^4\)?'''
+r = '''No: en dimensión \(n\), más de \(n\) vectores son siempre dependientes.'''
+fuente = "T1"
+pag = 6
+cita = "vectores es linealmente dependiente"
+
+[[nota]]
+id = "algebra-lineal-037"
+tema = "bases-y-dimension"
+p = '''¿Qué dimensión tiene el espacio de polinomios de grado \(\le n\), y por qué no es \(n\)?'''
+r = '''\(n + 1\), porque la base \(\{1, x, \dots, x^n\}\) incluye el término constante.'''
+fuente = "B1"
+pag = 8
+cita = "porque la base es 1, x, x^2"
+
+[[nota]]
+id = "algebra-lineal-038"
+tema = "bases-y-dimension"
+p = '''¿Qué dimensión tiene el espacio de matrices simétricas \(n \times n\)?'''
+r = '''\(\dfrac{n(n+1)}{2}\): se eligen libremente la diagonal y los elementos por encima de ella.'''
+fuente = "T1"
+pag = 4
+cita = "Las coordenadas de la matriz simétrica"
+
+[[nota]]
+id = "algebra-lineal-039"
+tema = "bases-y-dimension"
+p = '''¿Son \(1\) y \(\sqrt{2}\) linealmente independientes en \(\mathbb{R}\)?'''
+r = '''Depende del cuerpo: sobre \(\mathbb{Q}\) sí; sobre \(\mathbb{R}\) no, porque \(\sqrt{2} = \sqrt{2} \cdot 1\).'''
+fuente = "T1"
+pag = 3
+cita = "si ninguno de ellos es combinación lineal de los restantes"
+examen = "PR | Problema 29"
+
+[[nota]]
+id = "algebra-lineal-040"
+tema = "bases-y-dimension"
+p = '''¿Cómo se comprueba con un determinante que \(n\) vectores de \(k^n\) forman una base?'''
+r = '''Se ponen como columnas de una matriz: son base si y solo si el determinante no es cero.'''
+fuente = "T1"
+pag = 7
+cita = "pues son linealmente independientes, ya que det"
+
+# --- Aplicaciones lineales: ampliación ---
+
+[[nota]]
+id = "algebra-lineal-041"
+tema = "aplicaciones-lineales"
+p = '''¿Cuántos datos hacen falta para determinar por completo una aplicación lineal \(T: E \to E'\)?'''
+r = '''Solo las imágenes de los vectores de una base de \(E\).'''
+fuente = "TE"
+pag = 20
+cita = "dar T equivale a dar las imágenes de los vectores de la base"
+
+[[nota]]
+id = "algebra-lineal-042"
+tema = "aplicaciones-lineales"
+p = '''¿Qué diferencia hay entre endomorfismo, isomorfismo y automorfismo?'''
+r = '''<b>Endomorfismo:</b> lineal de \(E\) en sí mismo.<br><b>Isomorfismo:</b> lineal y biyectiva.<br><b>Automorfismo:</b> ambas cosas.'''
+fuente = "T2"
+pag = 4
+cita = "a los endomorfismos biyectivos"
+
+[[nota]]
+id = "algebra-lineal-043"
+tema = "aplicaciones-lineales"
+p = '''¿En qué sentido todo \(k\)-espacio vectorial de dimensión \(n\) «es» \(k^n\)?'''
+r = '''Fijar una base da un isomorfismo \(E \to k^n\): a cada vector le asigna sus coordenadas.'''
+fuente = "B2"
+pag = 3
+cita = "fijar una base en E es equivalente a fijar un isomorfismo"
+
+[[nota]]
+id = "algebra-lineal-044"
+tema = "aplicaciones-lineales"
+p = '''Si un endomorfismo cumple \(T^2 = T + I\), ¿cómo se ve sin calcular que es invertible?'''
+r = '''Despejando \(I\): \(I = T^2 - T = T(T - I)\), luego \(T^{-1} = T - I\).'''
+fuente = "T2"
+pag = 5
+cita = "lo que prueba que T tiene inversa"
+
+[[nota]]
+id = "algebra-lineal-045"
+tema = "nucleo-e-imagen"
+p = '''¿Se cumple siempre \(E = \ker T \oplus \operatorname{Im} T\) para un endomorfismo?'''
+r = '''No. Con la derivada en los polinomios de grado \(\le 3\), las constantes están en el núcleo <b>y</b> en la imagen. Solo las dimensiones suman siempre \(\dim E\).'''
+fuente = "T2"
+pag = 3
+cita = "Operador derivada"
+
+[[nota]]
+id = "algebra-lineal-046"
+tema = "nucleo-e-imagen"
+p = '''Si \(T^2 = T\) (proyector), ¿cómo se descompone cada vector en una parte del núcleo y otra de la imagen?'''
+r = '''\(e = (e - T(e)) + T(e)\). El primer sumando está en \(\ker T\) porque \(T(e) - T^2(e) = 0\).'''
+fuente = "T2"
+pag = 11
+cita = "Sea T un endomorfismo idempotente"
+
+[[nota]]
+id = "algebra-lineal-047"
+tema = "nucleo-e-imagen"
+p = '''¿Cómo se escribe cualquier función \(f: \mathbb{R} \to \mathbb{R}\) como suma de una par y una impar?'''
+r = '''\(f(x) = \dfrac{f(x) + f(-x)}{2} + \dfrac{f(x) - f(-x)}{2}\)'''
+fuente = "T2"
+pag = 11
+cita = "de una función par más una impar"
+
+[[nota]]
+id = "algebra-lineal-048"
+tema = "nucleo-e-imagen"
+p = '''Si \(A\) es la matriz de \(T\), ¿qué sistema de ecuaciones hay que resolver para hallar \(\ker T\)?'''
+r = '''El sistema homogéneo \(A x = 0\).'''
+fuente = "T2"
+pag = 6
+cita = "soluciones del sistema homogéneo asociado"
+
+[[nota]]
+id = "algebra-lineal-049"
+tema = "matrices-y-cambio-de-base"
+p = '''\(T: E \to E'\) tiene matriz \(A\). Si se cambia de base en \(E\) (matriz \(B\)) y en \(E'\) (matriz \(B'\)), ¿cuál es la nueva matriz?'''
+r = '''\(\bar{A} = B'^{-1} A B\)'''
+fuente = "T2"
+pag = 9
+cita = "Efectuemos cambios de base en E y en"
+
+[[nota]]
+id = "algebra-lineal-050"
+tema = "matrices-y-cambio-de-base"
+p = '''Si \(\dim E = n\) y \(\dim E' = m\), ¿qué dimensión tiene el espacio de aplicaciones lineales de \(E\) en \(E'\)?'''
+r = '''\(m \cdot n\): al fijar bases es isomorfo al espacio de matrices \(m \times n\).'''
+fuente = "TE"
+pag = 20
+cita = "que asigna a cada aplicación lineal su matriz, es un isomorfismo lineal"
+
+# --- Espacio dual ---
+
+[[nota]]
+id = "algebra-lineal-051"
+tema = "espacio-dual"
+p = '''¿Qué es el espacio dual \(E^*\) de un \(k\)-espacio vectorial \(E\)?'''
+r = '''El espacio de las aplicaciones lineales \(E \to k\), llamadas formas lineales.'''
+fuente = "TE"
+pag = 15
+cita = "espacio de las funciones lineales de E en k"
+
+[[nota]]
+id = "algebra-lineal-052"
+tema = "espacio-dual"
+p = '''¿Qué hace el elemento \(X_i\) de la base dual de \(\{e_1, \dots, e_n\}\)?'''
+r = '''Devuelve la coordenada \(i\)-ésima de un vector. Vale 1 en \(e_i\) y 0 en el resto de la base.'''
+fuente = "TE"
+pag = 15
+cita = "es la única aplicación lineal que trasforma los vectores de la base en 0 salvo"
+
+[[nota]]
+id = "algebra-lineal-053"
+tema = "espacio-dual"
+p = '''¿Cómo se calculan las coordenadas de una forma lineal \(\omega\) en la base dual?'''
+r = '''Evaluándola en la base: la coordenada \(i\) es \(\omega(e_i)\).'''
+fuente = "TE"
+pag = 15
+cita = "Para cada función lineal ω: E → k se verifica la fórmula"
+
+[[nota]]
+id = "algebra-lineal-054"
+tema = "espacio-dual"
+p = '''¿Qué es el incidente \(V^0\) de un subespacio \(V\) (<i>annihilator</i>)?'''
+r = '''El conjunto de formas lineales que se anulan en todos los vectores de \(V\).'''
+fuente = "TE"
+pag = 17
+cita = "formado por las funciones incidentes a todos los vectores de V"
+
+[[nota]]
+id = "algebra-lineal-055"
+tema = "espacio-dual"
+p = '''¿Para qué sirve calcular una base del incidente \(V^0\)?'''
+r = '''Para obtener las ecuaciones implícitas de \(V\): cada forma de la base, igualada a cero, es una ecuación.'''
+fuente = "TE"
+pag = 18
+cita = "las ecuaciones implícitas de un subespacio"
+
+[[nota]]
+id = "algebra-lineal-056"
+tema = "espacio-dual"
+p = '''¿Cuántas ecuaciones implícitas independientes definen un subespacio de dimensión 2 de \(\mathbb{R}^5\)?'''
+r = '''3, porque \(\dim V^0 = \dim E - \dim V = 5 - 2\).'''
+fuente = "TE"
+pag = 18
+cita = "es un subespacio vectorial de dimensión el número de variables menos el rango del sistema"
+examen = "PR | Problema 102"
+
+[[nota]]
+id = "algebra-lineal-057"
+tema = "espacio-dual"
+p = '''Si \(V \subset W\), ¿cuál de los dos incidentes es mayor, \(V^0\) o \(W^0\)?'''
+r = '''\(V^0\). La inclusión se invierte, porque un subespacio mayor impone más condiciones a las formas.'''
+fuente = "TE"
+pag = 18
+cita = "entonces cada función que se anule sobre"
+
+# --- Sistemas lineales ---
+
+[[nota]]
+id = "algebra-lineal-058"
+tema = "sistemas-lineales"
+p = '''Teorema de Rouché–Frobenius: ¿cuándo tiene solución un sistema lineal?'''
+r = '''Cuando la matriz de coeficientes y la ampliada tienen el mismo rango.'''
+fuente = "TE"
+pag = 27
+cita = "El sistema S tiene alguna solución si y sólo si"
+
+[[nota]]
+id = "algebra-lineal-059"
+tema = "sistemas-lineales"
+p = '''Un sistema compatible tiene \(n\) incógnitas y rango \(r\). ¿Cuántos parámetros libres tiene la solución?'''
+r = '''\(n - r\). La solución es única si \(r = n\).'''
+fuente = "TE"
+pag = 27
+cita = "dimensión igual al número de variables menos el rango del sistema"
+
+[[nota]]
+id = "algebra-lineal-060"
+tema = "sistemas-lineales"
+p = '''¿Qué estructura tiene el conjunto de soluciones de un sistema compatible \(Ax = b\)?'''
+r = '''Una solución particular más todas las soluciones del sistema homogéneo \(Ax = 0\).'''
+fuente = "TE"
+pag = 27
+cita = "base de soluciones del sistema homogéneo obtenido a partir de S suprimiendo los términos independientes"
+
+[[nota]]
+id = "algebra-lineal-061"
+tema = "sistemas-lineales"
+p = '''¿Por qué un sistema homogéneo con 3 ecuaciones y 5 incógnitas tiene siempre soluciones no nulas?'''
+r = '''El rango es como mucho 3, así que las soluciones tienen dimensión \(\ge 5 - 3 = 2\).'''
+fuente = "TE"
+pag = 25
+cita = "dimensión del subespacio de soluciones es"
+
+# --- Determinantes y rango ---
+
+[[nota]]
+id = "algebra-lineal-062"
+tema = "determinantes"
+p = '''¿Cuánto vale \(\det(AB)\)?'''
+r = '''\(\det(A) \cdot \det(B)\)'''
+fuente = "TE"
+pag = 35
+cita = "siendo A y B matrices cuadradas del mismo orden"
+
+[[nota]]
+id = "algebra-lineal-063"
+tema = "determinantes"
+p = '''Si \(A\) es \(n \times n\), ¿cuánto vale \(\det(\lambda A)\)?'''
+r = '''\(\lambda^n \det A\): cada término del determinante multiplica \(n\) elementos de la matriz.'''
+fuente = "TE"
+pag = 35
+cita = "se define su determinante como"
+
+[[nota]]
+id = "algebra-lineal-064"
+tema = "determinantes"
+p = '''¿Es lineal la aplicación \(\det\) sobre las matrices \(2 \times 2\)?'''
+r = '''No: \(\det(2I) = 4\), pero \(2 \det(I) = 2\).'''
+fuente = "TE"
+pag = 35
+cita = "se define su determinante como"
+examen = "PR | Problema 65"
+
+[[nota]]
+id = "algebra-lineal-065"
+tema = "determinantes"
+p = '''¿Qué indica el determinante sobre la inversa de una matriz cuadrada?'''
+r = '''La inversa existe si y solo si \(\det A \neq 0\).'''
+fuente = "TE"
+pag = 35
+cita = "tiene inversa si y sólo si det"
+
+[[nota]]
+id = "algebra-lineal-066"
+tema = "determinantes"
+p = '''¿Por qué el determinante de un endomorfismo no depende de la base elegida?'''
+r = '''\(\det(B^{-1} A B) = \det(B)^{-1} \det(A) \det(B) = \det A\).'''
+fuente = "TE"
+pag = 35
+cita = "si A es la matriz asociada a un endomorfismo T de un espacio vectorial en una base"
+
+[[nota]]
+id = "algebra-lineal-067"
+tema = "determinantes"
+p = '''¿Cómo se calcula el rango de una matriz usando menores (<i>minors</i>)?'''
+r = '''Es el mayor orden de un menor no nulo.'''
+fuente = "TE"
+pag = 36
+cita = "es igual al mayor de los órdenes de los menores de A no nulos"
+
+[[nota]]
+id = "algebra-lineal-068"
+tema = "determinantes"
+p = '''¿Puede una matriz \(3 \times 7\) tener 4 columnas linealmente independientes?'''
+r = '''No: el rango por columnas es igual al rango por filas, que es como mucho 3.'''
+fuente = "TE"
+pag = 37
+cita = "El rango por columnas de una matriz es el mismo que el rango por filas"
+
+[[nota]]
+id = "algebra-lineal-069"
+tema = "determinantes"
+p = '''Fórmula de la inversa con la matriz adjunta (de cofactores) \(A^{ad}\): \(A^{-1} = \;?\)'''
+r = '''\(\dfrac{1}{\det A} (A^{ad})^t\). No hay que olvidar trasponer.'''
+fuente = "TE"
+pag = 38
+cita = "menor complementario de la fila i columna j afectado del signo"
+
+# --- Geometría afín ---
+
+[[nota]]
+id = "algebra-lineal-070"
+tema = "geometria-afin"
+p = '''¿Qué dos datos definen una subvariedad afín (<i>affine subspace</i>) \(H\)?'''
+r = '''Un vector de posición \(e_0\) y un subespacio director \(V\): \(H = e_0 + V\).'''
+fuente = "T3"
+pag = 1
+cita = "subvariedad afín de vector de posición"
+
+[[nota]]
+id = "algebra-lineal-071"
+tema = "geometria-afin"
+p = '''¿Cuándo es una subvariedad afín \(e_0 + V\) también un subespacio vectorial?'''
+r = '''Cuando \(e_0 \in V\), es decir, cuando pasa por el origen.'''
+fuente = "T3"
+pag = 1
+cita = "En general las subvariedades afines no son subespacios vectoriales"
+
+[[nota]]
+id = "algebra-lineal-072"
+tema = "geometria-afin"
+p = '''¿Qué dimensión tiene un hiperplano de \(\mathbb{R}^n\), y cuántas ecuaciones implícitas lo definen?'''
+r = '''Dimensión \(n - 1\), con una sola ecuación.'''
+fuente = "T3"
+pag = 1
+cita = "los hiperplanos"
+
+[[nota]]
+id = "algebra-lineal-073"
+tema = "geometria-afin"
+p = '''¿Cuándo son paralelas dos subvariedades afines de distinta dimensión, como una recta y un plano?'''
+r = '''Cuando el subespacio director de la menor está contenido en el de la mayor.'''
+fuente = "T3"
+pag = 3
+cita = "si el subespacio director de una de ellas está contenido en el de la otra"
+
+[[nota]]
+id = "algebra-lineal-074"
+tema = "geometria-afin"
+p = '''¿Cuándo se dice que dos subvariedades afines se cruzan (<i>skew</i>)?'''
+r = '''Cuando no son paralelas ni tienen puntos en común.'''
+fuente = "T3"
+pag = 3
+cita = "se cruzan si ni son paralelas ni se cortan"
+
+[[nota]]
+id = "algebra-lineal-075"
+tema = "geometria-afin"
+p = '''Dos rectas no paralelas de \(\mathbb{R}^3\) tienen direcciones \(v, u\) y pasan por \(P\) y \(Q\). ¿Cómo se sabe si se cortan o se cruzan?'''
+r = '''Mirando si \(P - Q, v, u\) son independientes. Si lo son, se cruzan; si no, se cortan.'''
+fuente = "T3"
+pag = 4
+cita = "se cruzan, pues no son paralelas y tampoco se cortan ya que los vectores"
+
+[[nota]]
+id = "algebra-lineal-076"
+tema = "geometria-afin"
+p = '''¿Pueden cruzarse dos planos (sin ser paralelos ni cortarse)?'''
+r = '''En \(\mathbb{R}^3\) no; en \(\mathbb{R}^4\) sí. En \(\mathbb{R}^3\) sus direcciones ya generan todo el espacio y se cortan siempre.'''
+fuente = "T3"
+pag = 4
+cita = "en efecto, los planos se cruzan"
+
+[[nota]]
+id = "algebra-lineal-077"
+tema = "geometria-afin"
+p = '''¿Pueden dos planos cortarse en un único punto?'''
+r = '''En \(\mathbb{R}^3\) no, pero en \(\mathbb{R}^4\) sí: 4 ecuaciones independientes con 4 incógnitas tienen solución única.'''
+fuente = "T3"
+pag = 6
+cita = "se cortan en un punto Q"
+
+[[nota]]
+id = "algebra-lineal-078"
+tema = "geometria-afin"
+p = '''La menor subvariedad afín que contiene a \(H = e_0 + V\) y \(H' = e_0' + V'\) no es siempre \(e_0 + (V + V')\). ¿Qué falta en su subespacio director?'''
+r = '''El vector \(e_0 - e_0'\), que une una con otra. Solo sobra si \(H\) y \(H'\) se cortan.'''
+fuente = "T3"
+pag = 3
+cita = "es la mínima subvariedad afín que contiene a H y a"
+
+[[nota]]
+id = "algebra-lineal-079"
+tema = "geometria-afin"
+p = '''¿Qué dimensión tiene la menor subvariedad afín que contiene a dos rectas que se cruzan?'''
+r = '''3: las dos direcciones más el vector que une las rectas.'''
+fuente = "T3"
+pag = 7
+cita = "y la mínima subvariedad afín que las contiene es el hiperplano"
+
+[[nota]]
+id = "algebra-lineal-080"
+tema = "geometria-afin"
+p = '''Una recta es la intersección de los planos \(\pi = 0\) y \(\pi' = 0\). ¿Qué ecuación tienen todos los planos que la contienen?'''
+r = '''\(\lambda \pi + \mu \pi' = 0\) (haz de planos), con \(\lambda\) y \(\mu\) no ambos nulos.'''
+fuente = "T3"
+pag = 6
+cita = "la ecuación del haz de planos que contienen a la recta"
+
+# --- Geometría euclídea ---
+
+[[nota]]
+id = "algebra-lineal-081"
+tema = "geometria-euclidea"
+p = '''¿Qué dos condiciones, además de ser bilineal, debe cumplir una métrica real para ser euclídea (<i>inner product</i>)?'''
+r = '''Ser simétrica y definida positiva: \(g(e, e) > 0\) si \(e \neq 0\).'''
+fuente = "EU"
+pag = 4
+cita = "es decir, una métrica simétrica y definida positiva"
+
+[[nota]]
+id = "algebra-lineal-082"
+tema = "geometria-euclidea"
+p = '''¿Basta que la matriz de una métrica sea simétrica para que la métrica sea euclídea?'''
+r = '''No. Con \(G = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}\), \(g(e_2, e_2) = -1\): falta que sea definida positiva.'''
+fuente = "T4"
+pag = 2
+cita = "Es definido positiva"
+
+[[nota]]
+id = "algebra-lineal-083"
+tema = "geometria-euclidea"
+p = '''¿Qué contiene la posición \((i, j)\) de la matriz \(G\) de una métrica?'''
+r = '''El producto escalar \(g(e_i, e_j)\) de los vectores de la base.'''
+fuente = "T4"
+pag = 1
+cita = "matriz asociada a la métrica g, respecto de dicha base"
+
+[[nota]]
+id = "algebra-lineal-084"
+tema = "geometria-euclidea"
+p = '''¿Cómo se calcula el producto escalar de dos vectores de coordenadas \(x\) e \(y\) si la matriz de la métrica es \(G\)?'''
+r = '''\(x^t G\, y\)'''
+fuente = "T4"
+pag = 1
+cita = "el producto escalar en coordenadas es"
+
+[[nota]]
+id = "algebra-lineal-085"
+tema = "geometria-euclidea"
+p = '''Al cambiar de base con \(B\), un endomorfismo pasa a \(B^{-1} A B\). ¿Y la matriz \(G\) de una métrica?'''
+r = '''A \(B^t G B\): con la traspuesta, no con la inversa.'''
+fuente = "T4"
+pag = 2
+cita = "en consecuencia tenemos el cambio de base para métricas"
+
+[[nota]]
+id = "algebra-lineal-086"
+tema = "geometria-euclidea"
+p = '''En un espacio euclídeo, ¿qué relación hay entre un subespacio \(V\) y su ortogonal \(V^\perp\)?'''
+r = '''Son suplementarios: \(E = V \oplus V^\perp\).'''
+fuente = "T4"
+pag = 3
+cita = "es un subespacio vectorial, entonces E = V"
+
+[[nota]]
+id = "algebra-lineal-087"
+tema = "geometria-euclidea"
+p = '''¿Por qué en un espacio euclídeo \(V \cap V^\perp = \{0\}\)?'''
+r = '''Un vector de ambos es ortogonal a sí mismo, \(e \cdot e = 0\), y eso solo lo cumple \(e = 0\).'''
+fuente = "T4"
+pag = 3
+cita = "por ser definido positiva se deduce que e = 0"
+
+[[nota]]
+id = "algebra-lineal-088"
+tema = "geometria-euclidea"
+p = '''¿Qué es la proyección ortogonal de \(e\) sobre un subespacio \(V\)?'''
+r = '''La parte \(v \in V\) de la única descomposición \(e = v + w\) con \(w \in V^\perp\).'''
+fuente = "T4"
+pag = 3
+cita = "es la proyección ortogonal de e en V"
+
+[[nota]]
+id = "algebra-lineal-089"
+tema = "geometria-euclidea"
+p = '''¿Qué dice la desigualdad de Cauchy–Schwarz?'''
+r = '''\(|e \cdot e'| \le \|e\| \, \|e'\|\)'''
+fuente = "EU"
+pag = 5
+cita = "Desigualdad de Schwartz"
+ampliar = "Tema4.pdf (p. 3) la llama «de Minkowski», pero ese nombre corresponde a la triangular"
+
+[[nota]]
+id = "algebra-lineal-090"
+tema = "geometria-euclidea"
+p = '''¿Cuándo se da la igualdad en Cauchy–Schwarz, \(|e \cdot e'| = \|e\| \, \|e'\|\)?'''
+r = '''Cuando uno de los vectores es proporcional al otro.'''
+fuente = "EU"
+pag = 5
+cita = "uno de los vectores es proporcional al otro"
+
+[[nota]]
+id = "algebra-lineal-091"
+tema = "geometria-euclidea"
+p = '''¿Qué dice la desigualdad de Minkowski (triangular) y de cuál se deduce?'''
+r = '''\(\|e + e'\| \le \|e\| + \|e'\|\). Se deduce de Cauchy–Schwarz al desarrollar \(\|e + e'\|^2\).'''
+fuente = "EU"
+pag = 5
+cita = "Por la desigualdad anterior se obtiene"
+
+[[nota]]
+id = "algebra-lineal-092"
+tema = "geometria-euclidea"
+p = '''¿Cómo se define el coseno del ángulo entre dos vectores no nulos, y qué desigualdad garantiza que tiene sentido?'''
+r = '''\(\cos(e, e') = \dfrac{e \cdot e'}{\|e\| \, \|e'\|}\). Cauchy–Schwarz asegura que está entre \(-1\) y \(1\).'''
+fuente = "T4"
+pag = 4
+cita = "De la desigualdad de Minkowski se sigue que"
+
+[[nota]]
+id = "algebra-lineal-093"
+tema = "geometria-euclidea"
+p = '''¿Por qué el teorema de Pitágoras equivale a la ortogonalidad?'''
+r = '''Porque \(\|e + e'\|^2 = \|e\|^2 + 2\, e \cdot e' + \|e'\|^2\), y el término central desaparece solo si \(e \cdot e' = 0\).'''
+fuente = "T4"
+pag = 4
+cita = "Teorema de Pitágoras"
+examen = "PR | Problema 158"
+
+[[nota]]
+id = "algebra-lineal-094"
+tema = "bases-ortonormales"
+p = '''¿Qué matriz tiene la métrica euclídea en una base ortonormal?'''
+r = '''La identidad, así que el producto escalar es \(x_1 y_1 + \dots + x_n y_n\).'''
+fuente = "T4"
+pag = 4
+cita = "respecto de dicha base sea la matriz identidad"
+
+[[nota]]
+id = "algebra-lineal-095"
+tema = "bases-ortonormales"
+p = '''¿Por qué los vectores no nulos y ortogonales dos a dos son linealmente independientes?'''
+r = '''Al multiplicar \(\sum \lambda_i v_i = 0\) escalarmente por \(v_j\) solo queda \(\lambda_j \|v_j\|^2 = 0\), luego \(\lambda_j = 0\).'''
+fuente = "T4"
+pag = 4
+cita = "calculando el producto escalar con cada"
+
+[[nota]]
+id = "algebra-lineal-096"
+tema = "bases-ortonormales"
+p = '''¿Cómo se obtiene la coordenada \(i\) de un vector \(e\) en una base ortonormal sin resolver un sistema?'''
+r = '''Con un producto escalar: \(e \cdot e_i\).'''
+fuente = "T4"
+pag = 4
+cita = "es ortonormal si sus vectores son ortogonales dos a dos"
+
+[[nota]]
+id = "algebra-lineal-097"
+tema = "bases-ortonormales"
+p = '''En Gram–Schmidt, ya tienes \(u_1\) unitario. ¿Cómo se obtiene el segundo vector a partir de \(e_2\)?'''
+r = '''Se le resta su proyección, \(e_2 - (e_2 \cdot u_1)\, u_1\), y se divide por su módulo.'''
+fuente = "EU"
+pag = 5
+cita = "método de ortonormalización de Gram-Schmidt"
+examen = "PR | Problema 150"
+
+[[nota]]
+id = "algebra-lineal-098"
+tema = "distancias"
+p = '''¿Qué punto de una subvariedad afín \(H\) está más cerca de un punto \(P\)?'''
+r = '''La proyección ortogonal de \(P\) en \(H\).'''
+fuente = "T4"
+pag = 5
+cita = "la proyección ortogonal de P en H"
+
+[[nota]]
+id = "algebra-lineal-099"
+tema = "distancias"
+p = '''¿Cómo se reduce la distancia entre dos rectas que se cruzan a una distancia de punto a plano?'''
+r = '''Se toma el plano que contiene a una y es paralelo a la otra, y se mide desde cualquier punto de esta otra.'''
+fuente = "T4"
+pag = 5
+cita = "la mínima subvariedad afín paralela a"
+examen = "PR | Problema 161"
+
+[[nota]]
+id = "algebra-lineal-100"
+tema = "distancias"
+p = '''En una referencia ortonormal, ¿cuál es la distancia de \(P = (x_0, y_0, z_0)\) al plano \(ax + by + cz = d\)?'''
+r = '''\(\dfrac{|a x_0 + b y_0 + c z_0 - d|}{\sqrt{a^2 + b^2 + c^2}}\)'''
+fuente = "T4"
+pag = 5
+cita = "calcular la distancia entre un punto y una subvariedad afín"
+examen = "PR | Problema 159"
+
+[[nota]]
+id = "algebra-lineal-101"
+tema = "distancias"
+p = '''El vector \((a, b, c)\) es perpendicular al plano \(ax + by + cz = d\). ¿Cuándo deja de ser cierto?'''
+r = '''Cuando la base no es ortonormal. Si la métrica tiene matriz \(G\), el vector normal es \(G^{-1}(a, b, c)^t\).'''
+fuente = "T4"
+pag = 3
+cita = "Como consecuencia inmediata del hecho de que la polaridad sea un isomorfismo"

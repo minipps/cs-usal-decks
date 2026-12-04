@@ -10,7 +10,7 @@ You want Anki decks built from your whole degree (`UNI/`): your notes, teachers'
 - There are 1,437 documents, but only 974 are unique. `Primero`/`1Primero`, `Segundo`/`2Segundo` and `Tercero`/`3Tercero` largely overlap, though each has some files the other lacks.
 - The PDFs come to about 22,000 pages. About 2,270 of those have little or no text (scans and images).
 - Text extraction breaks formulas: f′(x) becomes f(x). Maths pages have to be read as images.
-- Your notes and the student-solved exams contain mistakes. For example, `Bloques 3 y 4 Afín y Euclídea.pdf` labels Cauchy–Schwarz as "Minkowski". They show what matters, but can't be the only authority for an answer.
+- Your notes and the student-solved exams contain mistakes. For example, `Bloque 1 Espacios Vectoriales.pdf` defines an intersection with "o" instead of "y". They show what matters, but can't be the only authority for an answer.
 
 ## Decks (target notes)
 

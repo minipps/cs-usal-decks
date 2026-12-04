@@ -85,7 +85,11 @@ def main():
         data = tomllib.loads(f.read_text())
         name = "USAL::" + data["mazo"]
         deck = genanki.Deck(int(hashlib.md5(name.encode()).hexdigest()[:7], 16), name)
+        alias = data.get("fuentes", {})
         for n in data["nota"]:
+            for k in ("fuente", "examen"):  # "T1 | Problema 3" -> "path/Tema1.pdf | Problema 3"
+                head, *rest = n.get(k, "").split(" | ")
+                n[k] = " | ".join([alias.get(head, head), *rest])
             errs = list(problems(n))
             if n.get("id") in seen:
                 errs.append("repeated id")
