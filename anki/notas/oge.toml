@@ -1,0 +1,371 @@
+mazo = "Empresa y derecho::OGE"
+
+[fuentes]
+T1 = "#APUNTES UNI/1Primero/OGE/TEMA_1-_Concepto_y_Tipos_de_Empresas.pdf"
+T2 = "#APUNTES UNI/1Primero/OGE/Tema_2_-_el_entorno.pdf"
+T3 = "#APUNTES UNI/1Primero/OGE/Ing_Inf_T-3_Produccion.pdf"
+T4 = "#APUNTES UNI/1Primero/OGE/T-4_Marketing.pdf"
+T5 = "#APUNTES UNI/1Primero/OGE/Tema5.pdf"
+T6 = "#APUNTES UNI/1Primero/OGE/Ing_Inf_T-6_Inversion_y_Financiacion.pdf"
+T7 = "#APUNTES UNI/1Primero/OGE/Ing Inf T-7 Dir Estrategica.pdf"
+T8 = "#APUNTES UNI/1Primero/OGE/Tema 8 – Sistemas de Información en la.pdf"
+
+[[nota]]
+id = "oge-001"
+tema = "empresa"
+p = '''Una panadería compra harina por 100 € y vende el pan por 300 €. ¿Cuál es su valor añadido (<i>value added</i>)?'''
+r = '''200 €: lo que produce menos lo que compra a otras empresas. Los salarios no se restan.'''
+fuente = "T1"
+pag = 6
+cita = '''monetario de los bienes y servicios adquiridos a otras empresas'''
+
+[[nota]]
+id = "oge-002"
+tema = "empresa"
+p = '''Si el mercado ya coordina los intercambios, ¿por qué existen las empresas?'''
+r = '''Porque usar el mercado tiene costes de transacción (<i>transaction costs</i>). Cuando son altos, sale mejor coordinar dentro de una empresa.'''
+fuente = "T1"
+pag = 14
+cita = '''mercado están sujetos a elevados costes de'''
+
+[[nota]]
+id = "oge-003"
+tema = "empresa"
+p = '''¿Cómo se reparten los votos en una cooperativa y por qué la diferencia de una sociedad anónima?'''
+r = '''Un voto por socio. En una sociedad anónima, en general, el voto depende del capital.'''
+fuente = "T1"
+pag = 20
+cita = '''a cada miembro o asociado'''
+
+[[nota]]
+id = "oge-004"
+tema = "entorno"
+p = '''¿Qué diferencia hay entre el entorno general y el entorno específico de una empresa?'''
+r = '''El general afecta de forma similar a todas las empresas (la inflación); el específico, a las de un sector (un nuevo competidor).'''
+fuente = "T2"
+pag = 2
+cita = '''singular a un conjunto de empresas con características'''
+
+[[nota]]
+id = "oge-005"
+tema = "entorno"
+p = '''¿Para qué sirve el modelo de las cinco fuerzas de Porter?'''
+r = '''Para valorar lo atractivo que es un sector.'''
+fuente = "T2"
+pag = 8
+cita = '''para conocer el atractivo de un sector industrial'''
+
+[[nota]]
+id = "oge-006"
+tema = "entorno"
+p = '''Además de la rivalidad entre competidores, ¿cuáles son las otras cuatro fuerzas de Porter?'''
+r = '''Nuevos entrantes, productos sustitutivos, poder de los proveedores y poder de los clientes.'''
+fuente = "T2"
+pag = 8
+cita = '''Las cinco fuerzas competitivas de Porter'''
+
+[[nota]]
+id = "oge-007"
+tema = "entorno"
+p = '''Fabricar un chip exige una planta carísima. ¿Qué fuerza de Porter debilita eso?'''
+r = '''La amenaza de nuevos entrantes: la inversión necesaria es una barrera de entrada.'''
+fuente = "T2"
+pag = 9
+cita = '''Fuentes de barreras de entrada'''
+
+[[nota]]
+id = "oge-008"
+tema = "entorno"
+p = '''¿Por qué baja el coste unitario al producir más (economías de escala)?'''
+r = '''Entre otras razones, porque los costes fijos se reparten entre más unidades.'''
+fuente = "T2"
+pag = 13
+cita = '''Fuentes de Economías de Escala'''
+
+[[nota]]
+id = "oge-009"
+tema = "produccion"
+p = '''Una app cuesta 10 000 € fijos. Cada licencia se vende a 25 € y cuesta 5 €. ¿Cuál es el punto muerto (<i>break-even point</i>)?'''
+r = '''\(\frac{10000}{25-5} = 500\) licencias.'''
+fuente = "T3"
+pag = 6
+cita = '''es el nivel de producción que iguala los ingresos y los'''
+
+[[nota]]
+id = "oge-010"
+tema = "produccion"
+p = '''¿Qué mide el margen bruto unitario, \(p - c_v\)?'''
+r = '''Lo que aporta cada unidad vendida para cubrir los costes fijos y, después, dar beneficio.'''
+fuente = "T3"
+pag = 6
+cita = '''obtiene la empresa con cada unidad vendida si no se tienen en cuenta'''
+
+[[nota]]
+id = "oge-011"
+tema = "produccion"
+p = '''El apalancamiento operativo (<i>operating leverage</i>) de una empresa es 3 y sus ventas caen un 10 %. ¿Qué pasa con su beneficio?'''
+r = '''Cae alrededor de un 30 %.'''
+fuente = "T3"
+pag = 7
+cita = '''lleva asociado una caída del 3% en los Beneficios'''
+
+[[nota]]
+id = "oge-012"
+tema = "produccion"
+p = '''¿Qué diferencia hay entre un coste fijo y un coste indirecto?'''
+r = '''Fijo: no cambia con el volumen producido. Indirecto: no se sabe cuánto corresponde a cada producto.'''
+fuente = "T3"
+pag = 4
+cita = '''permanecen invariables respecto al volumen producido'''
+
+[[nota]]
+id = "oge-013"
+tema = "produccion"
+p = '''Un producto cumple todas sus especificaciones, pero no gusta a nadie. ¿Qué calidad tiene y cuál le falta?'''
+r = '''Tiene calidad de conformación (técnica) y le falta calidad de diseño.'''
+fuente = "T3"
+pag = 8
+cita = '''satisface las necesidades de los clientes'''
+
+[[nota]]
+id = "oge-014"
+tema = "produccion"
+p = '''¿Cuándo conviene la producción en masa frente a la flexible?'''
+r = '''Con volúmenes altos: tiene más costes fijos, pero menos coste por unidad.'''
+fuente = "T3"
+pag = 15
+cita = '''PRODUCCIÓN FLEXIBLE Y EN MASA'''
+
+[[nota]]
+id = "oge-015"
+tema = "produccion"
+p = '''¿Qué distribución en planta usarías para construir un barco, y por qué?'''
+r = '''Por posición fija: el barco no se mueve y todo lo demás va hacia él.'''
+fuente = "T3"
+pag = 19
+cita = '''permanecen en lugar fijo'''
+
+[[nota]]
+id = "oge-016"
+tema = "marketing"
+p = '''¿Cuáles son las «cuatro P» del <i>marketing mix</i>?'''
+r = '''Producto, precio, promoción y distribución (<i>place</i>).'''
+fuente = "T4"
+pag = 10
+cita = '''Cuatro variables comerciales tradicionales forman el Marketing'''
+
+[[nota]]
+id = "oge-017"
+tema = "marketing"
+p = '''¿Qué diferencia hay entre una fuente primaria y una secundaria en un estudio de mercado?'''
+r = '''La primaria se obtiene para ese estudio (una encuesta); la secundaria ya existía (datos del INE).'''
+fuente = "T4"
+pag = 5
+cita = '''Utilización de fuentes de información secundarias'''
+
+[[nota]]
+id = "oge-018"
+tema = "marketing"
+p = '''¿Qué diferencia hay entre segmentar un mercado y posicionar un producto?'''
+r = '''Segmentar es dividir a los clientes en grupos. El posicionamiento es cómo percibe el producto el consumidor.'''
+fuente = "T4"
+pag = 8
+cita = '''El posicionamiento es la forma general en que un consumidor'''
+
+[[nota]]
+id = "oge-019"
+tema = "marketing"
+p = '''Las ventas de un producto se han estabilizado y la competencia es intensa. ¿En qué fase de su ciclo de vida está?'''
+r = '''En la madurez.'''
+fuente = "T4"
+pag = 11
+cita = '''Características de las fases del CVP'''
+
+[[nota]]
+id = "oge-020"
+tema = "personas"
+p = '''¿Qué ventaja y qué inconveniente tiene cubrir un puesto con alguien de la propia empresa?'''
+r = '''Es barato y motiva a la plantilla, pero no trae ideas nuevas.'''
+fuente = "T5"
+pag = 5
+cita = '''los trabajadores del exterior traen ideas'''
+
+[[nota]]
+id = "oge-021"
+tema = "personas"
+p = '''Un jefe puntúa alto a alguien en todo porque le cae bien. ¿Qué error de evaluación comete?'''
+r = '''El efecto halo (<i>halo effect</i>).'''
+fuente = "T5"
+pag = 13
+cita = '''provocado más por la idea que el evaluador tiene del calificado'''
+
+[[nota]]
+id = "oge-022"
+tema = "personas"
+p = '''¿Qué diferencia hay entre la teoría X y la teoría Y de McGregor?'''
+r = '''La X supone que la gente rehúye el trabajo y hay que controlarla. La Y, que puede dirigirse sola y buscar responsabilidad.'''
+fuente = "T5"
+pag = 20
+cita = '''aprenden no sólo a aceptar responsabilidades'''
+
+[[nota]]
+id = "oge-023"
+tema = "personas"
+p = '''Según Maslow, ¿por qué deja de motivar un aumento de seguridad a quien ya se siente seguro?'''
+r = '''Porque una necesidad satisfecha ya no motiva.'''
+fuente = "T5"
+pag = 23
+cita = '''necesidad satisfecha no actúa como motivadora'''
+
+[[nota]]
+id = "oge-024"
+tema = "personas"
+p = '''Según Herzberg, ¿basta con pagar bien para motivar?'''
+r = '''No. El salario es un factor higiénico: si falta, causa insatisfacción, pero por sí solo no motiva.'''
+fuente = "T5"
+pag = 25
+cita = '''En cambio, su presencia no provoca motivación'''
+
+[[nota]]
+id = "oge-025"
+tema = "personas"
+p = '''En la teoría de Vroom, ¿qué pasa si un empleado no cree que su esfuerzo mejore el resultado?'''
+r = '''No se motiva: la motivación es un producto y uno de sus factores (la expectativa) vale cero.'''
+fuente = "T5"
+pag = 30
+cita = '''fuerza o la motivación es igual al producto de la expectativa'''
+
+[[nota]]
+id = "oge-026"
+tema = "personas"
+p = '''Cobras lo mismo que ayer, pero descubres que otra persona gana más por el mismo trabajo. ¿Qué teoría explica que te desmotives?'''
+r = '''La de la equidad, de Adams.'''
+fuente = "T5"
+pag = 31
+cita = '''motivados por un deseo de ser tratados con equidad en el trabajo'''
+
+[[nota]]
+id = "oge-027"
+tema = "personas"
+p = '''¿Qué diferencia hay entre mandar y liderar?'''
+r = '''A quien manda hay que obedecerle; a quien lidera se le sigue por convencimiento.'''
+fuente = "T5"
+pag = 40
+cita = '''los subordinados tienen la opción de seguir o no seguir'''
+
+[[nota]]
+id = "oge-028"
+tema = "finanzas"
+p = '''¿Qué diferencia hay entre la rentabilidad económica (<i>ROA</i>) y la financiera (<i>ROE</i>)?'''
+r = '''La económica mide lo que rinden los activos, sin importar quién los financia. La financiera, lo que ganan los propietarios con su capital.'''
+fuente = "T6"
+pag = 4
+cita = '''independencia de quién financia dichas inversiones'''
+
+[[nota]]
+id = "oge-029"
+tema = "finanzas"
+p = '''¿Cuándo aumenta la deuda la rentabilidad de los propietarios?'''
+r = '''Cuando la rentabilidad económica supera el coste de la deuda.'''
+fuente = "T6"
+pag = 5
+cita = '''Relación entre rentabilidad económica y rentabilidad financiera'''
+
+[[nota]]
+id = "oge-030"
+tema = "finanzas"
+p = '''¿Por qué no se pueden sumar sin más 100 € de hoy y 100 € de dentro de un año?'''
+r = '''Porque el dinero cambia de valor con el tiempo: antes hay que llevarlos a un mismo momento.'''
+fuente = "T6"
+pag = 8
+cita = '''Las magnitudes monetarias deben estar referidas'''
+
+[[nota]]
+id = "oge-031"
+tema = "finanzas"
+p = '''Inviertes 100 € y recibes 110 € dentro de un año. Si el coste del capital es del 10 %, ¿cuál es el VAN (<i>NPV</i>)?'''
+r = '''0: \(-100 + \frac{110}{1{,}1} = 0\). La inversión es indiferente.'''
+fuente = "T6"
+pag = 9
+cita = '''Indiferente, porque el coste iguala a lo que se recupera'''
+
+[[nota]]
+id = "oge-032"
+tema = "finanzas"
+p = '''¿Qué dos cosas ignora el plazo de recuperación (<i>payback</i>) y sí tiene en cuenta el VAN?'''
+r = '''El valor del dinero en el tiempo y lo que se gana después de recuperar la inversión.'''
+fuente = "T6"
+pag = 7
+cita = '''Calcula el tiempo que tarda la empresa en recuperar el desembolso'''
+
+[[nota]]
+id = "oge-033"
+tema = "finanzas"
+p = '''Los beneficios retenidos son financiación interna y propia. ¿Y el capital que aportan los socios?'''
+r = '''Propia, pero externa.'''
+fuente = "T6"
+pag = 11
+cita = '''Externos: ajenos y capital social'''
+
+[[nota]]
+id = "oge-034"
+tema = "estrategia"
+p = '''¿Qué diferencia hay entre la estrategia competitiva y la corporativa?'''
+r = '''La competitiva decide cómo competir en un negocio; la corporativa, en qué negocios estar.'''
+fuente = "T7"
+pag = 4
+cita = '''definición acerca de los negocios en que se'''
+
+[[nota]]
+id = "oge-035"
+tema = "estrategia"
+p = '''¿Cuáles son las dos ventajas competitivas genéricas de Porter?'''
+r = '''El liderazgo en costes y la diferenciación de producto.'''
+fuente = "T7"
+pag = 5
+cita = '''Ventajas competitivas genéricas'''
+
+[[nota]]
+id = "oge-036"
+tema = "estrategia"
+p = '''Una editorial compra una cadena de librerías. ¿Qué tipo de integración vertical es?'''
+r = '''Hacia adelante: pasa a hacer actividades posteriores de la cadena de valor.'''
+fuente = "T7"
+pag = 9
+cita = '''realizando actividades posteriores de la cadena de'''
+
+[[nota]]
+id = "oge-037"
+tema = "estrategia"
+p = '''¿Qué diferencia hay entre economías de escala y economías de gama (<i>scope</i>)?'''
+r = '''Escala: producir más de lo mismo abarata la unidad. Gama: producir dos bienes juntos cuesta menos que por separado.'''
+fuente = "T7"
+pag = 8
+cita = '''costes de producción conjunta de 2 bienes'''
+
+[[nota]]
+id = "oge-038"
+tema = "informacion"
+p = '''¿Por qué «sistema de información» y «sistema informático» no son lo mismo?'''
+r = '''El informático es solo una herramienta del sistema de información, que también incluye personas y procesos manuales.'''
+fuente = "T8"
+pag = 14
+cita = '''El sistema de información no debe confundirse con sistema'''
+
+[[nota]]
+id = "oge-039"
+tema = "informacion"
+p = '''¿Qué hace un directivo con racionalidad limitada (<i>bounded rationality</i>) si no puede encontrar la mejor alternativa?'''
+r = '''Se conforma con una que satisfaga suficientemente sus objetivos.'''
+fuente = "T8"
+pag = 16
+cita = '''nos conformamos con encontrar una que satisface'''
+
+[[nota]]
+id = "oge-040"
+tema = "informacion"
+p = '''¿Por qué las decisiones operativas se automatizan mejor que las estratégicas?'''
+r = '''Porque son repetitivas y hay mucha información sobre ellas. Las estratégicas son inciertas y casi únicas.'''
+fuente = "T8"
+pag = 10
+cita = '''complejidad, incertidumbre y su carácter normalmente único'''

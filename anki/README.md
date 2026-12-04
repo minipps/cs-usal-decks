@@ -35,7 +35,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] Señales y sistemas (77/80)
 - [x] Fundamentos físicos (62/70)
 - [x] Derecho informático (58/60)
-- [ ] OGE (40)
+- [x] OGE (40/40)
 - [ ] FSI (70): slides for Tema 1 only
 - [ ] Programación: Prog I+II (35), Prog III + IGU (30), Avanzada + iOS (25), Animación (10)
 
@@ -132,3 +132,5 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | Derecho `Preguntas examen.pdf` p1 | Exploitation rights have no time limit | They last for the author's life plus 70 years (LPI art. 26); it is the main moral rights that don't expire |
 | Derecho `PROTECCIÓN DE DATOS.pdf` p16 | The data protection officer isn't mandatory | Mandatory in the cases of GDPR art. 37 and LOPDGDD art. 34 |
 | Derecho `LECCIÓN 2.pdf` p4 | The USA and Japan protect software with patents | Also with copyright, as TRIPS art. 10 requires |
+| OGE `TEMA_1-_Concepto_y_Tipos_de_Empresas.pdf` p6 | The value added by Spanish companies adds up to the PNB | To the PIB (GDP), give or take taxes on products |
+| OGE `Ing Inf T-7 Dir Estrategica.pdf` p10 | The franchisor resells the products to the franchisors | To the franchisees |
