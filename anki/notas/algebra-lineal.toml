@@ -1,0 +1,278 @@
+mazo = "Matemáticas::Álgebra lineal"
+
+# --- Tema 1: espacios vectoriales ---
+
+[[nota]]
+id = "algebra-lineal-001"
+tema = "subespacios"
+p = '''¿Qué única condición basta comprobar para que un subconjunto no vacío \(V \subseteq E\) sea subespacio vectorial (<i>subspace</i>)?'''
+r = '''Que sea cerrado por combinaciones lineales: \(\lambda v + \mu v' \in V\) para todo \(v, v' \in V\) y \(\lambda, \mu \in k\).'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+pag = 2
+cita = "si es cerrado por combinaciones lineales, es decir"
+
+[[nota]]
+id = "algebra-lineal-002"
+tema = "subespacios"
+p = '''En \(\mathbb{R}^n\), los vectores con \(\sum x_i = 0\) forman un subespacio, pero los que cumplen \(\sum x_i = 5\) no. ¿Cuál es la forma más rápida de verlo?'''
+r = '''El segundo conjunto no contiene el vector \(0\), y todo subespacio lo contiene.'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+pag = 2
+cita = "si es cerrado por combinaciones lineales, es decir"
+examen = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf | Problema 3.2"
+
+[[nota]]
+id = "algebra-lineal-003"
+tema = "subespacios"
+p = '''\(\mathbb{Q}^n\) contiene el \(0\) y es cerrado por sumas. ¿Por qué no es un subespacio de \(\mathbb{R}^n\) sobre \(\mathbb{R}\)?'''
+r = '''No es cerrado por escalares reales: \(\sqrt{2}\,(1, 0, \dots, 0) \notin \mathbb{Q}^n\).'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+pag = 2
+cita = "si es cerrado por combinaciones lineales, es decir"
+examen = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf | Problema 3.2"
+
+[[nota]]
+id = "algebra-lineal-004"
+tema = "bases-y-dimension"
+p = '''¿Qué ecuación se plantea para saber si \(e_1, \dots, e_n\) son linealmente independientes, y qué solución debe tener?'''
+r = '''\(\lambda_1 e_1 + \dots + \lambda_n e_n = 0\), cuya única solución debe ser \(\lambda_1 = \dots = \lambda_n = 0\).'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+pag = 3
+cita = "necesariamente los escalares de la combinación lineal son cero"
+
+[[nota]]
+id = "algebra-lineal-005"
+tema = "bases-y-dimension"
+p = '''¿Por qué el vector \(0\) no puede formar parte de una base?'''
+r = '''Porque \(1 \cdot 0 = 0\) ya es una combinación lineal nula con un escalar no nulo, así que cualquier familia que lo contenga es linealmente dependiente.'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+pag = 3
+cita = "puede formar parte de una familia de vectores linealmente independientes"
+
+[[nota]]
+id = "algebra-lineal-006"
+tema = "bases-y-dimension"
+p = '''En una base, todo vector se escribe de modo único como combinación lineal. ¿Qué propiedad de la base da la existencia y cuál la unicidad?'''
+r = '''<b>Existencia:</b> los vectores generan \(E\).<br><b>Unicidad:</b> son linealmente independientes.'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+pag = 3
+cita = "cualquier vector de E se puede expresar de modo único como combinación lineal de ellos"
+
+[[nota]]
+id = "algebra-lineal-007"
+tema = "bases-y-dimension"
+p = '''¿Qué permite hacer el teorema de Steinitz con \(r\) vectores linealmente independientes y una base de \(E\)?'''
+r = '''Sustituir \(r\) vectores de la base por ellos y obtener otra base de \(E\).'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+pag = 5
+cita = "Se pueden sustituir r vectores de la base"
+
+[[nota]]
+id = "algebra-lineal-008"
+tema = "bases-y-dimension"
+p = '''¿Cómo se deduce de Steinitz que dos bases, de \(n\) y \(m\) vectores, tienen el mismo número de elementos?'''
+r = '''Se aplica dos veces, intercambiando los papeles: la segunda es independiente, luego \(m \le n\); la primera también, luego \(n \le m\).'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+pag = 6
+cita = "Todas las bases de un k-espacio vectorial tienen el mismo número de elementos"
+
+[[nota]]
+id = "algebra-lineal-009"
+tema = "bases-y-dimension"
+p = '''Tienes exactamente \(n\) vectores en un espacio de dimensión \(n\). ¿Qué basta comprobar para saber que son una base?'''
+r = '''Solo una de las dos condiciones: que sean linealmente independientes <b>o</b> que generen. La otra se cumple automáticamente.'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+pag = 6
+cita = "vectores linealmente independientes forman una base"
+
+[[nota]]
+id = "algebra-lineal-010"
+tema = "bases-y-dimension"
+p = '''Si \(E' \subseteq E\) es un subespacio y ambos tienen la misma dimensión finita, ¿qué se concluye?'''
+r = '''\(E' = E\).'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+pag = 6
+cita = "subespacio vectorial con dim"
+
+[[nota]]
+id = "algebra-lineal-011"
+tema = "bases-y-dimension"
+p = '''¿Cuánto vale la dimensión de \(\mathbb{C}\) como espacio vectorial, y de qué depende?'''
+r = '''Depende del cuerpo base: \(\dim_{\mathbb{R}} \mathbb{C} = 2\) (base \(\{1, i\}\)) y \(\dim_{\mathbb{C}} \mathbb{C} = 1\).'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+pag = 4
+cita = "Los números complejos {1, i} forman una base"
+
+[[nota]]
+id = "algebra-lineal-012"
+tema = "suma-de-subespacios"
+p = '''La unión de dos subespacios no suele ser un subespacio. ¿Cuál es el menor subespacio que contiene a ambos?'''
+r = '''Su suma: \(E_1 + E_2 = \{u + v : u \in E_1,\ v \in E_2\}\).'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+pag = 11
+cita = "es el mínimo subespacio que contiene a"
+
+[[nota]]
+id = "algebra-lineal-013"
+tema = "suma-de-subespacios"
+p = '''Fórmula de Grassmann: \(\dim(E_1 + E_2) = \;?\)'''
+r = '''\(\dim E_1 + \dim E_2 - \dim(E_1 \cap E_2)\)'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+pag = 11
+cita = "Se verifica la siguiente fórmula de dimensión"
+
+[[nota]]
+id = "algebra-lineal-014"
+tema = "suma-de-subespacios"
+p = '''¿Por qué dos planos distintos de \(\mathbb{R}^3\) que pasan por el origen se cortan siempre en una recta?'''
+r = '''Al ser distintos, su suma es todo \(\mathbb{R}^3\). Por Grassmann, la intersección tiene dimensión \(2 + 2 - 3 = 1\).'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+pag = 11
+cita = "Se verifica la siguiente fórmula de dimensión"
+
+[[nota]]
+id = "algebra-lineal-015"
+tema = "suma-de-subespacios"
+p = '''¿Qué dos condiciones hacen que \(E_1\) y \(E_2\) sean subespacios suplementarios (<i>complementary</i>) de \(E\)?'''
+r = '''\(E_1 + E_2 = E\) y \(E_1 \cap E_2 = \{0\}\), es decir, \(E = E_1 \oplus E_2\).'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+pag = 12
+cita = "son suplementarios si"
+
+[[nota]]
+id = "algebra-lineal-016"
+tema = "suma-de-subespacios"
+p = '''Si \(E = E_1 \oplus E_2\), ¿por qué es única la descomposición \(e = u + v\), con \(u \in E_1\) y \(v \in E_2\)?'''
+r = '''Si también \(e = u' + v'\), entonces \(u - u' = v' - v\) está en \(E_1 \cap E_2 = \{0\}\). Luego \(u = u'\) y \(v = v'\).'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+pag = 12
+cita = "se expresa de modo único como suma de uno de"
+
+[[nota]]
+id = "algebra-lineal-017"
+tema = "suma-de-subespacios"
+p = '''¿Es único el suplementario de un plano que pasa por el origen en \(\mathbb{R}^3\)?'''
+r = '''No. Sirve cualquier recta por el origen que no esté contenida en el plano.'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+pag = 13
+cita = "es otro subespacio suplementario del plano"
+
+[[nota]]
+id = "algebra-lineal-018"
+tema = "suma-de-subespacios"
+p = '''¿Cómo se descompone una matriz cuadrada real \(A\) en suma de una simétrica y una hemisimétrica (<i>skew-symmetric</i>)?'''
+r = '''\(A = \tfrac{1}{2}(A + A^t) + \tfrac{1}{2}(A - A^t)\)'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema1.pdf"
+pag = 13
+cita = "toda matriz cuadrada A descompone de modo único"
+
+# --- Tema 2: aplicaciones lineales ---
+
+[[nota]]
+id = "algebra-lineal-019"
+tema = "aplicaciones-lineales"
+p = '''¿Qué única igualdad resume que \(T: E \to E'\) es lineal?'''
+r = '''\(T(\lambda e + \mu v) = \lambda T(e) + \mu T(v)\) para todo \(e, v \in E\) y \(\lambda, \mu \in k\).'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+pag = 1
+cita = "si es compatible con la suma y producto por escalares"
+
+[[nota]]
+id = "algebra-lineal-020"
+tema = "aplicaciones-lineales"
+p = '''¿Cuál es la forma más rápida de ver que \(T(x, y, z) = (x + z + 2,\ y - z)\) no es lineal?'''
+r = '''\(T(0, 0, 0) = (2, 0) \neq (0, 0)\), y toda aplicación lineal lleva el \(0\) al \(0\).'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+pag = 2
+cita = "la imagen del vector cero es el vector cero"
+
+[[nota]]
+id = "algebra-lineal-021"
+tema = "aplicaciones-lineales"
+p = '''Si \(T(0) = 0\), ¿es \(T\) necesariamente lineal?'''
+r = '''No. Por ejemplo, \(T(x, y, z) = (x + y,\ z^2)\) cumple \(T(0) = 0\), pero \(T(\lambda e) \neq \lambda T(e)\) en general.'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+pag = 2
+cita = "No es lineal ya que"
+
+[[nota]]
+id = "algebra-lineal-022"
+tema = "nucleo-e-imagen"
+p = '''¿Cómo se sabe si una aplicación lineal es inyectiva mirando solo su núcleo (<i>kernel</i>)?'''
+r = '''Es inyectiva si y solo si \(\ker T = \{0\}\).'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+pag = 4
+cita = "es inyectiva si y sólo si ker T"
+
+[[nota]]
+id = "algebra-lineal-023"
+tema = "nucleo-e-imagen"
+p = '''Si \(T: E \to E'\) es lineal y \(E\) tiene dimensión finita, ¿qué fórmula relaciona \(\dim E\) con el núcleo y la imagen (<i>rank–nullity</i>)?'''
+r = '''\(\dim E = \dim \ker T + \dim \operatorname{Im} T\)'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+pag = 3
+cita = "se verifica la fórmula de dimensión"
+
+[[nota]]
+id = "algebra-lineal-024"
+tema = "nucleo-e-imagen"
+p = '''¿Por qué no existe ninguna aplicación lineal inyectiva \(\mathbb{R}^4 \to \mathbb{R}^3\)?'''
+r = '''La imagen tiene dimensión \(\le 3\), así que \(\dim \ker T \ge 4 - 3 = 1\) y el núcleo no es \(\{0\}\).'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+pag = 3
+cita = "se verifica la fórmula de dimensión"
+
+[[nota]]
+id = "algebra-lineal-025"
+tema = "nucleo-e-imagen"
+p = '''Si \(\dim E = \dim E'\) (finita) y \(T: E \to E'\) es lineal e inyectiva, ¿qué más se puede afirmar?'''
+r = '''Que también es epiyectiva (<i>surjective</i>), y por tanto un isomorfismo.'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Bloque 2 Apliccaciones Lineales.pdf"
+pag = 3
+cita = "inyectiva si y solo si es epiyectiva"
+ampliar = "Se deduce de la fórmula de dimensión (Tema2.pdf, p. 3)"
+
+[[nota]]
+id = "algebra-lineal-026"
+tema = "matrices-y-cambio-de-base"
+p = '''¿Qué contiene la columna \(j\) de la matriz asociada a \(T: E \to E'\)?'''
+r = '''Las coordenadas de \(T(e_j)\) respecto de la base de \(E'\).'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+pag = 6
+cita = "Las columnas de A son las coordenadas de los vectores"
+
+[[nota]]
+id = "algebra-lineal-027"
+tema = "matrices-y-cambio-de-base"
+p = '''Si \(A\) es la matriz de \(T: E \to E'\), ¿cómo se obtienen \(\dim \operatorname{Im} T\) y \(\dim \ker T\) a partir de su rango?'''
+r = '''\(\dim \operatorname{Im} T = \operatorname{rg} A\)<br>\(\dim \ker T = \dim E - \operatorname{rg} A\)'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+pag = 6
+cita = "su dimensión coincide con el rango de la matriz A"
+
+[[nota]]
+id = "algebra-lineal-028"
+tema = "matrices-y-cambio-de-base"
+p = '''\(f\) tiene matriz \(A\) y \(g\) tiene matriz \(B\). ¿Cuál es la matriz de \(g \circ f\)?'''
+r = '''\(B \cdot A\): la aplicación que actúa primero va a la derecha.'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+pag = 7
+cita = "es la matriz producto B · A"
+
+[[nota]]
+id = "algebra-lineal-029"
+tema = "matrices-y-cambio-de-base"
+p = '''La matriz de cambio de base \(B\) tiene por columnas los vectores de la base nueva en función de la antigua. ¿Cómo se pasa de coordenadas antiguas \(x\) a nuevas \(\bar{x}\)?'''
+r = '''Con la <b>inversa</b>: \(\bar{x} = B^{-1} x\). La propia \(B\) va al revés: \(x = B \bar{x}\).'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+pag = 8
+cita = "Fórmula del cambio de base para vectores"
+
+[[nota]]
+id = "algebra-lineal-030"
+tema = "matrices-y-cambio-de-base"
+p = '''Un endomorfismo tiene matriz \(A\). ¿Cuál es su matriz \(\bar{A}\) en una base nueva, si \(B\) es la matriz de cambio de base?'''
+r = '''\(\bar{A} = B^{-1} A B\)'''
+fuente = "#APUNTES UNI/1Primero/Algebra Líneal y Geometría/Tema2.pdf"
+pag = 9
+cita = "Fórmula de cambio de base para endomorfismos"
