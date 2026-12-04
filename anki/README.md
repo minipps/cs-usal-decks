@@ -19,7 +19,8 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
   - The corpus has no teacher's theory for diagonalisation or Boolean algebra, so those cards link a public reference
   - Graph representations and algorithm costs are left for Estructuras de datos
 - [x] Informática teórica (129/150)
-- [ ] Gestión de proyectos (110)
+- [x] Gestión de proyectos (103/110)
+  - Cards use the current editions: PMBOK 8 (2025), ISO 9001:2026, ISO/IEC 25010:2023
 - [ ] IPO (40)
 - [ ] Estructuras de datos y algoritmos (150)
 - [ ] Redes I+II (140)
@@ -83,3 +84,5 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | ITGII2020_Tema2parte3, p. 3 (teacher's) | A language that satisfies the pumping lemma is regular | Unknown: the lemma only proves that a language isn't regular |
 | Informática Teórica T2.docx, p. 1 (own notes) | Two states are equivalent if f(p,w) = f(q,w) | If both results are final or neither is |
 | Informática Teórica T2.docx, p. 4 (own notes) | Infinite if it accepts a word with n ≤ length ≤ 2n | n ≤ length < 2n |
+| GP Tema 2, p. 92 (teacher's) | Coupling factor = maximum possible couplings / actual couplings | Actual / maximum possible |
+| GP Tema 3, p. 19 (teacher's) | COCOMO: low ratings always have a multiplier below 1 | Not for staff attributes: low ability raises the effort |

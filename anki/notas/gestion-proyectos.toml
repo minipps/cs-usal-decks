@@ -1,0 +1,983 @@
+mazo = "Ingeniería del software::Gestión de proyectos"
+
+[fuentes]
+T1 = "#APUNTES UNI/4Cuarto/Gestion de Proyectos/GP-GII Tema 1-Visión general.pdf"
+T2 = "#APUNTES UNI/4Cuarto/Gestion de Proyectos/GP-GII Tema 2-Medición del software.pdf"
+T3 = "#APUNTES UNI/4Cuarto/Gestion de Proyectos/GP-GII Tema 3-Métodos de estimación.pdf"
+T4 = "#APUNTES UNI/4Cuarto/Gestion de Proyectos/GP-GII Tema 4-Planificación temporal.pdf"
+T5 = "#APUNTES UNI/4Cuarto/Gestion de Proyectos/GP-GII Tema 5-Gestión de la calidad.pdf"
+T6 = "Examenes/Gestión de Proyectos/Temas reescritos/Tema 6.pdf"
+E11 = "Examenes/Gestión de Proyectos/Examenes/Exam_Junio1_2011_con_soluciones.pdf"
+E12 = "Examenes/Gestión de Proyectos/Examenes/1er Examen Febrero 2012 con soluciones.pdf"
+E13 = "Examenes/Gestión de Proyectos/Examenes/Examen_2013-01-24_con_soluciones.pdf"
+E14 = "Examenes/Gestión de Proyectos/Examen_2014-01-13_con_soluciones_-2.pdf"
+E14B = "Examenes/Gestión de Proyectos/Examen_2014-02-03_con_soluciones.pdf"
+ET = "Examenes/Gestión de Proyectos/Examenes/ExamenTest.pdf"
+
+[[nota]]
+id = "gestion-proyectos-001"
+tema = "vision-general"
+p = '''¿En qué se diferencian un proyecto, un programa y un porfolio?'''
+r = '''El proyecto crea un resultado único. El programa coordina proyectos relacionados. El porfolio reúne proyectos y programas según la estrategia de la empresa.'''
+fuente = "T1"
+pag = 3
+cita = '''Grupo de proyectos relacionados que se gestionan de'''
+
+[[nota]]
+id = "gestion-proyectos-002"
+tema = "vision-general"
+p = '''¿Cómo se mide el éxito de un proyecto, y el de un programa?'''
+r = '''El del proyecto, por cumplir plazo, presupuesto y especificaciones. El del programa, por los beneficios que aporta.'''
+fuente = "T1"
+pag = 5
+cita = '''El éxito se mide en términos'''
+
+[[nota]]
+id = "gestion-proyectos-003"
+tema = "vision-general"
+p = '''¿Cuáles son los cinco grupos de procesos de la gestión de proyectos?'''
+r = '''Inicio, planificación, ejecución, monitorización y control, y cierre.'''
+fuente = "T1"
+pag = 10
+cita = '''Los procesos de gestión del proyecto se organizan en cinco'''
+
+[[nota]]
+id = "gestion-proyectos-004"
+tema = "vision-general"
+p = '''¿Qué diferencia hay entre los procesos de gestión y los orientados al producto?'''
+r = '''Los de gestión organizan el trabajo del proyecto. Los orientados al producto lo especifican y lo construyen.'''
+fuente = "T1"
+pag = 9
+cita = '''Procesos orientados al producto'''
+
+[[nota]]
+id = "gestion-proyectos-005"
+tema = "vision-general"
+p = '''¿Cuáles son los siete dominios de rendimiento de la 8.ª edición del PMBOK (2025)?'''
+r = '''Gobernanza, alcance, cronograma, finanzas, interesados, recursos y riesgo.'''
+fuente = "T1"
+pag = 16
+cita = '''Dominios de rendimiento'''
+ampliar = '''Las diapositivas usan la 7.ª edición, que tenía ocho. Edición actual: https://www.pmi.org/standards/pmbok'''
+
+[[nota]]
+id = "gestion-proyectos-006"
+tema = "vision-general"
+p = '''¿Cómo cambia la gestión del alcance en un proyecto ágil?'''
+r = '''El alcance no se fija al principio: se redefine durante todo el proyecto.'''
+fuente = "T1"
+pag = 8
+cita = '''El alcance se define y se redefine a lo largo del proyecto'''
+
+[[nota]]
+id = "gestion-proyectos-007"
+tema = "vision-general"
+p = '''¿Por qué añadir gente a un equipo aumenta tanto el trabajo de comunicación?'''
+r = '''Porque \(n\) personas tienen \(n(n-1)/2\) posibles canales: 5 tienen 10, y 10 tienen 45.'''
+fuente = "T2"
+pag = 85
+cita = '''complejidad causada por el número de individuos'''
+
+[[nota]]
+id = "gestion-proyectos-008"
+tema = "vision-general"
+p = '''¿Qué diferencia hay entre un equipo centralizado (en estrella) y uno democrático (en red)?'''
+r = '''En el centralizado, un jefe coordina a todos. En el democrático, los coordinadores no son permanentes.'''
+fuente = "T1"
+pag = 19
+cita = '''Existen uno o varios'''
+examen = '''E12 | Problema 1'''
+
+[[nota]]
+id = "gestion-proyectos-009"
+tema = "medicion"
+p = '''¿Qué diferencia hay entre una métrica y un indicador?'''
+r = '''La métrica mide un atributo. El indicador usa una o varias métricas para ayudar a entender el proyecto, el proceso o el producto.'''
+fuente = "T2"
+pag = 4
+cita = '''Métrica o combinación de métricas que proporcionan una comprensión'''
+
+[[nota]]
+id = "gestion-proyectos-010"
+tema = "medicion"
+p = '''¿Qué diferencia hay entre una medida directa y una indirecta? Pon un ejemplo.'''
+r = '''La directa se obtiene sin usar otras, como el número de defectos. La indirecta combina varias, como los defectos por línea.'''
+fuente = "T2"
+pag = 9
+cita = '''Una medida indirecta se obtiene a partir de medidas directas'''
+
+[[nota]]
+id = "gestion-proyectos-011"
+tema = "medicion"
+p = '''¿Qué diferencia hay entre una escala nominal y una ordinal?'''
+r = '''Ambas clasifican en categorías, pero solo la ordinal tiene un orden: bajo, medio y alto.'''
+fuente = "T2"
+pag = 8
+cita = '''clasifica las entidades medidas en categorías que implican un orden'''
+
+[[nota]]
+id = "gestion-proyectos-012"
+tema = "medicion"
+p = '''¿Qué diferencia hay entre los atributos internos y externos de un producto software?'''
+r = '''Los internos se miden mirando solo el producto, como el tamaño. Los externos dependen de su entorno, como la usabilidad.'''
+fuente = "T2"
+pag = 19
+cita = '''Son aquellos que pueden ser medidos'''
+examen = '''E11 | Problema 2'''
+
+[[nota]]
+id = "gestion-proyectos-013"
+tema = "medicion"
+p = '''¿Para qué sirve medir atributos internos si lo que importa son los externos?'''
+r = '''Para predecir los externos antes de que el producto esté terminado.'''
+fuente = "T2"
+pag = 22
+cita = '''El uso principal de los atributos internos es la predicción de los'''
+
+[[nota]]
+id = "gestion-proyectos-014"
+tema = "medicion"
+p = '''¿Qué problemas tiene medir la productividad en líneas de código?'''
+r = '''Depende del lenguaje y de cómo se cuenten, y penaliza a quien escribe código conciso.'''
+fuente = "T2"
+pag = 84
+cita = '''Penalización del buen estilo de programación'''
+examen = '''E13 | Problema 1'''
+
+[[nota]]
+id = "gestion-proyectos-015"
+tema = "medicion"
+p = '''¿Qué ventaja e inconveniente tienen los puntos de función (<i>function points</i>) frente a las líneas de código?'''
+r = '''Miden la funcionalidad, así que se pueden usar antes de programar. Pero son más difíciles de calcular.'''
+fuente = "T2"
+pag = 84
+cita = '''Reflejan mejor el valor de la salida'''
+examen = '''E13 | Problema 1'''
+
+[[nota]]
+id = "gestion-proyectos-016"
+tema = "medicion"
+p = '''¿Qué cinco elementos se cuentan para calcular los puntos de función?'''
+r = '''Entradas, salidas, consultas, ficheros internos y ficheros externos.'''
+fuente = "T2"
+pag = 30
+cita = '''peticiones interactivas que requieren una respuesta'''
+
+[[nota]]
+id = "gestion-proyectos-017"
+tema = "medicion"
+p = '''Un sistema tiene 100 puntos de función sin ajustar y los 14 factores técnicos valen 3. ¿Cuántos puntos de función son?'''
+r = '''107. El ajuste es \(0{,}65 + 0{,}01\cdot 42 = 1{,}07\).'''
+fuente = "T2"
+pag = 33
+cita = '''La siguiente fórmula combina los 14 factores'''
+
+[[nota]]
+id = "gestion-proyectos-018"
+tema = "medicion"
+p = '''¿Qué tienen en cuenta los puntos de caso de uso (<i>use case points</i>)?'''
+r = '''Los casos de uso, los actores y factores técnicos y del entorno.'''
+fuente = "T2"
+pag = 36
+cita = '''Considera actores, escenarios y factores técnicos y de entorno'''
+
+[[nota]]
+id = "gestion-proyectos-019"
+tema = "medicion"
+p = '''Un equipo completa 60 puntos de historia en 3 <i>sprints</i>. ¿Cuál es su velocidad?'''
+r = '''20 puntos por <i>sprint</i>.'''
+fuente = "T2"
+pag = 40
+cita = '''Una vez completadas las historias se utilizan para calcular la velocidad'''
+
+[[nota]]
+id = "gestion-proyectos-020"
+tema = "medicion"
+p = '''¿Cómo se estima con <i>planning poker</i>?'''
+r = '''Cada desarrollador elige una carta con su estimación y se discute hasta llegar a un consenso.'''
+fuente = "T2"
+pag = 40
+cita = '''Estimación consensuada'''
+
+[[nota]]
+id = "gestion-proyectos-021"
+tema = "complejidad-del-codigo"
+p = '''¿Qué mide la complejidad ciclomática (<i>cyclomatic complexity</i>) de McCabe?'''
+r = '''El número de caminos linealmente independientes de un programa. Indica lo difícil que será probarlo y mantenerlo.'''
+fuente = "T2"
+pag = 54
+cita = '''El número ciclomático mide el número de caminos linealmente independientes'''
+
+[[nota]]
+id = "gestion-proyectos-022"
+tema = "complejidad-del-codigo"
+p = '''¿Cómo se calcula rápidamente la complejidad ciclomática de una función?'''
+r = '''Contando las decisiones binarias y sumando 1. Con dos <code>if</code> y un <code>while</code>, es 4.'''
+fuente = "T2"
+pag = 54
+cita = '''es el número de nodos predicado'''
+
+[[nota]]
+id = "gestion-proyectos-023"
+tema = "complejidad-del-codigo"
+p = '''Un grafo de flujo tiene 9 arcos y 7 nodos. ¿Cuál es su complejidad ciclomática?'''
+r = '''\(9 - 7 + 2 = 4\).'''
+fuente = "T2"
+pag = 54
+cita = '''el número de arcos y n el número de nodos de'''
+
+[[nota]]
+id = "gestion-proyectos-024"
+tema = "complejidad-del-codigo"
+p = '''¿A partir de qué complejidad ciclomática se considera problemático un módulo?'''
+r = '''A partir de 10.'''
+fuente = "T2"
+pag = 54
+cita = '''Cuando se obtiene un número ciclomático superior a 10'''
+
+[[nota]]
+id = "gestion-proyectos-025"
+tema = "complejidad-del-codigo"
+p = '''¿Qué complejidad ciclomática tiene un <code>if</code> que contiene otro <code>if-else</code> seguido de un <code>repeat</code>?'''
+r = '''4: son tres decisiones, más 1.'''
+fuente = "E13"
+pag = 2
+cita = '''para cualquier primitiva F'''
+examen = '''E13 | Problema 2'''
+
+[[nota]]
+id = "gestion-proyectos-026"
+tema = "complejidad-del-codigo"
+p = '''¿Qué mide la complejidad esencial (<i>essential complexity</i>) de McCabe?'''
+r = '''Lo poco estructurado que está un programa. Si solo usa estructuras como <code>if</code> y <code>while</code>, vale 1.'''
+fuente = "T2"
+pag = 55
+cita = '''Proporciona una medida del grado de estructuración de un programa'''
+
+[[nota]]
+id = "gestion-proyectos-027"
+tema = "complejidad-del-codigo"
+p = '''¿Qué profundidad de anidamiento tiene un <code>while</code> que contiene un <code>if</code> con otro <code>if</code> dentro?'''
+r = '''3: cada estructura anidada suma un nivel.'''
+fuente = "T2"
+pag = 52
+cita = '''Profundidad del anidamiento'''
+examen = '''E12 | Problema 3'''
+
+[[nota]]
+id = "gestion-proyectos-028"
+tema = "complejidad-del-codigo"
+p = '''¿Qué diferencia hay entre el <i>fan-in</i> y el <i>fan-out</i> de un módulo?'''
+r = '''El <i>fan-in</i> es la información que le llega. El <i>fan-out</i>, la que sale de él.'''
+fuente = "T2"
+pag = 58
+cita = '''es el número de flujos'''
+
+[[nota]]
+id = "gestion-proyectos-029"
+tema = "complejidad-del-codigo"
+p = '''¿Qué indica una impureza de árbol (<i>tree impurity</i>) de 0 en el diseño de un sistema?'''
+r = '''Que los módulos forman un árbol, sin conexiones de más. Conviene que sea cercana a 0.'''
+fuente = "T2"
+pag = 62
+cita = '''Para asegurar la calidad del diseño los valores de'''
+
+[[nota]]
+id = "gestion-proyectos-030"
+tema = "metricas-oo"
+p = '''¿Qué miden las métricas MOOD de métodos ocultos y atributos ocultos, y qué valor deberían tener?'''
+r = '''El encapsulamiento del sistema. La de métodos debería ser alta y la de atributos, del 100 %.'''
+fuente = "T2"
+pag = 90
+cita = '''Mide el encapsulamiento del sistema'''
+examen = '''E14B | Problema 2'''
+
+[[nota]]
+id = "gestion-proyectos-031"
+tema = "metricas-oo"
+p = '''¿Qué mide el factor de acoplamiento (<i>coupling factor</i>) de MOOD?'''
+r = '''Los acoplamientos entre clases que hay, divididos entre los máximos posibles. Conviene que sea bajo.'''
+fuente = "T2"
+pag = 92
+cita = '''Se recomiendan valores bajos para mejorar la comprensibilidad y facilidad de'''
+ampliar = '''La diapositiva da la división al revés. Fórmula: https://aivosto.com/project/help/pm-oo-mood.html'''
+
+[[nota]]
+id = "gestion-proyectos-032"
+tema = "metricas-oo"
+p = '''En las métricas de Chidamber y Kemerer, ¿qué es la respuesta para una clase (<i>RFC</i>)?'''
+r = '''Sus métodos más los métodos a los que estos llaman.'''
+fuente = "T2"
+pag = 93
+cita = '''es el número de métodos locales a una clase'''
+
+[[nota]]
+id = "gestion-proyectos-033"
+tema = "metricas-oo"
+p = '''¿Qué sugiere una falta de cohesión (<i>LCOM</i>) alta en una clase?'''
+r = '''Que sus métodos usan atributos distintos, y quizá convenga dividirla.'''
+fuente = "T2"
+pag = 93
+cita = '''número de grupos de métodos locales que'''
+
+[[nota]]
+id = "gestion-proyectos-034"
+tema = "metricas-oo"
+p = '''¿Qué inconveniente tiene una jerarquía de herencia muy profunda?'''
+r = '''Reutiliza más código, pero es más difícil de entender, probar y mantener.'''
+fuente = "T2"
+pag = 90
+cita = '''Debe establecerse un compromiso entre la reusabilidad que proporciona y la'''
+
+[[nota]]
+id = "gestion-proyectos-035"
+tema = "metricas-oo"
+p = '''¿Qué tres cosas cuentan las métricas de Lorenz y Kidd para proyectos orientados a objetos?'''
+r = '''Los guiones de escenario, las clases clave y los subsistemas. Cuanto mayores, más esfuerzo necesita el proyecto.'''
+fuente = "T2"
+pag = 96
+cita = '''Métricas para proyectos orientados a objetos'''
+examen = '''E14 | Problema 2'''
+
+[[nota]]
+id = "gestion-proyectos-036"
+tema = "calidad-externa"
+p = '''¿Qué indica un índice de madurez del software (<i>software maturity index</i>) cercano a 1?'''
+r = '''Que el producto es estable: casi no cambia entre versiones.'''
+fuente = "T2"
+pag = 81
+cita = '''El sistema comienza a estabilizarse cuando'''
+examen = '''E14 | Problema 1'''
+
+[[nota]]
+id = "gestion-proyectos-037"
+tema = "calidad-externa"
+p = '''Una versión tiene 100 módulos: 10 nuevos y 15 modificados. Se borraron 5 de la anterior. ¿Cuál es su índice de madurez?'''
+r = '''\((100 - 10 - 15 - 5)/100 = 0{,}7\).'''
+fuente = "T2"
+pag = 81
+cita = '''Número de módulos en la liberación actual que se agregaron'''
+examen = '''E14 | Problema 1'''
+
+[[nota]]
+id = "gestion-proyectos-038"
+tema = "calidad-externa"
+p = '''¿Qué diferencia hay entre efectividad y eficiencia al medir la usabilidad?'''
+r = '''La efectividad es si el usuario logra su objetivo. La eficiencia, cuánto tiempo le cuesta.'''
+fuente = "T2"
+pag = 73
+cita = '''Efectividad de las tareas'''
+examen = '''E12 | Problema 2'''
+
+[[nota]]
+id = "gestion-proyectos-039"
+tema = "calidad-externa"
+p = '''¿Qué indicadores muestran que una web no se entiende bien?'''
+r = '''Que los usuarios consulten mucho la ayuda, abandonen páginas enseguida, vean muchos errores o tarden en pasar de página.'''
+fuente = "T2"
+pag = 77
+cita = '''Número de páginas web accedidas y rápidamente abandonadas'''
+examen = '''E14B | Problema 1'''
+
+[[nota]]
+id = "gestion-proyectos-040"
+tema = "calidad-externa"
+p = '''¿Qué es la densidad de defectos (<i>defect density</i>)?'''
+r = '''Los defectos conocidos divididos entre el tamaño del producto.'''
+fuente = "T2"
+pag = 71
+cita = '''Densidad de defectos'''
+
+[[nota]]
+id = "gestion-proyectos-041"
+tema = "calidad-externa"
+p = '''¿Qué incluye el MTTR (<i>mean time to repair</i>) de un sistema, además del tiempo de cambiar el código?'''
+r = '''El tiempo de reconocer el problema, analizarlo, especificar el cambio y hacer los trámites.'''
+fuente = "T2"
+pag = 79
+cita = '''Tiempo de demora administrativa'''
+
+[[nota]]
+id = "gestion-proyectos-042"
+tema = "estimacion"
+p = '''¿Cuándo es buena una estimación, según DeMarco?'''
+r = '''Cuando es igual de probable quedarse corto que pasarse.'''
+fuente = "T3"
+pag = 3
+cita = '''Una estimación es una predicción que tiene la misma probabilidad de'''
+
+[[nota]]
+id = "gestion-proyectos-043"
+tema = "estimacion"
+p = '''¿Qué diferencia hay entre precisión (<i>precision</i>) y exactitud (<i>accuracy</i>) en una estimación?'''
+r = '''La precisión son las cifras que da. La exactitud, lo cerca que está del valor real. «127,3 días» puede ser preciso y falso.'''
+fuente = "T3"
+pag = 5
+cita = '''La precisión hace referencia al número de cifras significativas que tiene una'''
+
+[[nota]]
+id = "gestion-proyectos-044"
+tema = "estimacion"
+p = '''¿Por qué conviene dar una estimación como un rango?'''
+r = '''Porque la probabilidad de acertar un valor exacto es prácticamente 0, y un solo número aparenta más seguridad de la que hay.'''
+fuente = "T3"
+pag = 5
+cita = '''Es preferible expresar las estimaciones como un rango que como un número'''
+
+[[nota]]
+id = "gestion-proyectos-045"
+tema = "estimacion"
+p = '''¿Cuándo son menos exactas las estimaciones de un proyecto, y qué se hace?'''
+r = '''Al principio. Se vuelve a estimar a medida que hay más información.'''
+fuente = "T3"
+pag = 8
+cita = '''Reestimar con frecuencia'''
+
+[[nota]]
+id = "gestion-proyectos-046"
+tema = "estimacion"
+p = '''¿En qué se diferencian la estimación por analogía y por descomposición?'''
+r = '''La analogía compara el proyecto con otros anteriores. La descomposición suma lo que cuesta cada parte.'''
+fuente = "T3"
+pag = 10
+cita = '''Los expertos comparan el proyecto propuesto con uno o más proyectos anteriores'''
+
+[[nota]]
+id = "gestion-proyectos-047"
+tema = "estimacion"
+p = '''¿Para qué se usa la curva de aprendizaje (<i>learning curve</i>) al estimar?'''
+r = '''Para calcular cuánto tardará la gente en dominar una tarea, porque cada repetición lleva menos tiempo.'''
+fuente = "T3"
+pag = 11
+cita = '''encontrar el esfuerzo'''
+examen = '''E14 | Problema 3'''
+
+[[nota]]
+id = "gestion-proyectos-048"
+tema = "estimacion"
+p = '''¿En qué se diferencian el aprendizaje constante y el acelerado?'''
+r = '''En el constante, cada repetición ahorra el mismo tiempo. En el acelerado se mejora mucho al principio y luego casi nada.'''
+fuente = "T3"
+pag = 11
+cita = '''es más rápido al principio y tiende a descender lentamente hasta'''
+examen = '''E14 | Problema 3'''
+
+[[nota]]
+id = "gestion-proyectos-049"
+tema = "estimacion"
+p = '''¿Por qué los métodos de regresión representan el esfuerzo y el tamaño con logaritmos?'''
+r = '''Porque \(E = a S^b\) se convierte en una recta, fácil de ajustar a los datos de proyectos anteriores.'''
+fuente = "T3"
+pag = 15
+cita = '''Examinando las relaciones entre atributos medidos en muchos proyectos'''
+examen = '''E14B | Problema 3'''
+
+[[nota]]
+id = "gestion-proyectos-050"
+tema = "estimacion"
+p = '''¿Qué predice el modelo COCOMO y a partir de qué?'''
+r = '''El esfuerzo en meses-persona, a partir del tamaño del software. En las versiones más completas se ajusta con otros factores.'''
+fuente = "T3"
+pag = 18
+cita = '''cálculo del esfuerzo en función del tamaño'''
+
+[[nota]]
+id = "gestion-proyectos-051"
+tema = "estimacion"
+p = '''En COCOMO, ¿qué significa que el exponente del tamaño sea mayor que 1?'''
+r = '''Que el doble de código cuesta más del doble de esfuerzo.'''
+fuente = "T3"
+pag = 23
+cita = '''Arquitectura/resolución de riesgo'''
+
+[[nota]]
+id = "gestion-proyectos-052"
+tema = "estimacion"
+p = '''¿En qué se diferencian un proyecto orgánico y uno empotrado en COCOMO?'''
+r = '''El orgánico es pequeño, con un equipo experimentado. El empotrado es complejo y con muchas restricciones.'''
+fuente = "T3"
+pag = 18
+cita = '''proyectos complejos y muy restrictivos'''
+
+[[nota]]
+id = "gestion-proyectos-053"
+tema = "estimacion"
+p = '''¿Qué es una guía de coste (<i>cost driver</i>) en COCOMO?'''
+r = '''Un factor que aumenta o reduce el esfuerzo estimado, como la fiabilidad exigida o la experiencia del equipo.'''
+fuente = "T3"
+pag = 16
+cita = '''A cada uno de los factores se les asigna un peso tomando como base el juicio'''
+
+[[nota]]
+id = "gestion-proyectos-054"
+tema = "estimacion"
+p = '''Según el modelo SLIM de Putnam, ¿qué pasa con el esfuerzo si se acorta mucho el plazo?'''
+r = '''Que se dispara: para el mismo tamaño, el esfuerzo es inversamente proporcional a la cuarta potencia del plazo.'''
+fuente = "T3"
+pag = 31
+cita = '''La ecuación permite valorar el efecto de modificar el tiempo de entrega y el esfuerzo'''
+
+[[nota]]
+id = "gestion-proyectos-055"
+tema = "riesgos"
+p = '''¿Qué dos características tiene siempre un riesgo?'''
+r = '''Incertidumbre, porque puede ocurrir o no, y pérdida, si ocurre.'''
+fuente = "T3"
+pag = 38
+cita = '''El riesgo siempre implica dos características'''
+
+[[nota]]
+id = "gestion-proyectos-056"
+tema = "riesgos"
+p = '''¿En qué se diferencian un riesgo del proyecto, uno técnico y uno del negocio?'''
+r = '''El del proyecto amenaza el plazo y el coste. El técnico, la calidad. El del negocio, que el producto sea viable.'''
+fuente = "T3"
+pag = 39
+cita = '''Afectan a la planificación temporal y al coste del proyecto'''
+
+[[nota]]
+id = "gestion-proyectos-057"
+tema = "riesgos"
+p = '''¿Qué tres actividades tiene la estimación de riesgos, y qué tres el control?'''
+r = '''Estimación: identificar, analizar y priorizar. Control: planificar, resolver y monitorizar.'''
+fuente = "T3"
+pag = 41
+cita = '''Elementos de la gestión de riesgos'''
+examen = '''E12 | Problema 4'''
+
+[[nota]]
+id = "gestion-proyectos-058"
+tema = "riesgos"
+p = '''¿Qué tres factores se cuantifican al evaluar un riesgo?'''
+r = '''Impacto, probabilidad y marco de tiempo (el plazo en el que se puede mitigar).'''
+fuente = "T3"
+pag = 43
+cita = '''periodo de tiempo en el que es posible mitigar el riesgo'''
+examen = '''E13 | Problema 3'''
+
+[[nota]]
+id = "gestion-proyectos-059"
+tema = "riesgos"
+p = '''Un riesgo tiene un 20 % de probabilidad y costaría 50 000 €. ¿Cuál es su exposición (<i>risk exposure</i>)?'''
+r = '''10 000 €: la probabilidad por el impacto. Sirve para ordenar los riesgos.'''
+fuente = "T3"
+pag = 44
+cita = '''Los riesgos pueden ordenarse según la magnitud de la exposición al'''
+examen = '''E13 | Problema 3'''
+
+[[nota]]
+id = "gestion-proyectos-060"
+tema = "riesgos"
+p = '''¿Qué cuatro opciones hay al planificar qué hacer con un riesgo?'''
+r = '''Investigarlo, aceptarlo, observarlo o mitigarlo.'''
+fuente = "T3"
+pag = 45
+cita = '''decidir aceptar el riesgo y documentar las razones'''
+
+[[nota]]
+id = "gestion-proyectos-061"
+tema = "riesgos"
+p = '''¿Qué diferencia hay entre mitigar un riesgo y tener un plan de contingencia?'''
+r = '''Mitigar es actuar antes, para reducir su probabilidad o su impacto. El plan de contingencia se aplica cuando se activa el riesgo.'''
+fuente = "T3"
+pag = 46
+cita = '''se ha activado un disparador o se'''
+
+[[nota]]
+id = "gestion-proyectos-062"
+tema = "planificacion"
+p = '''¿Qué no muestra bien un diagrama de Gantt?'''
+r = '''Las dependencias entre tareas. Muestra cuándo se hace cada una.'''
+fuente = "T4"
+pag = 6
+cita = '''No permiten la representación de conexiones cruzadas que muestre'''
+
+[[nota]]
+id = "gestion-proyectos-063"
+tema = "planificacion"
+p = '''¿Qué es un hito (<i>milestone</i>) en un proyecto?'''
+r = '''El momento en que se ha revisado y aceptado un resultado.'''
+fuente = "T4"
+pag = 4
+cita = '''Se considera un hito cuando se ha revisado la calidad'''
+
+[[nota]]
+id = "gestion-proyectos-064"
+tema = "planificacion"
+p = '''En un grafo PERT, ¿qué representan las flechas y los círculos?'''
+r = '''Las flechas son actividades. Los círculos son sucesos: principios o finales de actividades.'''
+fuente = "T4"
+pag = 13
+cita = '''Los sucesos se representan por círculos'''
+
+[[nota]]
+id = "gestion-proyectos-065"
+tema = "planificacion"
+p = '''¿Qué cambia en un grafo ROY respecto a uno PERT?'''
+r = '''Que las actividades son los vértices, y las flechas, las dependencias. No hacen falta actividades ficticias.'''
+fuente = "T4"
+pag = 44
+cita = '''Las actividades se representan por los vértices del grafo'''
+examen = '''E14B | Problema 4'''
+
+[[nota]]
+id = "gestion-proyectos-066"
+tema = "planificacion"
+p = '''¿Para qué sirve una actividad ficticia (<i>dummy activity</i>) en PERT?'''
+r = '''Para representar una dependencia que no se puede dibujar de otra forma. No consume tiempo ni recursos.'''
+fuente = "T4"
+pag = 16
+cita = '''sólo reflejan prelaciones existentes entre distintas'''
+examen = '''ET | Pregunta 2'''
+
+[[nota]]
+id = "gestion-proyectos-067"
+tema = "planificacion"
+p = '''¿En qué se diferencian PERT y CPM?'''
+r = '''PERT usa tres estimaciones de duración, para proyectos con incertidumbre. CPM usa una y puede relacionar duración y coste.'''
+fuente = "T4"
+pag = 42
+cita = '''una estimación única'''
+
+[[nota]]
+id = "gestion-proyectos-068"
+tema = "planificacion"
+p = '''Una tarea dura 2 días con suerte, 5 normalmente y 14 si va mal. ¿Cuál es su duración PERT?'''
+r = '''\(\dfrac{2 + 4\cdot 5 + 14}{6} = 6\) días.'''
+fuente = "T4"
+pag = 24
+cita = '''Estimación más probable o estimación modal'''
+
+[[nota]]
+id = "gestion-proyectos-069"
+tema = "planificacion"
+p = '''¿Qué indica una varianza alta en la duración PERT de una tarea?'''
+r = '''Que es más arriesgada, porque su duración es más incierta.'''
+fuente = "T4"
+pag = 24
+cita = '''Las actividades con mayor varianza tienen un mayor riesgo en la estimación'''
+
+[[nota]]
+id = "gestion-proyectos-070"
+tema = "planificacion"
+p = '''A un suceso llegan dos actividades: una acaba el día 5 y otra el día 8. ¿Cuál es su tiempo <i>early</i> (EET)?'''
+r = '''El día 8: hay que esperar a la última.'''
+fuente = "T4"
+pag = 25
+cita = '''Seleccionar el EET más alto que se haya obtenido'''
+
+[[nota]]
+id = "gestion-proyectos-071"
+tema = "planificacion"
+p = '''De un suceso salen dos actividades que deben empezar como tarde el día 6 y el día 9. ¿Cuál es su tiempo <i>last</i> (LET)?'''
+r = '''El día 6: si no, la primera se retrasaría.'''
+fuente = "T4"
+pag = 26
+cita = '''Seleccionar el menor LET que se haya obtenido'''
+
+[[nota]]
+id = "gestion-proyectos-072"
+tema = "planificacion"
+p = '''¿Qué es el camino crítico (<i>critical path</i>)?'''
+r = '''El camino más largo del proyecto. Si se retrasa una de sus actividades, se retrasa todo.'''
+fuente = "T4"
+pag = 30
+cita = '''El camino crítico es el camino de longitud generalizada máxima que va'''
+examen = '''E14 | Problema 4'''
+
+[[nota]]
+id = "gestion-proyectos-073"
+tema = "planificacion"
+p = '''¿Cómo se reconoce una actividad crítica?'''
+r = '''Porque su holgura total (<i>total float</i>) es 0.'''
+fuente = "T4"
+pag = 29
+cita = '''Aquellas actividades cuya holgura total sea cero se denominan actividades'''
+
+[[nota]]
+id = "gestion-proyectos-074"
+tema = "planificacion"
+p = '''Una actividad de 3 días puede empezar el día 4 y debe acabar como tarde el día 10. ¿Qué holgura total tiene?'''
+r = '''\(10 - 4 - 3 = 3\) días.'''
+fuente = "T4"
+pag = 29
+cita = '''La holgura total de una actividad indica el número de unidades de tiempo'''
+examen = '''E14B | Problema 4'''
+
+[[nota]]
+id = "gestion-proyectos-075"
+tema = "planificacion"
+p = '''¿Qué diferencia hay entre la holgura total y la holgura libre?'''
+r = '''La total es lo que puede retrasarse una actividad sin retrasar el proyecto. La libre, sin retrasar a las siguientes.'''
+fuente = "T4"
+pag = 43
+cita = '''Representa la cantidad de flotante disponible después de haber realizado'''
+examen = '''E14B | Problema 4'''
+
+[[nota]]
+id = "gestion-proyectos-076"
+tema = "planificacion"
+p = '''Si una actividad gasta su holgura total, ¿puede afectar a las siguientes?'''
+r = '''Sí. La holgura total se comparte con las demás actividades del camino.'''
+fuente = "ET"
+pag = 1
+cita = '''Si una actividad consume parte de su holgura total en ningún caso se verá afectada la'''
+examen = '''ET | Pregunta 3'''
+
+[[nota]]
+id = "gestion-proyectos-077"
+tema = "planificacion"
+p = '''¿Acorta el proyecto reducir la duración de cualquier actividad?'''
+r = '''No, solo la de las críticas. Y si hay varios caminos críticos, hay que acortarlos todos.'''
+fuente = "T4"
+pag = 30
+cita = '''Cuando existen varios caminos críticos se pueden aplicar criterios'''
+
+[[nota]]
+id = "gestion-proyectos-078"
+tema = "planificacion"
+p = '''En CPM, una tarea cuesta 1000 € en 10 días y 1600 € en 7. ¿Cuánto cuesta acortarla un día?'''
+r = '''200 € por día: \((1600-1000)/(10-7)\).'''
+fuente = "T4"
+pag = 40
+cita = '''representa el coste suplementario que se obtiene al reducir la'''
+
+[[nota]]
+id = "gestion-proyectos-079"
+tema = "calidad"
+p = '''¿Qué diferencia hay entre verificación y validación?'''
+r = '''La verificación comprueba que cada fase cumple lo que pedía la anterior. La validación, que el software hace lo que necesita el usuario.'''
+fuente = "T5"
+pag = 11
+cita = '''Comprobar si el software construido satisface los'''
+examen = '''ET | Pregunta 9'''
+
+[[nota]]
+id = "gestion-proyectos-080"
+tema = "calidad"
+p = '''¿Qué diferencia hay entre aseguramiento (<i>assurance</i>) y control de la calidad?'''
+r = '''El aseguramiento planifica cómo trabajar para que el resultado sea bueno. El control mide los resultados.'''
+fuente = "T5"
+pag = 11
+cita = '''Conjunto de actividades que miden, evalúan e informan sobre la'''
+ampliar = '''El aseguramiento se define en la p. 10'''
+
+[[nota]]
+id = "gestion-proyectos-081"
+tema = "calidad"
+p = '''¿Qué son los cuatro pasos del ciclo PDCA de Deming?'''
+r = '''Planificar, hacer, comprobar y actuar, y vuelta a empezar.'''
+fuente = "T5"
+pag = 7
+cita = '''Diseñar o revisar los procesos de negocio para mejorar'''
+
+[[nota]]
+id = "gestion-proyectos-082"
+tema = "calidad"
+p = '''¿Para qué sirve un diagrama de espina de pez (<i>fishbone</i>)?'''
+r = '''Para buscar todas las posibles causas de un problema.'''
+fuente = "T5"
+pag = 8
+cita = '''Diagrama causa-efecto (fishbone)'''
+examen = '''ET | Pregunta 8'''
+
+[[nota]]
+id = "gestion-proyectos-083"
+tema = "calidad"
+p = '''De la familia ISO 9000, ¿con qué norma se puede certificar una empresa?'''
+r = '''Con la ISO 9001. La 9000 define el vocabulario y la 9004 es una guía de mejora.'''
+fuente = "T5"
+pag = 21
+cita = '''Permite la certificación externa'''
+examen = '''E11 | Problema 6'''
+ampliar = '''La edición actual es ISO 9001:2026, que sustituye a la de 2015: https://www.iso.org/quality-management/iso-9001-2026'''
+
+[[nota]]
+id = "gestion-proyectos-084"
+tema = "calidad"
+p = '''¿Certifica la ISO 9001 que un producto es bueno?'''
+r = '''No, certifica el sistema con el que la empresa gestiona la calidad.'''
+fuente = "T5"
+pag = 21
+cita = '''Establece los criterios para un sistema de gestión de la calidad'''
+
+[[nota]]
+id = "gestion-proyectos-085"
+tema = "calidad"
+p = '''¿Qué cambió en las características de calidad de ISO/IEC 25010 en 2023?'''
+r = '''Son nueve: se añadió la seguridad de las personas (<i>safety</i>). La usabilidad pasó a llamarse capacidad de interacción.'''
+fuente = "T5"
+pag = 38
+cita = '''En este modelo se determinan las características de'''
+ampliar = '''Las diapositivas muestran las ocho de 2011. Cambios: https://quality.arc42.org/articles/iso-25010-update-2023'''
+
+[[nota]]
+id = "gestion-proyectos-086"
+tema = "calidad"
+p = '''¿Cómo se eligen las métricas con GQM (<i>Goal-Question-Metric</i>)?'''
+r = '''Se fija un objetivo, se plantean preguntas para saber si se cumple y se mide solo lo que las responde.'''
+fuente = "T5"
+pag = 41
+cita = '''Decidir qué medir para poder contestar las preguntas de forma'''
+
+[[nota]]
+id = "gestion-proyectos-087"
+tema = "calidad"
+p = '''¿Cuáles son los niveles de madurez 1 a 5 de CMMI?'''
+r = '''Inicial, gestionado, definido, gestionado cuantitativamente y en optimización.'''
+fuente = "T3"
+pag = 37
+cita = '''Gestionado cuantitativamente'''
+
+[[nota]]
+id = "gestion-proyectos-088"
+tema = "calidad"
+p = '''¿Qué separa el nivel 2 del nivel 3 de CMMI?'''
+r = '''En el 2, cada proyecto gestiona sus procesos. En el 3, son comunes a toda la organización.'''
+fuente = "T5"
+pag = 44
+cita = '''se documenta, se estandariza y se integra dentro de un'''
+
+[[nota]]
+id = "gestion-proyectos-089"
+tema = "calidad"
+p = '''¿Qué diferencia hay entre un defecto (<i>fault</i>) y un fallo (<i>failure</i>)?'''
+r = '''El defecto está en el código o el diseño. El fallo ocurre al ejecutarlo, y un defecto puede no provocar ninguno.'''
+fuente = "T5"
+pag = 67
+cita = '''Un fallo tiene lugar cuando el software se está ejecutando'''
+
+[[nota]]
+id = "gestion-proyectos-090"
+tema = "calidad"
+p = '''¿Qué es la fiabilidad (<i>reliability</i>) del software?'''
+r = '''La probabilidad de que funcione sin fallos durante un tiempo, en un entorno concreto.'''
+fuente = "T5"
+pag = 67
+cita = '''Probabilidad de operación libre de fallos de un programa en un'''
+
+[[nota]]
+id = "gestion-proyectos-091"
+tema = "calidad"
+p = '''¿Por qué conviene revisar el diseño antes de programar?'''
+r = '''Porque los errores se multiplican de una fase a otra si no se detectan.'''
+fuente = "T5"
+pag = 72
+cita = '''Ilustra la generación y detección de errores durante los pasos de'''
+
+[[nota]]
+id = "gestion-proyectos-092"
+tema = "calidad"
+p = '''¿Qué diferencia una auditoría de los demás tipos de revisión?'''
+r = '''Que es independiente: comprueba si se cumplen normas, planes y procedimientos.'''
+fuente = "T5"
+pag = 75
+cita = '''evaluaciones independientes sobre el cumplimiento'''
+examen = '''ET | Pregunta 15'''
+
+[[nota]]
+id = "gestion-proyectos-093"
+tema = "pruebas"
+p = '''¿Qué diferencia hay entre las pruebas de caja negra y las de caja blanca?'''
+r = '''Las de caja negra se diseñan a partir de los requisitos. Las de caja blanca, mirando el código.'''
+fuente = "T5"
+pag = 81
+cita = '''los casos de prueba se derivan de la'''
+
+[[nota]]
+id = "gestion-proyectos-094"
+tema = "pruebas"
+p = '''Un <code>if</code> sin <code>else</code>: ¿cuántas pruebas pide la cobertura de sentencias y cuántas la de ramas?'''
+r = '''Una y dos. La de ramas (<i>branch coverage</i>) exige probar también que la condición sea falsa.'''
+fuente = "T5"
+pag = 82
+cita = '''cada rama del programa se ejecuta al'''
+examen = '''E14 | Problema 5'''
+
+[[nota]]
+id = "gestion-proyectos-095"
+tema = "pruebas"
+p = '''¿Por qué no siempre es posible cubrir todos los caminos de un programa?'''
+r = '''Porque hay caminos que ninguna entrada puede recorrer, y los bucles pueden crear infinitos.'''
+fuente = "T5"
+pag = 83
+cita = '''caminos inviables'''
+
+[[nota]]
+id = "gestion-proyectos-096"
+tema = "pruebas"
+p = '''Unas pruebas recorren 8 de las 10 ramas de un programa. ¿Cuál es su índice de efectividad?'''
+r = '''0,8: lo probado dividido entre lo que habría que probar.'''
+fuente = "T5"
+pag = 87
+cita = '''cobertura de los casos de prueba para una estrategia'''
+examen = '''E14B | Problema 5'''
+
+[[nota]]
+id = "gestion-proyectos-097"
+tema = "pruebas"
+p = '''¿Qué es el análisis de valores límite (<i>boundary value analysis</i>)?'''
+r = '''Probar los extremos del rango válido y los valores justo fuera. Para edades de 18 a 65: 17, 18, 65 y 66.'''
+fuente = "T5"
+pag = 125
+cita = '''se prueban los valores límite y valores fuera de'''
+
+[[nota]]
+id = "gestion-proyectos-098"
+tema = "pruebas"
+p = '''¿Qué diferencia hay entre una prueba de carga (<i>load</i>) y una de tensión (<i>stress</i>)?'''
+r = '''La de carga simula un uso real. La de tensión lo aumenta hasta que el sistema falla.'''
+fuente = "T5"
+pag = 128
+cita = '''se aumenta la carga hasta el punto de ruptura para determinar la'''
+
+[[nota]]
+id = "gestion-proyectos-099"
+tema = "web"
+p = '''¿Por qué no conviene una web con una capa (<i>stratum</i>) muy alta?'''
+r = '''Porque la navegación es muy lineal e incómoda. Es aceptable si se busca un recorrido fijo, como en una lección.'''
+fuente = "T5"
+pag = 114
+cita = '''Una aplicación web con una alta capa posee una navegación incómoda, al'''
+examen = '''E12 | Problema 6'''
+
+[[nota]]
+id = "gestion-proyectos-100"
+tema = "web"
+p = '''¿Qué problema tiene un menú web muy amplio, y cuál uno muy profundo?'''
+r = '''En el amplio, el usuario se pierde entre tantas opciones. En el profundo, tarda muchos pasos en llegar.'''
+fuente = "T5"
+pag = 117
+cita = '''los usuarios pueden perderse debido a la excesiva cantidad de contextos a los que puede'''
+examen = '''ET | Pregunta 18'''
+
+[[nota]]
+id = "gestion-proyectos-101"
+tema = "configuracion"
+p = '''¿Qué es una línea base (<i>baseline</i>)?'''
+r = '''Una versión revisada y aprobada que sirve de referencia. Solo se cambia mediante un proceso formal.'''
+fuente = "T6"
+pag = 1
+cita = '''Especificación o producto que se ha revisado y acordado formalmente'''
+ampliar = '''https://sebokwiki.org/wiki/Configuration_Baselines'''
+
+[[nota]]
+id = "gestion-proyectos-102"
+tema = "configuracion"
+p = '''¿En qué se diferencian una revisión y una variante de un elemento?'''
+r = '''La revisión sustituye a la versión anterior. La variante convive con ella, como la edición para otro sistema operativo.'''
+fuente = "T6"
+pag = 3
+cita = '''nueva versión de un elemento que sustituye a la versión anterior'''
+examen = '''E14B | Problema 6'''
+tags = ["sin-contrastar"]
+
+[[nota]]
+id = "gestion-proyectos-103"
+tema = "configuracion"
+p = '''¿Qué hace un comité de control de cambios (<i>change control board</i>)?'''
+r = '''Evalúa los cambios propuestos a una línea base y los aprueba o los rechaza.'''
+fuente = "T6"
+pag = 5
+cita = '''es la autoridad responsable de evaluar y aprobar o rechazar los'''
+ampliar = '''https://swebok.wikiworks.com/Chapter_6:_Software_Configuration_Management'''
