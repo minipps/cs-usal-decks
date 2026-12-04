@@ -1,0 +1,1213 @@
+mazo = "Matemáticas::Cálculo"
+
+[fuentes]
+L = "#APUNTES UNI/1Primero/Cálculo/tema1.pdf"
+FE = "#APUNTES UNI/1Primero/Cálculo/funciones_elementales.pdf"
+D = "#APUNTES UNI/1Primero/Cálculo/Calculo_diferencial.pdf"
+I = "#APUNTES UNI/1Primero/Cálculo/Calculo_integral.pdf"
+E = "#APUNTES UNI/1Primero/Cálculo/Ecuaciones_diferenciales_ordinarias.pdf"
+C = "#APUNTES UNI/1Primero/Cálculo/complejos.pdf"
+F = "#APUNTES UNI/1Primero/Cálculo/fourier.pdf"
+P1 = "#EJERCICIOS/Primero/Calculo/pruebas_1.pdf"
+P2 = "#EJERCICIOS/Primero/Calculo/pruebas_2.pdf"
+P3 = "#EJERCICIOS/Primero/Calculo/pruebas_3.pdf"
+
+
+[[nota]]
+id = "calculo-001"
+tema = "funciones"
+p = '''\(f: \mathbb{R} \to \mathbb{R}\), \(f(x) = x^2\) no es inyectiva ni epiyectiva. ¿Cómo hay que cambiar el dominio y el conjunto de llegada para que sea biyectiva?'''
+r = '''\(f: [0, \infty) \to [0, \infty)\) (o bien \((-\infty, 0] \to [0, \infty)\)). Recortar el dominio da la inyectividad; recortar la llegada, la epiyectividad.'''
+fuente = "L"
+pag = 3
+cita = '''tendríamos que cambiar el conjunto en el que está defini'''
+
+[[nota]]
+id = "calculo-002"
+tema = "funciones"
+p = '''¿Qué condición debe cumplir \(f\) para tener inversa, y cómo se relacionan las gráficas de \(f\) y \(f^{-1}\)?'''
+r = '''Debe ser inyectiva. Las gráficas son simétricas respecto de la recta \(y = x\).'''
+fuente = "L"
+pag = 8
+cita = '''son simétricas respecto de la recta'''
+
+[[nota]]
+id = "calculo-003"
+tema = "funciones"
+p = '''¿Qué debe cumplirse para poder formar \(g \circ f\) en todo el dominio de \(f\)?'''
+r = '''Que la imagen de \(f\) esté contenida en el dominio de \(g\). Si no, hay que restringir el dominio de \(f\).'''
+fuente = "L"
+pag = 7
+cita = '''Es necesario restringir el dominio de'''
+
+[[nota]]
+id = "calculo-004"
+tema = "funciones"
+p = '''¿Cómo se distinguen una función par (<i>even</i>) y una impar (<i>odd</i>), por fórmula y por gráfica?'''
+r = '''Par: \(f(-x) = f(x)\), simétrica respecto al eje de ordenadas. Impar: \(f(-x) = -f(x)\), simétrica respecto al origen.'''
+fuente = "L"
+pag = 5
+cita = '''su gráfica es simétrica respecto al origen de coordenadas'''
+
+[[nota]]
+id = "calculo-005"
+tema = "funciones"
+p = '''¿Cómo se escribe \(a^x\) usando solo la exponencial de base \(e\)?'''
+r = '''\(a^x = e^{x \log a}\)'''
+fuente = "FE"
+pag = 3
+cita = '''Su inversa se llama función logarítmica'''
+
+[[nota]]
+id = "calculo-006"
+tema = "limites"
+p = '''¿Influye el valor \(f(a)\) en \(\lim_{x \to a} f(x)\)?'''
+r = '''No. La función ni siquiera tiene que estar definida en \(a\): solo cuentan los puntos de un entorno reducido.'''
+fuente = "L"
+pag = 9
+cita = '''su valor en a no afecta al resultado'''
+
+[[nota]]
+id = "calculo-007"
+tema = "limites"
+p = '''¿Qué dice la definición \(\varepsilon\)–\(\delta\) de \(\lim_{x \to a} f(x) = L\)?'''
+r = '''Para todo \(\varepsilon \gt 0\) existe \(\delta \gt 0\) tal que si \(0 \lt |x - a| \lt \delta\), entonces \(|f(x) - L| \lt \varepsilon\).'''
+fuente = "L"
+pag = 9
+cita = '''para cada banda horizontal del plano'''
+
+[[nota]]
+id = "calculo-008"
+tema = "limites"
+p = '''¿Cuándo existe \(\lim_{x \to a} f(x)\) en términos de los límites laterales (<i>one-sided limits</i>)?'''
+r = '''Cuando existen los dos y son iguales.'''
+fuente = "L"
+pag = 11
+cita = '''permite concluir la existencia o no del límite de la función en el'''
+
+[[nota]]
+id = "calculo-009"
+tema = "limites"
+p = '''¿Por qué no existe \(\lim_{x \to 0} \frac{|x|}{x}\)?'''
+r = '''Porque por la derecha vale \(1\) y por la izquierda \(-1\).'''
+fuente = "L"
+pag = 11
+cita = '''la función f es constante e'''
+
+[[nota]]
+id = "calculo-010"
+tema = "limites"
+p = '''¿Cuáles son las siete indeterminaciones (<i>indeterminate forms</i>)?'''
+r = '''\(\infty - \infty,\; 0 \cdot \infty,\; \frac{0}{0},\; \frac{\infty}{\infty},\; 1^\infty,\; 0^0,\; \infty^0\)'''
+fuente = "L"
+pag = 13
+cita = '''Si no se produce ninguna de las indeterminaciones'''
+
+[[nota]]
+id = "calculo-011"
+tema = "limites"
+p = '''¿Qué dice la regla del sándwich (<i>squeeze theorem</i>)?'''
+r = '''Si \(f \le h \le g\) cerca de \(a\) y \(f\) y \(g\) tienden a \(L\), entonces \(h\) también tiende a \(L\).'''
+fuente = "L"
+pag = 14
+cita = '''Regla del sandwich'''
+
+[[nota]]
+id = "calculo-012"
+tema = "limites"
+p = '''\(\lim_{x \to \infty} \frac{\operatorname{sen}(e^x)}{x}\)'''
+r = '''\(0\): es una función acotada por otra que tiende a cero. No importa que \(\operatorname{sen}(e^x)\) no tenga límite.'''
+fuente = "P3"
+pag = 1
+cita = '''ya que es el producto de una función acotada'''
+examen = '''P3 | 10 de marzo de 2014, ejercicio 1b'''
+
+[[nota]]
+id = "calculo-013"
+tema = "limites"
+p = '''¿Cuánto vale \(\lim_{x \to 0} \frac{\operatorname{sen} x}{x}\)?'''
+r = '''\(1\)'''
+fuente = "D"
+pag = 15
+cita = '''donde se ha usado que'''
+
+[[nota]]
+id = "calculo-014"
+tema = "limites"
+p = '''Al calcular \(\lim_{x \to \infty} \frac{p(x)}{q(x)}\) con polinomios, ¿de qué depende el resultado?'''
+r = '''De los grados. Si son iguales, es el cociente de los coeficientes principales; si gana el denominador, \(0\); si gana el numerador, \(\pm\infty\).'''
+fuente = "L"
+pag = 14
+cita = '''Límites de funciones racionales'''
+
+[[nota]]
+id = "calculo-015"
+tema = "limites"
+p = '''¿Qué truco resuelve un \(\frac{0}{0}\) con raíces, como \(\lim_{x \to 3} \frac{\sqrt{8x+1} - 5}{x^2 - 9}\)?'''
+r = '''Multiplicar y dividir por el conjugado, \(\sqrt{8x+1} + 5\). Así se cancela el factor \(x - 3\) y queda \(\frac{2}{15}\).'''
+fuente = "P2"
+pag = 3
+cita = '''Calcular los siguientes límites'''
+examen = '''P3 | 22 de mayo de 2014, ejercicio 1a'''
+
+[[nota]]
+id = "calculo-016"
+tema = "limites"
+p = '''¿Cuánto vale \(\lim_{x \to \infty} \left(1 + \frac{k}{x}\right)^x\)?'''
+r = '''\(e^k\)'''
+fuente = "L"
+pag = 15
+cita = '''es una función tal que'''
+examen = '''P2 | 25 de marzo de 2013, ejercicio 1'''
+
+[[nota]]
+id = "calculo-017"
+tema = "limites"
+p = '''Si \(f \to 1\) y \(g \to \infty\), ¿qué fórmula rápida da \(\lim f^g\)?'''
+r = '''\(e^{\lim g\,(f - 1)}\)'''
+fuente = "L"
+pag = 15
+cita = '''es una función tal que'''
+examen = '''P2 | 25 de marzo de 2013, ejercicio 1'''
+
+[[nota]]
+id = "calculo-018"
+tema = "limites"
+p = '''¿Para qué valor de \(a\) existe \(\lim_{x \to -2} \frac{3x^2 + ax + a + 3}{x^2 + x - 2}\), y cuál es la idea?'''
+r = '''\(a = 15\). El denominador se anula en \(-2\), así que el numerador también debe anularse: \(15 - a = 0\).'''
+fuente = "P1"
+pag = 1
+cita = '''Encontrar los valores de a para que exista'''
+examen = '''P1 | Control 1, ejercicio 1'''
+
+[[nota]]
+id = "calculo-019"
+tema = "limites"
+p = '''¿Cómo se calculan \(m\) y \(n\) de una asíntota (<i>asymptote</i>) \(y = mx + n\) cuando \(x \to \infty\)?'''
+r = '''\(m = \lim \frac{f(x)}{x}\) y \(n = \lim\,(f(x) - mx)\). Si \(m = 0\), la asíntota es horizontal.'''
+fuente = "P1"
+pag = 8
+cita = '''Horizontales y oblicuas'''
+examen = '''P1 | 14 de junio de 2011, ejercicio 2'''
+
+[[nota]]
+id = "calculo-020"
+tema = "continuidad"
+p = '''¿Qué tres cosas hay que comprobar para que \(f\) sea continua en \(a\)?'''
+r = '''Que existe \(f(a)\), que existe \(\lim_{x \to a} f(x)\) y que coinciden.'''
+fuente = "L"
+pag = 15
+cita = '''es continua en a si se verifican'''
+
+[[nota]]
+id = "calculo-021"
+tema = "continuidad"
+p = '''\(f(x) = \frac{x^3 - 1}{x - 1}\) tiende a \(3\) cuando \(x \to 1\). ¿Es continua en \(1\)?'''
+r = '''No, porque \(f(1)\) no existe. La discontinuidad es evitable (<i>removable</i>): basta definir \(f(1) = 3\).'''
+fuente = "L"
+pag = 16
+cita = '''por tanto f no es continua en'''
+
+[[nota]]
+id = "calculo-022"
+tema = "continuidad"
+p = '''\(f(x) = e^{4x+1}\) si \(x \le 0\) y \((1 + 4x)^{1/x}\) si \(x \gt 0\). ¿Es continua en \(0\)?'''
+r = '''No. Por la izquierda tiende a \(e\) y por la derecha a \(e^4\).'''
+fuente = "P3"
+pag = 3
+cita = '''Para estudiar la continuidad en'''
+examen = '''P3 | 10 de marzo de 2014 (B), ejercicio 2'''
+
+[[nota]]
+id = "calculo-023"
+tema = "continuidad"
+p = '''\(f(x) = \frac{x}{1 - e^{1/x}}\) si \(x \ne 0\), \(f(0) = 0\). ¿Por qué conviene mirar los límites laterales en \(0\), y qué sale?'''
+r = '''Porque \(e^{1/x}\) tiende a \(\infty\) por la derecha y a \(0\) por la izquierda. Aun así \(f \to 0\) por ambos lados, luego es continua.'''
+fuente = "P3"
+pag = 5
+cita = '''Estudiar la continuidad en'''
+examen = '''P3 | 22 de mayo de 2014, ejercicio 2'''
+
+[[nota]]
+id = "calculo-024"
+tema = "continuidad"
+p = '''Si \(f\) es continua en \(a\) y \(f(a) \gt 0\), ¿qué se sabe de \(f\) cerca de \(a\)?'''
+r = '''Que es positiva en todo un intervalo abierto centrado en \(a\): conserva el signo.'''
+fuente = "L"
+pag = 17
+cita = '''existe un intervalo abierto centrado en a en el'''
+
+[[nota]]
+id = "calculo-025"
+tema = "continuidad"
+p = '''¿Qué dice el teorema de Weierstrass (<i>extreme value theorem</i>)?'''
+r = '''Una función continua en un intervalo cerrado \([a, b]\) alcanza un máximo y un mínimo absolutos.'''
+fuente = "L"
+pag = 17
+cita = '''Entonces f tiene un máximo'''
+
+[[nota]]
+id = "calculo-026"
+tema = "continuidad"
+p = '''Da una función continua en un intervalo acotado que no tenga máximo ni mínimo. ¿Qué hipótesis de Weierstrass falla?'''
+r = '''\(x^2\) en \((0, 1)\). Falla que el intervalo sea cerrado.'''
+fuente = "L"
+pag = 17
+cita = '''tiene mínimo pero no tiene máximo en'''
+
+[[nota]]
+id = "calculo-027"
+tema = "continuidad"
+p = '''\(1 - |x|\) alcanza su máximo en \((-1, 1)\), pero no se puede aplicar Weierstrass. ¿Es una contradicción?'''
+r = '''No. Weierstrass da una condición suficiente, no necesaria. Aquí el máximo es \(1\), en \(x = 0\).'''
+fuente = "P3"
+pag = 1
+cita = '''no podemos utilizar el teorema de Weierstrass porque el intervalo'''
+examen = '''P3 | 10 de marzo de 2014, ejercicio 3'''
+
+[[nota]]
+id = "calculo-028"
+tema = "continuidad"
+p = '''¿Qué dice el teorema de Bolzano?'''
+r = '''Si \(f\) es continua en \([a, b]\) y \(f(a)\) y \(f(b)\) tienen signos opuestos, existe \(c \in (a, b)\) con \(f(c) = 0\).'''
+fuente = "L"
+pag = 18
+cita = '''valores de signo contrario en los extremos de un intervalo cerrado'''
+
+[[nota]]
+id = "calculo-029"
+tema = "continuidad"
+p = '''¿Qué no dice el teorema de Bolzano sobre las raíces?'''
+r = '''Ni dónde están ni cuántas hay: solo asegura que existe al menos una.'''
+fuente = "L"
+pag = 18
+cita = '''sólo para asegurar su existencia'''
+
+[[nota]]
+id = "calculo-030"
+tema = "continuidad"
+p = '''¿Cómo se demuestra que \(x\,2^x = 3\) tiene una raíz entre \(0\) y \(2\)?'''
+r = '''Con Bolzano sobre \(f(x) = x\,2^x - 3\): es continua, \(f(0) = -3 \lt 0\) y \(f(2) = 5 \gt 0\).'''
+fuente = "P2"
+pag = 1
+cita = '''por el teorema de Bolzano existe al menos'''
+examen = '''P2 | 25 de marzo de 2013, ejercicio 2'''
+
+[[nota]]
+id = "calculo-031"
+tema = "derivadas"
+p = '''¿Cómo se define la derivada (<i>derivative</i>) de \(f\) en \(a\), y qué es geométricamente?'''
+r = '''\(f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}\): la pendiente de la recta tangente en \((a, f(a))\).'''
+fuente = "D"
+pag = 1
+cita = '''de la recta tangente a la curva'''
+
+[[nota]]
+id = "calculo-032"
+tema = "derivadas"
+p = '''¿Cuál es la ecuación de la recta tangente a \(y = f(x)\) en \(a\)?'''
+r = '''\(y - f(a) = f'(a)(x - a)\)'''
+fuente = "D"
+pag = 2
+cita = '''a la recta que pasa'''
+
+[[nota]]
+id = "calculo-033"
+tema = "derivadas"
+p = '''¿Qué implica qué: ser continua o ser derivable? Da el contraejemplo del recíproco.'''
+r = '''Derivable implica continua. Al revés no: \(|x|\) es continua en \(0\) pero no derivable.'''
+fuente = "D"
+pag = 2
+cita = '''El recíproco del teorema anterior no es cierto en general'''
+
+[[nota]]
+id = "calculo-034"
+tema = "derivadas"
+p = '''\(|x|\) no es derivable en \(0\). ¿Lo es \(\sqrt{|x|^3}\)?'''
+r = '''Sí, con derivada \(0\). El cociente incremental es \(\pm\sqrt{|h|}\), que tiende a \(0\) por ambos lados.'''
+fuente = "P2"
+pag = 1
+cita = '''Las derivadas laterales existen y son iguales'''
+examen = '''P2 | 25 de marzo de 2013, ejercicio 3'''
+
+[[nota]]
+id = "calculo-035"
+tema = "derivadas"
+p = '''¿Cuál es la derivada de un cociente \(\frac{f}{g}\)?'''
+r = '''\(\frac{f'g - fg'}{g^2}\)'''
+fuente = "D"
+pag = 3
+cita = '''Si f y g son funciones derivables en A'''
+
+[[nota]]
+id = "calculo-036"
+tema = "derivadas"
+p = '''¿Qué dice la regla de la cadena (<i>chain rule</i>)?'''
+r = '''\((g \circ f)'(x) = g'(f(x))\,f'(x)\)'''
+fuente = "D"
+pag = 4
+cita = '''Regla de la cadena'''
+
+[[nota]]
+id = "calculo-037"
+tema = "derivadas"
+p = '''¿Cuánto vale la derivada de \(f^{-1}\) en el punto \(f(x)\)?'''
+r = '''\(\frac{1}{f'(x)}\), siempre que \(f'(x) \ne 0\).'''
+fuente = "D"
+pag = 5
+cita = '''Derivada de la función inversa'''
+
+[[nota]]
+id = "calculo-038"
+tema = "derivadas"
+p = '''¿Cómo se deduce que \((\log y)' = \frac{1}{y}\) a partir de la exponencial?'''
+r = '''El logaritmo es la inversa de \(e^x\), así que su derivada es \(\frac{1}{e^{\log y}} = \frac{1}{y}\).'''
+fuente = "D"
+pag = 5
+cita = '''Usando la derivada de la función exponencial'''
+
+[[nota]]
+id = "calculo-039"
+tema = "derivadas"
+p = '''¿Por qué no se puede derivar \(x^{\log x}\) ni con la regla de \(x^k\) ni con la de \(a^x\), y qué se hace?'''
+r = '''Porque varían la base y el exponente. Se toman logaritmos (derivación logarítmica): \(f'(x) = x^{\log x}\,\frac{2 \log x}{x}\).'''
+fuente = "D"
+pag = 5
+cita = '''Derivación logarítmica'''
+examen = '''P2 | 25 de marzo de 2013, ejercicio 4'''
+
+[[nota]]
+id = "calculo-040"
+tema = "derivadas"
+p = '''Derivada de \(\operatorname{arctg}(x)\)'''
+r = '''\(\frac{1}{1 + x^2}\)'''
+fuente = "D"
+pag = 6
+cita = '''Derivadas de funciones particulares'''
+examen = '''P3 | 4 de junio de 2014, ejercicio 1a'''
+
+[[nota]]
+id = "calculo-041"
+tema = "derivadas"
+p = '''Derivada de \(\operatorname{arcsen}(x)\)'''
+r = '''\(\frac{1}{\sqrt{1 - x^2}}\)'''
+fuente = "D"
+pag = 5
+cita = '''se obtiene la derivada de su inversa'''
+examen = '''P1 | 14 de junio de 2011, ejercicio 1a'''
+
+[[nota]]
+id = "calculo-042"
+tema = "derivadas"
+p = '''Derivada de \(\operatorname{tg}(x)\), en sus dos formas'''
+r = '''\(\frac{1}{\cos^2 x} = 1 + \operatorname{tg}^2 x\)'''
+fuente = "D"
+pag = 4
+cita = '''Utilizando la fórmula para derivar cocientes'''
+
+[[nota]]
+id = "calculo-043"
+tema = "derivadas"
+p = '''Derivada de \(a^x\)'''
+r = '''\(a^x \log a\)'''
+fuente = "D"
+pag = 6
+cita = '''Derivadas de funciones particulares'''
+
+[[nota]]
+id = "calculo-044"
+tema = "derivadas"
+p = '''¿Cómo se halla \(y'\) si \(y\) está definida implícitamente, por ejemplo por \(x^2 + y^2 = 1\)?'''
+r = '''Se deriva la igualdad respecto a \(x\) tratando \(y\) como función: \(2x + 2y\,y' = 0\), luego \(y' = -\frac{x}{y}\).'''
+fuente = "P1"
+pag = 1
+cita = '''Calcular la primera derivada de la función y definida'''
+examen = '''P1 | Control 1, ejercicio 3'''
+
+[[nota]]
+id = "calculo-045"
+tema = "extremos"
+p = '''¿Qué cumple la derivada en un extremo relativo interior donde \(f\) es derivable? ¿Vale el recíproco?'''
+r = '''\(f'(x_0) = 0\). El recíproco no vale: \(x^3\) en \(0\) tiene derivada nula y no es extremo.'''
+fuente = "D"
+pag = 8
+cita = '''pero que no sean ni máximos ni'''
+
+[[nota]]
+id = "calculo-046"
+tema = "extremos"
+p = '''¿Puede haber un extremo relativo donde no existe la derivada?'''
+r = '''Sí: \(|x|\) tiene un mínimo en \(0\).'''
+fuente = "D"
+pag = 8
+cita = '''Pueden existir extremos relativos en puntos en los que la función no sea'''
+
+[[nota]]
+id = "calculo-047"
+tema = "extremos"
+p = '''¿Qué dice el teorema de Rolle?'''
+r = '''Si \(f\) es continua en \([a, b]\), derivable en \((a, b)\) y \(f(a) = f(b)\), existe \(x_0 \in (a, b)\) con \(f'(x_0) = 0\).'''
+fuente = "D"
+pag = 8
+cita = '''una función continua en [a, b] y derivable en (a, b), con'''
+
+[[nota]]
+id = "calculo-048"
+tema = "extremos"
+p = '''¿Qué dice el teorema del valor medio de Lagrange (<i>mean value theorem</i>), en palabras?'''
+r = '''En algún punto interior, la tangente es paralela a la recta que une los extremos: \(f'(x_0) = \frac{f(b) - f(a)}{b - a}\).'''
+fuente = "D"
+pag = 8
+cita = '''del valor medio de Lagrange'''
+
+[[nota]]
+id = "calculo-049"
+tema = "extremos"
+p = '''¿Por qué Rolle es un caso particular del teorema del valor medio?'''
+r = '''Porque si \(f(a) = f(b)\), la pendiente \(\frac{f(b) - f(a)}{b - a}\) vale \(0\).'''
+fuente = "D"
+pag = 8
+cita = '''del valor medio de Lagrange'''
+
+[[nota]]
+id = "calculo-050"
+tema = "extremos"
+p = '''Si \(f'(x_0) = 0\), ¿qué indica el signo de \(f''(x_0)\)?'''
+r = '''\(f'' \gt 0\): mínimo relativo. \(f'' \lt 0\): máximo relativo. Si es \(0\), no decide.'''
+fuente = "D"
+pag = 10
+cita = '''Condiciones suficientes de extremo relativo'''
+
+[[nota]]
+id = "calculo-051"
+tema = "extremos"
+p = '''Si se anulan \(f'(x_0)\), \(f''(x_0)\) y quizá más derivadas, ¿cómo se decide qué ocurre en \(x_0\)?'''
+r = '''Con la primera derivada no nula. De orden par: extremo (mínimo si es positiva, máximo si es negativa). De orden impar: no hay extremo.'''
+fuente = "D"
+pag = 10
+cita = '''Si la primera derivada no nula de'''
+
+[[nota]]
+id = "calculo-052"
+tema = "extremos"
+p = '''¿Cómo se hallan los extremos absolutos de una función continua en \([a, b]\)?'''
+r = '''Se evalúa \(f\) en \(a\), en \(b\) y en los puntos críticos, y se comparan los valores.'''
+fuente = "D"
+pag = 11
+cita = '''el mayor de los valores obtenidos'''
+examen = '''P2 | 25 de marzo de 2013, ejercicio 5'''
+
+[[nota]]
+id = "calculo-053"
+tema = "extremos"
+p = '''Al buscar extremos absolutos en \([a, b]\), ¿hace falta clasificar los puntos críticos?'''
+r = '''No, solo importa cuánto vale \(f\) en ellos.'''
+fuente = "D"
+pag = 12
+cita = '''no es necesario estudiar si los puntos críticos'''
+
+[[nota]]
+id = "calculo-054"
+tema = "extremos"
+p = '''Según los apuntes, ¿qué distingue a una función convexa (<i>convex</i>) de una cóncava respecto a su tangente?'''
+r = '''La convexa queda por encima de la tangente (\(f'' \gt 0\)); la cóncava, por debajo (\(f'' \lt 0\)).'''
+fuente = "D"
+pag = 12
+cita = '''Concavidad y convexidad'''
+
+[[nota]]
+id = "calculo-055"
+tema = "extremos"
+p = '''Si \(f''(x_0) = 0\), ¿qué basta para asegurar un punto de inflexión (<i>inflection point</i>)?'''
+r = '''Que \(f^{(3)}(x_0) \ne 0\), o que \(f''\) cambie de signo en \(x_0\).'''
+fuente = "D"
+pag = 13
+cita = '''f tiene una inflexión en'''
+examen = '''P1 | Control 2, ejercicio 1c'''
+
+[[nota]]
+id = "calculo-056"
+tema = "extremos"
+p = '''¿Dónde tiene sus puntos de inflexión \(f(x) = \frac{8}{x^2 + 4}\), y cuál es su máximo?'''
+r = '''En \(x = \pm\frac{2}{\sqrt{3}}\). El máximo es \(f(0) = 2\).'''
+fuente = "D"
+pag = 13
+cita = '''son puntos de inflexión'''
+examen = '''P2 | 3 de junio de 2013, ejercicio 3'''
+
+[[nota]]
+id = "calculo-057"
+tema = "lhopital"
+p = '''¿A qué indeterminaciones se aplica directamente la regla de L'Hôpital?'''
+r = '''Solo a \(\frac{0}{0}\) y \(\frac{\infty}{\infty}\). Las demás hay que transformarlas antes.'''
+fuente = "D"
+pag = 15
+cita = '''se aplica a la resolución de indeterminaciones de los tipos'''
+
+[[nota]]
+id = "calculo-058"
+tema = "lhopital"
+p = '''Si no existe \(\lim \frac{f'}{g'}\), ¿se puede concluir que no existe \(\lim \frac{f}{g}\)?'''
+r = '''No, solo que L'Hôpital no es aplicable. Ejemplo: \(\frac{x + \operatorname{sen} x}{x} \to 1\) cuando \(x \to \infty\), pero \(1 + \cos x\) no tiene límite.'''
+fuente = "D"
+pag = 15
+cita = '''Si el límite del cociente de las derivadas no existe'''
+
+[[nota]]
+id = "calculo-059"
+tema = "lhopital"
+p = '''¿Cómo se prepara \(0 \cdot \infty\), como \(x^a \log x\) cuando \(x \to 0^+\), para usar L'Hôpital? ¿Cuánto da si \(a \gt 0\)?'''
+r = '''Se pasa un factor al denominador: \(\frac{\log x}{x^{-a}}\). Da \(0\).'''
+fuente = "D"
+pag = 15
+cita = '''también se puede aplicar a indeterminaciones del tipo'''
+examen = '''P2 | 6 de mayo de 2013, ejercicio 1a'''
+
+[[nota]]
+id = "calculo-060"
+tema = "lhopital"
+p = '''¿Cómo se resuelven \(1^\infty\), \(0^0\) e \(\infty^0\) con L'Hôpital?'''
+r = '''Se toman logaritmos, se calcula \(\log L\) y al final se deshace: \(L = e^{\log L}\).'''
+fuente = "D"
+pag = 15
+cita = '''Tomando logaritmos, las de los tipos'''
+
+[[nota]]
+id = "calculo-061"
+tema = "lhopital"
+p = '''¿Cuánto vale \(\lim_{x \to +\infty} x^{1/x}\)?'''
+r = '''\(1\), porque \(\frac{\log x}{x} \to 0\).'''
+fuente = "D"
+pag = 15
+cita = '''es una indeterminación de la forma'''
+examen = '''P2 | 24 de junio de 2013, ejercicio 1b'''
+
+[[nota]]
+id = "calculo-062"
+tema = "lhopital"
+p = '''¿Cómo se transforma \(\lim_{x \to 0} \left(\frac{1}{x} - \frac{1}{e^x - 1}\right)\) para aplicar L'Hôpital?'''
+r = '''Se hace la resta para tener un \(\frac{0}{0}\): \(\frac{e^x - 1 - x}{x(e^x - 1)}\). El límite es \(\frac{1}{2}\).'''
+fuente = "P2"
+pag = 5
+cita = '''Hacemos la suma y la transformamos en una'''
+examen = '''P2 | 6 de mayo de 2013, ejercicio 1b'''
+
+[[nota]]
+id = "calculo-063"
+tema = "taylor"
+p = '''¿Qué caracteriza al polinomio de Taylor de orden \(n\) de \(f\) en \(a\)?'''
+r = '''Es el único de grado \(\le n\) cuyo valor y cuyas \(n\) primeras derivadas en \(a\) coinciden con los de \(f\).'''
+fuente = "D"
+pag = 17
+cita = '''es el único polinomio de grado menor o igual que n'''
+
+[[nota]]
+id = "calculo-064"
+tema = "taylor"
+p = '''¿Cuál es el coeficiente de \((x - a)^k\) en el polinomio de Taylor de \(f\) en \(a\)?'''
+r = '''\(\frac{f^{(k)}(a)}{k!}\)'''
+fuente = "D"
+pag = 17
+cita = '''polinomio de Taylor'''
+
+[[nota]]
+id = "calculo-065"
+tema = "taylor"
+p = '''¿Qué es geométricamente el polinomio de Taylor de orden 1?'''
+r = '''La recta tangente.'''
+fuente = "D"
+pag = 17
+cita = '''es precisamente la recta tangente a la gráfica de f'''
+
+[[nota]]
+id = "calculo-066"
+tema = "taylor"
+p = '''Desarrollo de Taylor de \(e^x\) en \(0\)'''
+r = '''\(1 + x + \frac{x^2}{2!} + \frac{x^3}{3!} + \cdots\)'''
+fuente = "D"
+pag = 17
+cita = '''se obtienen los polinomios'''
+
+[[nota]]
+id = "calculo-067"
+tema = "taylor"
+p = '''Desarrollo de Taylor de \(\operatorname{sen} x\) en \(0\)'''
+r = '''\(x - \frac{x^3}{3!} + \frac{x^5}{5!} - \cdots\) (solo potencias impares)'''
+fuente = "D"
+pag = 18
+cita = '''se obtienen los polinomios de Taylor'''
+
+[[nota]]
+id = "calculo-068"
+tema = "taylor"
+p = '''Desarrollo de Taylor de \(\cos x\) en \(0\)'''
+r = '''\(1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \cdots\) (solo potencias pares)'''
+fuente = "D"
+pag = 18
+cita = '''Los polinomios de Taylor de'''
+examen = '''P3 | 22 de mayo de 2014 (segunda prueba), ejercicio 3a'''
+
+[[nota]]
+id = "calculo-069"
+tema = "taylor"
+p = '''¿Qué forma tiene el resto de Lagrange (<i>Lagrange remainder</i>) de orden \(n\)?'''
+r = '''\(\frac{f^{(n+1)}(c)}{(n+1)!}(x - a)^{n+1}\), con \(c\) entre \(a\) y \(x\). Es "un término más" evaluado en un punto intermedio.'''
+fuente = "D"
+pag = 19
+cita = '''tomar un término más del polinomio de Taylor en'''
+
+[[nota]]
+id = "calculo-070"
+tema = "taylor"
+p = '''Si el resto de Lagrange depende de un \(c\) desconocido, ¿para qué sirve?'''
+r = '''Para acotar el error: basta con una cota de \(|f^{(n+1)}|\) entre \(a\) y \(x\).'''
+fuente = "D"
+pag = 20
+cita = '''La aproximación sólo es útil si es posible conocer una cota del error cometido'''
+
+[[nota]]
+id = "calculo-071"
+tema = "taylor"
+p = '''Al aproximar \(\operatorname{sen}(0{,}1)\) con Taylor de orden 3 en \(0\), ¿cómo se acota el error?'''
+r = '''\(\left|\frac{\operatorname{sen}(c)}{4!}\,0{,}1^4\right| \le \frac{1}{24 \cdot 10^4} \lt 10^{-5}\)'''
+fuente = "P1"
+pag = 3
+cita = '''para el error acotaremos el resto de Lagrange correspondiente'''
+examen = '''P1 | Control 2, ejercicio 2'''
+
+[[nota]]
+id = "calculo-072"
+tema = "taylor"
+p = '''Si \(f(x) = 2 + 5(x - 3)^2 + o((x - 3)^2)\), ¿qué ocurre en \(x = 3\)?'''
+r = '''Hay un mínimo relativo. Al comparar con Taylor, \(f'(3) = 0\) y \(f''(3) = 10 \gt 0\).'''
+fuente = "P2"
+pag = 5
+cita = '''Comparando con el desarrollo dado'''
+examen = '''P2 | 6 de mayo de 2013, ejercicio 2'''
+
+[[nota]]
+id = "calculo-073"
+tema = "taylor"
+p = '''¿Tiene \(g(x) = 1 + x^7 \log(1 + x)\) un extremo o una inflexión en \(0\)? Responde sin derivar ocho veces.'''
+r = '''Un mínimo relativo. Como \(\log(1+x) = x - \cdots\), queda \(g(x) = 1 + x^8 - \cdots\): el primer término es de orden par y positivo.'''
+fuente = "P2"
+pag = 9
+cita = '''Tiene g(x) un extremo relativo o un punto de inflexión en'''
+examen = '''P2 | 3 de junio de 2013, ejercicio 2'''
+
+[[nota]]
+id = "calculo-074"
+tema = "primitivas"
+p = '''¿En qué se diferencian dos primitivas (<i>antiderivatives</i>) de una misma función en un intervalo?'''
+r = '''En una constante.'''
+fuente = "I"
+pag = 21
+cita = '''Dos primitivas cualesquiera de una misma función difieren en una constante'''
+
+[[nota]]
+id = "calculo-075"
+tema = "primitivas"
+p = '''¿De qué regla de derivación sale la integración por partes, y cuál es la fórmula?'''
+r = '''De la derivada del producto: \(\int u\,dv = uv - \int v\,du\).'''
+fuente = "I"
+pag = 2
+cita = '''por la regla de la derivada de un producto tenemos'''
+
+[[nota]]
+id = "calculo-076"
+tema = "primitivas"
+p = '''¿De qué regla de derivación sale el cambio de variable (<i>substitution</i>)?'''
+r = '''De la regla de la cadena.'''
+fuente = "I"
+pag = 2
+cita = '''por la regla de la cadena'''
+
+[[nota]]
+id = "calculo-077"
+tema = "primitivas"
+p = '''¿Cómo se integra por partes una función sin producto aparente, como \(\log x\) o \(\operatorname{arctg} x\)?'''
+r = '''Tomando \(dv = dx\). Por ejemplo, \(\int \log x\,dx = x \log x - x + C\).'''
+fuente = "P2"
+pag = 5
+cita = '''Integramos por partes'''
+examen = '''P2 | 6 de mayo de 2013, ejercicio 3a'''
+
+[[nota]]
+id = "calculo-078"
+tema = "primitivas"
+p = '''\(\int \cos^2 x\,dx\): ¿qué identidad evita integrar por partes?'''
+r = '''\(\cos^2 x = \frac{1 + \cos 2x}{2}\)'''
+fuente = "I"
+pag = 10
+cita = '''Otra fórmula útil en el cálculo de integrales de productos'''
+
+[[nota]]
+id = "calculo-079"
+tema = "primitivas"
+p = '''¿Qué se hace primero al integrar \(\frac{P(x)}{Q(x)}\) si el grado de \(P\) no es menor que el de \(Q\)?'''
+r = '''Dividir los polinomios. Solo el resto sobre \(Q\) se descompone en fracciones simples (<i>partial fractions</i>).'''
+fuente = "I"
+pag = 4
+cita = '''descomponiendo la función racional en fracciones'''
+
+[[nota]]
+id = "calculo-080"
+tema = "primitivas"
+p = '''¿Qué términos aporta un factor \((x - a)^3\) del denominador a las fracciones simples?'''
+r = '''\(\frac{A}{x - a} + \frac{B}{(x - a)^2} + \frac{C}{(x - a)^3}\)'''
+fuente = "I"
+pag = 5
+cita = '''es producto de factores lineales con multiplicidad mayor o igual que 1'''
+
+[[nota]]
+id = "calculo-081"
+tema = "primitivas"
+p = '''¿Qué numerador lleva un factor cuadrático irreducible en las fracciones simples?'''
+r = '''Uno de grado 1: \(\frac{Ax + B}{ax^2 + bx + c}\).'''
+fuente = "I"
+pag = 5
+cita = '''factores cuadráticos irreducibles distintos'''
+examen = '''P2 | 6 de mayo de 2013, ejercicio 3b'''
+
+[[nota]]
+id = "calculo-082"
+tema = "primitivas"
+p = '''¿Qué cambio sirve siempre para una función racional de \(\operatorname{sen} x\) y \(\cos x\)?'''
+r = '''\(t = \operatorname{tg}\frac{x}{2}\)'''
+fuente = "I"
+pag = 8
+cita = '''siendo R(u, v) una función racional en u y v'''
+
+[[nota]]
+id = "calculo-083"
+tema = "primitivas"
+p = '''¿Qué cambio conviene en \(\int R(\operatorname{sen} x, \cos x)\,dx\) si \(R\) es impar en \(\cos x\)?'''
+r = '''\(\operatorname{sen} x = t\), porque el coseno sobrante forma \(dt = \cos x\,dx\). Si es impar en el seno, \(\cos x = t\).'''
+fuente = "I"
+pag = 9
+cita = '''una función racional en u y v, impar en v'''
+examen = '''P2 | 6 de mayo de 2013 (B), ejercicio 3b'''
+
+[[nota]]
+id = "calculo-084"
+tema = "primitivas"
+p = '''¿Qué cambio elimina la raíz en \(\sqrt{a^2 - x^2}\)? ¿Y en \(\sqrt{a^2 + x^2}\)?'''
+r = '''\(x = a \operatorname{sen} t\) y \(x = a \operatorname{tg} t\), respectivamente.'''
+fuente = "I"
+pag = 14
+cita = '''Integrales reducibles a trigonométricas'''
+examen = '''P1 | 14 de junio de 2011, ejercicio 3b'''
+
+[[nota]]
+id = "calculo-085"
+tema = "primitivas"
+p = '''¿Qué cambio resuelve \(\int \frac{dx}{\sqrt[3]{x} + \sqrt[4]{x}}\)?'''
+r = '''\(x = t^{12}\): se usa el mínimo común múltiplo de los índices para eliminar todas las raíces.'''
+fuente = "I"
+pag = 12
+cita = '''hacemos el cambio'''
+
+[[nota]]
+id = "calculo-086"
+tema = "integral-definida"
+p = '''¿Cuándo es una función acotada integrable Riemann en \([a, b]\)?'''
+r = '''Cuando su integral superior (ínfimo de las sumas superiores) coincide con la inferior (supremo de las inferiores).'''
+fuente = "I"
+pag = 20
+cita = '''Se llaman integral superior e integral'''
+
+[[nota]]
+id = "calculo-087"
+tema = "integral-definida"
+p = '''¿Es necesario que \(f\) sea continua para que sea integrable en \([a, b]\)?'''
+r = '''No. Es suficiente, pero también basta con que sea monótona.'''
+fuente = "I"
+pag = 21
+cita = '''Si f es monótona'''
+
+[[nota]]
+id = "calculo-088"
+tema = "integral-definida"
+p = '''¿Qué dice el teorema fundamental del cálculo?'''
+r = '''Si \(f\) es continua en \([a, b]\), \(F(x) = \int_a^x f\) es una primitiva de \(f\): \(F' = f\).'''
+fuente = "I"
+pag = 21
+cita = '''Teorema fundamental del cálculo integral'''
+
+[[nota]]
+id = "calculo-089"
+tema = "integral-definida"
+p = '''¿Qué dice la regla de Barrow?'''
+r = '''Si \(\psi\) es una primitiva de la función continua \(f\), \(\int_a^b f = \psi(b) - \psi(a)\).'''
+fuente = "I"
+pag = 22
+cita = '''Regla de Barrow'''
+
+[[nota]]
+id = "calculo-090"
+tema = "integral-definida"
+p = '''¿Qué dice el teorema del valor medio integral para una función continua?'''
+r = '''Que existe \(c\) con \(f(c) = \frac{1}{b - a} \int_a^b f\): la función alcanza su valor promedio.'''
+fuente = "I"
+pag = 21
+cita = '''Teorema del valor medio'''
+
+[[nota]]
+id = "calculo-091"
+tema = "integral-definida"
+p = '''Al hacer un cambio de variable en una integral definida, ¿qué no hay que olvidar?'''
+r = '''Cambiar los límites: \(\int_{g(a)}^{g(b)} f(x)\,dx = \int_a^b f(g(t))\,g'(t)\,dt\).'''
+fuente = "I"
+pag = 22
+cita = '''Fórmula de cambio de variables'''
+
+[[nota]]
+id = "calculo-092"
+tema = "integral-definida"
+p = '''¿Cómo se calcula el área entre \(y = f(x)\) e \(y = g(x)\) en \([a, b]\)?'''
+r = '''\(\int_a^b |f(x) - g(x)|\,dx\). Hay que partir el intervalo donde las curvas se cortan.'''
+fuente = "I"
+pag = 23
+cita = '''el área de la región plana limitada por las curvas'''
+examen = '''P1 | Control 3, ejercicio 1'''
+
+[[nota]]
+id = "calculo-093"
+tema = "integral-definida"
+p = '''¿Por qué \(\int_a^b f\) puede valer \(0\) aunque el área entre la curva y el eje no sea nula?'''
+r = '''Porque lo que queda bajo el eje cuenta como negativo. El área es \(\int_a^b |f|\).'''
+fuente = "I"
+pag = 23
+cita = '''Se llama área de A al número'''
+
+[[nota]]
+id = "calculo-094"
+tema = "integrales-impropias"
+p = '''¿Qué dos situaciones hacen impropia (<i>improper</i>) una integral?'''
+r = '''Que el intervalo no esté acotado (primera especie) o que la función no esté acotada en él (segunda especie).'''
+fuente = "I"
+pag = 27
+cita = '''se denominan de primera especie'''
+
+[[nota]]
+id = "calculo-095"
+tema = "integrales-impropias"
+p = '''¿Cómo se define \(\int_a^{+\infty} f(x)\,dx\)?'''
+r = '''\(\lim_{s \to +\infty} \int_a^s f(x)\,dx\). Converge si ese límite existe y es finito.'''
+fuente = "I"
+pag = 27
+cita = '''se dice que f no es integrable en sentido impropio en'''
+
+[[nota]]
+id = "calculo-096"
+tema = "integrales-impropias"
+p = '''¿Para qué \(p\) converge \(\int_1^{\infty} \frac{dx}{x^p}\)? ¿Y \(\int_0^1 \frac{dx}{x^p}\)?'''
+r = '''La primera, si \(p \gt 1\); la segunda, si \(p \lt 1\). Con \(p = 1\) divergen las dos.'''
+fuente = "P1"
+pag = 6
+cita = '''Criterio de comparación directa'''
+examen = '''P1 | Control 3, ejercicio 2'''
+
+[[nota]]
+id = "calculo-097"
+tema = "integrales-impropias"
+p = '''¿Qué dice el criterio de comparación por paso al límite (<i>limit comparison test</i>) si \(\frac{f}{g} \to L\) con \(L \ne 0, \infty\)?'''
+r = '''Que, para funciones positivas, \(\int f\) e \(\int g\) tienen el mismo carácter: convergen las dos o divergen las dos.'''
+fuente = "P1"
+pag = 6
+cita = '''Las dos integrales tienen el mismo carácter'''
+examen = '''P1 | Control 3, ejercicio 2'''
+
+[[nota]]
+id = "calculo-098"
+tema = "integrales-impropias"
+p = '''¿Qué se hace si una integral impropia tiene varios puntos críticos, como \(0\) e \(\infty\)?'''
+r = '''Se parte en integrales con un solo punto crítico cada una. Converge si convergen todas.'''
+fuente = "P1"
+pag = 5
+cita = '''en cada una de ellas sólo haya un punto crítico'''
+examen = '''P1 | Control 3, ejercicio 2'''
+
+[[nota]]
+id = "calculo-099"
+tema = "integrales-impropias"
+p = '''¿Converge \(\int_1^2 \frac{dx}{x \log^2 x}\)?'''
+r = '''No. Una primitiva es \(-\frac{1}{\log x}\), que tiende a \(-\infty\) cuando \(x \to 1^+\).'''
+fuente = "P2"
+pag = 9
+cita = '''Estudiar la convergencia de las siguientes integrales impropias'''
+examen = '''P2 | 3 de junio de 2013, ejercicio 4a'''
+
+[[nota]]
+id = "calculo-100"
+tema = "integrales-impropias"
+p = '''¿Cuánto vale \(\int_0^\infty x^3 e^{-x^2}\,dx\), y qué cambio la simplifica?'''
+r = '''\(\frac{1}{2}\). Con \(t = x^2\) queda \(\frac{1}{2} \int_0^\infty t\,e^{-t}\,dt\), que sale por partes.'''
+fuente = "P3"
+pag = 6
+cita = '''Calcular la siguiente integral impropia'''
+examen = '''P3 | 22 de mayo de 2014 (segunda prueba), ejercicio 4'''
+
+[[nota]]
+id = "calculo-101"
+tema = "ecuaciones-diferenciales"
+p = '''¿Qué es el orden de una ecuación diferencial (<i>ODE</i>)?'''
+r = '''El mayor orden de las derivadas que aparecen en ella.'''
+fuente = "E"
+pag = 1
+cita = '''es el mayor de los órdenes de las derivadas'''
+
+[[nota]]
+id = "calculo-102"
+tema = "ecuaciones-diferenciales"
+p = '''¿Qué añade un problema de Cauchy (<i>initial value problem</i>) a una ecuación diferencial, y para qué?'''
+r = '''Condiciones iniciales, como \(y(x_0) = y_0\), para elegir una de sus infinitas soluciones.'''
+fuente = "E"
+pag = 1
+cita = '''problema de valor inicial'''
+
+[[nota]]
+id = "calculo-103"
+tema = "ecuaciones-diferenciales"
+p = '''¿Cómo se resuelve una ecuación de variables separables (<i>separable</i>)?'''
+r = '''Se deja todo lo de \(y\) a un lado y lo de \(x\) al otro, \(g(y)\,dy = f(x)\,dx\), y se integra.'''
+fuente = "E"
+pag = 2
+cita = '''se obtiene integrando la igualdad anterior'''
+
+[[nota]]
+id = "calculo-104"
+tema = "ecuaciones-diferenciales"
+p = '''¿Cómo se comprueba que \(P\,dx + Q\,dy = 0\) es exacta (<i>exact</i>)?'''
+r = '''\(\frac{\partial P}{\partial y} = \frac{\partial Q}{\partial x}\) (en un rectángulo, con derivadas parciales continuas).'''
+fuente = "E"
+pag = 3
+cita = '''Criterio de exactitud'''
+
+[[nota]]
+id = "calculo-105"
+tema = "ecuaciones-diferenciales"
+p = '''Si \(P\,dx + Q\,dy = 0\) es exacta, ¿qué función se busca y cuál es la solución?'''
+r = '''Una \(F\) con \(F_x = P\) y \(F_y = Q\). La solución es \(F(x, y) = C\).'''
+fuente = "E"
+pag = 3
+cita = '''define implícitamente una solución general'''
+examen = '''P3 | 4 de junio de 2014, ejercicio 5b'''
+
+[[nota]]
+id = "calculo-106"
+tema = "ecuaciones-diferenciales"
+p = '''En una ecuación exacta, tras integrar \(P\) respecto a \(x\), ¿por qué se suma \(\phi(y)\) y no una constante?'''
+r = '''Porque al derivar respecto a \(x\) desaparece cualquier función de \(y\). Se determina imponiendo \(F_y = Q\).'''
+fuente = "E"
+pag = 3
+cita = '''se deriva la ecuación anterior con respecto a'''
+
+[[nota]]
+id = "calculo-107"
+tema = "ecuaciones-diferenciales"
+p = '''¿Cómo se reconoce una ecuación homogénea de primer orden y qué cambio la resuelve?'''
+r = '''Se puede escribir como \(y' = f\!\left(\frac{y}{x}\right)\). Con \(y = x\,u\) pasa a ser de variables separadas.'''
+fuente = "E"
+pag = 4
+cita = '''que es de variables separadas'''
+
+[[nota]]
+id = "calculo-108"
+tema = "ecuaciones-diferenciales"
+p = '''¿Cuál es la estructura de la solución general de \(y' + g(x)\,y = h(x)\)?'''
+r = '''\(y = y_H + y_P\): la general de la homogénea (\(h = 0\)) más una particular de la completa.'''
+fuente = "E"
+pag = 6
+cita = '''es una solución particular de la ecuación lineal'''
+examen = '''P3 | 4 de junio de 2014, ejercicio 5a'''
+
+[[nota]]
+id = "calculo-109"
+tema = "ecuaciones-diferenciales"
+p = '''¿En qué consiste la variación de las constantes (<i>variation of parameters</i>)?'''
+r = '''En cambiar la constante \(C\) de \(y_H\) por una función \(C(x)\) y sustituir en la ecuación completa para hallarla.'''
+fuente = "E"
+pag = 6
+cita = '''se calcula con el método de variación de las constantes'''
+
+[[nota]]
+id = "calculo-110"
+tema = "ecuaciones-diferenciales"
+p = '''Resuelve \(y' + 2xy = e^{-x^2} \cos x\)'''
+r = '''\(y = e^{-x^2}(K + \operatorname{sen} x)\). La homogénea da \(K e^{-x^2}\), y entonces \(K'(x) = \cos x\).'''
+fuente = "P3"
+pag = 13
+cita = '''La solución es la suma de la solución de la ecuación homogénea y una solución particular'''
+examen = '''P3 | 24 de junio de 2014, ejercicio 5a'''
+
+[[nota]]
+id = "calculo-111"
+tema = "ecuaciones-diferenciales"
+p = '''¿Qué forma tiene una ecuación de Bernoulli y qué cambio la vuelve lineal?'''
+r = '''\(y' + f(x)\,y = g(x)\,y^n\), con \(n \ne 0, 1\). El cambio es \(z = y^{1-n}\).'''
+fuente = "E"
+pag = 7
+cita = '''Se resuelven mediante el cambio'''
+
+[[nota]]
+id = "calculo-112"
+tema = "complejos"
+p = '''¿Cómo se dividen dos números complejos en forma binómica?'''
+r = '''Multiplicando numerador y denominador por el conjugado (<i>conjugate</i>) del denominador, que pasa a ser real.'''
+fuente = "C"
+pag = 1
+cita = '''nador por el conjugado del denominador'''
+
+[[nota]]
+id = "calculo-113"
+tema = "complejos"
+p = '''¿Qué relación hay entre \(z\), su conjugado y su módulo?'''
+r = '''\(z\,\overline{z} = |z|^2\)'''
+fuente = "C"
+pag = 2
+cita = '''verifica las mismas propiedades que el'''
+
+[[nota]]
+id = "calculo-114"
+tema = "complejos"
+p = '''¿Qué ocurre con los módulos y los argumentos al multiplicar dos complejos?'''
+r = '''Los módulos se multiplican y los argumentos se suman.'''
+fuente = "C"
+pag = 2
+cita = '''es un argumento de'''
+
+[[nota]]
+id = "calculo-115"
+tema = "complejos"
+p = '''¿Qué es \(e^{i\phi}\) (fórmula de Euler)?'''
+r = '''\(\cos\phi + i \operatorname{sen}\phi\): el punto de la circunferencia unidad con ángulo \(\phi\).'''
+fuente = "C"
+pag = 3
+cita = '''Exponencial compleja'''
+
+[[nota]]
+id = "calculo-116"
+tema = "complejos"
+p = '''¿Por qué conviene la forma exponencial para calcular \(z^n\)?'''
+r = '''Porque \(z^n = |z|^n e^{in\theta}\), sin desarrollar el binomio.'''
+fuente = "C"
+pag = 4
+cita = '''pero si n es grande el proceso resulta muy laborioso'''
+
+[[nota]]
+id = "calculo-117"
+tema = "complejos"
+p = '''¿Cuántas raíces \(n\)-ésimas tiene un complejo \(z \ne 0\), y cómo se colocan en el plano?'''
+r = '''\(n\), con módulo \(\sqrt[n]{|z|}\) y argumentos \(\frac{\theta + 2k\pi}{n}\): forman un polígono regular (si \(n \ge 3\)).'''
+fuente = "C"
+pag = 4
+cita = '''es decir son las raíces'''
+
+[[nota]]
+id = "calculo-118"
+tema = "complejos"
+p = '''¿Por qué la exponencial compleja no es inyectiva, a diferencia de la real?'''
+r = '''Porque es periódica: \(e^{z + 2k\pi i} = e^z\). Por eso un complejo tiene infinitos logaritmos.'''
+fuente = "C"
+pag = 4
+cita = '''compleja no es inyectiva'''
+
+[[nota]]
+id = "calculo-119"
+tema = "complejos"
+p = '''¿Cuánto vale \(|e^z|\)?'''
+r = '''\(e^{\operatorname{Re} z}\), porque \(e^z = e^x(\cos y + i \operatorname{sen} y)\) y el paréntesis tiene módulo 1.'''
+fuente = "C"
+pag = 3
+cita = '''la exponencial de z es'''
+
+[[nota]]
+id = "calculo-120"
+tema = "fourier"
+p = '''¿Cuál es la idea central del análisis de Fourier?'''
+r = '''Que una señal periódica es superposición (quizá infinita) de armónicos (<i>harmonics</i>) \(\operatorname{sen}(nx)\) y \(\cos(nx)\).'''
+fuente = "F"
+pag = 1
+cita = '''es la superposición'''
+
+[[nota]]
+id = "calculo-121"
+tema = "fourier"
+p = '''¿Qué ventaja tiene una serie de Fourier frente a un desarrollo de Taylor en cuanto a las funciones que admite?'''
+r = '''No exige muchas derivadas: basta con que la función sea derivable a trozos, y puede tener saltos.'''
+fuente = "F"
+pag = 7
+cita = '''no se requiere que las funciones que se van a aproximar tengan'''
+
+[[nota]]
+id = "calculo-122"
+tema = "fourier"
+p = '''¿Cómo se calculan los coeficientes \(a_n\) y \(b_n\) de una función de periodo \(2\pi\)?'''
+r = '''\(a_n = \frac{1}{\pi} \int_{-\pi}^{\pi} f(x) \cos(nx)\,dx\) y \(b_n = \frac{1}{\pi} \int_{-\pi}^{\pi} f(x) \operatorname{sen}(nx)\,dx\)'''
+fuente = "F"
+pag = 10
+cita = '''fórmulas para los coeficientes'''
+
+[[nota]]
+id = "calculo-123"
+tema = "fourier"
+p = '''¿Qué propiedad de los armónicos permite aislar cada coeficiente de Fourier?'''
+r = '''La ortogonalidad: la integral en \([-\pi, \pi]\) del producto de dos armónicos distintos es \(0\).'''
+fuente = "F"
+pag = 11
+cita = '''Relaciones de ortogonalidad entre los armónicos'''
+
+[[nota]]
+id = "calculo-124"
+tema = "fourier"
+p = '''¿Por qué se escribe \(\frac{a_0}{2}\) y no \(a_0\) en la serie de Fourier?'''
+r = '''Para que la fórmula de \(a_n\) sirva también con \(n = 0\).'''
+fuente = "F"
+pag = 12
+cita = '''al menor coste de tener que recordar el factor'''
+
+[[nota]]
+id = "calculo-125"
+tema = "fourier"
+p = '''Según Dirichlet, ¿a qué converge la serie de Fourier de una función \(C^1\) a trozos en un punto de salto?'''
+r = '''Al valor medio de los límites laterales, valga lo que valga la función ahí.'''
+fuente = "F"
+pag = 17
+cita = '''al valor medio de sus límites laterales'''
+
+[[nota]]
+id = "calculo-126"
+tema = "fourier"
+p = '''¿Qué coeficientes de Fourier se anulan si la función es par? ¿Y si es impar?'''
+r = '''Par: los \(b_n\) (solo quedan cosenos). Impar: los \(a_n\) (solo quedan senos).'''
+fuente = "F"
+pag = 26
+cita = '''La serie de Fourier de una función par consta sólo de cosenos'''
+
+[[nota]]
+id = "calculo-127"
+tema = "fourier"
+p = '''¿Qué cambia en la serie de Fourier si el periodo es \(T\) en vez de \(2\pi\)?'''
+r = '''Los armónicos pasan a ser \(\cos(n\omega t)\) y \(\operatorname{sen}(n\omega t)\), con \(\omega = \frac{2\pi}{T}\), y se integra en un periodo con factor \(\frac{2}{T}\).'''
+fuente = "F"
+pag = 31
+cita = '''con frecuencia angular correspondiente'''
+
+[[nota]]
+id = "calculo-128"
+tema = "fourier"
+p = '''¿Qué es el fenómeno de Gibbs?'''
+r = '''La oscilación que muestran las sumas parciales de Fourier junto a los saltos de la función.'''
+fuente = "F"
+pag = 33
+cita = '''es una oscilación real conocida como'''
+
+[[nota]]
+id = "calculo-129"
+tema = "fourier"
+p = '''¿Qué relaciona la identidad de Parseval?'''
+r = '''La integral de \(|f|^2\) en un periodo con la suma de los cuadrados de sus coeficientes de Fourier.'''
+fuente = "F"
+pag = 35
+cita = '''queda la identidad de Parseval'''

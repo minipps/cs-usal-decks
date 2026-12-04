@@ -33,7 +33,7 @@ Decks are named `USAL::Matemáticas::Cálculo`, and so on. Targets are ceilings:
 **Known gaps**
 - **Operativos:** I found only one set of topic slides (`T2-Procesos.pdf`), plus your summary and student-answered questions. The real source is the recorded lectures. Transcribing just those is the best later addition.
 - **FSI:** only Tema 1 has slides. The rest relies on your summary and old exams.
-- **Cálculo, Álgebra:** I found no old exams, so problem sheets take their place.
+- **Álgebra:** I found no old exams, so problem sheets take their place.
 
 ## Files to create
 
