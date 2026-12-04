@@ -338,11 +338,12 @@ examen = '''X | Pregunta 3'''
 id = "fisica-034"
 tema = "diodos"
 p = '''¿En qué se diferencian la primera y la segunda aproximación de un diodo?'''
-r = '''En la primera es un interruptor ideal. En la segunda, además, pierde una tensión fija al conducir (unos 0,7 V en silicio).'''
+r = '''En la primera es un interruptor ideal. En la segunda, además, pierde una tensión fija al conducir (0,6 o 0,7 V en silicio).'''
 fuente = "Q"
 pag = 44
 cita = '''lo podemos reemplazar por una fuente de'''
 examen = '''X | Pregunta 3'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Diode_modelling">Wikipedia: modelos del diodo</a>'''
 
 [[nota]]
 id = "fisica-035"

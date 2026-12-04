@@ -941,7 +941,7 @@ r = '''El <code>CHECK</code> se refiere a una sola tabla. La aserción puede aba
 fuente = "SN"
 pag = 22
 cita = '''Puede involucrar cualquier número de columnas de cualquier'''
-ampliar = '''<a href="https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/create-assertion.html">Oracle: CREATE ASSERTION</a>, añadido en 2026.'''
+ampliar = '''<a href="https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/create-assertion.html">Oracle: CREATE ASSERTION</a>, disponible desde la versión 23.26.1.'''
 
 [[nota]]
 id = "bases-de-datos-101"

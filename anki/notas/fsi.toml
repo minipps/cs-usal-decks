@@ -377,7 +377,6 @@ fuente = "X13"
 pag = 3
 cita = '''(Percepciones, Acciones, Metas y Ambiente)'''
 examen = '''X13 | Pregunta 9'''
-ampliar = '''En inglés se usa <i>PEAS</i>, que cambia las metas por una medida de rendimiento.'''
 
 [[nota]]
 id = "fsi-037"

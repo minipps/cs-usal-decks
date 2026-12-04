@@ -76,7 +76,7 @@ ampliar = '''<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930">LPI,
 id = "derecho-006"
 tema = "software"
 p = '''¿Hay que registrar un programa para tener derechos de autor sobre él?'''
-r = '''No. Nacen por el solo hecho de crearlo; el registro es voluntario y sirve como prueba.'''
+r = '''No. Nacen por el solo hecho de crearlo; el registro es voluntario, y hace presumir que los derechos son del inscrito.'''
 fuente = "LB"
 pag = 4
 cita = '''corresponde al autor por el solo hecho'''

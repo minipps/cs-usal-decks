@@ -71,6 +71,7 @@ r = '''Porque el bloqueado no puede usar la CPU todavía, y el listo sí.'''
 fuente = "QC"
 pag = 6
 cita = '''Porque es preferible pasar a memoria secundaria un proceso que no quiere CPU'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Scheduling_(computing)">Wikipedia: planificación a medio plazo</a>'''
 
 [[nota]]
 id = "operativos-008"
@@ -372,6 +373,7 @@ r = '''Sí: ocupan \(0{,}4 + 0{,}25 + 0{,}25 = 0{,}9\) de la CPU. Si la suma pas
 fuente = "QC"
 pag = 2
 cita = '''Si la suma es mayor que la unidad'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Earliest_deadline_first_scheduling">Wikipedia: EDF</a>'''
 
 [[nota]]
 id = "operativos-039"
@@ -422,6 +424,7 @@ r = '''Con 3.'''
 fuente = "QC"
 pag = 3
 cita = '''que es el numero maximo de procesos que podran acceder a el'''
+ampliar = '''<a href="https://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf">OSTEP: semáforos</a>'''
 
 [[nota]]
 id = "operativos-044"
@@ -515,6 +518,7 @@ fuente = "RS"
 pag = 16
 cita = '''tabla con la correspondencia de sus páginas con los marcos'''
 examen = '''E12 | Pregunta 16'''
+ampliar = '''<a href="https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf">OSTEP: paginación</a>'''
 
 [[nota]]
 id = "operativos-053"
@@ -546,6 +550,7 @@ fuente = "QC"
 pag = 5
 cita = '''Si hay acierto de TLB solo se accede una vez a memoria'''
 examen = '''QC | Pregunta 36'''
+ampliar = '''<a href="https://pages.cs.wisc.edu/~remzi/OSTEP/vm-smalltables.pdf">OSTEP: tablas multinivel</a>'''
 
 [[nota]]
 id = "operativos-056"
@@ -575,6 +580,7 @@ r = '''FIFO, la 1: es la que lleva más tiempo cargada.<br>LRU, la 2: es la que 
 fuente = "RS"
 pag = 19
 cita = '''Se reemplaza la página que ha permanecido sin usarse el mayor tiempo'''
+ampliar = '''<a href="https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf">OSTEP: políticas de reemplazo</a>'''
 
 [[nota]]
 id = "operativos-059"
@@ -584,6 +590,7 @@ r = '''Porque exige saber qué página tardará más en volver a usarse.'''
 fuente = "RS"
 pag = 19
 cita = '''Es el óptimo teórico, pero requiere saber el futuro'''
+ampliar = '''<a href="https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf">OSTEP: políticas de reemplazo</a>'''
 
 [[nota]]
 id = "operativos-060"
@@ -666,3 +673,4 @@ fuente = "RS"
 pag = 24
 cita = '''La máquina virtual de Java (JVM), que ejecuta el bytecode compilado'''
 examen = '''E16 | Pregunta 9'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Virtual_machine">Wikipedia: máquina virtual</a>'''
