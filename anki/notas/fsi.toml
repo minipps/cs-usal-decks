@@ -1,0 +1,564 @@
+mazo = "Inteligencia artificial"
+
+[fuentes]
+T1 = "#APUNTES UNI/4Cuarto/FSI/T1 FSI.Introduccion2021.pdf"
+R = "#APUNTES UNI/4Cuarto/FSI/Resumen.docx"
+LI = "#APUNTES UNI/4Cuarto/FSI/Practicas/01LISP - sin audio.pdf"
+EX = "Examenes/Fundamentos en Sistemas Inteligentes/Exámenes/EjemploEX.pdf"
+X11 = "Examenes/Fundamentos en Sistemas Inteligentes/Exámenes/Enero 2011Resuelto.docx"
+X12 = "Examenes/Fundamentos en Sistemas Inteligentes/Exámenes/IA2012ENERO.pdf"
+X13 = "Examenes/Fundamentos en Sistemas Inteligentes/Exámenes/Enero 2013 Resuelto.docx"
+X14 = "Examenes/Fundamentos en Sistemas Inteligentes/Exámenes/Febrero 2014.pdf"
+P1 = "Examenes/Fundamentos en Sistemas Inteligentes/Exámenes/Preguntas1.pdf"
+TU = "Examenes/Fundamentos en Sistemas Inteligentes/tutoría8-1-2016.rtf"
+P2 = "Examenes/Fundamentos en Sistemas Inteligentes/Exámenes/Preguntas2.pdf"
+
+[[nota]]
+id = "fsi-001"
+tema = "logica"
+p = '''¿Qué puede expresar la lógica de predicados que la proposicional no pueda?'''
+r = '''Afirmaciones generales sobre los elementos de un dominio, como «todo número positivo tiene raíz cuadrada».'''
+fuente = "T1"
+pag = 5
+cita = '''Todo numero positivo tiene ra'''
+examen = '''X13 | Pregunta 1'''
+
+[[nota]]
+id = "fsi-002"
+tema = "logica"
+p = '''¿Qué diferencia hay entre un símbolo de predicado y uno de función?'''
+r = '''El predicado es cierto o falso: \(PADRE(x,y)\). La función devuelve un elemento del dominio: \(padre(x)\).'''
+fuente = "T1"
+pag = 6
+cita = '''Representan funciones dentro de los dominios'''
+
+[[nota]]
+id = "fsi-003"
+tema = "logica"
+p = '''Niega «todos los cisnes son blancos» usando un cuantificador existencial.'''
+r = '''«Existe un cisne que no es blanco»: \(\neg\forall x\,P(x) \equiv \exists x\,\neg P(x)\).'''
+fuente = "T1"
+pag = 7
+cita = '''Existe una instancia que hace cierto P'''
+
+[[nota]]
+id = "fsi-004"
+tema = "logica"
+p = '''¿Qué es una cláusula (<i>clause</i>)?'''
+r = '''Una disyunción de literales, como \(\neg P \lor Q\).'''
+fuente = "T1"
+pag = 10
+cita = '''una nueva cláusula formada por los literales'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Resolution_(logic)">Resolution</a>.'''
+
+[[nota]]
+id = "fsi-005"
+tema = "logica"
+p = '''Aplica el principio de resolución a \(\neg P \lor Q\) y \(P \lor R\).'''
+r = '''\(Q \lor R\): se cancelan \(P\) y \(\neg P\).'''
+fuente = "T1"
+pag = 10
+cita = '''menos el inicial y su negado'''
+
+[[nota]]
+id = "fsi-006"
+tema = "logica"
+p = '''¿Cómo se demuestra una conclusión por refutación usando resolución?'''
+r = '''Se añade su negación y se resuelve hasta obtener la cláusula vacía, que es una contradicción.'''
+fuente = "T1"
+pag = 10
+cita = '''Aplicando el principio de resolución se obtiene'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Resolution_(logic)">Resolution</a>.'''
+
+[[nota]]
+id = "fsi-007"
+tema = "logica"
+p = '''Al pasar a forma clausal, ¿en qué se convierte \(y\) en \(\forall x\,\exists y\,Q(x,y)\)?'''
+r = '''En una función de Skolem: \(Q(x, g(x))\), porque \(y\) depende de \(x\).'''
+fuente = "T1"
+pag = 11
+cita = '''Eliminación de de cuantificadores existenciales'''
+
+[[nota]]
+id = "fsi-008"
+tema = "logica"
+p = '''¿Qué problema resuelve la unificación (<i>unification</i>) dentro del método de resolución?'''
+r = '''Encontrar qué sustitución de variables hace iguales dos literales para poder cancelarlos.'''
+fuente = "T1"
+pag = 13
+cita = '''Si existe una instanciación de las variables que'''
+examen = '''X12 | Pregunta 1.10'''
+
+[[nota]]
+id = "fsi-009"
+tema = "logica"
+p = '''Unifica \(P(x, B)\) y \(P(A, y)\), con \(x\) e \(y\) variables.'''
+r = '''\(x = A\), \(y = B\).'''
+fuente = "T1"
+pag = 13
+cita = '''Instanciación ( “ Sustitucion ” ) que'''
+
+[[nota]]
+id = "fsi-010"
+tema = "logica"
+p = '''¿Por qué no se pueden unificar \(x\) y \(f(x)\)?'''
+r = '''Porque \(x\) aparece dentro de \(f(x)\): la sustitución no acabaría nunca (<i>occurs check</i>).'''
+fuente = "T1"
+pag = 14
+cita = '''IF E1 aparece en E2 return FALLO'''
+
+[[nota]]
+id = "fsi-011"
+tema = "logica"
+p = '''¿Por qué el método general de resolución necesita algoritmos de búsqueda?'''
+r = '''Porque el número de cláusulas que se pueden combinar crece sin parar (explosión combinatoria).'''
+fuente = "T1"
+pag = 14
+cita = '''Existe un problema de explosión'''
+
+[[nota]]
+id = "fsi-012"
+tema = "busqueda"
+p = '''¿De qué tres partes consta un sistema de producción (<i>production system</i>)?'''
+r = '''Base de datos global, reglas de producción y sistema de control.'''
+fuente = "R"
+pag = 1
+cita = '''una base de datos global, unas reglas de'''
+examen = '''X13 | Pregunta 2'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Production_system_(computer_science)">Production system</a>.'''
+
+[[nota]]
+id = "fsi-013"
+tema = "busqueda"
+p = '''En un sistema de producción, ¿quién decide qué regla aplicar cuando valen varias?'''
+r = '''El sistema de control.'''
+fuente = "R"
+pag = 1
+cita = '''decidir que regla de producción aplicar en cada momento'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Production_system_(computer_science)">Production system</a>: elegir entre ellas se llama resolución de conflictos.'''
+
+[[nota]]
+id = "fsi-014"
+tema = "busqueda"
+p = '''¿Qué diferencia hay entre una estrategia de control irrevocable y una tentativa?'''
+r = '''La irrevocable no reconsidera la regla aplicada; la tentativa puede volver atrás.'''
+fuente = "R"
+pag = 2
+cita = '''la regla se aplica y no'''
+tags = ["sin-contrastar"]
+
+[[nota]]
+id = "fsi-015"
+tema = "busqueda"
+p = '''¿Garantiza el <i>backtracking</i> la solución óptima?'''
+r = '''No, si se detiene en la primera que encuentra.'''
+fuente = "P2"
+pag = 2
+cita = '''Un algoritmo de backtracking puede desestimar'''
+examen = '''X13 | Pregunta 5'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Depth-first_search">Depth-first search</a>: en general no encuentra el camino más corto.'''
+
+[[nota]]
+id = "fsi-016"
+tema = "busqueda"
+p = '''¿Qué es una heurística (<i>heuristic</i>) en un problema de búsqueda?'''
+r = '''Información sobre el problema que orienta la búsqueda, como la distancia en línea recta al destino.'''
+fuente = "R"
+pag = 2
+cita = '''heurística es una información sobre un problema'''
+examen = '''X13 | Pregunta 3'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/A*_search_algorithm">A* search</a>.'''
+
+[[nota]]
+id = "fsi-017"
+tema = "busqueda"
+p = '''¿Por qué la búsqueda en profundidad puede no acabar aunque haya solución?'''
+r = '''Porque puede perderse en una rama infinita.'''
+fuente = "P2"
+pag = 2
+cita = '''consiste en la ordenación de los nodos con mayor'''
+examen = '''X13 | Pregunta 6'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Depth-first_search">Depth-first search</a>.'''
+
+[[nota]]
+id = "fsi-018"
+tema = "busqueda"
+p = '''¿Cuándo garantiza la búsqueda en anchura la solución de menor coste?'''
+r = '''Cuando todos los pasos cuestan lo mismo, porque encuentra la de menos pasos.'''
+fuente = "P2"
+pag = 2
+cita = '''con el objetivo de encontrar soluciones con'''
+examen = '''X13 | Pregunta 6'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Breadth-first_search">Breadth-first search</a>.'''
+
+[[nota]]
+id = "fsi-019"
+tema = "busqueda"
+p = '''En \(f(n) = g(n) + h(n)\), ¿qué representan \(g\) y \(h\)?'''
+r = '''\(g\): el coste desde el inicio hasta \(n\). \(h\): la estimación de lo que falta hasta el objetivo.'''
+fuente = "X12"
+pag = 5
+cita = '''Costo mínimo del nodo s hasta el nodo n'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/A*_search_algorithm">A* search</a>.'''
+
+[[nota]]
+id = "fsi-020"
+tema = "busqueda"
+p = '''¿Qué condición de la heurística convierte el algoritmo A en A* según la asignatura?'''
+r = '''Que sea admisible: nunca sobreestima el coste real, \(h(n) \le h^*(n)\).'''
+fuente = "X12"
+pag = 5
+cita = '''para todos los nodos n'''
+examen = '''X11 | Pregunta 5'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Admissible_heuristic">Admissible heuristic</a>.'''
+
+[[nota]]
+id = "fsi-021"
+tema = "busqueda"
+p = '''Para ir por carretera entre dos ciudades, ¿por qué es admisible la distancia en línea recta?'''
+r = '''Porque ninguna carretera es más corta que la línea recta.'''
+fuente = "X12"
+pag = 5
+cita = '''Proponer una función heurística admisible'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/A*_search_algorithm">A* search</a>.'''
+
+[[nota]]
+id = "fsi-022"
+tema = "busqueda"
+p = '''Si \(h(n) = 0\) para todos los nodos, ¿sigue siendo A*?'''
+r = '''Sí: 0 nunca sobreestima. Equivale al algoritmo de Dijkstra y encuentra el óptimo, pero explorando más.'''
+fuente = "X12"
+pag = 2
+cita = '''se trataría de una búsqueda de Coste Uniforme'''
+examen = '''EX | Pregunta 4'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/A*_search_algorithm">A* search</a>.'''
+
+[[nota]]
+id = "fsi-023"
+tema = "busqueda"
+p = '''Dos heurísticas son admisibles, pero una da valores siempre más altos. ¿Cuál conviene y por qué?'''
+r = '''La más alta: se acerca más al coste real y normalmente explora menos nodos.'''
+fuente = "TU"
+pag = 1
+cita = '''hago es reducir el tiempo de'''
+tags = ["sin-contrastar"]
+
+[[nota]]
+id = "fsi-024"
+tema = "juegos"
+p = '''¿Qué supone <i>minimax</i> sobre el rival?'''
+r = '''Que siempre hará la jugada que más nos perjudica.'''
+fuente = "R"
+pag = 3
+cita = '''realizar la mejor jugada suponiendo que el contrario hace lo'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Minimax">Minimax</a>.'''
+
+[[nota]]
+id = "fsi-025"
+tema = "juegos"
+p = '''Tu jugada A permite respuestas que valen 3 y 9 para ti; la B, 5 y 6. ¿Cuál elige <i>minimax</i>?'''
+r = '''La B: en el peor caso obtienes 5, frente a 3 con la A.'''
+fuente = "R"
+pag = 3
+cita = '''la jugada elegida es la que máximiza el valor'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Minimax">Minimax</a>.'''
+
+[[nota]]
+id = "fsi-026"
+tema = "juegos"
+p = '''¿Puede la poda alfa-beta (<i>alpha–beta pruning</i>) elegir una jugada peor que <i>minimax</i>?'''
+r = '''No: llega a la misma. Solo evita explorar ramas que no pueden cambiar la decisión.'''
+fuente = "R"
+pag = 3
+cita = '''Basado en minimax, pero con el planteamiento de evitar la exploración'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Alpha%E2%80%93beta_pruning">Alpha–beta pruning</a>.'''
+
+[[nota]]
+id = "fsi-027"
+tema = "juegos"
+p = '''MAX ya tiene una jugada que vale 5. Al explorar otra, MIN encuentra una respuesta que vale 3. ¿Qué hace alfa-beta?'''
+r = '''Deja de explorar esa jugada: valdrá 3 como mucho.'''
+fuente = "R"
+pag = 3
+cita = '''Se designan unos valores de corte de la'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Alpha%E2%80%93beta_pruning">Alpha–beta pruning</a>.'''
+
+[[nota]]
+id = "fsi-028"
+tema = "sistemas-expertos"
+p = '''¿Qué dos partes separa un sistema experto (<i>expert system</i>) para poder cambiar una sin tocar la otra?'''
+r = '''La base de conocimiento y el motor de inferencia.'''
+fuente = "P2"
+pag = 3
+cita = '''cuenta con una base de conocimiento'''
+examen = '''X13 | Pregunta 8'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Expert_system">Expert system</a>.'''
+
+[[nota]]
+id = "fsi-029"
+tema = "sistemas-expertos"
+p = '''En un sistema experto, ¿qué diferencia hay entre la base de conocimiento y la memoria de trabajo?'''
+r = '''La base guarda reglas generales del dominio; la memoria de trabajo, los hechos del caso actual.'''
+fuente = "X14"
+pag = 1
+cita = '''Contiene los hechos sobre un problema que se ha descubierto'''
+examen = '''X14 | Pregunta 1'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Production_system_(computer_science)">Production system</a>.'''
+
+[[nota]]
+id = "fsi-030"
+tema = "sistemas-expertos"
+p = '''¿Qué diferencia hay entre el encadenamiento hacia delante y hacia atrás (<i>forward / backward chaining</i>)?'''
+r = '''Hacia delante parte de los datos y deduce. Hacia atrás parte de una hipótesis y busca datos que la prueben.'''
+fuente = "R"
+pag = 4
+cita = '''El encadenamiento hacia atrás es una estrategia de inferencia que intenta probar una'''
+examen = '''EX | Pregunta 6'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Backward_chaining">Backward chaining</a>.'''
+
+[[nota]]
+id = "fsi-031"
+tema = "sistemas-expertos"
+p = '''¿Por qué el encadenamiento hacia atrás encaja bien en el diagnóstico médico?'''
+r = '''Porque solo pregunta lo relacionado con la hipótesis que intenta probar.'''
+fuente = "X12"
+pag = 2
+cita = '''Es un buen enfoque para tareas de diagn'''
+examen = '''X14 | Pregunta 4'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Mycin">MYCIN</a> funcionaba así.'''
+
+[[nota]]
+id = "fsi-032"
+tema = "sistemas-expertos"
+p = '''¿Usa Prolog encadenamiento hacia delante o hacia atrás?'''
+r = '''Hacia atrás: parte del objetivo y busca reglas que lo demuestren.'''
+fuente = "P1"
+pag = 1
+cita = '''se volverá hacia atrás en el código, desligando las posibles'''
+examen = '''EX | Pregunta 2'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Backward_chaining">Backward chaining</a>.'''
+
+[[nota]]
+id = "fsi-033"
+tema = "sistemas-expertos"
+p = '''En MYCIN, ¿qué significan los factores de certeza −1, 0 y 1?'''
+r = '''Falso, desconocido y cierto.'''
+fuente = "X12"
+pag = 3
+cita = '''Utiliza factores de certeza, de manera que tiene un rango entre'''
+examen = '''X12 | Pregunta 1.9'''
+tags = ["sin-contrastar"]
+
+[[nota]]
+id = "fsi-034"
+tema = "agentes"
+p = '''¿Qué es un agente (<i>agent</i>) en inteligencia artificial?'''
+r = '''Algo que percibe su entorno con sensores y actúa sobre él.'''
+fuente = "R"
+pag = 5
+cita = '''todo aquello que percibe su ambiente mediante sensores'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Intelligent_agent">Intelligent agent</a>.'''
+
+[[nota]]
+id = "fsi-035"
+tema = "agentes"
+p = '''Un agente racional actúa y el resultado es malo. ¿Deja de ser racional?'''
+r = '''No necesariamente: elige lo mejor según lo que ha percibido y sabe, sin conocer el futuro.'''
+fuente = "T1"
+pag = 4
+cita = '''evidencias aportadas por la secuencia de percepciones'''
+
+[[nota]]
+id = "fsi-036"
+tema = "agentes"
+p = '''¿Qué describen las siglas PAMA de un agente?'''
+r = '''Percepciones, acciones, metas y ambiente.'''
+fuente = "X13"
+pag = 3
+cita = '''(Percepciones, Acciones, Metas y Ambiente)'''
+examen = '''X13 | Pregunta 9'''
+ampliar = '''En inglés se usa <i>PEAS</i>, que cambia las metas por una medida de rendimiento.'''
+
+[[nota]]
+id = "fsi-037"
+tema = "agentes"
+p = '''¿Qué le falta a un agente de reflejo simple que sí tiene uno con estado interno?'''
+r = '''Memoria: decide solo con lo que percibe en ese momento.'''
+fuente = "R"
+pag = 6
+cita = '''Tiene reglas de condición'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Intelligent_agent">Intelligent agent</a>.'''
+
+[[nota]]
+id = "fsi-038"
+tema = "agentes"
+p = '''Dos rutas llevan al destino. ¿Qué agente sabe que una es mejor: el basado en metas o el basado en utilidad?'''
+r = '''El basado en utilidad. El otro solo distingue si llega o no llega.'''
+fuente = "R"
+pag = 6
+cita = '''Incorporan la utilidad de cada actuación realizada'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Intelligent_agent">Intelligent agent</a>.'''
+
+[[nota]]
+id = "fsi-039"
+tema = "agentes"
+p = '''El póker con cartas ocultas, ¿es un ambiente accesible para el jugador?'''
+r = '''No: no puede ver todo lo relevante del estado.'''
+fuente = "R"
+pag = 5
+cita = '''detección de todos los aspectos relevantes del estado'''
+tags = ["sin-contrastar"]
+
+[[nota]]
+id = "fsi-040"
+tema = "agentes"
+p = '''¿Qué diferencia hay entre los axiomas de efecto y los de cuadro (<i>frame axioms</i>)?'''
+r = '''Los de efecto dicen qué cambia una acción; los de cuadro, qué deja igual.'''
+fuente = "P1"
+pag = 4
+cita = '''Los axiomas de Efecto reflejan los efectos de las acciones'''
+examen = '''EX | Pregunta 3'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Frame_problem">Frame problem</a>.'''
+
+[[nota]]
+id = "fsi-041"
+tema = "redes-neuronales"
+p = '''¿Qué calcula una neurona artificial típica con sus entradas?'''
+r = '''Las suma ponderadas por sus pesos y aplica una función de activación.'''
+fuente = "R"
+pag = 7
+cita = '''La regla de propagación suele ser una función de tipo lineal o de suma'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Perceptron">Perceptron</a>.'''
+
+[[nota]]
+id = "fsi-042"
+tema = "redes-neuronales"
+p = '''¿Qué cambia en una red neuronal de arquitectura fija cuando aprende?'''
+r = '''Los pesos de las conexiones.'''
+fuente = "P2"
+pag = 2
+cita = '''consiste en modificar los pesos de las neuronas'''
+examen = '''X13 | Pregunta 4'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Backpropagation">Backpropagation</a>.'''
+
+[[nota]]
+id = "fsi-043"
+tema = "redes-neuronales"
+p = '''¿Por qué un perceptrón simple no puede aprender la función XOR?'''
+r = '''Porque no es linealmente separable: ninguna recta separa los casos que dan 1 de los que dan 0.'''
+fuente = "R"
+pag = 9
+cita = '''Un ejemplo de una tarea que no se puede hacer con un perceptrón es un XOR'''
+examen = '''X14 | Pregunta 2'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Perceptron">Perceptron</a>.'''
+
+[[nota]]
+id = "fsi-044"
+tema = "redes-neuronales"
+p = '''¿Por qué añadir capas a una red no sirve de nada si todas las activaciones son lineales?'''
+r = '''Porque componer funciones lineales da otra lineal: equivale a una sola capa.'''
+fuente = "R"
+pag = 10
+cita = '''la función de transferencia suele ser una sigmoide'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Multilayer_perceptron">Multilayer perceptron</a>.'''
+
+[[nota]]
+id = "fsi-045"
+tema = "redes-neuronales"
+p = '''¿Qué calcula la retropropagación (<i>backpropagation</i>)?'''
+r = '''Cuánto influye cada peso en el error (el gradiente), desde la capa de salida hacia atrás.'''
+fuente = "R"
+pag = 10
+cita = '''el algoritmo de retropropagación'''
+examen = '''X11 | Pregunta 9'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Backpropagation">Backpropagation</a>.'''
+
+[[nota]]
+id = "fsi-046"
+tema = "redes-neuronales"
+p = '''¿Por qué entrenar una red por descenso de gradiente no garantiza el mejor resultado posible?'''
+r = '''Porque puede quedarse en un mínimo local del error.'''
+fuente = "R"
+pag = 10
+cita = '''parálisis de red y el quedarse atascado'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Backpropagation">Backpropagation</a>.'''
+
+[[nota]]
+id = "fsi-047"
+tema = "redes-neuronales"
+p = '''Una red acierta el 99 % en entrenamiento y el 60 % con datos nuevos. ¿Qué le pasa?'''
+r = '''Sobreajuste (<i>overfitting</i>): ha memorizado los ejemplos en vez de generalizar.'''
+fuente = "R"
+pag = 10
+cita = '''la red se entrena demasiado y pierde capacidad de generalización'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Overfitting">Overfitting</a>.'''
+
+[[nota]]
+id = "fsi-048"
+tema = "redes-neuronales"
+p = '''¿Qué diferencia hay entre aprendizaje supervisado y no supervisado?'''
+r = '''En el supervisado cada ejemplo trae la respuesta esperada. En el no supervisado, la red busca patrones por su cuenta.'''
+fuente = "R"
+pag = 8
+cita = '''la red tendrá que extraer rasgos o agrupar patrones'''
+examen = '''X14 | Pregunta 7'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Self-organizing_map">Self-organizing map</a>, un ejemplo no supervisado.'''
+
+[[nota]]
+id = "fsi-049"
+tema = "redes-neuronales"
+p = '''¿Por qué se dice que una red de base radial (<i>RBF</i>) tiene un aprendizaje híbrido?'''
+r = '''Porque suele elegir los centros sin supervisión y ajustar la salida con supervisión.'''
+fuente = "P1"
+pag = 4
+cita = '''A qué paradigma de aprendizaje pertenecen las redes neuronales RBF'''
+examen = '''EX | Pregunta 5'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Radial_basis_function_network">RBF network</a>.'''
+
+[[nota]]
+id = "fsi-050"
+tema = "redes-neuronales"
+p = '''En un mapa autoorganizado (<i>SOM</i>), ¿qué neuronas se actualizan con cada ejemplo?'''
+r = '''La ganadora (la más parecida a la entrada) y sus vecinas.'''
+fuente = "X12"
+pag = 1
+cita = '''la neurona ganadora pero ademas actualiza los pesos de sus vecinas'''
+examen = '''X12 | Pregunta 1.3'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Self-organizing_map">Self-organizing map</a>.'''
+
+[[nota]]
+id = "fsi-051"
+tema = "redes-neuronales"
+p = '''¿Qué distingue a una red recurrente de una unidireccional (<i>feed-forward</i>)?'''
+r = '''Tiene realimentación: la salida de unas neuronas vuelve a entrar en la red.'''
+fuente = "R"
+pag = 12
+cita = '''existe realimentación entre las neuronas'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Hopfield_network">Hopfield network</a>, un ejemplo recurrente.'''
+
+[[nota]]
+id = "fsi-052"
+tema = "lisp"
+p = '''En Lisp, ¿qué diferencia hay entre <code>(+ 1 2)</code> y <code>'(+ 1 2)</code>?'''
+r = '''La primera se evalúa y da 3. La segunda, con <code>quote</code>, es una lista de tres elementos.'''
+fuente = "LI"
+pag = 5
+cita = '''2. Primitivas fundamentales'''
+
+[[nota]]
+id = "fsi-053"
+tema = "lisp"
+p = '''En Lisp, ¿qué devuelven <code>(cons 'a '(b c))</code> y <code>(list 'a '(b c))</code>?'''
+r = '''<code>(A B C)</code> y <code>(A (B C))</code>.'''
+fuente = "LI"
+pag = 9
+cita = '''cons toma una expresión y una lista y devuelve una'''
+
+[[nota]]
+id = "fsi-054"
+tema = "lisp"
+p = '''En Lisp, ¿qué devuelven <code>first</code> y <code>rest</code> sobre <code>'(1 2 3)</code>?'''
+r = '''<code>1</code> y <code>(2 3)</code>.'''
+fuente = "LI"
+pag = 7
+cita = '''rest siempre devuelve una lista'''
