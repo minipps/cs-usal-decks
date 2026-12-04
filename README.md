@@ -1,3 +1,7 @@
+# DISCLAIMER
+
+These Anki cards come from mining my own notes and the teacher's notes from the period in which I studied at USAL (2018-2023). Info has been updated and corrected manually for stuff that was outdated such as laws and cryptography standards, however, THESE CARDS MAY NOT COVER NEW COURSE MATERIAL THAT HAS BEEN INTRODUCED AFTER 2023! 
+
 # CSNotes
 
 About 2,300 Anki flashcards covering a Computer Science degree at the University of Salamanca (USAL). They are in Spanish, with key terms in English too.
