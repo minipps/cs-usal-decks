@@ -14,7 +14,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
   - Fourier series are here, so Señales shouldn't repeat them
 - [x] **Ingeniería del software I+II** (180/200)
   - Strategy, Command and the other GoF patterns the slides only name have no cards
-- [ ] Estadística (120)
+- [x] Estadística (120/120)
 - [ ] Álgebra computacional (110)
 - [ ] Informática teórica (150)
 - [ ] Gestión de proyectos (110)
@@ -63,3 +63,11 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | pruebas_3, p. 3 (official solution) | 2 ≤ 1 + x² < 2 | 1 ≤ 1 + x² < 2 |
 | UML - Vista estática, p. 36 (teacher's) | A generalization set is {incomplete, disjoint} by default | True up to UML 2.4.1. Since UML 2.5 it's {incomplete, overlapping} |
 | Examen_Test_Resuelto, question 21 (marked answers) | Only C is false | A is false too: class-scope operations are underlined, not in italics |
+| 02_Distribuciones, p. 3 (teacher's) | Var[ag(X) + bh(X)] = a²Var[g(X)] + b²Var[h(X)] | Add 2ab·Cov[g(X), h(X)] |
+| 03_Inferencia, p. 5 (teacher's) | A type I error is a false negative and type II a false positive | The other way round |
+| Práctica 4 and Práctica 5 (official solutions) | If two confidence intervals overlap, the means can't be said to differ | Overlap doesn't settle it. Use the interval of the difference |
+| 04_Teoria_de_Colas, p. 4 (teacher's) | With c = 0 and m prime, the generator's cycle is m | m − 1 |
+| 04_Teoria_de_Colas, p. 19 (teacher's) | M\|M\|1\|k with ρ = 1: L_q = k²/(2(k+1)) | k(k−1)/(2(k+1)) |
+| 04_Teoria_de_Colas, p. 20 (teacher's) | M\|M\|s\|k: the sum in L runs up to k | Up to s − 1 |
+| 04_Teoria_de_Colas, p. 24 (teacher's) | Non-preemptive priority: A uses ρ and cμ | λ/μ and sμ |
+| RESUMEN ESTADÍSTICA (own notes) | The probability of a type II error is the confidence level | It's β |

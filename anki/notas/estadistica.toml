@@ -1,0 +1,1110 @@
+mazo = "Matemáticas::Estadística"
+
+[fuentes]
+T1 = "#APUNTES UNI/1Primero/Estadística/01_Estadistica_Descriptiva.pdf"
+T2 = "#APUNTES UNI/1Primero/Estadística/02_Distribuciones_Probabilidad.pdf"
+T3 = "#APUNTES UNI/1Primero/Estadística/03_Inferencia_Estadistica.pdf"
+T4 = "#APUNTES UNI/1Primero/Estadística/04_Teoria_de_Colas.pdf"
+P1 = "#EJERCICIOS/Primero/Estadísticaa/01_Estadistica_Descriptiva_Problemas.pdf"
+P2 = "#EJERCICIOS/Primero/Estadísticaa/02_Distribuciones_Probabilidad_Problemas.pdf"
+G = "#EJERCICIOS/Primero/Estadísticaa/GUION_Intervalos_Contrastes.pdf"
+P4 = "#EJERCICIOS/Primero/Estadísticaa/Practica_04_intervalos_contrastes_resuelta.pdf"
+PF = "#EJERCICIOS/Primero/Estadísticaa/Prácticas de repaso-20181216/Practica_final_solucion.pdf"
+
+[[nota]]
+id = "estadistica-001"
+tema = "descriptiva"
+p = '''¿En qué se diferencian un parámetro (<i>parameter</i>) y un estadístico (<i>statistic</i>)?'''
+r = '''El parámetro describe a la población y es un valor único. El estadístico resume la muestra, así que cambia con cada muestra.'''
+fuente = "T1"
+pag = 1
+cita = '''Medidas que resumen la información de la muestra, por lo que su valor cambia con cada muestra'''
+
+[[nota]]
+id = "estadistica-002"
+tema = "descriptiva"
+p = '''¿Qué distingue a una variable cualitativa ordinal de una nominal?'''
+r = '''En la ordinal hay un orden entre las categorías (pequeño, mediano, grande). En la nominal no lo hay.'''
+fuente = "T1"
+pag = 1
+cita = '''si entre las distintas modalidades existe algún tipo de relación de orden'''
+
+[[nota]]
+id = "estadistica-003"
+tema = "descriptiva"
+p = '''¿En qué se diferencian la estadística descriptiva y la inferencial?'''
+r = '''La descriptiva resume los datos que se tienen. La inferencial extiende las conclusiones de la muestra a una población que no se conoce entera.'''
+fuente = "T1"
+pag = 1
+cita = '''derivar las conclusiones obtenidas a un conjunto de datos más amplio'''
+
+[[nota]]
+id = "estadistica-004"
+tema = "descriptiva"
+p = '''En un histograma, ¿qué es proporcional a la frecuencia: la altura o el área de cada rectángulo?'''
+r = '''El área. La altura es la densidad de frecuencia \(h_i = \dfrac{n_i}{a_{i+1}-a_i}\).'''
+fuente = "T1"
+pag = 4
+cita = '''de área proporcional a la frecuencia absoluta'''
+
+[[nota]]
+id = "estadistica-005"
+tema = "descriptiva"
+p = '''¿Cuándo se puede dibujar un histograma usando directamente \(n_i\) como altura?'''
+r = '''Cuando todos los intervalos tienen la misma amplitud. Si no, los anchos parecerían tener más datos de los que tienen.'''
+fuente = "T1"
+pag = 4
+cita = '''se puede usar la frecuencia absoluta en vez de la densidad de frecuencia'''
+
+[[nota]]
+id = "estadistica-006"
+tema = "descriptiva"
+p = '''En un diagrama de sectores, ¿qué ángulo corresponde a una categoría con frecuencia relativa 0,25?'''
+r = '''\(360^\circ \cdot 0{,}25 = 90^\circ\)'''
+fuente = "T1"
+pag = 3
+cita = '''Consta de un círculo dividido en porciones o sectores cuyo ángulo es proporcional a la frecuencia'''
+
+[[nota]]
+id = "estadistica-007"
+tema = "descriptiva"
+p = '''¿Por qué la media puede no ser representativa de los datos?'''
+r = '''Porque depende de todos los valores y los extremos la arrastran. Falla si la distribución es asimétrica y muy dispersa.'''
+fuente = "T1"
+pag = 6
+cita = '''La media depende de todos los valores de la distribución, por lo que es muy sensible a valores extremos'''
+
+[[nota]]
+id = "estadistica-008"
+tema = "descriptiva"
+p = '''Los sueldos de una empresa son 1, 1, 1, 1 y 96 (miles de €). ¿Cuánto valen la media y la mediana, y cuál los describe mejor?'''
+r = '''Media 20 y mediana 1. Mejor la mediana, porque no le afectan los valores extremos.'''
+fuente = "T1"
+pag = 6
+cita = '''La mediana no se ve afectada por los valores extremos'''
+
+[[nota]]
+id = "estadistica-009"
+tema = "descriptiva"
+p = '''Si la mediana resiste mejor los valores extremos, ¿por qué la inferencia usa más la media?'''
+r = '''Porque las propiedades matemáticas de la mediana son complicadas.'''
+fuente = "T1"
+pag = 6
+cita = '''Sus propiedades matemáticas son complicadas lo que hace que sea difícil usarla en inferencia estadística'''
+
+[[nota]]
+id = "estadistica-010"
+tema = "descriptiva"
+p = '''¿Qué condición deben cumplir los datos para usar la media geométrica?'''
+r = '''Ser todos estrictamente positivos. Equivale a \(e^{\overline{\ln x}}\).'''
+fuente = "T1"
+pag = 6
+cita = '''Se utiliza cuando todos los datos son estrictamente positivos'''
+
+[[nota]]
+id = "estadistica-011"
+tema = "descriptiva"
+p = '''En datos agrupados con intervalos de distinta amplitud, ¿cuál es el intervalo modal?'''
+r = '''El de mayor densidad de frecuencia \(h_i\), que no siempre es el de mayor \(n_i\).'''
+fuente = "T1"
+pag = 6
+cita = '''el intervalo modal'''
+examen = '''P1 | Problema 1.6'''
+
+[[nota]]
+id = "estadistica-012"
+tema = "descriptiva"
+p = '''¿Cómo se calcula la mediana de datos agrupados en intervalos?'''
+r = '''Se busca el intervalo donde la frecuencia acumulada llega a \(n/2\) y se interpola:<br>\(Me = a_i + \dfrac{n/2 - N_{i-1}}{n_i}(a_{i+1}-a_i)\)'''
+fuente = "T1"
+pag = 6
+cita = '''En datos agrupados, su valor depende de la división en intervalos que se realice'''
+examen = '''P1 | Problema 1.6'''
+
+[[nota]]
+id = "estadistica-013"
+tema = "descriptiva"
+p = '''Un gasto de 650 € ocupa el percentil 85. ¿Qué significa?'''
+r = '''Que el 85 % de los datos están por debajo de 650 € y el 15 % por encima.'''
+fuente = "T1"
+pag = 7
+cita = '''Dividen la distribución de datos en 100 partes iguales'''
+examen = '''P1 | Problema 1.10 d'''
+
+[[nota]]
+id = "estadistica-014"
+tema = "descriptiva"
+p = '''Si a todos los datos se les suma 5, ¿qué les pasa a la media y a la varianza?'''
+r = '''La media sube 5. La varianza no cambia.'''
+fuente = "T1"
+pag = 7
+cita = '''Si le sumamos a todos los datos el mismo número constante, la varianza de la variable no varía'''
+
+[[nota]]
+id = "estadistica-015"
+tema = "descriptiva"
+p = '''Si todos los datos se multiplican por 3, ¿por cuánto se multiplican la varianza y la desviación típica?'''
+r = '''La varianza por 9 y la desviación típica por 3.'''
+fuente = "T1"
+pag = 7
+cita = '''la varianza queda multiplicada por el cuadrado de la constante'''
+
+[[nota]]
+id = "estadistica-016"
+tema = "descriptiva"
+p = '''¿Por qué se suele dar la desviación típica (<i>standard deviation</i>) en lugar de la varianza?'''
+r = '''Porque tiene la misma unidad que los datos y la media.'''
+fuente = "T1"
+pag = 7
+cita = '''se usa como medida de dispersión asociada a la media al tener la misma unidad de medida'''
+
+[[nota]]
+id = "estadistica-017"
+tema = "descriptiva"
+p = '''¿En qué se diferencian la varianza y la cuasivarianza muestrales?'''
+r = '''En el divisor: la varianza divide entre \(n\) y la cuasivarianza entre \(n-1\). Por eso \(s_c^2 = \dfrac{n}{n-1}s^2\).'''
+fuente = "T1"
+pag = 7
+cita = '''Es un estadístico muy usado en inferencia por tener mejores propiedades muestrales que la varianza'''
+
+[[nota]]
+id = "estadistica-018"
+tema = "descriptiva"
+p = '''¿Qué medida usarías para comparar la dispersión de la edad y la de los años de antigüedad de unos empleados?'''
+r = '''El coeficiente de variación \(CV = s/|\bar x|\). Es adimensional y tiene en cuenta que las medias son distintas.'''
+fuente = "T1"
+pag = 8
+cita = '''que tengan unidades distintas al ser adimensional'''
+examen = '''P1 | Problema 1.7'''
+
+[[nota]]
+id = "estadistica-019"
+tema = "descriptiva"
+p = '''Una distribución tiene asimetría positiva. ¿Hacia dónde está la cola larga y cómo se ordenan media, mediana y moda?'''
+r = '''Hacia la derecha. Normalmente, moda \(\lt\) mediana \(\lt\) media.'''
+fuente = "T1"
+pag = 8
+cita = '''es asimétrica positiva o hacia la derecha'''
+
+[[nota]]
+id = "estadistica-020"
+tema = "descriptiva"
+p = '''¿Qué mide la curtosis (<i>kurtosis</i>) y por qué su coeficiente \(g_2 = m_4/s^4 - 3\) resta 3?'''
+r = '''Lo apuntada que es la distribución. Se resta 3 para que la normal dé 0.'''
+fuente = "T1"
+pag = 9
+cita = '''es mesocúrtica o normal'''
+
+[[nota]]
+id = "estadistica-021"
+tema = "variables-aleatorias"
+p = '''Lanzas 10 veces una moneda equilibrada y salen 7 caras. ¿Contradice eso que \(P(\text{cara}) = 0{,}5\)?'''
+r = '''No. La probabilidad es la frecuencia si el experimento se repite indefinidamente, no la proporción de una muestra.'''
+fuente = "T2"
+pag = 1
+cita = '''la probabilidad de cada resultado o suceso es la frecuencia de aparición si se repite el experimento indefinidamente'''
+
+[[nota]]
+id = "estadistica-022"
+tema = "variables-aleatorias"
+p = '''¿Qué es la función de distribución (<i>cumulative distribution function</i>) de \(X\)?'''
+r = '''\(F(x) = P(X \le x)\). Va de 0 a 1, nunca decrece y es continua por la derecha.'''
+fuente = "T2"
+pag = 1
+cita = '''es una función que toma valores de toda la recta real en el intervalo'''
+
+[[nota]]
+id = "estadistica-023"
+tema = "variables-aleatorias"
+p = '''¿Por qué en una variable continua da igual escribir \(P(X \lt a)\) que \(P(X \le a)\), y en una discreta no?'''
+r = '''Porque en la continua \(P(X = a) = 0\). En la discreta, ese punto puede tener probabilidad.'''
+fuente = "T2"
+pag = 2
+cita = '''La función de distribución continua se puede obtener a partir de la función de densidad'''
+
+[[nota]]
+id = "estadistica-024"
+tema = "variables-aleatorias"
+p = '''¿Puede una función de densidad valer más de 1 en algún punto?'''
+r = '''Sí. No es una probabilidad: solo tiene que ser \(\ge 0\) e integrar 1. Por ejemplo, \(f = 2\) en \((0, \tfrac12)\).'''
+fuente = "T2"
+pag = 2
+cita = '''a la función real f que verifica las siguientes propiedades'''
+
+[[nota]]
+id = "estadistica-025"
+tema = "variables-aleatorias"
+p = '''¿Cómo se pasa de la densidad \(f\) a la función de distribución \(F\), y al revés?'''
+r = '''\(F(x) = \int_{-\infty}^x f(t)\,dt\) y, donde exista la derivada, \(f = F'\).'''
+fuente = "T2"
+pag = 2
+cita = '''para los x en los cuales exista la derivada'''
+
+[[nota]]
+id = "estadistica-026"
+tema = "variables-aleatorias"
+p = '''¿Cómo se calcula \(k\) para que \(f(x) = k(x^3+1)\) en \((0,1)\) sea una densidad?'''
+r = '''Se impone que la integral valga 1: \(k\left(\tfrac14 + 1\right) = 1\), luego \(k = \tfrac45\).'''
+fuente = "T2"
+pag = 2
+cita = '''se llama función de densidad de X, a la función real'''
+
+[[nota]]
+id = "estadistica-027"
+tema = "variables-aleatorias"
+p = '''¿Cómo se calcula \(E[g(X)]\) sin conocer la distribución de \(g(X)\)?'''
+r = '''Con la de \(X\): \(\sum g(x_i) f(x_i)\) si es discreta o \(\int g(x) f(x)\,dx\) si es continua.'''
+fuente = "T2"
+pag = 3
+cita = '''El valor medio de una variable aleatoria X recibe el nombre de media poblacional'''
+
+[[nota]]
+id = "estadistica-028"
+tema = "variables-aleatorias"
+p = '''Si \(E[X]=10\) y \(\operatorname{Var}[X]=4\), ¿cuánto valen la media y la varianza de \(3X-5\)?'''
+r = '''Media 25 y varianza \(3^2 \cdot 4 = 36\).'''
+fuente = "T2"
+pag = 3
+cita = '''Se cumplen las siguientes propiedades'''
+
+[[nota]]
+id = "estadistica-029"
+tema = "variables-aleatorias"
+p = '''¿Cuánto vale \(\operatorname{Var}[X-Y]\) si \(X\) e \(Y\) son independientes?'''
+r = '''\(\operatorname{Var}[X] + \operatorname{Var}[Y]\). Las varianzas se suman aunque las variables se resten.'''
+fuente = "T2"
+pag = 3
+cita = '''La covarianza entre variables es una medida de su dependencia lineal'''
+
+[[nota]]
+id = "estadistica-030"
+tema = "variables-aleatorias"
+p = '''Si \(\operatorname{Cov}[X,Y]=0\), ¿son \(X\) e \(Y\) independientes?'''
+r = '''No necesariamente: solo descarta relación lineal. Si \(X\) es simétrica respecto a 0 e \(Y = X^2\), la covarianza es 0 y \(Y\) depende de \(X\).'''
+fuente = "T2"
+pag = 3
+cita = '''Indica el grado de relación lineal que existe entre las'''
+
+[[nota]]
+id = "estadistica-031"
+tema = "variables-aleatorias"
+p = '''¿Qué ventaja tiene la correlación frente a la covarianza?'''
+r = '''Está entre \(-1\) y 1 y no depende de las unidades: \(\rho = \dfrac{\sigma_{XY}}{\sigma_X \sigma_Y}\).'''
+fuente = "T2"
+pag = 3
+cita = '''Indica el grado de relación lineal que existe entre las'''
+
+[[nota]]
+id = "estadistica-032"
+tema = "variables-aleatorias"
+p = '''¿Cómo se obtiene la densidad marginal (<i>marginal</i>) de \(X\) a partir de la conjunta \(f(x,y)\)?'''
+r = '''Integrando (o sumando) sobre todos los valores de la otra variable: \(f_1(x) = \int f(x,y)\,dy\).'''
+fuente = "T2"
+pag = 8
+cita = '''que sólo dependen de una de las dos variables'''
+
+[[nota]]
+id = "estadistica-033"
+tema = "variables-aleatorias"
+p = '''¿Cuándo son independientes \(X\) e \(Y\), en términos de sus densidades?'''
+r = '''Cuando la conjunta es el producto de las marginales, \(f(x,y) = f_1(x) f_2(y)\), en todos los puntos.'''
+fuente = "T2"
+pag = 9
+cita = '''Se dice que las variables X e Y son independientes cuando'''
+
+[[nota]]
+id = "estadistica-034"
+tema = "distribuciones-discretas"
+p = '''¿Qué cuenta una binomial \(B(n,p)\), y cuáles son su media y su varianza?'''
+r = '''Los éxitos en \(n\) repeticiones independientes con probabilidad \(p\). Media \(np\) y varianza \(np(1-p)\).'''
+fuente = "T2"
+pag = 4
+cita = '''en n realizaciones de un experimento'''
+
+[[nota]]
+id = "estadistica-035"
+tema = "distribuciones-discretas"
+p = '''Cada uno de 20 invitados acepta con probabilidad 0,9, de forma independiente. ¿Qué distribución sigue el número de aceptaciones y cuál es su media?'''
+r = '''\(B(20;\,0{,}9)\), con media 18.'''
+fuente = "T2"
+pag = 4
+cita = '''El valor de la media es'''
+examen = '''P2 | Problema 2.3'''
+
+[[nota]]
+id = "estadistica-036"
+tema = "distribuciones-discretas"
+p = '''¿Qué distingue a la hipergeométrica de la binomial?'''
+r = '''La hipergeométrica extrae sin reemplazamiento, así que la probabilidad cambia en cada extracción. En la binomial es constante.'''
+fuente = "T2"
+pag = 10
+cita = '''por lo que la probabilidad de tener un elemento del tipo'''
+
+[[nota]]
+id = "estadistica-037"
+tema = "distribuciones-discretas"
+p = '''¿Cuándo se puede usar la binomial en lugar de la hipergeométrica?'''
+r = '''Cuando la muestra es pequeña frente a la población: \(n/N \le 0{,}1\).'''
+fuente = "T2"
+pag = 11
+cita = '''Ambas distribuciones se aproximan si N es grande, y en la práctica se usa la Binomial'''
+
+[[nota]]
+id = "estadistica-038"
+tema = "distribuciones-discretas"
+p = '''¿Qué cuenta una variable de Poisson y qué condiciones exige?'''
+r = '''Los sucesos que ocurren en un intervalo fijo de tiempo o espacio. Deben ser independientes y tener media estable.'''
+fuente = "T2"
+pag = 4
+cita = '''si representa el número de eventos ocurridos en un intervalo de longitud fija'''
+
+[[nota]]
+id = "estadistica-039"
+tema = "distribuciones-discretas"
+p = '''¿Qué tienen de particular la media y la varianza de una Poisson?'''
+r = '''Son iguales: ambas valen \(\lambda\).'''
+fuente = "T2"
+pag = 4
+cita = '''El parámetro de la distribución es la media y la varianza'''
+
+[[nota]]
+id = "estadistica-040"
+tema = "distribuciones-discretas"
+p = '''Llegan 90 hombres y 60 mujeres por hora, según procesos de Poisson independientes. ¿Qué distribución siguen las llegadas totales en un minuto?'''
+r = '''Poisson de media \((90+60)/60 = 2{,}5\). La suma de Poisson independientes es Poisson.'''
+fuente = "T2"
+pag = 4
+cita = '''Las distribuciones de Poisson son reproductivas'''
+examen = '''P2 | Problema 2.6'''
+
+[[nota]]
+id = "estadistica-041"
+tema = "distribuciones-discretas"
+p = '''¿Cuándo es binomial la suma de dos binomiales independientes?'''
+r = '''Cuando tienen la misma \(p\): \(B(n_1,p) + B(n_2,p) = B(n_1+n_2,\,p)\).'''
+fuente = "T2"
+pag = 4
+cita = '''Las distribuciones binomiales son reproductivas'''
+
+[[nota]]
+id = "estadistica-042"
+tema = "distribuciones-discretas"
+p = '''¿Qué mide una geométrica \(G(p)\) y cuál es su media?'''
+r = '''Los intentos necesarios hasta el primer éxito, contando el del éxito. Media \(1/p\).'''
+fuente = "T2"
+pag = 11
+cita = '''necesarias hasta obtener el primer éxito'''
+
+[[nota]]
+id = "estadistica-043"
+tema = "distribuciones-continuas"
+p = '''¿Qué mide habitualmente una variable exponencial?'''
+r = '''El tiempo entre dos sucesos consecutivos: entre llegadas, hasta un fallo…'''
+fuente = "T2"
+pag = 5
+cita = '''Se usa frecuentemente para medir el tiempo que pasa entre dos sucesos consecutivos'''
+
+[[nota]]
+id = "estadistica-044"
+tema = "distribuciones-continuas"
+p = '''El tiempo hasta ser atendido es exponencial de media 4 minutos. ¿Cuál es la probabilidad de esperar más de 6?'''
+r = '''\(P(X \gt 6) = e^{-6/4} \approx 0{,}223\)'''
+fuente = "T2"
+pag = 5
+cita = '''es el tiempo medio que transcurre entre dos sucesos independientes'''
+examen = '''P2 | Problema 2.7'''
+
+[[nota]]
+id = "estadistica-045"
+tema = "distribuciones-continuas"
+p = '''En el tema 2, \(E(\beta)\) tiene media \(\beta\). En el de colas, \(Exp(\lambda)\) tiene media \(1/\lambda\). ¿Por qué no se contradicen?'''
+r = '''Cambia el parámetro: \(\beta\) es el tiempo medio entre sucesos y \(\lambda = 1/\beta\) los sucesos por unidad de tiempo.'''
+fuente = "T4"
+pag = 16
+cita = '''es el tiempo medio entre llegadas'''
+
+[[nota]]
+id = "estadistica-046"
+tema = "distribuciones-continuas"
+p = '''10 furgonetas tienen vida exponencial de media 100 meses. ¿Cómo se calcula la probabilidad de que al menos 8 duren más de 100 meses?'''
+r = '''En dos pasos. Cada una dura más con \(p = e^{-1}\). Las que duran siguen \(B(10, e^{-1})\), y se calcula \(P(X \ge 8) \approx 0{,}007\).'''
+fuente = "T2"
+pag = 5
+cita = '''registra los tiempos de vida (o fallo) de unidades'''
+examen = '''P2 | Problema 2.12'''
+
+[[nota]]
+id = "estadistica-047"
+tema = "distribuciones-continuas"
+p = '''¿Qué es tipificar (<i>standardize</i>) una variable normal y para qué sirve?'''
+r = '''Restarle la media y dividir entre la desviación típica. Así cualquier normal pasa a \(N(0,1)\) y basta una tabla.'''
+fuente = "T2"
+pag = 6
+cita = '''restándole su media y dividiendo por su desviación típica'''
+
+[[nota]]
+id = "estadistica-048"
+tema = "distribuciones-continuas"
+p = '''¿Qué probabilidad queda fuera de \(\mu \pm 3\sigma\) en una normal?'''
+r = '''Cerca del 0,3 %, porque dentro está el 99,7 %.'''
+fuente = "T2"
+pag = 5
+cita = '''está la mayoría de la probabilidad'''
+
+[[nota]]
+id = "estadistica-049"
+tema = "distribuciones-continuas"
+p = '''¿Cómo se obtiene \(P(Z \le -1{,}5)\) con una tabla que solo tiene valores positivos?'''
+r = '''Por simetría: \(1 - \phi(1{,}5) \approx 0{,}067\).'''
+fuente = "T2"
+pag = 6
+cita = '''La distribución Normal cumple las siguientes propiedades'''
+
+[[nota]]
+id = "estadistica-050"
+tema = "distribuciones-continuas"
+p = '''\(W \equiv N(100,\,\sigma=20)\) viajeros van en un vagón, suben \(X \equiv N(40,\,\sigma=9)\) y bajan \(Y \equiv N(30,\,\sigma=12)\), independientes. ¿Cómo se distribuye el total?'''
+r = '''Normal de media 110 y desviación típica \(\sqrt{400+81+144} = 25\). Se suman las varianzas, no las desviaciones.'''
+fuente = "T2"
+pag = 6
+cita = '''La suma de variables normales sigue una distribución Normal'''
+examen = '''P2 | Problema 2.14'''
+
+[[nota]]
+id = "estadistica-051"
+tema = "distribuciones-continuas"
+p = '''¿Qué dice el teorema central del límite (<i>central limit theorem</i>)?'''
+r = '''Que la suma de muchas variables independientes con la misma distribución (y varianza finita) se aproxima a una normal, aunque ellas no lo sean.'''
+fuente = "T2"
+pag = 6
+cita = '''son variables aleatorias independientes e idénticamente distribuidas'''
+
+[[nota]]
+id = "estadistica-052"
+tema = "distribuciones-continuas"
+p = '''¿Cuándo se puede aproximar una binomial por una normal, y por cuál?'''
+r = '''Si \(n \gt 25\) y \(np(1-p) \gt 5\), por \(N(np,\,np(1-p))\).'''
+fuente = "T2"
+pag = 7
+cita = '''podemos aproximar una Binomial de parámetros'''
+examen = '''P2 | Problema 2.10'''
+
+[[nota]]
+id = "estadistica-053"
+tema = "distribuciones-continuas"
+p = '''¿Por qué hace falta la corrección por continuidad (<i>continuity correction</i>) al aproximar una discreta por una normal?'''
+r = '''Porque en la normal \(P(X=k)=0\). A cada entero \(k\) se le asigna el intervalo \((k-\tfrac12,\,k+\tfrac12)\).'''
+fuente = "T2"
+pag = 6
+cita = '''al aproximar una variable'''
+
+[[nota]]
+id = "estadistica-054"
+tema = "distribuciones-continuas"
+p = '''Al aproximar \(X\) discreta por \(X_c\) continua, ¿en qué se convierte \(P(X \lt 30)\)?'''
+r = '''En \(P(X_c \le 29{,}5)\), porque el 30 no cuenta.'''
+fuente = "T2"
+pag = 6
+cita = '''al aproximar una variable'''
+examen = '''P2 | Problema 2.10'''
+
+[[nota]]
+id = "estadistica-055"
+tema = "distribuciones-continuas"
+p = '''¿Cuándo se puede aproximar una Poisson por una normal, y por cuál?'''
+r = '''Si \(\lambda \gt 25\), por \(N(\lambda, \lambda)\).'''
+fuente = "T2"
+pag = 7
+cita = '''por una Normal cuya media y varianza es el valor del parámetro'''
+examen = '''P2 | Problema 2.15'''
+
+[[nota]]
+id = "estadistica-056"
+tema = "distribuciones-continuas"
+p = '''¿Cómo se construye una \(\chi^2_n\) a partir de normales?'''
+r = '''Sumando los cuadrados de \(n\) normales \(N(0,1)\) independientes.'''
+fuente = "T2"
+pag = 7
+cita = '''variables aleatorias independientes que se distribuyen según'''
+
+[[nota]]
+id = "estadistica-057"
+tema = "distribuciones-continuas"
+p = '''¿Cuándo se usa la t de Student en lugar de la normal para la media?'''
+r = '''Cuando no se conoce \(\sigma\) y se estima con la cuasidesviación: \(\dfrac{\bar x - \mu}{S_c/\sqrt n} \equiv t_{n-1}\), con población normal.'''
+fuente = "T2"
+pag = 7
+cita = '''Dada una muestra aleatoria de tamaño n de una población de parámetros'''
+
+[[nota]]
+id = "estadistica-058"
+tema = "distribuciones-continuas"
+p = '''¿Para qué se usa la F de Snedecor en inferencia?'''
+r = '''Para comparar dos varianzas. Es el cociente de dos \(\chi^2\) independientes, cada una dividida entre sus grados de libertad.'''
+fuente = "T2"
+pag = 7
+cita = '''dos variables aleatorias con distribución Chi-cuadrado'''
+
+[[nota]]
+id = "estadistica-059"
+tema = "distribuciones-continuas"
+p = '''Si una tabla solo trae cuantiles altos de la F, ¿cómo se obtiene \(F_{m,n,\,0{,}05}\)?'''
+r = '''Invirtiendo e intercambiando los grados de libertad: \(F_{m,n,\,0{,}05} = \dfrac{1}{F_{n,m,\,0{,}95}}\).'''
+fuente = "T2"
+pag = 7
+cita = '''Lo mismo ocurre para los cuantiles'''
+
+[[nota]]
+id = "estadistica-060"
+tema = "estimacion"
+p = '''¿Qué desviación típica tiene la media de una muestra de tamaño \(n\), y qué hay que hacer para reducirla a la mitad?'''
+r = '''\(\sigma/\sqrt n\). Hay que multiplicar por 4 el tamaño de la muestra.'''
+fuente = "T2"
+pag = 8
+cita = '''varía con cada muestra, por lo que se puede considerar'''
+
+[[nota]]
+id = "estadistica-061"
+tema = "estimacion"
+p = '''Las bujías duran \(N(36000,\,\sigma=4000)\) km. ¿Cuál es la probabilidad de que 16 bujías den una media de 34500 o menos?'''
+r = '''La media tiene desviación \(4000/\sqrt{16} = 1000\), así que es \(P(Z \le -1{,}5) \approx 0{,}067\).'''
+fuente = "T2"
+pag = 8
+cita = '''si las observaciones son'''
+examen = '''P2 | Problema 2.19'''
+
+[[nota]]
+id = "estadistica-062"
+tema = "estimacion"
+p = '''¿Por qué se estima \(\sigma^2\) con la cuasivarianza y no con la varianza muestral?'''
+r = '''Porque la cuasivarianza es insesgada, \(E[S_c^2]=\sigma^2\). La varianza muestral se queda corta de media.'''
+fuente = "T2"
+pag = 8
+cita = '''se toma la cuasivarianza como estimador de la varianza poblacional en vez de la varianza muestral'''
+
+[[nota]]
+id = "estadistica-063"
+tema = "estimacion"
+p = '''¿Cuándo es insesgado (<i>unbiased</i>) un estimador?'''
+r = '''Cuando su valor esperado coincide con el parámetro: \(E[\hat\theta]=\theta\).'''
+fuente = "T3"
+pag = 1
+cita = '''es insesgado o centrado si su valor esperado'''
+
+[[nota]]
+id = "estadistica-064"
+tema = "estimacion"
+p = '''De dos estimadores insesgados, ¿cuál es más eficiente?'''
+r = '''El de menor varianza.'''
+fuente = "T3"
+pag = 1
+cita = '''si tiene menor varianza'''
+
+[[nota]]
+id = "estadistica-065"
+tema = "estimacion"
+p = '''¿Qué le pide la consistencia a un estimador?'''
+r = '''Que se acerque al parámetro al crecer la muestra. Basta con que \(E[\hat\theta]\to\theta\) y \(\operatorname{Var}[\hat\theta]\to 0\).'''
+fuente = "T3"
+pag = 1
+cita = '''a medida que el tamaño de la muestra crece, el valor del estimador tienda a ser el valor del parámetro'''
+
+[[nota]]
+id = "estadistica-066"
+tema = "estimacion"
+p = '''Un intervalo de confianza del 95 % para \(\mu\) es (42, 49). ¿Qué significa ese 95 %?'''
+r = '''Que, si se repitiera el muestreo muchas veces, el 95 % de los intervalos contendrían \(\mu\). De este intervalo concreto no se sabe.'''
+fuente = "T3"
+pag = 2
+cita = '''no sabemos con seguridad si el valor del parámetro'''
+
+[[nota]]
+id = "estadistica-067"
+tema = "estimacion"
+p = '''Con los mismos datos, ¿qué le pasa al intervalo de confianza si se pasa del 95 % al 99 %?'''
+r = '''Se hace más ancho: más confianza a cambio de menos precisión.'''
+fuente = "T3"
+pag = 2
+cita = '''A más confianza el intervalo será mayor'''
+examen = '''P4 | Ejercicio 1'''
+
+[[nota]]
+id = "estadistica-068"
+tema = "estimacion"
+p = '''¿Qué forma tiene el intervalo de confianza para \(\mu\) con \(\sigma\) conocida?'''
+r = '''\(\bar x \pm z\,\dfrac{\sigma}{\sqrt n}\), donde \(z\) es el cuantil \(\frac{1+\gamma}{2}\) de la \(N(0,1)\) (1,96 para el 95 %).'''
+fuente = "T3"
+pag = 2
+cita = '''Por lo que el intervalo de confianza para la media poblacional'''
+
+[[nota]]
+id = "estadistica-069"
+tema = "estimacion"
+p = '''¿Qué dos cosas cambian en el intervalo para \(\mu\) si no se conoce \(\sigma\)?'''
+r = '''Se usa \(S_c\) en lugar de \(\sigma\), y la \(t_{n-1}\) en lugar de la normal.'''
+fuente = "T3"
+pag = 3
+cita = '''Lo habitual en la práctica es desconocer el valor de la varianza poblacional'''
+
+[[nota]]
+id = "estadistica-070"
+tema = "estimacion"
+p = '''El intervalo de confianza para \(\mu_1-\mu_2\) es \((-5,\,-2)\). ¿Qué concluyes?'''
+r = '''Que \(\mu_1 \lt \mu_2\), porque todo el intervalo es negativo. Si contuviera el 0, las medias podrían ser iguales.'''
+fuente = "T3"
+pag = 3
+cita = '''si el valor cero pertenece al intervalo, o decidir cual es mayor'''
+
+[[nota]]
+id = "estadistica-071"
+tema = "estimacion"
+p = '''Los intervalos del 95 % de dos medias se solapan. ¿Demuestra eso que no difieren significativamente?'''
+r = '''No. Pueden solaparse y que el intervalo de \(\mu_1-\mu_2\) no contenga el 0. Hay que mirar el de la diferencia.'''
+fuente = "T3"
+pag = 3
+cita = '''Calcular los intervalos para la diferencia de medias nos permite determinar si las medias pueden ser iguales'''
+
+[[nota]]
+id = "estadistica-072"
+tema = "estimacion"
+p = '''¿Cómo se comparan dos medias con datos apareados (<i>paired data</i>), como el gasto de las mismas personas en dos meses?'''
+r = '''Se calcula la diferencia \(D\) de cada par y se estudia la media de \(D\) como una sola muestra.'''
+fuente = "T3"
+pag = 4
+cita = '''Si las variables se pueden comparar por ser observaciones apareadas'''
+examen = '''PF | Ejercicio 4'''
+
+[[nota]]
+id = "estadistica-073"
+tema = "estimacion"
+p = '''¿Qué distribución se usa para el intervalo de confianza de \(\sigma^2\), y qué exige a la población?'''
+r = '''La \(\chi^2_{n-1}\), porque \(\dfrac{(n-1)S_c^2}{\sigma^2}\equiv\chi^2_{n-1}\). Exige que la población sea normal.'''
+fuente = "T3"
+pag = 4
+cita = '''Por lo que el intervalo de confianza para la varianza poblacional es'''
+
+[[nota]]
+id = "estadistica-074"
+tema = "estimacion"
+p = '''¿Qué valor buscas en el intervalo del cociente \(\sigma_1^2/\sigma_2^2\) para saber si las varianzas pueden ser iguales?'''
+r = '''El 1.'''
+fuente = "T3"
+pag = 5
+cita = '''Bastaría con comprobar que el valor 1 pertenece al intervalo'''
+
+[[nota]]
+id = "estadistica-075"
+tema = "contrastes"
+p = '''¿Qué es un error de tipo I (<i>type I error</i>) y cuál es su probabilidad?'''
+r = '''Rechazar \(H_0\) siendo cierta, un falso positivo. Su probabilidad es \(\alpha\), el nivel de significación.'''
+fuente = "T3"
+pag = 5
+cita = '''a rechazar la hipótesis nula siendo cierta'''
+
+[[nota]]
+id = "estadistica-076"
+tema = "contrastes"
+p = '''¿Qué es un error de tipo II (<i>type II error</i>)?'''
+r = '''No rechazar \(H_0\) siendo falsa, un falso negativo. Su probabilidad es \(\beta\).'''
+fuente = "T3"
+pag = 5
+cita = '''a aceptar la hipótesis nula siendo falsa'''
+
+[[nota]]
+id = "estadistica-077"
+tema = "contrastes"
+p = '''¿Qué es la potencia (<i>power</i>) de un contraste?'''
+r = '''La probabilidad de rechazar \(H_0\) cuando es falsa: \(1-\beta\).'''
+fuente = "T3"
+pag = 6
+cita = '''a la probabilidad de rechazar la hipótesis nula cuando es falsa'''
+
+[[nota]]
+id = "estadistica-078"
+tema = "contrastes"
+p = '''¿Por qué no se elige un \(\alpha\) minúsculo para no equivocarse nunca al rechazar \(H_0\)?'''
+r = '''Porque, con la misma muestra, bajar \(\alpha\) sube \(\beta\). Se fija \(\alpha\) y se busca la mayor potencia posible.'''
+fuente = "T3"
+pag = 6
+cita = '''Lo más usual es elegir contrastes lo más potentes posibles'''
+
+[[nota]]
+id = "estadistica-079"
+tema = "contrastes"
+p = '''Si el estadístico cae en la región de aceptación, ¿queda demostrada \(H_0\)?'''
+r = '''No. Solo faltan pruebas suficientes para rechazarla.'''
+fuente = "T3"
+pag = 6
+cita = '''no existen evidencias estadísticas suficientes para rechazar'''
+
+[[nota]]
+id = "estadistica-080"
+tema = "contrastes"
+p = '''¿Qué es el p-valor (<i>p-value</i>)?'''
+r = '''El mínimo nivel de significación con el que se rechazaría \(H_0\). Equivale a la probabilidad, si \(H_0\) es cierta, de un resultado al menos tan extremo como el observado.'''
+fuente = "T3"
+pag = 8
+cita = '''mínimo nivel de significación con el que la hipótesis nula sería rechazada en favor de la alternativa'''
+
+[[nota]]
+id = "estadistica-081"
+tema = "contrastes"
+p = '''Un contraste da p-valor 0,03. ¿Se rechaza \(H_0\) con \(\alpha = 0{,}05\)? ¿Y con \(\alpha = 0{,}01\)?'''
+r = '''Con 0,05 sí. Con 0,01 no. Se rechaza si el p-valor es menor que \(\alpha\).'''
+fuente = "T3"
+pag = 9
+cita = '''no se puede rechazar'''
+examen = '''P4 | Ejercicio 6'''
+
+[[nota]]
+id = "estadistica-082"
+tema = "contrastes"
+p = '''¿Cómo se usa un intervalo de confianza del 95 % para contrastar \(H_0: \mu = \mu_0\) frente a \(\mu \ne \mu_0\)?'''
+r = '''Se rechaza con \(\alpha = 0{,}05\) si \(\mu_0\) queda fuera del intervalo.'''
+fuente = "G"
+pag = 1
+cita = '''La relación existente entre los intervalos de confianza y las pruebas de hipótesis es la siguiente'''
+
+[[nota]]
+id = "estadistica-083"
+tema = "contrastes"
+p = '''Para contrastar \(H_0: \mu \le \mu_0\), ¿en qué cola está la región crítica?'''
+r = '''Solo en la derecha. Se rechaza si el estadístico es muy grande.'''
+fuente = "T3"
+pag = 6
+cita = '''según que la región crítica esté formada por una o dos regiones'''
+
+[[nota]]
+id = "estadistica-084"
+tema = "contrastes"
+p = '''Antes de comparar las medias de dos grupos independientes con la t, ¿qué se contrasta en SPSS y para qué?'''
+r = '''La igualdad de varianzas, con la prueba de Levene. Decide qué versión de la t se usa.'''
+fuente = "G"
+pag = 4
+cita = '''es la prueba de Levene para la igualdad de varianzas'''
+examen = '''PF | Ejercicio 3'''
+
+[[nota]]
+id = "estadistica-085"
+tema = "contrastes"
+p = '''¿Por qué se puede usar un contraste t con una población no normal si la muestra es grande?'''
+r = '''Porque, por el teorema central del límite, la media muestral es aproximadamente normal.'''
+fuente = "G"
+pag = 1
+cita = '''asegura la distribución normal asintótica del estadístico media muestral cuando la muestra es de tamaño grande'''
+
+[[nota]]
+id = "estadistica-086"
+tema = "regresion"
+p = '''En la recta de regresión \(Y = a + bX\), ¿qué minimizan los mínimos cuadrados (<i>least squares</i>)?'''
+r = '''La suma de los cuadrados de los errores verticales, \(\sum (y_i - a - bx_i)^2\).'''
+fuente = "T3"
+pag = 10
+cita = '''Usando el método de mínimos cuadrados se calcula la recta que minimiza las distancias'''
+
+[[nota]]
+id = "estadistica-087"
+tema = "regresion"
+p = '''¿Cuánto valen los coeficientes \(a\) y \(b\) de la recta de regresión?'''
+r = '''\(b = \dfrac{S_{XY}}{S_X^2}\) y \(a = \bar Y - b\bar X\), así que la recta pasa por \((\bar X, \bar Y)\).'''
+fuente = "T3"
+pag = 11
+cita = '''se obtiene la expresión de los coeficientes del modelo'''
+
+[[nota]]
+id = "estadistica-088"
+tema = "regresion"
+p = '''Dos variables tienen \(r = 0\). ¿Puede haber relación entre ellas?'''
+r = '''Sí, pero no lineal. Por ejemplo, unos puntos en forma de parábola.'''
+fuente = "T3"
+pag = 10
+cita = '''Si no hay relación lineal entre las variables puede existir otro tipo de relación'''
+
+[[nota]]
+id = "estadistica-089"
+tema = "regresion"
+p = '''¿Qué mide el coeficiente de determinación \(R^2\)?'''
+r = '''La parte de la variabilidad de \(Y\) que explica el modelo: \(R^2 = 1 - \dfrac{SCE}{SCT}\).'''
+fuente = "T3"
+pag = 12
+cita = '''mostrando el porcentaje de variabilidad de la variable Y que queda explicado por el modelo'''
+
+[[nota]]
+id = "estadistica-090"
+tema = "regresion"
+p = '''En una regresión lineal simple, \(r = -0{,}9\). ¿Qué porcentaje de la variabilidad de \(Y\) explica la recta?'''
+r = '''El 81 %, porque \(R^2 = r^2\).'''
+fuente = "T3"
+pag = 12
+cita = '''el coeficiente de determinación coincide con el cuadrado del coeficiente de correlación de Pearson'''
+
+[[nota]]
+id = "estadistica-091"
+tema = "regresion"
+p = '''¿Basta un \(R^2\) alto para dar por bueno un ajuste lineal?'''
+r = '''No. Datos muy distintos, como una curva o una recta con un valor atípico, pueden dar el mismo \(R^2\). Hay que mirar el gráfico.'''
+fuente = "T3"
+pag = 13
+cita = '''el único en el que el ajuste es razonable'''
+
+[[nota]]
+id = "estadistica-092"
+tema = "regresion"
+p = '''¿Por qué no se debe usar una regresión fuera del rango de \(X\) observado?'''
+r = '''Porque nada asegura que la relación siga siendo la misma ahí (extrapolación).'''
+fuente = "T3"
+pag = 13
+cita = '''más allá de ese rango no sabemos qué puede estar ocurriendo'''
+
+[[nota]]
+id = "estadistica-093"
+tema = "regresion"
+p = '''¿Qué se supone sobre los errores de un modelo de regresión?'''
+r = '''Que tienen media cero, son normales e independientes y su varianza es constante.'''
+fuente = "T3"
+pag = 11
+cita = '''es necesario que se cumplan ciertos supuestos en los errores del modelo'''
+
+[[nota]]
+id = "estadistica-094"
+tema = "regresion"
+p = '''¿Cómo se ajusta un modelo potencial \(Y = aX^b\) con regresión lineal?'''
+r = '''Tomando logaritmos en las dos variables: \(\log Y = \log a + b \log X\).'''
+fuente = "T3"
+pag = 14
+cita = '''este modelo se puede linealizar tomando logaritmos'''
+
+[[nota]]
+id = "estadistica-095"
+tema = "regresion"
+p = '''Para linealizar \(Y = ab^X\), ¿a qué variable se le aplica el logaritmo?'''
+r = '''Solo a \(Y\): \(\log Y = \log a + X\log b\).'''
+fuente = "T3"
+pag = 14
+cita = '''tomando logaritmos pasamos a un modelo lineal'''
+
+[[nota]]
+id = "estadistica-096"
+tema = "simulacion"
+p = '''¿Por qué se simula con números pseudoaleatorios y no con números realmente aleatorios?'''
+r = '''Porque son rápidos de generar, no hay que almacenarlos y la misma semilla (<i>seed</i>) repite la secuencia.'''
+fuente = "T4"
+pag = 2
+cita = '''son unos números generados por medio de una función'''
+
+[[nota]]
+id = "estadistica-097"
+tema = "simulacion"
+p = '''¿Por qué interesa que una simulación sea reproducible?'''
+r = '''Para repetirla exactamente al depurar y verificar el programa.'''
+fuente = "T4"
+pag = 2
+cita = '''el poder repetir exactamente la misma simulación'''
+
+[[nota]]
+id = "estadistica-098"
+tema = "simulacion"
+p = '''¿Cómo genera números un generador congruencial lineal (<i>linear congruential generator</i>)?'''
+r = '''\(x_{n+1} = (a x_n + c) \bmod m\), y se devuelve \(u_n = x_n/m\).'''
+fuente = "T4"
+pag = 3
+cita = '''un término de la serie se obtiene como función del término inmediatamente anterior'''
+
+[[nota]]
+id = "estadistica-099"
+tema = "simulacion"
+p = '''¿Por qué un generador congruencial acaba siempre en un ciclo?'''
+r = '''Porque cada número depende solo del anterior y hay como mucho \(m\) valores. En cuanto uno se repite, se repite todo.'''
+fuente = "T4"
+pag = 3
+cita = '''en el momento en el que se repite un valor ya empieza a repetirse todo el periodo'''
+
+[[nota]]
+id = "estadistica-100"
+tema = "simulacion"
+p = '''¿Tiene periodo máximo \(x_{n+1} = (5x_n + 3) \bmod 8\)?'''
+r = '''Sí, cumple Hull–Dobell: 3 y 8 son primos entre sí, y \(a-1=4\) es múltiplo de 2 (el único primo de 8) y de 4.'''
+fuente = "T4"
+pag = 4
+cita = '''aseguran que el generador congruencial que las satisfaga tendrá período máximo'''
+
+[[nota]]
+id = "estadistica-101"
+tema = "simulacion"
+p = '''¿Cuál es el periodo máximo de un generador multiplicativo (\(c=0\)) con \(m\) primo?'''
+r = '''\(m-1\), porque el 0 no puede aparecer: si saliera, todos los siguientes serían 0.'''
+fuente = "T4"
+pag = 4
+cita = '''En la práctica se suele tomar'''
+ampliar = '''Los apuntes dicen que el ciclo es \(m\). Su propio ejemplo (p. 3, \(a=6\), \(m=13\)) da 12.'''
+
+[[nota]]
+id = "estadistica-102"
+tema = "simulacion"
+p = '''¿En qué consiste el método de la transformada inversa (<i>inverse transform sampling</i>)?'''
+r = '''Se genera \(u\) uniforme en (0,1) y se devuelve \(x = F^{-1}(u)\).'''
+fuente = "T4"
+pag = 5
+cita = '''Este método es aconsejable cuando el calculo de la inversa de la función de distribución es sencillo'''
+
+[[nota]]
+id = "estadistica-103"
+tema = "simulacion"
+p = '''¿Cómo se genera una exponencial de media \(\beta\) a partir de \(U \equiv U(0,1)\)?'''
+r = '''\(X = -\beta \ln U\)'''
+fuente = "T4"
+pag = 5
+cita = '''Para generar una variable Exponencial'''
+
+[[nota]]
+id = "estadistica-104"
+tema = "simulacion"
+p = '''En el método del rechazo (<i>rejection sampling</i>) con \(c\,g(x) \ge f(x)\), ¿por qué interesa que \(c\) esté cerca de 1?'''
+r = '''Porque \(c\) es el número medio de intentos por valor aceptado.'''
+fuente = "T4"
+pag = 6
+cita = '''El número de pruebas independientes antes de aceptar un valor sigue una distribución'''
+
+[[nota]]
+id = "estadistica-105"
+tema = "simulacion"
+p = '''¿Qué genera el método de Box-Muller?'''
+r = '''Dos normales estándar independientes, de forma exacta, a partir de dos uniformes.'''
+fuente = "T4"
+pag = 7
+cita = '''Es el método exacto que se usa para generar un par de variables normales estándar e independientes'''
+
+[[nota]]
+id = "estadistica-106"
+tema = "colas"
+p = '''¿Qué significa \(M|M|1\) en la notación de Kendall?'''
+r = '''Tiempos entre llegadas exponenciales, tiempos de servicio exponenciales y un servidor. Por defecto, capacidad infinita y FIFO.'''
+fuente = "T4"
+pag = 11
+cita = '''es un sistema con distribución exponencial en las llegadas y en el servicio'''
+
+[[nota]]
+id = "estadistica-107"
+tema = "colas"
+p = '''¿Qué es la tasa de ocupación \(\rho\) de una cola con \(s\) servidores, y cuándo se satura?'''
+r = '''\(\rho = \dfrac{\lambda}{s\mu}\), la fracción de tiempo que está ocupado cada servidor. Con capacidad infinita, se satura si \(\rho \ge 1\).'''
+fuente = "T4"
+pag = 12
+cita = '''el sistema tenderá a crecer inexorablemente y se dice que se satura'''
+
+[[nota]]
+id = "estadistica-108"
+tema = "colas"
+p = '''¿Qué dice la ley de Little (<i>Little's law</i>)?'''
+r = '''\(L = \lambda W\): los clientes que hay de media son la tasa de llegadas por el tiempo medio de estancia. En la cola, \(L_q = \lambda W_q\).'''
+fuente = "T4"
+pag = 13
+cita = '''establecen la relación entre el número de clientes y el tiempo de espera'''
+
+[[nota]]
+id = "estadistica-109"
+tema = "colas"
+p = '''A un servidor llegan 20 peticiones por segundo y hay 5 dentro de media. ¿Cuánto tarda de media cada petición?'''
+r = '''\(W = L/\lambda = 5/20 = 0{,}25\) s'''
+fuente = "T4"
+pag = 13
+cita = '''establecen la relación entre el número de clientes y el tiempo de espera'''
+
+[[nota]]
+id = "estadistica-110"
+tema = "colas"
+p = '''Si las llegadas son un proceso de Poisson de 12 por hora, ¿cómo se distribuye el tiempo entre llegadas?'''
+r = '''Exponencial de media 5 minutos.'''
+fuente = "T4"
+pag = 14
+cita = '''el tiempo entre llegadas sigue una distribución exponencial de media'''
+
+[[nota]]
+id = "estadistica-111"
+tema = "colas"
+p = '''¿Qué significa que la exponencial no tiene memoria (<i>memoryless</i>)?'''
+r = '''Que lo que falta para el siguiente suceso no depende de lo que ya se ha esperado.'''
+fuente = "T4"
+pag = 14
+cita = '''es independiente de cuanto tiempo se lleva sin que llegue ningún cliente'''
+
+[[nota]]
+id = "estadistica-112"
+tema = "colas"
+p = '''En una cola \(M|M|1\) llegan 4 clientes por hora y se atienden 5. ¿Cuántos hay de media en el sistema y cuánto tiempo pasa cada uno?'''
+r = '''\(L = \dfrac{\lambda}{\mu-\lambda} = 4\) clientes y \(W = \dfrac{1}{\mu-\lambda} = 1\) hora.'''
+fuente = "T4"
+pag = 15
+cita = '''En estado estacionario el número medio de clientes en el sistema es'''
+
+[[nota]]
+id = "estadistica-113"
+tema = "colas"
+p = '''En una \(M|M|1\), ¿qué le pasa a \(L\) si la ocupación sube del 50 % al 90 %?'''
+r = '''Pasa de 1 a 9 clientes, porque \(L = \dfrac{\rho}{1-\rho}\). Cerca de la saturación, se dispara.'''
+fuente = "T4"
+pag = 15
+cita = '''En estado estacionario el número medio de clientes en el sistema es'''
+
+[[nota]]
+id = "estadistica-114"
+tema = "colas"
+p = '''¿Cuál es la probabilidad de que una \(M|M|1\) esté vacía?'''
+r = '''\(p_0 = 1-\rho\). En general, \(p_n = \rho^n(1-\rho)\).'''
+fuente = "T4"
+pag = 15
+cita = '''Por lo que existe distribución estacionaria si'''
+
+[[nota]]
+id = "estadistica-115"
+tema = "colas"
+p = '''Con varios servidores, ¿es mejor una cola única o una por servidor?'''
+r = '''Una cola única. Así ningún servidor queda libre mientras alguien espera en otra cola.'''
+fuente = "T4"
+pag = 10
+cita = '''Es preferible utilizar sistemas multiservicio con una única línea de espera para todos que con una cola por servidor'''
+
+[[nota]]
+id = "estadistica-116"
+tema = "colas"
+p = '''¿Por qué una cola \(M|M|1|k\) nunca se satura, aunque \(\lambda \gt \mu\)?'''
+r = '''Porque solo caben \(k\) clientes y los demás son rechazados.'''
+fuente = "T4"
+pag = 18
+cita = '''El sistema nunca se satura, ya que la capacidad es limitada'''
+
+[[nota]]
+id = "estadistica-117"
+tema = "colas"
+p = '''¿Qué hay que cambiar en la ley de Little si la cola tiene capacidad limitada?'''
+r = '''Usar la tasa efectiva \(\lambda' = \lambda(1-p_k)\), que solo cuenta a los clientes admitidos.'''
+fuente = "T4"
+pag = 18
+cita = '''es el número medio de clientes admitidos en el sistema por unidad de tiempo'''
+
+[[nota]]
+id = "estadistica-118"
+tema = "colas"
+p = '''¿Por qué las colas \(M|M|s\) en serie se pueden analizar por separado?'''
+r = '''Porque la salida de cada una es Poisson con la misma tasa \(\lambda\) que su entrada. Hace falta que no haya límite de capacidad.'''
+fuente = "T4"
+pag = 20
+cita = '''el comportamiento de cada cola es independiente y se puede analizar de modo separado'''
+
+[[nota]]
+id = "estadistica-119"
+tema = "colas"
+p = '''En una red de Jackson abierta, ¿cómo se calcula la tasa de llegadas \(\lambda_i\) a cada nodo?'''
+r = '''Sumando las llegadas externas y las que vienen de otros nodos: \(\lambda_i = \gamma_i + \sum_j \lambda_j r_{ji}\).'''
+fuente = "T4"
+pag = 21
+cita = '''Dado que el flujo total de entrada a un nodo debe ser igual al flujo total de salida del nodo'''
+
+[[nota]]
+id = "estadistica-120"
+tema = "colas"
+p = '''En una red de colas cerrada, ¿qué es un cuello de botella (<i>bottleneck</i>) y qué implica?'''
+r = '''El nodo cuya capacidad limita a todo el sistema. Para mejorar el rendimiento hay que ampliar ese nodo.'''
+fuente = "T4"
+pag = 23
+cita = '''es un nodo cuya capacidad de procesamiento determina el rendimiento de todo el sistema'''
