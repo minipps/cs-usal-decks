@@ -31,7 +31,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] Sistemas distribuidos (130/130)
 - [x] Sistemas operativos (67/70): almost no slides, mostly from the summary and solved questions
 - [x] Administración de sistemas (30/30)
-- [ ] Bases de datos (150)
+- [x] Bases de datos (147/150)
 - [ ] Señales y sistemas (80)
 - [ ] Fundamentos físicos (70)
 - [ ] Derecho informático (60): check against current law
@@ -118,3 +118,9 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | AdSys `seguridad_2021.pdf`, p. 29 (slides) | The setuid bit works on shell scripts | Linux ignores it on scripts |
 | AdSys `backup.pdf`, p. 22 (slides) | `tar -cvf copia.tgz` makes a `.tgz` | It doesn't compress: that needs `-z` |
 | AdSys `Gestion_Usuarios18.pdf`, p. 7 (slides) | Normal users have UIDs above 500 | From 1000 in Debian |
+| DBD exam photo `IMG-20140120-WA0010_proc.jpg`, question 13 (student-solved) | Two columns can each be declared `primary key` | Only one per table: `PRIMARY KEY (a, b)` |
+| SBD `2Eficiencia-INTEGRIDAD.pdf`, p. 7 (slides) | Values of two SQL domains over the same type can't be compared | They can: a domain behaves like its base type |
+| SBD `2Eficiencia-INTEGRIDAD.pdf`, p. 21 (slides) | Referential integrity is only checked at the end of a transaction | By default, after each statement |
+| SBD `2Eficiencia-INTEGRIDAD.pdf`, p. 23 (slides) | The second subquery filters by `préstamo.nombre-sucursal` | `cuenta.nombre-sucursal` |
+| SBD `4Concurrencia.pdf`, p. 32 (slides) | A read is rejected if MT(T) ≤ E(Q) | If MT(T) < E(Q) |
+| SBD `4Concurrencia.pdf`, p. 45 (slides) | T2 locks Y and writes X | It writes Y |

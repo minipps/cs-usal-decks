@@ -1,0 +1,1368 @@
+mazo = "Bases de datos"
+
+[fuentes]
+D1 = "#APUNTES UNI/Segundo/Diseño de Bases de Datos/DBD Tema 1 Introduccion.pdf"
+D2 = "#APUNTES UNI/Segundo/Diseño de Bases de Datos/DBD Tema 2 Relacional.pdf"
+D3 = "#APUNTES UNI/Segundo/Diseño de Bases de Datos/DBD Tema 3 Normalización.pdf"
+D4 = "#APUNTES UNI/Segundo/Diseño de Bases de Datos/DBD Tema 4 Modelo Entidad Relación - clase.pdf"
+D5 = "#APUNTES UNI/Segundo/Diseño de Bases de Datos/DBD Tema 5 Lenguajes Formales.pdf"
+SE = "#PRACTICAS/Segundo/DBD/1-select.pdf"
+S1 = "#APUNTES UNI/Segundo/Sistemas de Bases de Datos/1Optimizacion.pdf"
+SD = "#APUNTES UNI/Segundo/Sistemas de Bases de Datos/2Eficiencia_-_desnormalizacion.pdf"
+SI = "#APUNTES UNI/Segundo/Sistemas de Bases de Datos/2Eficiencia_-_indices.pdf"
+SN = "#APUNTES UNI/Segundo/Sistemas de Bases de Datos/2Eficiencia-INTEGRIDAD.pdf"
+S3 = "#APUNTES UNI/Segundo/Sistemas de Bases de Datos/3Recuperacion.pdf"
+S4 = "#APUNTES UNI/Segundo/Sistemas de Bases de Datos/4Concurrencia.pdf"
+XA = "#APUNTES UNI/2º CURSO/1º CUATRI/DBD/Examen de DBBD_/IMG-20140120-WA0010_proc.jpg"
+XB = "#APUNTES UNI/2º CURSO/1º CUATRI/DBD/Examen de DBBD_/IMG-20140121-WA0000.jpg"
+XC = "#APUNTES UNI/2º CURSO/1º CUATRI/DBD/Examen de DBBD_/IMG-20140121-WA0001.jpg"
+XD = "#APUNTES UNI/2º CURSO/1º CUATRI/DBD/Examen de DBBD_/IMG-20140121-WA0003.jpg"
+XE = "#APUNTES UNI/2º CURSO/1º CUATRI/DBD/Examen de DBBD_/IMG-20140121-WA0004.jpg"
+X20 = "#APUNTES UNI/2Segundo/Sistemas de Bases de Datos/Primer Examen Parcial/TeoricoPractico.png"
+XQ = "#APUNTES UNI/2Segundo/Sistemas de Bases de Datos/Primer Test/screencapture-moodle2-usal-es-mod-quiz-attempt-.png"
+XR = "#APUNTES UNI/2Segundo/Sistemas de Bases de Datos/Primer Test/screencapture-moodle2-usal-es-mod-quiz-attempt-(1).png"
+
+[[nota]]
+id = "bases-de-datos-001"
+tema = "modelo-relacional"
+p = '''¿Qué problema tiene que cada aplicación guarde sus datos en sus propios archivos?'''
+r = '''El mismo dato se repite en varios sitios, y las copias pueden acabar siendo distintas.'''
+fuente = "D1"
+pag = 4
+cita = '''Hay dispersión de información (redundancia e inconsistencia)'''
+
+[[nota]]
+id = "bases-de-datos-002"
+tema = "modelo-relacional"
+p = '''¿En qué se diferencian la independencia física y la lógica de los datos?'''
+r = '''Física: se puede cambiar cómo se almacenan sin cambiar las consultas.<br>Lógica: se pueden cambiar las tablas sin cambiar las aplicaciones.'''
+fuente = "D2"
+pag = 17
+cita = '''Los cambios en las tablas no deben de alterar a las aplicaciones'''
+
+[[nota]]
+id = "bases-de-datos-003"
+tema = "modelo-relacional"
+p = '''¿Qué son el grado y la cardinalidad de una relación?'''
+r = '''El grado es el número de columnas. La cardinalidad, el de filas.'''
+fuente = "D2"
+pag = 3
+cita = '''número de columnas (n) y CARDINALIDAD: número de filas'''
+
+[[nota]]
+id = "bases-de-datos-004"
+tema = "modelo-relacional"
+p = '''¿En qué se diferencian el esquema y la extensión de una relación?'''
+r = '''El esquema es su estructura (nombre, atributos y restricciones) y apenas cambia. La extensión son las filas que tiene en cada momento.'''
+fuente = "D2"
+pag = 7
+cita = '''Así como el esquema es relativamente invariante'''
+
+[[nota]]
+id = "bases-de-datos-005"
+tema = "modelo-relacional"
+p = '''¿Puede tener filas repetidas una relación? ¿Y una tabla de SQL?'''
+r = '''Una relación no, porque es un conjunto. Una tabla de SQL sí, si no tiene clave.'''
+fuente = "D2"
+pag = 14
+cita = '''No se permiten filas duplicadas'''
+
+[[nota]]
+id = "bases-de-datos-006"
+tema = "modelo-relacional"
+p = '''¿En qué se diferencian una superclave y una clave candidata?'''
+r = '''Las dos identifican cada fila. La clave candidata, además, no tiene atributos de sobra.'''
+fuente = "D2"
+pag = 9
+cita = '''Superclave que no tiene ningún subconjunto propio'''
+
+[[nota]]
+id = "bases-de-datos-007"
+tema = "modelo-relacional"
+p = '''¿Qué es una clave primaria?'''
+r = '''La clave candidata que se elige para identificar las filas.'''
+fuente = "D2"
+pag = 9
+cita = '''Clave candidata elegida como clave'''
+
+[[nota]]
+id = "bases-de-datos-008"
+tema = "modelo-relacional"
+p = '''¿Qué exige la integridad de la entidad?'''
+r = '''Que ningún atributo de la clave primaria sea nulo.'''
+fuente = "D2"
+pag = 11
+cita = '''Ningún componente de un valor de una clave primaria puede ser nulo'''
+examen = '''XB | Pregunta 19'''
+
+[[nota]]
+id = "bases-de-datos-009"
+tema = "modelo-relacional"
+p = '''¿Qué exige la integridad referencial?'''
+r = '''Que cada clave externa (<i>foreign key</i>) sea nula o coincida con una clave existente en la tabla a la que apunta.'''
+fuente = "D2"
+pag = 12
+cita = '''Toda clave externa debe existir en la tabla de la cual es clave'''
+examen = '''XB | Pregunta 18'''
+
+[[nota]]
+id = "bases-de-datos-010"
+tema = "modelo-relacional"
+p = '''¿Puede una clave externa (<i>foreign key</i>) apuntar a su propia tabla?'''
+r = '''Sí. Por ejemplo, la columna <code>jefe</code> de una tabla de empleados.'''
+fuente = "D2"
+pag = 10
+cita = '''no tienen por qué ser necesariamente distintos'''
+
+[[nota]]
+id = "bases-de-datos-011"
+tema = "modelo-relacional"
+p = '''Al borrar una editorial, ¿qué pasa con sus libros con <code>ON DELETE CASCADE</code>? ¿Y con <code>SET NULL</code>?'''
+r = '''<code>CASCADE</code>: se borran.<br><code>SET NULL</code>: se quedan sin editorial.'''
+fuente = "D2"
+pag = 15
+cita = '''Al borrar la editorial sus libros no referencian a ninguna editorial'''
+
+[[nota]]
+id = "bases-de-datos-012"
+tema = "algebra"
+p = '''¿Qué es la propiedad de cierre del álgebra relacional, y para qué sirve?'''
+r = '''Que el resultado de cada operación es otra relación. Permite encadenar operaciones.'''
+fuente = "D2"
+pag = 18
+cita = '''Los operandos son una o más relaciones que se manipula'''
+
+[[nota]]
+id = "bases-de-datos-013"
+tema = "algebra"
+p = '''¿En qué se diferencian la selección \(\sigma\) y la proyección \(\Pi\)?'''
+r = '''La selección elige filas. La proyección elige columnas.'''
+fuente = "D2"
+pag = 20
+cita = '''El operador de selección aplicado a R según un predicado'''
+
+[[nota]]
+id = "bases-de-datos-014"
+tema = "algebra"
+p = '''¿Por qué una proyección puede tener menos filas que la relación original?'''
+r = '''Porque al quitar columnas pueden quedar filas iguales, y se eliminan las repetidas.'''
+fuente = "D2"
+pag = 22
+cita = '''no vacío de sus atributos es otra relación'''
+
+[[nota]]
+id = "bases-de-datos-015"
+tema = "algebra"
+p = '''\(R\) tiene 3 columnas y 10 filas; \(S\), 2 columnas y 5 filas. ¿Qué tamaño tiene \(R \times S\)?'''
+r = '''5 columnas (\(3+2\)) y 50 filas (\(10 \cdot 5\)).'''
+fuente = "D2"
+pag = 23
+cita = '''producto cartesiano aplicado a dos relaciones'''
+
+[[nota]]
+id = "bases-de-datos-016"
+tema = "algebra"
+p = '''¿Qué condición deben cumplir dos relaciones para poder unirlas (\(\cup\))?'''
+r = '''Tener el mismo número de atributos, con los mismos dominios y en el mismo orden.'''
+fuente = "D2"
+pag = 24
+cita = '''Los atributos en la misma posición relativa deben estar definidos sobre el mismo dominio'''
+
+[[nota]]
+id = "bases-de-datos-017"
+tema = "algebra"
+p = '''¿Cómo se obtiene un producto natural (<i>natural join</i>) con operadores básicos?'''
+r = '''Producto cartesiano, selección de las filas que coinciden en los atributos comunes y proyección para quitar las columnas repetidas.'''
+fuente = "D2"
+pag = 29
+cita = '''El operador producto natural'''
+
+[[nota]]
+id = "bases-de-datos-018"
+tema = "algebra"
+p = '''¿Cómo se expresa \(R \cap S\) usando solo diferencias?'''
+r = '''\(R - (R - S)\)'''
+fuente = "D2"
+pag = 27
+cita = '''El operador intersección aplicado a dos relaciones'''
+
+[[nota]]
+id = "bases-de-datos-019"
+tema = "algebra"
+p = '''¿Para qué tipo de consultas sirve la división (\(\div\)) del álgebra relacional?'''
+r = '''Para las que piden «todos»: por ejemplo, las tallas que existen en todos los colores.'''
+fuente = "D2"
+pag = 32
+cita = '''Qué tallas existen en todos los colores'''
+examen = '''XA | Pregunta 11'''
+
+[[nota]]
+id = "bases-de-datos-020"
+tema = "algebra"
+p = '''\(R\) = {(Ana, BD), (Ana, SO), (Luis, BD)} y \(S\) = {BD, SO}. ¿Qué es \(R \div S\)?'''
+r = '''{Ana}: es la única que aparece con BD y con SO.'''
+fuente = "D2"
+pag = 31
+cita = '''El operador división aplicado a las relaciones'''
+
+[[nota]]
+id = "bases-de-datos-021"
+tema = "algebra"
+p = '''Buscas las cadenas sin tiendas en Salamanca. ¿Por qué no vale <code>localidad &lt;&gt; 'SALAMANCA'</code>?'''
+r = '''Porque también salen las que tienen tiendas allí y en otro sitio. Hay que restar, de todas las cadenas, las que tienen alguna en Salamanca.'''
+fuente = "D2"
+pag = 26
+cita = '''Conjunto de tuplas que pertenezcan a R, pero no a'''
+examen = '''XA | Pregunta 15'''
+
+[[nota]]
+id = "bases-de-datos-022"
+tema = "algebra"
+p = '''¿En qué se diferencian el álgebra y el cálculo relacional?'''
+r = '''El álgebra dice qué operaciones hacer y en qué orden. El cálculo solo describe el resultado.'''
+fuente = "D5"
+pag = 3
+cita = '''sin indicar al sistema cómo conseguirla'''
+
+[[nota]]
+id = "bases-de-datos-023"
+tema = "algebra"
+p = '''¿Qué representan las variables en el cálculo relacional de tuplas? ¿Y en el de dominios?'''
+r = '''En el de tuplas, filas enteras. En el de dominios, valores sueltos.'''
+fuente = "D5"
+pag = 26
+cita = '''Cada variable de domino se restringe a variar sobre algún dominio'''
+
+[[nota]]
+id = "bases-de-datos-024"
+tema = "algebra"
+p = '''¿Por qué no es segura la expresión \(\{t \mid \neg(t \in ARTICULO)\}\)?'''
+r = '''Porque su resultado es infinito: hay infinitas tuplas que no están en ARTICULO.'''
+fuente = "D5"
+pag = 24
+cita = '''existe un número infinito de tuplas que no están en'''
+
+[[nota]]
+id = "bases-de-datos-025"
+tema = "algebra"
+p = '''¿Cuándo es relacionalmente completo un lenguaje de consulta?'''
+r = '''Cuando puede expresar todo lo que expresa el álgebra relacional.'''
+fuente = "D5"
+pag = 30
+cita = '''Lenguaje relacionalmente completo: lenguaje equivalente al Álgebra'''
+
+[[nota]]
+id = "bases-de-datos-026"
+tema = "sql"
+p = '''¿En qué se diferencian <code>WHERE</code> y <code>HAVING</code>?'''
+r = '''<code>WHERE</code> filtra filas antes de agrupar. <code>HAVING</code> filtra grupos, y puede usar funciones como <code>COUNT</code>.'''
+fuente = "D2"
+pag = 33
+cita = '''Para aplicar funciones de agrupación'''
+examen = '''XA | Pregunta 14'''
+ampliar = '''<a href="https://www.postgresql.org/docs/current/tutorial-agg.html">PostgreSQL: funciones de agregación</a>'''
+
+[[nota]]
+id = "bases-de-datos-027"
+tema = "sql"
+p = '''¿Qué filas devuelve <code>WHERE telefono = NULL</code>?'''
+r = '''Ninguna: comparar con <code>NULL</code> no da verdadero ni falso. Hay que usar <code>IS NULL</code>.'''
+fuente = "SE"
+pag = 13
+cita = '''PREDICADO IS NULL'''
+ampliar = '''<a href="https://www.postgresql.org/docs/current/functions-comparison.html">PostgreSQL: comparaciones</a>'''
+
+[[nota]]
+id = "bases-de-datos-028"
+tema = "sql"
+p = '''¿Cómo se declara en SQL una clave primaria de dos columnas?'''
+r = '''Con <code>PRIMARY KEY (a, b)</code> aparte. Ponerlo en cada columna da error, porque solo puede haber una clave primaria.'''
+fuente = "SN"
+pag = 13
+cita = '''Definición de Restricción de Clave Candidata'''
+examen = '''XA | Pregunta 13'''
+ampliar = '''<a href="https://www.postgresql.org/docs/current/sql-createtable.html">PostgreSQL: CREATE TABLE</a>'''
+
+[[nota]]
+id = "bases-de-datos-029"
+tema = "entidad-relacion"
+p = '''En un diagrama E/R, ¿cuándo conviene que un atributo pase a ser una entidad?'''
+r = '''Cuando puede tener varios valores, tiene atributos propios o hay que guardar su historial.'''
+fuente = "D4"
+pag = 4
+cita = '''El atributo puede tener a su vez atributos'''
+
+[[nota]]
+id = "bases-de-datos-030"
+tema = "entidad-relacion"
+p = '''¿Qué es una entidad débil (<i>weak entity</i>)?'''
+r = '''La que no puede existir sin otra, como un capítulo sin su libro.'''
+fuente = "D4"
+pag = 12
+cita = '''Su existencia depende de otra entidad que llamamos fuerte'''
+
+[[nota]]
+id = "bases-de-datos-031"
+tema = "entidad-relacion"
+p = '''¿En qué se diferencian la dependencia por existencia y la dependencia por identificación?'''
+r = '''En las dos, la entidad débil desaparece con la fuerte. En la de identificación, además, sus atributos no bastan para identificarla.'''
+fuente = "D4"
+pag = 12
+cita = '''las ocurrencias del tipo de entidad débil no se pueden identificar'''
+
+[[nota]]
+id = "bases-de-datos-032"
+tema = "entidad-relacion"
+p = '''¿Cuál es la clave primaria de una entidad débil identificada por otra?'''
+r = '''La clave de la entidad fuerte más su discriminador: por ejemplo, libro y número de capítulo.'''
+fuente = "D4"
+pag = 12
+cita = '''del que depende su existencia más su discriminador'''
+
+[[nota]]
+id = "bases-de-datos-033"
+tema = "entidad-relacion"
+p = '''En un diagrama E/R, ¿en qué se diferencian las cardinalidades (0,n) y (1,n)?'''
+r = '''Con (0,n) la participación es opcional. Con (1,n), cada entidad participa al menos una vez.'''
+fuente = "D4"
+pag = 16
+cita = '''tiene una participación opcional en la relación'''
+
+[[nota]]
+id = "bases-de-datos-034"
+tema = "entidad-relacion"
+p = '''Profesor, Asignatura y Grupo se relacionan con «Imparte». ¿Qué se pierde al cambiarla por tres relaciones binarias?'''
+r = '''Saber qué profesor da una asignatura concreta a un grupo concreto.'''
+fuente = "D4"
+pag = 23
+cita = '''no podemos saber qué profesor da'''
+
+[[nota]]
+id = "bases-de-datos-035"
+tema = "entidad-relacion"
+p = '''En un ciclo de un diagrama E/R, ¿cuándo es redundante una relación?'''
+r = '''Cuando lo que dice se puede deducir de las demás del ciclo.'''
+fuente = "D4"
+pag = 28
+cita = '''se puede eliminar sin pérdida de contenido semántico'''
+
+[[nota]]
+id = "bases-de-datos-036"
+tema = "entidad-relacion"
+p = '''¿Para qué sirve la agregación en un diagrama E/R?'''
+r = '''Para relacionar una relación con otra entidad, tratándola como si fuera una entidad.'''
+fuente = "D4"
+pag = 30
+cita = '''Permite expresar relaciones entre conjuntos de relaciones'''
+
+[[nota]]
+id = "bases-de-datos-037"
+tema = "entidad-relacion"
+p = '''¿Por qué un atributo derivado, como la edad, es redundante pero no incoherente?'''
+r = '''Porque no se guarda: se calcula a partir de otro, como la fecha de nacimiento.'''
+fuente = "D4"
+pag = 26
+cita = '''ya que se calculan a partir de otros existentes'''
+
+[[nota]]
+id = "bases-de-datos-038"
+tema = "paso-a-tablas"
+p = '''¿Cómo se pasa a tablas una relación N:M?'''
+r = '''Con una tabla nueva que contiene las claves de las dos entidades.'''
+fuente = "D4"
+pag = 37
+cita = '''la concatenación de las claves primarias de las entidades que relaciona'''
+examen = '''XE | Pregunta 24'''
+
+[[nota]]
+id = "bases-de-datos-039"
+tema = "paso-a-tablas"
+p = '''Un alumno puede matricularse de la misma asignatura en varios cursos. ¿Qué clave tiene la tabla de matrículas?'''
+r = '''Alumno, asignatura y curso: las dos primeras se repiten si se matricula otra vez.'''
+fuente = "D4"
+pag = 13
+cita = '''puede ser necesario añadir alguno de los atributos'''
+
+[[nota]]
+id = "bases-de-datos-040"
+tema = "paso-a-tablas"
+p = '''En una relación 1:N, ¿en qué tabla se pone la clave externa (<i>foreign key</i>)?'''
+r = '''En la del lado N: cada libro guarda su editorial.'''
+fuente = "D4"
+pag = 41
+cita = '''Propagar la clave del tipo de entidad del extremo 1 a la del extremo N'''
+
+[[nota]]
+id = "bases-de-datos-041"
+tema = "paso-a-tablas"
+p = '''¿Cuándo conviene crear una tabla aparte para una relación 1:N?'''
+r = '''Cuando habría muchos nulos, cuando la relación tiene atributos o cuando podría pasar a ser N:M.'''
+fuente = "D4"
+pag = 41
+cita = '''Cuando se prevé que dicha relación se convierta en N:M en el futuro'''
+
+[[nota]]
+id = "bases-de-datos-042"
+tema = "paso-a-tablas"
+p = '''Cada departamento tiene un único jefe, pero no todo empleado es jefe. ¿En qué tabla se pone la clave externa (<i>foreign key</i>)?'''
+r = '''En la de departamentos. En la de empleados sería casi siempre nula.'''
+fuente = "D4"
+pag = 44
+cita = '''De esta forma se evitan valores nulos y capturamos más semántica'''
+examen = '''XC | Pregunta 20'''
+
+[[nota]]
+id = "bases-de-datos-043"
+tema = "paso-a-tablas"
+p = '''¿Cómo se pasa a tablas una relación 1:1 opcional en los dos lados?'''
+r = '''Con una tabla aparte, para no tener nulos en ninguna de las dos.'''
+fuente = "D4"
+pag = 43
+cita = '''poseen cardinalidades (0,1) entonces la relación 1:1 se transforma en otra'''
+
+[[nota]]
+id = "bases-de-datos-044"
+tema = "paso-a-tablas"
+p = '''¿Puede una clave externa en LIBRO obligar a que cada editorial tenga al menos un libro?'''
+r = '''No: solo obliga a que cada libro tenga editorial. Hace falta otra restricción.'''
+fuente = "D4"
+pag = 42
+cita = '''debiéndose definir para ello la correspondiente restricción'''
+
+[[nota]]
+id = "bases-de-datos-045"
+tema = "paso-a-tablas"
+p = '''Se guardan una generalización y todos sus subtipos en una sola tabla. ¿Qué inconveniente tiene?'''
+r = '''Los atributos de cada subtipo quedan nulos en las demás filas.'''
+fuente = "D4"
+pag = 49
+cita = '''Crear una única tabla que tenga por campos la unión de los campos'''
+
+[[nota]]
+id = "bases-de-datos-046"
+tema = "paso-a-tablas"
+p = '''Una generalización se guarda en una tabla general y otra por subtipo. ¿Qué une las filas de un mismo elemento?'''
+r = '''La clave primaria: la de cada subtipo es también clave externa de la general.'''
+fuente = "D4"
+pag = 51
+cita = '''otra tabla, relacionada con la primera'''
+examen = '''XD | Pregunta 23'''
+
+[[nota]]
+id = "bases-de-datos-047"
+tema = "normalizacion"
+p = '''Una tabla guarda matrículas con el nombre de la asignatura. ¿Qué anomalía de inserción tiene?'''
+r = '''No se puede dar de alta una asignatura que aún no tenga alumnos.'''
+fuente = "D3"
+pag = 3
+cita = '''Incluir información sobre una asignatura que no posee alumnos matriculados'''
+
+[[nota]]
+id = "bases-de-datos-048"
+tema = "normalizacion"
+p = '''Una tabla guarda matrículas con los datos de la asignatura. ¿Qué anomalía de borrado tiene?'''
+r = '''Al borrar al último matriculado se pierden los datos de la asignatura.'''
+fuente = "D3"
+pag = 3
+cita = '''perdemos información sobre asignaturas de las que sólo está matriculado un alumno'''
+
+[[nota]]
+id = "bases-de-datos-049"
+tema = "normalizacion"
+p = '''Una tabla guarda matrículas con el nombre de la asignatura. ¿Qué anomalía de modificación tiene?'''
+r = '''Para cambiar el nombre hay que cambiar muchas filas, y si se olvida una quedan datos contradictorios.'''
+fuente = "D3"
+pag = 3
+cita = '''Cambiar el nombre de una asignatura en una tupla sin cambiar las demás'''
+
+[[nota]]
+id = "bases-de-datos-050"
+tema = "normalizacion"
+p = '''¿Qué inconveniente tiene normalizar una base de datos?'''
+r = '''Las consultas son más lentas, porque hay que juntar más tablas.'''
+fuente = "D3"
+pag = 3
+cita = '''penaliza las consultas al aumentar el número de relaciones'''
+
+[[nota]]
+id = "bases-de-datos-051"
+tema = "normalizacion"
+p = '''¿Qué significa la dependencia funcional \(A \to B\)?'''
+r = '''Que dos filas con el mismo valor de \(A\) tienen siempre el mismo de \(B\).'''
+fuente = "D3"
+pag = 8
+cita = '''A define funcionalmente a B en R si para dos tuplas cualesquiera'''
+
+[[nota]]
+id = "bases-de-datos-052"
+tema = "normalizacion"
+p = '''En los datos de una tabla se cumple \(A \to B\). ¿Basta para afirmar que es una dependencia funcional?'''
+r = '''No: podría ser casualidad. Depende de lo que signifiquen los datos, no de los que haya ahora.'''
+fuente = "D3"
+pag = 7
+cita = '''Su existencia no se puede demostrar pero sí afirmar por observación'''
+
+[[nota]]
+id = "bases-de-datos-053"
+tema = "normalizacion"
+p = '''¿Qué dicen los tres axiomas de Armstrong?'''
+r = '''Reflexividad: si \(Y \subseteq X\), \(X \to Y\).<br>Aumento: si \(X \to Y\), \(XZ \to YZ\).<br>Transitividad: si \(X \to Y\) e \(Y \to Z\), \(X \to Z\).'''
+fuente = "D3"
+pag = 12
+cita = '''Estos tres axiomas forman un sistema completo de reglas de inferencia'''
+
+[[nota]]
+id = "bases-de-datos-054"
+tema = "normalizacion"
+p = '''Si \(AB \to C\), ¿se cumple \(A \to C\)?'''
+r = '''No siempre. Las horas dependen del empleado y del proyecto juntos, no solo del empleado.'''
+fuente = "D3"
+pag = 31
+cita = '''es una dependencia funcional total si la eliminación de cualquier atributo'''
+
+[[nota]]
+id = "bases-de-datos-055"
+tema = "normalizacion"
+p = '''¿Qué es el cierre \(X^+\) de un conjunto de atributos?'''
+r = '''Todos los atributos que quedan determinados por \(X\).'''
+fuente = "D3"
+pag = 14
+cita = '''Atributos que están determinados funcionalmente por un conjunto de atributos'''
+
+[[nota]]
+id = "bases-de-datos-056"
+tema = "normalizacion"
+p = '''¿Cómo se comprueba con el cierre \(X^+\) que \(X\) es clave candidata?'''
+r = '''\(X^+\) tiene que contener todos los atributos, y el cierre de ningún subconjunto propio de \(X\) puede contenerlos.'''
+fuente = "D3"
+pag = 18
+cita = '''Permite verificar si es clave y obtener todas las claves candidatas'''
+
+[[nota]]
+id = "bases-de-datos-057"
+tema = "normalizacion"
+p = '''Con \(A \to B\), \(A \to C\) y \(B \to H\), ¿cuál es el cierre \(A^+\)?'''
+r = '''\(\{A, B, C, H\}\)'''
+fuente = "D3"
+pag = 16
+cita = '''Ejemplo de Cálculo del Cierre'''
+
+[[nota]]
+id = "bases-de-datos-058"
+tema = "normalizacion"
+p = '''Un atributo no está a la derecha de ninguna dependencia funcional. ¿Qué se sabe de las claves?'''
+r = '''Que todas lo contienen, porque ningún otro atributo lo determina.'''
+fuente = "D3"
+pag = 20
+cita = '''si no hay atributo que lo implique el mismo se implica'''
+
+[[nota]]
+id = "bases-de-datos-059"
+tema = "normalizacion"
+p = '''\(R(A,B,C,D)\) con \(AB \to C\), \(C \to D\) y \(C \to B\). ¿Qué claves candidatas tiene?'''
+r = '''\(AB\) y \(AC\).'''
+fuente = "D3"
+pag = 55
+cita = '''Claves candidatas AB y AC'''
+
+[[nota]]
+id = "bases-de-datos-060"
+tema = "normalizacion"
+p = '''¿Qué tres condiciones cumple un recubrimiento canónico e irredundante de dependencias?'''
+r = '''Un solo atributo a la derecha, ninguno de sobra a la izquierda y ninguna dependencia que se deduzca de las demás.'''
+fuente = "D3"
+pag = 24
+cita = '''No existen dependencias redundantes'''
+
+[[nota]]
+id = "bases-de-datos-061"
+tema = "normalizacion"
+p = '''Con \(AB \to C\) y \(A \to B\), ¿qué atributo sobra en \(AB \to C\)?'''
+r = '''\(B\): como \(A\) ya determina \(B\), basta \(A \to C\).'''
+fuente = "D3"
+pag = 24
+cita = '''No hay atributos ajenos'''
+
+[[nota]]
+id = "bases-de-datos-062"
+tema = "normalizacion"
+p = '''¿Qué exige la primera forma normal (1FN)?'''
+r = '''Que cada atributo tenga un único valor, no una lista.'''
+fuente = "D3"
+pag = 30
+cita = '''es decir si cada atributo tiene un único valor'''
+
+[[nota]]
+id = "bases-de-datos-063"
+tema = "normalizacion"
+p = '''¿Qué prohíbe la segunda forma normal (2FN)?'''
+r = '''Que un atributo que no es de ninguna clave dependa solo de parte de una clave.'''
+fuente = "D3"
+pag = 31
+cita = '''depende parcialmente de alguna clave de R'''
+
+[[nota]]
+id = "bases-de-datos-064"
+tema = "normalizacion"
+p = '''Una tabla en 1FN solo tiene claves de un atributo. ¿Está en 2FN?'''
+r = '''Sí: una clave de un atributo no tiene partes de las que depender.'''
+fuente = "D3"
+pag = 31
+cita = '''En otro caso es una dependencia parcial'''
+
+[[nota]]
+id = "bases-de-datos-065"
+tema = "normalizacion"
+p = '''\(R\)(propiedad, municipio, tasa), con propiedad → municipio y municipio → tasa. ¿Está en 3FN?'''
+r = '''No: la tasa depende de la clave a través del municipio. Hay que separarla en otra tabla.'''
+fuente = "D3"
+pag = 33
+cita = '''depende transitivamente de la clave, por tanto R no está en 3FN'''
+
+[[nota]]
+id = "bases-de-datos-066"
+tema = "normalizacion"
+p = '''¿Qué exige la forma normal de Boyce-Codd (FNBC)?'''
+r = '''Que a la izquierda de toda dependencia no trivial haya una superclave.'''
+fuente = "D3"
+pag = 45
+cita = '''es una superclave de R'''
+
+[[nota]]
+id = "bases-de-datos-067"
+tema = "normalizacion"
+p = '''¿Qué permite la 3FN que prohíbe la FNBC?'''
+r = '''Que \(X \to Y\) sin que \(X\) sea superclave, si los atributos de \(Y\) forman parte de alguna clave.'''
+fuente = "D3"
+pag = 33
+cita = '''está contenido en una clave candidata de R'''
+
+[[nota]]
+id = "bases-de-datos-068"
+tema = "normalizacion"
+p = '''Estreno(título, cine, ciudad), con cine → ciudad y (título, ciudad) → cine. ¿En qué forma normal está?'''
+r = '''En 3FN pero no en FNBC: cine no es superclave, pero ciudad forma parte de una clave.'''
+fuente = "D3"
+pag = 51
+cita = '''Hay que mantenerlo en 3FN'''
+
+[[nota]]
+id = "bases-de-datos-069"
+tema = "normalizacion"
+p = '''¿Cuándo se puede dividir una tabla en dos sin perder información?'''
+r = '''Cuando los atributos comunes son superclave de una de las dos.'''
+fuente = "D3"
+pag = 39
+cita = '''es superclave en R1o en R2'''
+
+[[nota]]
+id = "bases-de-datos-070"
+tema = "normalizacion"
+p = '''Al juntar las dos partes de una tabla mal dividida salen más filas. ¿Por qué se dice que se pierde información?'''
+r = '''Porque ya no se sabe qué filas eran las verdaderas.'''
+fuente = "D3"
+pag = 37
+cita = '''Obtenemos tuplas en'''
+
+[[nota]]
+id = "bases-de-datos-071"
+tema = "normalizacion"
+p = '''¿Qué significa que una descomposición conserve las dependencias?'''
+r = '''Que todas se deducen de las que se cumplen dentro de cada tabla, sin tener que juntarlas.'''
+fuente = "D3"
+pag = 41
+cita = '''Diremos que una descomposición de R en S y T preserva las dependencias'''
+
+[[nota]]
+id = "bases-de-datos-072"
+tema = "normalizacion"
+p = '''¿Qué se puede perder al pasar una tabla a FNBC? ¿Y a 3FN con el algoritmo de síntesis?'''
+r = '''A FNBC, alguna dependencia funcional. A 3FN, nada.'''
+fuente = "D3"
+pag = 45
+cita = '''No asegura que se conserven las dependencias funcionales'''
+
+[[nota]]
+id = "bases-de-datos-073"
+tema = "normalizacion"
+p = '''En la síntesis a 3FN, ¿por qué se añade una tabla con una clave de la original?'''
+r = '''Para poder reconstruir la tabla original sin perder información.'''
+fuente = "D3"
+pag = 43
+cita = '''por lo menos un esquema contiene una clave candidata del esquema inicial'''
+
+[[nota]]
+id = "bases-de-datos-074"
+tema = "normalizacion"
+p = '''\(R(A,B,C)\) con \(A \to B\) y \(B \to C\). ¿Cómo se pasa a FNBC?'''
+r = '''Se divide por \(B \to C\): quedan \((B,C)\) y \((A,B)\).'''
+fuente = "D3"
+pag = 45
+cita = '''Obtener las proyecciones de R sobre XY y sobre'''
+
+[[nota]]
+id = "bases-de-datos-075"
+tema = "optimizacion"
+p = '''¿Encuentra siempre el mejor plan el optimizador de consultas?'''
+r = '''No: busca uno razonablemente bueno, porque encontrar el mejor llevaría demasiado tiempo.'''
+fuente = "S1"
+pag = 4
+cita = '''encontrar la mejor solución consume demasiado tiempo'''
+
+[[nota]]
+id = "bases-de-datos-076"
+tema = "optimizacion"
+p = '''¿En qué se diferencian la optimización heurística y la basada en costes?'''
+r = '''La heurística reordena las operaciones con reglas fijas. La otra estima el coste de varios planes y elige el menor.'''
+fuente = "S1"
+pag = 5
+cita = '''La segunda técnica implica estimar sistemáticamente'''
+
+[[nota]]
+id = "bases-de-datos-077"
+tema = "optimizacion"
+p = '''¿Por qué conviene hacer las selecciones antes que los <i>joins</i>?'''
+r = '''Porque así se juntan menos filas.'''
+fuente = "S1"
+pag = 25
+cita = '''tan pronto como sea posible para reducir el número de tuplas'''
+
+[[nota]]
+id = "bases-de-datos-078"
+tema = "optimizacion"
+p = '''¿Cuándo se pueden intercambiar una selección y una proyección?'''
+r = '''Cuando la condición de la selección solo usa atributos que conserva la proyección.'''
+fuente = "S1"
+pag = 18
+cita = '''Conmutación de'''
+examen = '''X20 | Pregunta 2'''
+
+[[nota]]
+id = "bases-de-datos-079"
+tema = "optimizacion"
+p = '''¿Equivale \(\sigma_{p \wedge q}(R)\) a \(\sigma_p(R) \cup \sigma_q(R)\)?'''
+r = '''No: equivale a \(\sigma_p(\sigma_q(R))\). La unión corresponde a \(p \vee q\).'''
+fuente = "S1"
+pag = 17
+cita = '''Una condición de selección conjuntiva puede descomponerse'''
+examen = '''X20 | Pregunta 2'''
+
+[[nota]]
+id = "bases-de-datos-080"
+tema = "optimizacion"
+p = '''Al adelantar una proyección a un <i>join</i>, ¿qué atributos hay que conservar además de los pedidos?'''
+r = '''Los que se usan para hacer el <i>join</i>.'''
+fuente = "S1"
+pag = 15
+cita = '''sólo los atributos requeridos por las operaciones siguientes'''
+examen = '''X20 | Pregunta 2'''
+
+[[nota]]
+id = "bases-de-datos-081"
+tema = "optimizacion"
+p = '''¿Es siempre \(\Pi(R - S) = \Pi(R) - \Pi(S)\)?'''
+r = '''No. Con \(R=\{(1,a)\}\) y \(S=\{(1,b)\}\), proyectando la primera columna, sale \(\{1\}\) a la izquierda y \(\emptyset\) a la derecha.'''
+fuente = "S1"
+pag = 21
+cita = '''Distributividad de π respecto de operaciones de'''
+
+[[nota]]
+id = "bases-de-datos-082"
+tema = "optimizacion"
+p = '''¿En qué unidad se suele medir el coste de una consulta?'''
+r = '''En bloques de disco transferidos, porque el acceso a disco es lo más lento.'''
+fuente = "S1"
+pag = 32
+cita = '''El acceso típico a disco es el coste predominante'''
+
+[[nota]]
+id = "bases-de-datos-083"
+tema = "optimizacion"
+p = '''Una tabla tiene 120&nbsp;000 filas y 2000 clientes distintos. ¿Cuántas filas se estiman para un cliente?'''
+r = '''\(120\,000 / 2000 = 60\)'''
+fuente = "S1"
+pag = 33
+cita = '''número de tuplas que cumplirán la selección'''
+
+[[nota]]
+id = "bases-de-datos-084"
+tema = "optimizacion"
+p = '''Una tabla ordenada por cliente ocupa 4000 bloques de 30 filas. ¿Cuántos se leen para sacar las 60 de un cliente?'''
+r = '''13: \(\lceil \log_2 4000 \rceil = 12\) para encontrar la primera y \(60/30 - 1 = 1\) más para el resto.'''
+fuente = "S1"
+pag = 34
+cita = '''Coste de lectura de todos los bloques con tuplas de interés'''
+examen = '''XQ | Pregunta 3'''
+
+[[nota]]
+id = "bases-de-datos-085"
+tema = "optimizacion"
+p = '''Hay 10&nbsp;000 clientes y 5000 cuentas, cada una con un cliente. ¿Cuántas filas tiene su <i>join</i>?'''
+r = '''5000: cada cuenta se junta con un solo cliente.'''
+fuente = "S1"
+pag = 40
+cita = '''por lo tanto, el resultado tiene exactamente'''
+
+[[nota]]
+id = "bases-de-datos-086"
+tema = "optimizacion"
+p = '''¿Por qué no se actualizan las estadísticas de una tabla con cada cambio?'''
+r = '''Porque costaría demasiado, y para comparar planes basta con valores aproximados.'''
+fuente = "S1"
+pag = 31
+cita = '''la mayoría de los sistemas no actualizan las estadísticas con cada'''
+
+[[nota]]
+id = "bases-de-datos-087"
+tema = "optimizacion"
+p = '''¿Qué usa la optimización semántica para simplificar una consulta?'''
+r = '''Las restricciones de integridad. Por ejemplo, quita un <i>join</i> si una clave externa garantiza que no cambia el resultado.'''
+fuente = "S1"
+pag = 43
+cita = '''gracias a que los datos satisfacen restricciones de'''
+
+[[nota]]
+id = "bases-de-datos-088"
+tema = "eficiencia"
+p = '''¿Qué es desnormalizar, y para qué se hace?'''
+r = '''Añadir datos redundantes a una tabla para evitar <i>joins</i> en consultas frecuentes.'''
+fuente = "SD"
+pag = 5
+cita = '''con el fin de ejecutar determinadas consultas sin recurrir a'''
+
+[[nota]]
+id = "bases-de-datos-089"
+tema = "eficiencia"
+p = '''¿Cuándo compensa duplicar un atributo para evitar un <i>join</i>?'''
+r = '''Cuando se consulta mucho y cambia poco.'''
+fuente = "SD"
+pag = 7
+cita = '''el atributo duplicado se actualiza raramente'''
+
+[[nota]]
+id = "bases-de-datos-090"
+tema = "eficiencia"
+p = '''¿Cómo se mantiene coherente un dato redundante, como el número de matriculados?'''
+r = '''Automáticamente, con disparadores (<i>triggers</i>), nunca a mano.'''
+fuente = "SD"
+pag = 11
+cita = '''Los datos redundantes deben ser mantenidos de manera automática'''
+examen = '''XR | Pregunta 1'''
+
+[[nota]]
+id = "bases-de-datos-091"
+tema = "eficiencia"
+p = '''¿En qué se diferencian la partición vertical y la horizontal de una tabla?'''
+r = '''La vertical reparte las columnas. La horizontal, las filas.'''
+fuente = "SD"
+pag = 14
+cita = '''conteniendo cada una un subconjunto de las tuplas de la tabla'''
+
+[[nota]]
+id = "bases-de-datos-092"
+tema = "eficiencia"
+p = '''¿Es válido partir \(R(A,B,C,D)\), de clave \(AB\), en \((A,C)\) y \((B,D)\)?'''
+r = '''No: cada parte debe llevar la clave completa, como \((A,B,C)\) y \((A,B,D)\).'''
+fuente = "SD"
+pag = 12
+cita = '''es clave primaria en todas las tablas'''
+examen = '''X20 | Pregunta 3'''
+
+[[nota]]
+id = "bases-de-datos-093"
+tema = "eficiencia"
+p = '''¿Qué inconveniente tiene añadir índices a una tabla?'''
+r = '''Ocupan espacio y hacen más lentas las modificaciones, porque también hay que actualizarlos.'''
+fuente = "SI"
+pag = 6
+cita = '''El coste de mantener el índice penaliza las operaciones de'''
+
+[[nota]]
+id = "bases-de-datos-094"
+tema = "eficiencia"
+p = '''Una consulta devuelve la mitad de las filas de una tabla. ¿Conviene usar un índice?'''
+r = '''No: es más rápido recorrer la tabla entera.'''
+fuente = "SI"
+pag = 18
+cita = '''es mejor realizar un recorrido secuencial'''
+
+[[nota]]
+id = "bases-de-datos-095"
+tema = "eficiencia"
+p = '''¿Por qué sirve de poco un índice sobre una columna con solo dos valores distintos?'''
+r = '''Porque cada valor aparece en muchas filas, y el índice apenas reduce la búsqueda.'''
+fuente = "SI"
+pag = 19
+cita = '''más discriminación en búsquedas'''
+
+[[nota]]
+id = "bases-de-datos-096"
+tema = "eficiencia"
+p = '''Hay un índice sobre (apellido1, apellido2, nombre). ¿Sirve para buscar solo por nombre?'''
+r = '''En general no: hay que buscar por las primeras columnas del índice.'''
+fuente = "SI"
+pag = 21
+cita = '''El SGBD sólo usará el índice para consultas que incluyan'''
+ampliar = '''<a href="https://www.postgresql.org/docs/current/indexes-multicolumn.html">PostgreSQL: índices de varias columnas</a>. A veces puede saltarse las primeras (<i>skip scan</i>).'''
+
+[[nota]]
+id = "bases-de-datos-097"
+tema = "eficiencia"
+p = '''¿Qué conviene hacer con los índices antes de cargar muchísimos datos en una tabla?'''
+r = '''Eliminarlos, y volver a crearlos después.'''
+fuente = "SI"
+pag = 22
+cita = '''Eliminar temporalmente los índices'''
+
+[[nota]]
+id = "bases-de-datos-098"
+tema = "integridad"
+p = '''¿Qué pasa por defecto al borrar una fila a la que apuntan claves externas (<i>foreign keys</i>)?'''
+r = '''El sistema rechaza el borrado.'''
+fuente = "SN"
+pag = 18
+cita = '''Rechazar la operación (acción por defecto)'''
+
+[[nota]]
+id = "bases-de-datos-099"
+tema = "integridad"
+p = '''¿Cuándo comprueba SQL una clave externa (<i>foreign key</i>)?'''
+r = '''Por defecto, al acabar cada sentencia. Si se declara aplazable, se puede dejar para el final de la transacción.'''
+fuente = "SN"
+pag = 21
+cita = '''La integridad referencial sólo se comprueba al final de una transacción'''
+ampliar = '''<a href="https://www.postgresql.org/docs/current/sql-set-constraints.html">PostgreSQL: SET CONSTRAINTS</a>. La diapositiva solo contempla el segundo caso.'''
+
+[[nota]]
+id = "bases-de-datos-100"
+tema = "integridad"
+p = '''¿En qué se diferencian un <code>CHECK</code> de tabla y una aserción (<i>assertion</i>)?'''
+r = '''El <code>CHECK</code> se refiere a una sola tabla. La aserción puede abarcar varias.'''
+fuente = "SN"
+pag = 22
+cita = '''Puede involucrar cualquier número de columnas de cualquier'''
+ampliar = '''<a href="https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/create-assertion.html">Oracle: CREATE ASSERTION</a>, añadido en 2026.'''
+
+[[nota]]
+id = "bases-de-datos-101"
+tema = "integridad"
+p = '''¿En qué se diferencian una aserción (<i>assertion</i>) y un disparador (<i>trigger</i>)?'''
+r = '''La aserción impide el cambio que la incumple. El disparador ejecuta una acción, que puede corregirlo.'''
+fuente = "SN"
+pag = 30
+cita = '''prohíbe realizar una actualización que viola el aserto'''
+
+[[nota]]
+id = "bases-de-datos-102"
+tema = "integridad"
+p = '''¿Qué tres partes tiene un disparador (<i>trigger</i>)?'''
+r = '''El evento que lo activa, la condición que debe cumplirse y la acción que ejecuta.'''
+fuente = "SN"
+pag = 26
+cita = '''Es el modelo de disparadores evento-condición-acción'''
+
+[[nota]]
+id = "bases-de-datos-103"
+tema = "integridad"
+p = '''Un <code>UPDATE</code> cambia 100 filas. ¿Cuántas veces se ejecuta un disparador <code>FOR EACH ROW</code>?'''
+r = '''100. Con <code>FOR EACH STATEMENT</code> se ejecutaría una.'''
+fuente = "SN"
+pag = 28
+cita = '''una vez para cada fila que se vea afectada'''
+
+[[nota]]
+id = "bases-de-datos-104"
+tema = "integridad"
+p = '''En un disparador, ¿por qué no hay valores <code>old</code> en un <code>INSERT</code>?'''
+r = '''Porque la fila no existía antes. Al revés, en un <code>DELETE</code> no hay valores <code>new</code>.'''
+fuente = "SN"
+pag = 28
+cita = '''para insertar y actualizaciones'''
+
+[[nota]]
+id = "bases-de-datos-105"
+tema = "integridad"
+p = '''Un departamento guarda la suma de sueldos de sus empleados. ¿Qué cambios tienen que vigilar los disparadores?'''
+r = '''Altas y bajas de empleados, cambios de sueldo y cambios de departamento.'''
+fuente = "SN"
+pag = 29
+cita = '''AFTER UPDATE OF nd ON empleado'''
+
+[[nota]]
+id = "bases-de-datos-106"
+tema = "recuperacion"
+p = '''Una transferencia resta 50 € de una cuenta y el sistema cae antes de sumarlos en la otra. ¿Qué propiedad ACID evita que se quede así?'''
+r = '''La atomicidad: se hacen todas las operaciones o ninguna.'''
+fuente = "S3"
+pag = 3
+cita = '''O todas las operaciones de la transacción se reflejan correctamente'''
+
+[[nota]]
+id = "bases-de-datos-107"
+tema = "recuperacion"
+p = '''El sistema confirma una compra y después se va la luz. ¿Qué propiedad ACID garantiza que no se pierda?'''
+r = '''La durabilidad.'''
+fuente = "S3"
+pag = 3
+cita = '''permanecen los cambios realizados en la base de datos'''
+
+[[nota]]
+id = "bases-de-datos-108"
+tema = "recuperacion"
+p = '''¿Qué exige el aislamiento (<i>isolation</i>) de las transacciones?'''
+r = '''Que cada una se ejecute como si las demás no estuvieran a medias.'''
+fuente = "S3"
+pag = 3
+cita = '''cada transacción debe ignorar a las otras'''
+
+[[nota]]
+id = "bases-de-datos-109"
+tema = "recuperacion"
+p = '''¿En qué se diferencian una transacción parcialmente comprometida y una comprometida?'''
+r = '''La primera ha ejecutado su última instrucción, pero aún puede fallar. La segunda ya no se deshace.'''
+fuente = "S3"
+pag = 7
+cita = '''después que se ha ejecutado la instrucción final'''
+
+[[nota]]
+id = "bases-de-datos-110"
+tema = "recuperacion"
+p = '''¿Qué es el almacenamiento estable, y cómo se consigue?'''
+r = '''El que sobrevive a cualquier fallo. Es un ideal: se aproxima con varias copias en discos distintos.'''
+fuente = "S3"
+pag = 11
+cita = '''se basa en el mantenimiento de muchas copias en'''
+
+[[nota]]
+id = "bases-de-datos-111"
+tema = "recuperacion"
+p = '''¿Qué exige la regla de escritura anticipada (<i>write-ahead logging</i>)?'''
+r = '''Anotar cada cambio en el registro (<i>log</i>) del disco antes de escribir el dato en la base de datos.'''
+fuente = "S3"
+pag = 41
+cita = '''Antes de que un bloque de datos de la memoria principal se grabe'''
+
+[[nota]]
+id = "bases-de-datos-112"
+tema = "recuperacion"
+p = '''¿En qué momento queda comprometida (<i>committed</i>) una transacción?'''
+r = '''Cuando su anotación de compromiso llega al registro (<i>log</i>) del disco, aunque los datos aún no se hayan escrito.'''
+fuente = "S3"
+pag = 41
+cita = '''La transacción Ti entra al estado de compromiso, sólo'''
+
+[[nota]]
+id = "bases-de-datos-113"
+tema = "recuperacion"
+p = '''¿En qué se diferencian la modificación diferida y la inmediata de una base de datos?'''
+r = '''La diferida no escribe los datos hasta que la transacción se compromete. La inmediata puede escribirlos antes.'''
+fuente = "S3"
+pag = 20
+cita = '''retarda todas las escrituras hasta un compromiso parcial'''
+
+[[nota]]
+id = "bases-de-datos-114"
+tema = "recuperacion"
+p = '''¿Por qué guarda la modificación inmediata el valor anterior de cada dato?'''
+r = '''Para poder deshacer los cambios de una transacción que no llegue a comprometerse.'''
+fuente = "S3"
+pag = 23
+cita = '''deben tener tanto el valor anterior como el nuevo'''
+
+[[nota]]
+id = "bases-de-datos-115"
+tema = "recuperacion"
+p = '''Tras una caída, ¿qué transacciones se rehacen y cuáles se deshacen, con modificación inmediata?'''
+r = '''Se rehacen las comprometidas y se deshacen las que no llegaron a comprometerse.'''
+fuente = "S3"
+pag = 25
+cita = '''Es necesario rehacer la transacción Ti si el registro histórico contiene ambos'''
+
+[[nota]]
+id = "bases-de-datos-116"
+tema = "recuperacion"
+p = '''¿Por qué deben ser idempotentes las operaciones de rehacer y deshacer?'''
+r = '''Porque el sistema puede volver a caer durante la recuperación, y habría que repetirlas.'''
+fuente = "S3"
+pag = 25
+cita = '''Necesario ya que las operaciones pueden reejecutarse durante la'''
+
+[[nota]]
+id = "bases-de-datos-117"
+tema = "recuperacion"
+p = '''T0 cambia A de 1000 a 950 y se compromete. T1 cambia C de 700 a 600 y el sistema cae. ¿Cuánto valen A y C tras recuperarse?'''
+r = '''A = 950 y C = 700: se rehace T0 y se deshace T1.'''
+fuente = "S3"
+pag = 26
+cita = '''C se restituye a 700'''
+
+[[nota]]
+id = "bases-de-datos-118"
+tema = "recuperacion"
+p = '''¿Para qué sirve un punto de revisión (<i>checkpoint</i>)?'''
+r = '''Para no tener que repasar todo el registro (<i>log</i>) tras una caída: los cambios anteriores ya están en disco.'''
+fuente = "S3"
+pag = 27
+cita = '''la búsqueda del registro histórico completo es consumo de tiempo'''
+
+[[nota]]
+id = "bases-de-datos-119"
+tema = "recuperacion"
+p = '''Una transacción escribe B antes de un punto de revisión (<i>checkpoint</i>) y C después, y se compromete. ¿Qué se rehace tras una caída?'''
+r = '''Solo C: B ya se escribió en disco en el punto de revisión.'''
+fuente = "S3"
+pag = 33
+cita = '''Rastrear el registro histórico hacia adelante desde el registro de'''
+examen = '''X20 | Pregunta 1'''
+
+[[nota]]
+id = "bases-de-datos-120"
+tema = "recuperacion"
+p = '''¿Cómo deshace una transacción la paginación en la sombra (<i>shadow paging</i>)?'''
+r = '''Descartando las páginas nuevas: las originales no se han modificado.'''
+fuente = "S3"
+pag = 35
+cita = '''La tabla de páginas sombra nunca se modifica durante la ejecución'''
+
+[[nota]]
+id = "bases-de-datos-121"
+tema = "recuperacion"
+p = '''¿Qué inconveniente tiene la paginación en la sombra (<i>shadow paging</i>)?'''
+r = '''Comprometer una transacción es caro, y es difícil usarla con varias a la vez.'''
+fuente = "S3"
+pag = 39
+cita = '''La sobrecarga de compromiso es elevada'''
+
+[[nota]]
+id = "bases-de-datos-122"
+tema = "recuperacion"
+p = '''Se rompe el disco de la base de datos. ¿Cómo se recuperan los datos?'''
+r = '''Se restaura la última copia y se rehacen las transacciones comprometidas después, según el registro (<i>log</i>).'''
+fuente = "S3"
+pag = 45
+cita = '''restaurar la base de datos desde el volcado más reciente'''
+
+[[nota]]
+id = "bases-de-datos-123"
+tema = "recuperacion"
+p = '''Con una copia remota, ¿qué riesgo tiene comprometer cuando solo lo ha registrado el sitio principal?'''
+r = '''Que el principal falle antes de enviar los cambios, y la copia no los tenga.'''
+fuente = "S3"
+pag = 50
+cita = '''las actualizaciones no alcanzan la copia de seguridad antes de que se'''
+
+[[nota]]
+id = "bases-de-datos-124"
+tema = "concurrencia"
+p = '''¿Por qué se ejecutan varias transacciones a la vez, en lugar de una tras otra?'''
+r = '''Para aprovechar mejor la CPU y el disco, y para que las cortas no esperen a las largas.'''
+fuente = "S4"
+pag = 2
+cita = '''las transacciones pequeñas no tienen necesidad de esperar detrás de las'''
+
+[[nota]]
+id = "bases-de-datos-125"
+tema = "concurrencia"
+p = '''Dos transacciones leen un saldo de 100. Una suma 10 y la otra resta 20, y las dos escriben. ¿Qué puede salir mal?'''
+r = '''Que quede 110 u 80, en lugar de 90: una escritura pisa la otra (modificación perdida, <i>lost update</i>).'''
+fuente = "S4"
+pag = 2
+cita = '''Problema de la modificación perdida'''
+
+[[nota]]
+id = "bases-de-datos-126"
+tema = "concurrencia"
+p = '''¿Cuándo es serializable una planificación (<i>schedule</i>)?'''
+r = '''Cuando equivale a ejecutar las transacciones una tras otra, en algún orden.'''
+fuente = "S4"
+pag = 5
+cita = '''si es equivalente a una planificación secuencial'''
+
+[[nota]]
+id = "bases-de-datos-127"
+tema = "concurrencia"
+p = '''¿Cuándo entran en conflicto dos operaciones de transacciones distintas?'''
+r = '''Cuando acceden al mismo dato y al menos una lo escribe.'''
+fuente = "S4"
+pag = 7
+cita = '''entran en conflicto si y sólo si existe algún elemento'''
+
+[[nota]]
+id = "bases-de-datos-128"
+tema = "concurrencia"
+p = '''T1 lee Q, T2 escribe Q y T1 escribe Q. ¿Es serializable en cuanto a conflictos?'''
+r = '''No: T1 tendría que ir antes que T2 y también después.'''
+fuente = "S4"
+pag = 8
+cita = '''No se pueden intercambiar instrucciones en la planificación'''
+
+[[nota]]
+id = "bases-de-datos-129"
+tema = "concurrencia"
+p = '''Una planificación es serializable en cuanto a vistas, pero no en cuanto a conflictos. ¿Qué contiene seguro?'''
+r = '''Escrituras a ciegas (<i>blind writes</i>): alguna transacción escribe un dato sin leerlo antes.'''
+fuente = "S4"
+pag = 14
+cita = '''tiene escrituras a ciegas'''
+
+[[nota]]
+id = "bases-de-datos-130"
+tema = "concurrencia"
+p = '''¿Cuándo no es recuperable una planificación (<i>schedule</i>)?'''
+r = '''Cuando una transacción se compromete tras leer datos de otra que aún no lo ha hecho. Si la otra aborta, ya no hay remedio.'''
+fuente = "S4"
+pag = 15
+cita = '''pero si a T2 se le ha permitido completar antes'''
+
+[[nota]]
+id = "bases-de-datos-131"
+tema = "concurrencia"
+p = '''¿Cómo se evitan los retrocesos en cascada (<i>cascading rollback</i>)?'''
+r = '''Leyendo solo datos de transacciones ya comprometidas.'''
+fuente = "S4"
+pag = 16
+cita = '''Una planificación sin cascada es aquella en la que'''
+
+[[nota]]
+id = "bases-de-datos-132"
+tema = "concurrencia"
+p = '''¿Qué bloqueos (<i>locks</i>) pueden tener a la vez varias transacciones sobre un mismo dato?'''
+r = '''Solo los compartidos, que permiten leer. Uno exclusivo no admite ningún otro.'''
+fuente = "S4"
+pag = 18
+cita = '''Cualquier número de transacciones puede tener bloqueos compartidos'''
+
+[[nota]]
+id = "bases-de-datos-133"
+tema = "concurrencia"
+p = '''¿Qué regla sigue el bloqueo en dos fases (<i>two-phase locking</i>)?'''
+r = '''En cuanto una transacción libera un bloqueo, ya no puede pedir más.'''
+fuente = "S4"
+pag = 22
+cita = '''las transacciones no pueden conseguir bloqueos'''
+
+[[nota]]
+id = "bases-de-datos-134"
+tema = "concurrencia"
+p = '''¿Qué garantiza el bloqueo en dos fases (<i>two-phase locking</i>), y qué no?'''
+r = '''Garantiza que el resultado sea serializable. No evita los interbloqueos.'''
+fuente = "S4"
+pag = 24
+cita = '''NO asegura la ausencia de interbloqueos'''
+
+[[nota]]
+id = "bases-de-datos-135"
+tema = "concurrencia"
+p = '''¿En qué se diferencian el bloqueo en dos fases estricto y el riguroso?'''
+r = '''El estricto mantiene hasta el final los bloqueos exclusivos. El riguroso, todos.'''
+fuente = "S4"
+pag = 24
+cita = '''una transacción debe mantener todos sus bloqueos exclusivos hasta que'''
+
+[[nota]]
+id = "bases-de-datos-136"
+tema = "concurrencia"
+p = '''¿Qué ventaja tiene el protocolo de árbol sobre el bloqueo en dos fases?'''
+r = '''No produce interbloqueos, y puede liberar los bloqueos antes.'''
+fuente = "S4"
+pag = 30
+cita = '''sino que también asegura la ausencia de interbloqueos'''
+
+[[nota]]
+id = "bases-de-datos-137"
+tema = "concurrencia"
+p = '''Con marcas de tiempo, una transacción quiere leer un dato que ya ha escrito otra más nueva. ¿Qué pasa?'''
+r = '''Se rechaza la lectura, y la transacción se deshace y vuelve a empezar.'''
+fuente = "S4"
+pag = 32
+cita = '''que ya se ha sobrescrito'''
+
+[[nota]]
+id = "bases-de-datos-138"
+tema = "concurrencia"
+p = '''Con marcas de tiempo, ¿por qué no se puede escribir un dato que ya ha leído una transacción más nueva?'''
+r = '''Porque esa transacción debería haber leído el valor nuevo, y ya ha usado el antiguo.'''
+fuente = "S4"
+pag = 33
+cita = '''se rechaza la operación escribir y Ti se retrocede'''
+
+[[nota]]
+id = "bases-de-datos-139"
+tema = "concurrencia"
+p = '''¿Qué dice la regla de escritura de Thomas?'''
+r = '''Que si otra transacción más nueva ya ha escrito el dato, la escritura antigua se ignora, sin deshacer nada.'''
+fuente = "S4"
+pag = 37
+cita = '''en vez de retroceder Ti como habría'''
+
+[[nota]]
+id = "bases-de-datos-140"
+tema = "concurrencia"
+p = '''¿Por qué no hay interbloqueos en la ordenación por marcas de tiempo?'''
+r = '''Porque ninguna transacción espera a otra: o sigue, o se deshace.'''
+fuente = "S4"
+pag = 35
+cita = '''ninguna transacción tiene que esperar'''
+
+[[nota]]
+id = "bases-de-datos-141"
+tema = "concurrencia"
+p = '''¿Qué se gana y qué se pierde al bloquear filas en lugar de tablas enteras?'''
+r = '''Pueden trabajar más transacciones a la vez, pero hay que gestionar más bloqueos.'''
+fuente = "S4"
+pag = 42
+cita = '''granularidad fina (niveles inferiores del árbol): alta concurrencia'''
+
+[[nota]]
+id = "bases-de-datos-142"
+tema = "concurrencia"
+p = '''¿Por qué no esperan las lecturas en un sistema multiversión (<i>MVCC</i>)?'''
+r = '''Porque se guardan versiones anteriores de los datos, y cada transacción lee la que le corresponde.'''
+fuente = "S4"
+pag = 44
+cita = '''Las operaciones leer no tienen que esperar nunca'''
+
+[[nota]]
+id = "bases-de-datos-143"
+tema = "concurrencia"
+p = '''En <i>wait-die</i> y <i>wound-wait</i>, ¿qué pasa si una transacción antigua pide un dato que bloquea una más nueva?'''
+r = '''<i>Wait-die</i>: la antigua espera.<br><i>Wound-wait</i>: la nueva se deshace.'''
+fuente = "S4"
+pag = 47
+cita = '''la transacción más antigua puede esperar a la nueva para liberar el'''
+
+[[nota]]
+id = "bases-de-datos-144"
+tema = "concurrencia"
+p = '''En <i>wait-die</i>, ¿por qué una transacción deshecha conserva su marca de tiempo original?'''
+r = '''Para que acabe siendo de las más antiguas y pueda terminar.'''
+fuente = "S4"
+pag = 48
+cita = '''se reinician con su marca temporal original'''
+
+[[nota]]
+id = "bases-de-datos-145"
+tema = "concurrencia"
+p = '''¿Cómo se detecta un interbloqueo entre transacciones?'''
+r = '''Buscando un ciclo en el grafo de espera, que indica quién espera a quién.'''
+fuente = "S4"
+pag = 49
+cita = '''Existe un interbloqueo en el sistema si y sólo si el grafo de espera contiene'''
+
+[[nota]]
+id = "bases-de-datos-146"
+tema = "concurrencia"
+p = '''Al resolver un interbloqueo, ¿cómo se evita deshacer siempre la misma transacción?'''
+r = '''Contando los retrocesos que lleva como parte del coste de elegirla.'''
+fuente = "S4"
+pag = 51
+cita = '''se debe incluir en el factor de coste el número de retrocesos'''
+
+[[nota]]
+id = "bases-de-datos-147"
+tema = "concurrencia"
+p = '''¿Qué es el fenómeno fantasma (<i>phantom</i>) en una base de datos?'''
+r = '''Que una transacción recorre una tabla mientras otra le añade filas, y los bloqueos de filas no lo detectan.'''
+fuente = "S4"
+pag = 52
+cita = '''pueden estar en conflicto a pesar de no acceder a ninguna tupla común'''
