@@ -1,0 +1,295 @@
+mazo = "Programación::Programación III e IGU"
+
+[fuentes]
+I1 = "#APUNTES UNI/2Segundo/Programacion III/java-intro-1.pdf"
+AR = "#APUNTES UNI/2Segundo/Programacion III/java-array.pdf"
+ST = "#APUNTES UNI/2Segundo/Programacion III/java-strings.pdf"
+IH = "#APUNTES UNI/2Segundo/Programacion III/java-inheritance.pdf"
+IF = "#APUNTES UNI/2Segundo/Programacion III/java-interfaces.pdf"
+LI = "#APUNTES UNI/2Segundo/Programacion III/java-list.pdf"
+SE = "#APUNTES UNI/2Segundo/Programacion III/java-sets.pdf"
+MA = "#APUNTES UNI/2Segundo/Programacion III/java-maps.pdf"
+SO = "#APUNTES UNI/2Segundo/Programacion III/java-sorting.pdf"
+SR = "#APUNTES UNI/2Segundo/Programacion III/java-serialization.pdf"
+W1 = "#APUNTES UNI/Tercero/IGU/WPF 1 Introducción20.pdf"
+W3 = "#APUNTES UNI/Tercero/IGU/WPF_3_Visualizacion_de_elementos.pdf"
+W4 = "#APUNTES UNI/Tercero/IGU/WPF 4 Eventos.pdf"
+W8 = "#APUNTES UNI/Tercero/IGU/WPF 8 Enlace de datos.pdf"
+
+
+[[nota]]
+id = "progj-001"
+tema = "java"
+p = '''¿Qué genera el compilador de Java, si no es código máquina?'''
+r = '''<i>Bytecode</i>, que ejecuta la máquina virtual de Java (<i>JVM</i>).'''
+fuente = "I1"
+pag = 34
+cita = '''compila el programa a bytecode'''
+
+[[nota]]
+id = "progj-002"
+tema = "java"
+p = '''En Java, <code>a</code> y <code>b</code> son arrays y haces <code>b = a</code>. ¿Qué pasa al cambiar <code>b[0]</code>?'''
+r = '''También cambia <code>a[0]</code>: se ha copiado la referencia, no el array.'''
+fuente = "AR"
+pag = 11
+cita = '''copia de punteros y no clonación'''
+
+[[nota]]
+id = "progj-003"
+tema = "java"
+p = '''¿Por qué no existe <code>free()</code> en Java?'''
+r = '''Porque el recolector de basura (<i>garbage collector</i>) libera la memoria que ya no se usa.'''
+fuente = "AR"
+pag = 13
+cita = '''Java posee un recolector automático de basura'''
+
+[[nota]]
+id = "progj-004"
+tema = "java"
+p = '''En Java, ¿qué compara <code>s1 == s2</code> si son cadenas?'''
+r = '''Si son el mismo objeto, no si tienen el mismo texto. Para el texto se usa <code>equals</code>.'''
+fuente = "ST"
+pag = 59
+cita = '''Es un error porque lo que se compara son los punteros de las cadenas'''
+
+[[nota]]
+id = "progj-005"
+tema = "java"
+p = '''¿Por qué conviene <code>StringBuilder</code> para construir un texto en un bucle largo?'''
+r = '''Porque los <code>String</code> son inmutables y cada cambio crea un objeto nuevo. <code>StringBuilder</code> modifica el mismo.'''
+fuente = "ST"
+pag = 4
+cita = '''Esto puede suponer pérdidas de rendimiento si se crean miles de objetos'''
+
+[[nota]]
+id = "progj-006"
+tema = "java"
+p = '''¿Qué diferencia hay entre <code>StringBuilder</code> y <code>StringBuffer</code>?'''
+r = '''<code>StringBuffer</code> es seguro entre hilos (<i>thread-safe</i>) y por eso más lento.'''
+fuente = "ST"
+pag = 5
+cita = '''ya que no tiene en cuenta las modificaciones desde otros hilos'''
+
+[[nota]]
+id = "progj-007"
+tema = "java"
+p = '''En Java, ¿quién ve un atributo sin modificador de acceso que no ve uno <code>private</code>?'''
+r = '''Las demás clases del mismo paquete.'''
+fuente = "IH"
+pag = 57
+cita = '''Desde otra clase del mismo paquete, IgualPaqueteNoHereda'''
+
+[[nota]]
+id = "progj-008"
+tema = "java"
+p = '''En Java, ¿qué permite <code>protected</code> que no permite la visibilidad de paquete?'''
+r = '''Que las subclases de otros paquetes hereden el atributo y accedan a él.'''
+fuente = "IH"
+pag = 56
+cita = '''No se hereda el atributo con visibilidad package'''
+
+[[nota]]
+id = "progj-009"
+tema = "java"
+p = '''<code>B</code> es la clase base de <code>D</code> y ambas definen <code>m()</code>. Con <code>B b = new D()</code>, ¿qué versión ejecuta <code>b.m()</code>?'''
+r = '''La de <code>D</code>: se elige por el tipo del objeto, no por el de la variable.'''
+fuente = "IH"
+pag = 102
+cita = '''se les puede dar como valor un ejemplar de cualquier clase derivada'''
+ampliar = '''<a href="https://docs.oracle.com/javase/tutorial/java/IandI/polymorphism.html">Oracle: Polymorphism</a>'''
+
+[[nota]]
+id = "progj-010"
+tema = "java"
+p = '''<code>D</code> hereda de <code>B</code> y añade el atributo <code>x</code>. Con <code>B b = new D()</code>, ¿compila <code>b.x</code>?'''
+r = '''No. El compilador solo conoce los miembros de <code>B</code>. Haría falta una conversión: <code>((D) b).x</code>.'''
+fuente = "IH"
+pag = 102
+cita = '''Se trata de una variable de tipo ClaseBase'''
+ampliar = '''<a href="https://docs.oracle.com/javase/tutorial/java/IandI/subclasses.html">Oracle: Inheritance</a>. Los apuntes dicen que sí se puede acceder, pero al compilarlo da error.'''
+
+[[nota]]
+id = "progj-011"
+tema = "java"
+p = '''¿Qué ventaja tiene un método abstracto frente a uno con el cuerpo vacío?'''
+r = '''Que el compilador obliga a las clases concretas a implementarlo. Uno vacío se puede olvidar sin que nadie avise.'''
+fuente = "IH"
+pag = 107
+cita = '''se puede olvidar redefinir un método de estos y el compilador no planteará problemas'''
+
+[[nota]]
+id = "progj-012"
+tema = "java"
+p = '''¿Para qué declarar una variable como <code>List</code> y no como <code>ArrayList</code>?'''
+r = '''Para poder cambiar de implementación sin tocar el resto del código.'''
+fuente = "IH"
+pag = 104
+cita = '''se le puede asignar el puntero de una clase concreta como ArrayList'''
+
+[[nota]]
+id = "progj-013"
+tema = "java"
+p = '''¿Qué es un método <code>default</code> de una interfaz Java?'''
+r = '''Un método con cuerpo, que las clases que implementan la interfaz reciben ya hecho.'''
+fuente = "IF"
+pag = 8
+cita = '''poseen un cuerpo y son métodos de ejemplar de la clase que implementa a la interface'''
+
+[[nota]]
+id = "progj-014"
+tema = "java"
+p = '''¿Por qué falla borrar elementos de una lista Java dentro de un <code>for-each</code>?'''
+r = '''Porque la lista cambia mientras se recorre y suele saltar <code>ConcurrentModificationException</code>. Se borra con el iterador.'''
+fuente = "LI"
+pag = 49
+cita = '''porque el estado de la lista cambia durante la ejecución del bucle'''
+ampliar = '''<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/ConcurrentModificationException.html">Javadoc</a>'''
+
+[[nota]]
+id = "progj-015"
+tema = "java"
+p = '''Si redefines <code>equals</code> en una clase Java, ¿por qué también <code>hashCode</code>?'''
+r = '''Porque dos objetos iguales deben tener el mismo <i>hash</i>. Si no, un <code>HashSet</code> puede guardar duplicados.'''
+fuente = "SE"
+pag = 3
+cita = '''Un conjunto es una colección que no puede contener elementos duplicados'''
+ampliar = '''<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html">Javadoc: Object.hashCode</a>'''
+
+[[nota]]
+id = "progj-016"
+tema = "java"
+p = '''¿En qué orden recorren sus claves <code>HashMap</code>, <code>LinkedHashMap</code> y <code>TreeMap</code>?'''
+r = '''<code>HashMap</code>, sin orden garantizado. <code>LinkedHashMap</code>, en el de inserción. <code>TreeMap</code>, ordenadas por clave.'''
+fuente = "MA"
+pag = 28
+cita = '''se caracteriza por mantener el orden de adición'''
+ampliar = '''<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/TreeMap.html">Javadoc: TreeMap</a>'''
+
+[[nota]]
+id = "progj-017"
+tema = "java"
+p = '''¿Qué necesita una clase propia para que <code>Collections.sort(lista)</code> sepa ordenarla?'''
+r = '''Implementar <code>Comparable</code>, con su método <code>compareTo</code>.'''
+fuente = "SO"
+pag = 4
+cita = '''aportando un método compareTo() que indique si el objeto de esa clase'''
+
+[[nota]]
+id = "progj-018"
+tema = "java"
+p = '''¿Qué atributos no se guardan al serializar un objeto Java?'''
+r = '''Los <code>static</code> y los <code>transient</code>.'''
+fuente = "SR"
+pag = 68
+cita = '''Esto almacenaría en disco el valor de todos los atributos del modelo'''
+ampliar = '''<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/io/ObjectOutputStream.html">Javadoc: ObjectOutputStream</a>'''
+
+[[nota]]
+id = "progj-019"
+tema = "net-y-eventos"
+p = '''¿Qué hace el compilador JIT (<i>just in time</i>) de .NET?'''
+r = '''Convierte el lenguaje intermedio (CIL) en código máquina durante la ejecución.'''
+fuente = "W1"
+pag = 9
+cita = '''convierte el código CIL al código máquina apropiado'''
+
+[[nota]]
+id = "progj-020"
+tema = "net-y-eventos"
+p = '''¿En qué se diferencia un programa por eventos de uno tradicional?'''
+r = '''Muestra la interfaz y espera: el orden lo marcan los eventos. El tradicional lee, procesa y escribe en un orden fijo.'''
+fuente = "W1"
+pag = 15
+cita = '''Es un hecho cuya aparición implica un cierto proceso por parte de la aplicación'''
+
+[[nota]]
+id = "progj-021"
+tema = "net-y-eventos"
+p = '''¿Qué es un delegado (<i>delegate</i>) de C#?'''
+r = '''Un objeto que hace referencia a un método y permite llamarlo, parecido a un puntero a función de C.'''
+fuente = "W4"
+pag = 5
+cita = '''Un delegado representa un objeto que puede hacer referencia a un método'''
+
+[[nota]]
+id = "progj-022"
+tema = "net-y-eventos"
+p = '''¿Qué mejora un evento frente a que un objeto llame directamente a un método de otro?'''
+r = '''Reduce el acoplamiento: quien avisa no necesita conocer a quien escucha, y puede haber varios interesados o ninguno.'''
+fuente = "W4"
+pag = 12
+cita = '''Cuando el evento sucede se llama a todos los controladores registrados para él'''
+
+[[nota]]
+id = "progj-023"
+tema = "net-y-eventos"
+p = '''Un delegado de C# que devuelve un valor tiene varios métodos añadidos. ¿Qué devuelve al invocarlo?'''
+r = '''Lo que devuelva el último método de la lista.'''
+fuente = "W4"
+pag = 9
+cita = '''Se utiliza el operador += para agregar nuevos métodos a la cadena'''
+ampliar = '''<a href="https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/using-delegates">Microsoft: Using delegates</a>. Los apuntes dicen que un delegado múltiple debe devolver <code>void</code>.'''
+
+[[nota]]
+id = "progj-024"
+tema = "net-y-eventos"
+p = '''En WPF, ¿qué diferencia hay entre un evento de burbuja (<i>bubbling</i>) y uno de túnel (<i>tunneling</i>)?'''
+r = '''El de burbuja sube del elemento de origen a la raíz. El de túnel baja de la raíz al origen.'''
+fuente = "W4"
+pag = 22
+cita = '''el evento primero se envía a elemento fuente'''
+
+[[nota]]
+id = "progj-025"
+tema = "net-y-eventos"
+p = '''En WPF, ¿cuál llega antes: <code>PreviewMouseMove</code> o <code>MouseMove</code>?'''
+r = '''<code>PreviewMouseMove</code>, que es el evento de túnel de la pareja.'''
+fuente = "W4"
+pag = 25
+cita = '''se gestionan antes que sus correspondientes de burbuja'''
+
+[[nota]]
+id = "progj-026"
+tema = "wpf"
+p = '''¿Para qué separa WPF el XAML del código C#?'''
+r = '''Para separar la apariencia de la aplicación de su funcionalidad.'''
+fuente = "W1"
+pag = 11
+cita = '''Separación de la implementación de la apariencia de una aplicación de la implementación de la funcionalidad'''
+
+[[nota]]
+id = "progj-027"
+tema = "wpf"
+p = '''En WPF, ¿qué diferencia hay entre <code>Hidden</code> y <code>Collapsed</code>?'''
+r = '''Ninguno se ve, pero <code>Hidden</code> sigue ocupando su sitio y <code>Collapsed</code> no.'''
+fuente = "W3"
+pag = 10
+cita = '''el elemento no se muestra pero participa en la disposición'''
+
+[[nota]]
+id = "progj-028"
+tema = "wpf"
+p = '''¿Qué hace el modelo de la vista (<i>view model</i>) en MVVM?'''
+r = '''Está entre la vista y el modelo, y adapta los datos del modelo a lo que la vista necesita.'''
+fuente = "W8"
+pag = 2
+cita = '''Traduce los datos del modelo para que sean más adecuados a la vista'''
+
+[[nota]]
+id = "progj-029"
+tema = "wpf"
+p = '''En WPF, ¿qué diferencia hay entre un enlace <code>OneWay</code> y uno <code>TwoWay</code>?'''
+r = '''<code>OneWay</code> solo lleva los cambios del origen al destino. <code>TwoWay</code> los lleva en ambos sentidos.'''
+fuente = "W8"
+pag = 9
+cita = '''se actualicen automáticamente en el otro'''
+
+[[nota]]
+id = "progj-030"
+tema = "wpf"
+p = '''Cambias una propiedad enlazada en WPF y la interfaz no se actualiza. ¿Qué suele faltar en el origen?'''
+r = '''Que avise de sus cambios, por ejemplo implementando <code>INotifyPropertyChanged</code>.'''
+fuente = "W8"
+pag = 10
+cita = '''el origen debe implementar un mecanismo apropiado de notificación de cambios de propiedades'''

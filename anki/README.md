@@ -37,7 +37,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] Derecho informático (58/60)
 - [x] OGE (40/40)
 - [x] FSI (54/70): slides for Tema 1 only
-- [ ] Programación: Prog I+II (35), Prog III + IGU (30), Avanzada + iOS (25), Animación (10)
+- [x] Programación: Prog I+II (34), Prog III + IGU (30), Avanzada + iOS (23), Animación (10)
 
 ## Errors found in the sources
 
@@ -138,3 +138,14 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | FSI `Resumen.docx` p3 (own notes) | g(n) estimates the cost to the goal and h(n) is the cost so far | The other way round |
 | FSI `Enero 2013 Resuelto.docx` p2 (student-solved) | The columns for breadth-first and depth-first search | Swapped, as a note in the document says |
 | FSI `Preguntas1.pdf` p1 (student-solved) | With h(n) = 0, A isn't A* | It is: 0 never overestimates |
+| Prog I `PI 07 Punteros. (v.1617).pdf` p10 (slides) | `*lista+1` increments the first element | It only computes the value plus 1 (checked by running it) |
+| Prog I `PI 07 Punteros. (v.1617).pdf` p3 (slides) | A pointer takes 2 or 4 bytes | 8 on 64-bit platforms |
+| Prog I `PI 02 Elementos básicos del C (v1617).pdf` p42 (slides) | C accepts an overflowed result and carries on | Signed overflow is undefined behaviour |
+| Prog I `PI 03 Operadores y funciones de biblioteca (v.1.pdf` p7 (slides) | `!b` is true if b is 0 and true if it isn't | False if it isn't |
+| Prog I `PI 06-2 Cadenas de caracteres (v.1617).pdf` p5 (slides) | Recommends `gets` | Removed in C11: use `fgets` |
+| Prog II `PII_04_1_Asignaci_n_din_mica_de_memoria_v.1112_.pdf` p5 (slides) | `realloc` with size 0 frees the block and returns NULL | Implementation-defined |
+| Prog III `java-inheritance.pdf` p103 (slides) | A base-class variable gives access to the derived class's members | Only overridden methods; the rest don't compile without a cast |
+| Prog III `java-maps.pdf` p29 (slides) | `TreeMap` keeps insertion order | It sorts by key |
+| IGU `WPF 4 Eventos.pdf` p9 (slides) | A multicast delegate must return void | It can return a value: the last method's |
+| DAA `20-swift-types.pdf` p59-60 (slides) | Functions are value types | Functions and closures are reference types |
+| DAA `20-swift-types.pdf` p80 (slides) | Classes can't have static properties | They can |

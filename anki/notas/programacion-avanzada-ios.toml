@@ -1,0 +1,220 @@
+mazo = "Programación::Programación avanzada e iOS"
+
+[fuentes]
+A1 = "#APUNTES UNI/Tercero/ProgAvanzada/1_Introduccion.pdf"
+A2 = "#APUNTES UNI/Tercero/ProgAvanzada/2_Arquitecturas_de_Agentes.pdf"
+A3 = "#APUNTES UNI/Tercero/ProgAvanzada/3_Comunicacion_entre_Agentes.pdf"
+A4 = "#APUNTES UNI/Tercero/ProgAvanzada/4 Organización y Colaboración.pdf"
+A5 = "#APUNTES UNI/Tercero/ProgAvanzada/5_Coordinacion_y_Negociacion.pdf"
+PI = "#APUNTES UNI/Tercero/ProgAvanzada/Protocolos_Interaccion.pdf"
+S1 = "#APUNTES UNI/Tercero/DAA/10-swift-intro.pdf"
+S2 = "#APUNTES UNI/Tercero/DAA/20-swift-types.pdf"
+
+
+[[nota]]
+id = "proga-001"
+tema = "agentes"
+p = '''¿Qué añade la proactividad de un agente a su reactividad?'''
+r = '''La iniciativa: no solo responde a los cambios del entorno, también actúa para cumplir sus objetivos.'''
+fuente = "A1"
+pag = 5
+cita = '''sólo debe reaccionar a los cambios que se produzcan en su entorno'''
+
+[[nota]]
+id = "proga-002"
+tema = "agentes"
+p = '''¿Cuándo compensa un sistema multiagente frente a un solo agente?'''
+r = '''Cuando el problema es difícil o imposible para uno solo, por ejemplo si está distribuido o exige varios puntos de vista.'''
+fuente = "A1"
+pag = 9
+cita = '''imposibles de resolver para un agente individual'''
+
+[[nota]]
+id = "proga-003"
+tema = "agentes"
+p = '''¿Qué diferencia hay entre un agente deliberativo y uno reactivo?'''
+r = '''El deliberativo razona con un modelo simbólico del mundo y hace planes. El reactivo responde a los estímulos sin ese modelo.'''
+fuente = "A2"
+pag = 11
+cita = '''Usan modelos de representación simbólica del conocimiento'''
+
+[[nota]]
+id = "proga-004"
+tema = "agentes"
+p = '''Según la arquitectura de subsunción (<i>subsumption</i>), ¿de dónde sale la inteligencia?'''
+r = '''De la interacción de comportamientos simples organizados en capas. Es una propiedad emergente, sin modelo simbólico.'''
+fuente = "A2"
+pag = 12
+cita = '''La inteligencia es una propiedad emergente de ciertos sistemas complejos'''
+
+[[nota]]
+id = "proga-005"
+tema = "agentes"
+p = '''¿Por qué combinar una parte deliberativa y otra reactiva en un agente híbrido?'''
+r = '''Para planificar a largo plazo y a la vez responder rápido a lo que no necesita un razonamiento complejo.'''
+fuente = "A2"
+pag = 13
+cita = '''centrado en reaccionar a los eventos que tengan lugar en el entorno'''
+
+[[nota]]
+id = "proga-006"
+tema = "bdi"
+p = '''En el modelo BDI, ¿qué diferencia hay entre una creencia (<i>belief</i>) y el conocimiento?'''
+r = '''La creencia puede ser falsa, aunque el agente la tome como verdadera.'''
+fuente = "A2"
+pag = 17
+cita = '''tomar como verdadera una creencia que puede resultar falsa'''
+
+[[nota]]
+id = "proga-007"
+tema = "bdi"
+p = '''En el modelo BDI, ¿qué diferencia hay entre un deseo (<i>desire</i>) y una intención (<i>intention</i>)?'''
+r = '''El deseo es el estado al que se quiere llegar. La intención es lo que el agente ha decidido hacer para alcanzarlo.'''
+fuente = "A2"
+pag = 19
+cita = '''Secuencia de acciones que permiten llevar a cabo una intención'''
+
+[[nota]]
+id = "proga-008"
+tema = "bdi"
+p = '''Un agente BDI tiene una intención que ya es imposible. ¿Qué hace si su compromiso es ciego? ¿Y si es firme?'''
+r = '''El ciego sigue hasta creer que la ha alcanzado. El firme la abandona cuando deja de creer que es posible.'''
+fuente = "A2"
+pag = 24
+cita = '''hasta que sabe que las ha alcanzado'''
+
+[[nota]]
+id = "proga-009"
+tema = "comunicacion"
+p = '''¿Qué diferencia hay entre una pizarra (<i>blackboard</i>) y el paso de mensajes entre agentes?'''
+r = '''En la pizarra todos leen y escriben en una zona común. Con mensajes, el emisor se comunica directamente con el receptor.'''
+fuente = "A3"
+pag = 3
+cita = '''No hay comunicación directa entre los agentes'''
+
+[[nota]]
+id = "proga-010"
+tema = "comunicacion"
+p = '''¿Qué indica la performativa (<i>performative</i>) de un mensaje entre agentes?'''
+r = '''Qué se pretende con el mensaje: informar, preguntar, pedir algo… No es el contenido.'''
+fuente = "A3"
+pag = 10
+cita = '''acciones u operaciones pueden llevar a cabo los agentes cuando se comunican'''
+
+[[nota]]
+id = "proga-011"
+tema = "comunicacion"
+p = '''¿Cómo puede KQML repartir mensajes cuyo contenido no entiende?'''
+r = '''Porque ignora el contenido y usa los demás campos: emisor, receptor, performativa, lenguaje…'''
+fuente = "A3"
+pag = 12
+cita = '''ignora la parte del contenido'''
+
+[[nota]]
+id = "proga-012"
+tema = "colaboracion"
+p = '''¿Qué pasos sigue la red de contratos (<i>contract net</i>) para asignar una tarea?'''
+r = '''Un agente la anuncia, otros responden con ofertas y el primero acepta la que más le interesa.'''
+fuente = "A4"
+pag = 18
+cita = '''El agente realiza una petición a la que algunos agentes contestan con ofertas'''
+
+[[nota]]
+id = "proga-013"
+tema = "colaboracion"
+p = '''¿Qué añade la versión iterada de <i>contract net</i>?'''
+r = '''El administrador puede rechazar todas las ofertas y pedir otras nuevas con condiciones revisadas.'''
+fuente = "PI"
+pag = 6
+cita = '''no acepta ninguna e itera el proceso emitiendo una llamada para propuestas revisada'''
+
+[[nota]]
+id = "proga-014"
+tema = "colaboracion"
+p = '''¿Qué riesgos tiene que un único <i>trader</i> reparta todas las tareas entre los agentes?'''
+r = '''Que se sature de mensajes y que, si falla, falle todo el sistema.'''
+fuente = "A4"
+pag = 24
+cita = '''Un fallo en el agente trader provoca el fallo de todo el sistema'''
+
+[[nota]]
+id = "proga-015"
+tema = "colaboracion"
+p = '''¿Por qué conviene que las subtareas de los agentes sean lo más independientes posible?'''
+r = '''Para enviar menos información y necesitar menos coordinación.'''
+fuente = "A4"
+pag = 15
+cita = '''minimizando la cantidad de información que se debe enviar a los agentes'''
+
+[[nota]]
+id = "proga-016"
+tema = "colaboracion"
+p = '''¿Qué diferencia hay entre una coalición y una congregación de agentes?'''
+r = '''La coalición se forma temporalmente para un objetivo concreto. La congregación reúne agentes afines sin un objetivo específico.'''
+fuente = "A4"
+pag = 8
+cita = '''complementarias que no conllevan la consecución de un objetivo específico'''
+
+[[nota]]
+id = "proga-017"
+tema = "colaboracion"
+p = '''¿Cómo se coordina un banco de peces simulado sin ningún agente que dirija?'''
+r = '''Cada pez sigue reglas simples: no chocar, igualar la velocidad de los vecinos e ir hacia su centro.'''
+fuente = "A5"
+pag = 10
+cita = '''Reglas sencillas que permiten un comportamiento complejo'''
+
+[[nota]]
+id = "proga-018"
+tema = "swift"
+p = '''En Swift, ¿qué diferencia hay entre <code>let</code> y <code>var</code>?'''
+r = '''<code>let</code> declara una constante y <code>var</code> una variable.'''
+fuente = "S1"
+pag = 9
+cita = '''All constants must be declared with let'''
+
+[[nota]]
+id = "proga-019"
+tema = "swift"
+p = '''En Swift, <code>var x = 3</code> no indica el tipo. ¿Puedes asignarle después 2.5?'''
+r = '''No. Swift deduce que es <code>Int</code> y el tipo ya no cambia.'''
+fuente = "S1"
+pag = 12
+cita = '''The type may not be changed after declaration'''
+
+[[nota]]
+id = "proga-020"
+tema = "swift"
+p = '''En Swift, copias un <code>struct</code> en otra variable y modificas la copia. ¿Cambia el original? ¿Y con una clase?'''
+r = '''Con un <code>struct</code> no, porque se copia el valor. Con una clase sí, porque ambas variables apuntan al mismo objeto.'''
+fuente = "S2"
+pag = 58
+cita = '''We end up having two pointers of the same object in memory'''
+
+[[nota]]
+id = "proga-021"
+tema = "swift"
+p = '''En Swift, ¿cuándo necesitas una clase en vez de un <code>struct</code>?'''
+r = '''Cuando necesitas herencia o que varias partes compartan la misma instancia.'''
+fuente = "S2"
+pag = 75
+cita = '''If inheritance is needed, reference types must be used'''
+
+[[nota]]
+id = "proga-022"
+tema = "swift"
+p = '''En Swift, ¿por qué se marca como <code>mutating</code> un método de un <code>struct</code>?'''
+r = '''Porque modifica los atributos de la propia instancia, y por defecto no puede.'''
+fuente = "S2"
+pag = 77
+cita = '''If a method of a structure must change its attributes, it must be declared as mutating'''
+
+[[nota]]
+id = "proga-023"
+tema = "swift"
+p = '''En Swift, ¿son las funciones y clausuras (<i>closures</i>) tipos por valor o por referencia?'''
+r = '''Por referencia, como las clases.'''
+fuente = "S2"
+pag = 60
+cita = '''Reference Types'''
+ampliar = '''<a href="https://docs.swift.org/swift-book/documentation/the-swift-programming-language/closures/">Swift: Closures</a>. Los apuntes las ponen entre los tipos por valor.'''

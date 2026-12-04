@@ -1,0 +1,329 @@
+mazo = "Programación::Programación I y II (C)"
+
+[fuentes]
+P1 = "#APUNTES UNI/Primero/Programación I/PI 01 Diseño de programas (v1617).pdf"
+P2 = "#APUNTES UNI/Primero/Programación I/PI 02 Elementos básicos del C (v1617).pdf"
+P3 = "#APUNTES UNI/Primero/Programación I/PI 03 Operadores y funciones de biblioteca (v.1.pdf"
+P5 = "#APUNTES UNI/Primero/Programación I/PI 05 Sentencias de control repetitivas (v.1617.pdf"
+P6 = "#APUNTES UNI/Primero/Programación I/PI 06 Arrays (v.1718).pdf"
+PC = "#APUNTES UNI/Primero/Programación I/PI 06-2 Cadenas de caracteres (v.1617).pdf"
+P7 = "#APUNTES UNI/Primero/Programación I/PI 07 Punteros. (v.1617).pdf"
+P8 = "#APUNTES UNI/Primero/Programación I/PI 08 Funciones (v.1617).pdf"
+T1 = "#APUNTES UNI/1Primero/Programación II/PII_01_Tipos_definidos_por_el_usuario2_v.1112_.pdf"
+T4 = "#APUNTES UNI/1Primero/Programación II/PII_04_1_Asignaci_n_din_mica_de_memoria_v.1112_.pdf"
+T5 = "#APUNTES UNI/1Primero/Programación II/PII_05_Archivos_de_datos_v.1112_.pdf"
+T6 = "#APUNTES UNI/1Primero/Programación II/PII_06_Creaci_n_de_bibliotecas_v.1112_.pdf"
+CC = "#APUNTES UNI/1Primero/Programación II/Compilacion_condicional_v1112_.pdf"
+
+
+[[nota]]
+id = "progc-001"
+tema = "compilacion"
+p = '''¿Por qué un programa interpretado suele ir más lento que uno compilado?'''
+r = '''Porque el intérprete traduce cada sentencia justo antes de ejecutarla, en cada ejecución. El compilador traduce una sola vez.'''
+fuente = "P1"
+pag = 8
+cita = '''Por tener que ir traduciendo cada sentencia antes de ejecutarla, la ejecución es más lenta'''
+
+[[nota]]
+id = "progc-002"
+tema = "compilacion"
+p = '''Si el compilador ya genera código máquina, ¿para qué hace falta el enlazador (<i>linker</i>)?'''
+r = '''Para unir los ficheros objeto y las bibliotecas que usan en un único ejecutable. Cada fichero objeto, por sí solo, aún no se puede ejecutar.'''
+fuente = "P1"
+pag = 9
+cita = '''debe ser vinculado con los ficheros objeto generados por la compilación, de manera que el resultado final sea un único fichero ejecutable'''
+
+[[nota]]
+id = "progc-003"
+tema = "compilacion"
+p = '''¿Qué diferencia hay entre un error de compilación y una advertencia (<i>warning</i>)?'''
+r = '''El error impide generar el programa objeto. La advertencia no, pero avisa de algo que podría ser un fallo.'''
+fuente = "P1"
+pag = 9
+cita = '''No provocan la interrupción del proceso de compilación, por lo que llega a generarse programa objeto'''
+
+[[nota]]
+id = "progc-004"
+tema = "compilacion"
+p = '''¿Qué se pone en el <code>.h</code> y qué en el <code>.c</code> de una biblioteca propia?'''
+r = '''En el <code>.h</code>, los prototipos de las funciones. En el <code>.c</code>, sus definiciones.'''
+fuente = "T6"
+pag = 2
+cita = '''de cabecera) que incluya los prototipos correspondientes a las mismas'''
+
+[[nota]]
+id = "progc-005"
+tema = "compilacion"
+p = '''¿Para qué sirve la compilación condicional (<code>#ifdef</code>)?'''
+r = '''Para que partes del código se compilen o no según una condición, por ejemplo los mensajes de depuración.'''
+fuente = "CC"
+pag = 2
+cita = '''permite que ciertas secciones del código sean compiladas dependiendo de las condiciones'''
+
+[[nota]]
+id = "progc-006"
+tema = "tipos-y-operadores"
+p = '''En C, ¿qué pasa al sumar 1 al mayor <code>int</code>? ¿Y al mayor <code>unsigned int</code>?'''
+r = '''Con <code>int</code>, el comportamiento no está definido (<i>undefined behavior</i>). Con <code>unsigned int</code>, el resultado es 0.'''
+fuente = "P2"
+pag = 42
+cita = '''Este fenómeno se conoce como'''
+ampliar = '''<a href="https://en.cppreference.com/w/c/language/operator_arithmetic">cppreference: overflows</a>. Los apuntes dicen que C da por bueno el resultado y sigue, pero con enteros con signo eso no está garantizado.'''
+
+[[nota]]
+id = "progc-007"
+tema = "tipos-y-operadores"
+p = '''¿Por qué un programa en C puede funcionar en un ordenador y desbordarse en otro?'''
+r = '''Porque el estándar no fija el tamaño exacto de los tipos: un <code>int</code> puede tener 16 bits en una plataforma y 32 en otra.'''
+fuente = "P2"
+pag = 42
+cita = '''El estándar de C no define de modo claro la ocupación de cada uno de sus tipos de datos'''
+
+[[nota]]
+id = "progc-008"
+tema = "tipos-y-operadores"
+p = '''Con <code>int x = 11</code>, ¿cuánto valen <code>(float) x/2</code> y <code>(float) (x/2)</code>?'''
+r = '''5.5 y 5.0. En el segundo caso la división es entera y los decimales ya se han perdido al convertir.'''
+fuente = "P3"
+pag = 13
+cita = '''primero se realizará la división entera obteniéndose un resultado'''
+
+[[nota]]
+id = "progc-009"
+tema = "tipos-y-operadores"
+p = '''¿Por qué es seguro escribir <code>p != NULL &amp;&amp; p-&gt;x &gt; 0</code>?'''
+r = '''Por la evaluación en cortocircuito (<i>short-circuit</i>): si el primer operando de <code>&amp;&amp;</code> es falso, el segundo no se evalúa.'''
+fuente = "P3"
+pag = 7
+cita = '''si el operando de la izquierda de && es falso o el de || es verdadero, el operando de la derecha no se evalúa'''
+
+[[nota]]
+id = "progc-010"
+tema = "tipos-y-operadores"
+p = '''¿Qué riesgo tiene escribir <code>if (a &gt; 0 &amp;&amp; b++ &gt; 3)</code>?'''
+r = '''Que <code>b</code> solo se incrementa cuando <code>a &gt; 0</code>. Si no, la parte derecha no se ejecuta.'''
+fuente = "P3"
+pag = 7
+cita = '''en la parte derecha de los operadores que pudieran modificar el valor de alguna variable, dado que pueden no ejecutarse'''
+
+[[nota]]
+id = "progc-011"
+tema = "tipos-y-operadores"
+p = '''¿Cuándo conviene un bucle <code>do while</code> en vez de <code>while</code>?'''
+r = '''Cuando el cuerpo debe ejecutarse al menos una vez, porque la condición se comprueba al final.'''
+fuente = "P5"
+pag = 7
+cita = '''cuerpo del bucle se ejecutará al menos una vez'''
+
+[[nota]]
+id = "progc-012"
+tema = "tipos-y-operadores"
+p = '''¿Qué diferencia hay entre <code>break</code> y <code>continue</code> en un bucle?'''
+r = '''<code>break</code> termina el bucle. <code>continue</code> solo salta el resto de la iteración actual.'''
+fuente = "P5"
+pag = 7
+cita = '''mientras que break rompe el bucle definitivamente'''
+
+[[nota]]
+id = "progc-013"
+tema = "tipos-y-operadores"
+p = '''¿Qué diferencia hay entre una estructura (<code>struct</code>) y una unión (<code>union</code>)?'''
+r = '''En la estructura cada miembro tiene su propia memoria. En la unión todos comparten la misma, así que solo se usa uno a la vez.'''
+fuente = "T1"
+pag = 12
+cita = '''que componen una unión comparten la misma área de almacenamiento dentro de la memoria'''
+
+[[nota]]
+id = "progc-014"
+tema = "arrays-y-cadenas"
+p = '''¿Qué hace C si accedes a <code>x[115]</code> en un array de 100 elementos?'''
+r = '''No lo comprueba. Se accede a memoria fuera del array y el resultado es impredecible.'''
+fuente = "P6"
+pag = 5
+cita = '''C no verifica que el valor del índice al acceder a un elemento de un array esté dentro del rango'''
+
+[[nota]]
+id = "progc-015"
+tema = "arrays-y-cadenas"
+p = '''¿Cuántos caracteres útiles caben en <code>char s[30]</code> si guarda una cadena?'''
+r = '''29, porque hace falta un byte para el carácter nulo final <code>\0</code>.'''
+fuente = "P2"
+pag = 13
+cita = '''podrá almacenar una cadena de entre 0 y 29 caracteres, más el carácter nulo final'''
+
+[[nota]]
+id = "progc-016"
+tema = "arrays-y-cadenas"
+p = '''¿Por qué no se comparan dos cadenas de C con <code>==</code>?'''
+r = '''Porque se comparan sus direcciones, no su contenido. Para el contenido está <code>strcmp</code>.'''
+fuente = "PC"
+pag = 7
+cita = '''dos cadenas de caracteres no se pueden comparar con el operador igual para ver si tienen el mismo contenido'''
+
+[[nota]]
+id = "progc-017"
+tema = "arrays-y-cadenas"
+p = '''¿Por qué no se debe usar <code>gets</code> para leer una cadena?'''
+r = '''Porque no limita cuántos caracteres lee y puede escribir fuera del array. Se eliminó en C11: usa <code>fgets</code>.'''
+fuente = "PC"
+pag = 5
+cita = '''gets no es una función de entrada tan versatil como scanf'''
+ampliar = '''<a href="https://en.cppreference.com/w/c/io/gets">cppreference: gets</a>. Los apuntes todavía la recomiendan.'''
+
+[[nota]]
+id = "progc-018"
+tema = "punteros"
+p = '''Si todos los punteros guardan una dirección, ¿para qué se declara el tipo al que apuntan?'''
+r = '''Para que el compilador sepa cuántos bytes leer desde esa dirección y cómo interpretarlos.'''
+fuente = "P7"
+pag = 2
+cita = '''El motivo es que los distintos tipos de datos requieren diferentes cantidades de memoria'''
+
+[[nota]]
+id = "progc-019"
+tema = "punteros"
+p = '''¿Qué peligro tiene <code>int *p; *p = 10;</code>?'''
+r = '''<code>p</code> no se ha iniciado y apunta a cualquier parte, así que se escribe en memoria desconocida. El compilador puede no avisar.'''
+fuente = "P7"
+pag = 5
+cita = '''ptr está apuntando a cualquier parte, código, datos'''
+
+[[nota]]
+id = "progc-020"
+tema = "punteros"
+p = '''Si <code>p</code> apunta a un <code>int</code> de 4 bytes, ¿cuánto avanza la dirección con <code>p + 1</code>?'''
+r = '''4 bytes. Sumar 1 lleva al siguiente elemento, no al siguiente byte.'''
+fuente = "P7"
+pag = 5
+cita = '''éste apuntará al elemento siguiente del tipo del puntero, no a la dirección de memoria siguiente'''
+
+[[nota]]
+id = "progc-021"
+tema = "punteros"
+p = '''Si <code>lista</code> es <code>{1000, 100}</code>, ¿cuánto valen <code>*(lista+1)</code> y <code>*lista+1</code>?'''
+r = '''100 y 1001. El segundo suma 1 al valor leído, sin modificar el array.'''
+fuente = "P7"
+pag = 10
+cita = '''obtiene el valor del 2do elemento de lista'''
+ampliar = '''Los apuntes dicen que <code>*lista+1</code> incrementa el primer elemento. Al ejecutarlo, el array no cambia.'''
+
+[[nota]]
+id = "progc-022"
+tema = "punteros"
+p = '''¿Qué diferencia hay entre <code>int *const p</code> y <code>const int *p</code>?'''
+r = '''En el primero no puede cambiar la dirección que guarda <code>p</code>. En el segundo no se puede modificar el dato a través de <code>p</code>.'''
+fuente = "P7"
+pag = 8
+cita = '''A un puntero declarado como constante no puede modificarse su valor, es decir, la dirección que contiene'''
+
+[[nota]]
+id = "progc-023"
+tema = "funciones"
+p = '''¿Cómo puede una función de C modificar una variable de quien la llama?'''
+r = '''Recibiendo su dirección en un parámetro de tipo puntero. Si recibe el valor, solo modifica una copia.'''
+fuente = "P8"
+pag = 12
+cita = '''reciben la dirección de los parámetros reales y por tanto la función trabaja con los propios parámetros reales'''
+
+[[nota]]
+id = "progc-024"
+tema = "funciones"
+p = '''Al pasar un array a una función, ¿por qué hay que pasar también su longitud?'''
+r = '''Porque la función solo recibe un puntero al primer elemento, que no dice cuántos hay.'''
+fuente = "P8"
+pag = 14
+cita = '''la función que manipule el vector deberá conocer su longitud'''
+
+[[nota]]
+id = "progc-025"
+tema = "funciones"
+p = '''¿Qué cambia en una variable local al declararla <code>static</code>?'''
+r = '''Conserva su valor entre llamadas y se inicia una sola vez. Sigue siendo visible solo dentro de la función.'''
+fuente = "P8"
+pag = 9
+cita = '''retienen sus valores entre llamadas a una función'''
+
+[[nota]]
+id = "progc-026"
+tema = "funciones"
+p = '''¿Qué es un efecto lateral (<i>side effect</i>) de una función?'''
+r = '''Un cambio que no pasa por su interfaz (parámetros y valor devuelto), como modificar una variable global.'''
+fuente = "P8"
+pag = 11
+cita = '''acciones realizadas dentro de la función que repercuten en otros módulos del programa, y que no son encaminadas a través de su interfaz'''
+
+[[nota]]
+id = "progc-027"
+tema = "funciones"
+p = '''¿Qué ganas con funciones que no usan variables globales?'''
+r = '''Se pueden probar por separado y reutilizar en otros programas: basta con conocer sus parámetros y lo que devuelven.'''
+fuente = "P8"
+pag = 11
+cita = '''totalmente exportables a otros programas, con sólo conocer el área de interfaz'''
+
+[[nota]]
+id = "progc-028"
+tema = "memoria-y-ficheros"
+p = '''¿Qué diferencia hay entre <code>malloc</code> y <code>calloc</code> en el contenido de la memoria reservada?'''
+r = '''<code>calloc</code> la deja a cero. Con <code>malloc</code> el contenido es indeterminado.'''
+fuente = "T4"
+pag = 3
+cita = '''Todo el bloque de memoria queda iniciado a 0'''
+ampliar = '''<a href="https://en.cppreference.com/w/c/memory/malloc">cppreference: malloc</a>'''
+
+[[nota]]
+id = "progc-029"
+tema = "memoria-y-ficheros"
+p = '''Después de un <code>realloc</code> con éxito, ¿por qué no se debe usar el puntero antiguo?'''
+r = '''Porque el bloque puede haberse movido a otra dirección.'''
+fuente = "T4"
+pag = 5
+cita = '''puede hacerla en otra dirección de memoria de la que contiene la variable puntero del primer argumento'''
+
+[[nota]]
+id = "progc-030"
+tema = "memoria-y-ficheros"
+p = '''¿Qué problema tiene <code>p = realloc(p, n)</code>?'''
+r = '''Si falla, devuelve <code>NULL</code> y se pierde la única dirección del bloque original, que sigue reservado: hay una fuga de memoria (<i>memory leak</i>).'''
+fuente = "T4"
+pag = 5
+cita = '''Devuelve un puntero al primer byte del bloque de memoria reservada, o un puntero NULL'''
+ampliar = '''<a href="https://en.cppreference.com/w/c/memory/realloc">cppreference: realloc</a>'''
+
+[[nota]]
+id = "progc-031"
+tema = "memoria-y-ficheros"
+p = '''¿Qué hay que comprobar siempre después de <code>malloc</code>?'''
+r = '''Que no ha devuelto <code>NULL</code>, que indica que no se pudo reservar la memoria.'''
+fuente = "T4"
+pag = 7
+cita = '''Es responsabilidad del programador comprobar siempre el puntero'''
+
+[[nota]]
+id = "progc-032"
+tema = "memoria-y-ficheros"
+p = '''¿Cuántos bytes ocupa el número 28563 en un fichero de texto? ¿Y en uno binario, como entero de 16 bits?'''
+r = '''5 en texto, uno por cifra. 2 en binario.'''
+fuente = "T5"
+pag = 28
+cita = '''si la almacenamos en un fichero binario, ocupará 2 bytes'''
+
+[[nota]]
+id = "progc-033"
+tema = "memoria-y-ficheros"
+p = '''¿Qué le pasa a un fichero existente si lo abres con modo <code>"w"</code>? ¿Y con <code>"a"</code>?'''
+r = '''Con <code>"w"</code> se borra su contenido. Con <code>"a"</code> se conserva y se escribe al final.'''
+fuente = "T5"
+pag = 4
+cita = '''Si el fichero existe se destruye la información contenida'''
+
+[[nota]]
+id = "progc-034"
+tema = "memoria-y-ficheros"
+p = '''¿Por qué falla el bucle <code>while (!feof(f))</code> para leer un fichero?'''
+r = '''Porque <code>feof</code> solo es cierto después de que una lectura haya fallado, así que el bucle da una vuelta de más. Comprueba el resultado de cada lectura.'''
+fuente = "T5"
+pag = 5
+cita = '''Devuelve un valor distinto de 0 (true) si se ha alcanzado el final del fichero'''
+ampliar = '''<a href="https://en.cppreference.com/w/c/io/feof">cppreference: feof</a>'''

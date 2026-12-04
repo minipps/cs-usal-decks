@@ -1,0 +1,100 @@
+mazo = "Programación::Animación digital"
+
+[fuentes]
+U1 = "#APUNTES UNI/4Cuarto/Animación Digital/Teoria/4Unity/tema 1.pdf"
+U2 = "#APUNTES UNI/4Cuarto/Animación Digital/Teoria/4Unity/tema 2.pdf"
+U3 = "#APUNTES UNI/4Cuarto/Animación Digital/Teoria/4Unity/tema 3.pdf"
+
+
+[[nota]]
+id = "anim-001"
+tema = "unity"
+p = '''En Unity, ¿qué ventaja tiene crear objetos a partir de un <i>prefab</i>?'''
+r = '''Que funciona como plantilla: al editarlo, cambian todos los objetos creados con él.'''
+fuente = "U1"
+pag = 5
+cita = '''Si se edita el prefab en el inspector automáticamente se cambian todos los objetos'''
+
+[[nota]]
+id = "anim-002"
+tema = "unity"
+p = '''En Unity, ¿qué define un <i>Animator Controller</i>?'''
+r = '''Una máquina de estados: qué animaciones hay y qué condiciones llevan de una a otra.'''
+fuente = "U2"
+pag = 2
+cita = '''Las transiciones se realizan en función de diferentes parámetros que se definen'''
+
+[[nota]]
+id = "anim-003"
+tema = "unity"
+p = '''En Unity, ¿para qué sirve un <i>blend tree</i>?'''
+r = '''Para mezclar varias animaciones según un parámetro, por ejemplo andar y correr según la velocidad.'''
+fuente = "U2"
+pag = 17
+cita = '''se introduce un estado blend tree al que se le añadirán las animaciones'''
+ampliar = '''<a href="https://docs.unity3d.com/Manual/class-BlendTree.html">Unity: Blend Trees</a>'''
+
+[[nota]]
+id = "anim-004"
+tema = "unity"
+p = '''¿Por qué se usan cajas y esferas para detectar colisiones en vez de la malla del objeto?'''
+r = '''Porque el cálculo es mucho más simple y rápido.'''
+fuente = "U3"
+pag = 1
+cita = '''al usar estas superficies el cálculo de las colisiones se simplifica'''
+
+[[nota]]
+id = "anim-005"
+tema = "unity"
+p = '''Un modelo muy detallado necesita un <i>mesh collider</i>. ¿Cómo se evita que vaya lento?'''
+r = '''Usando como <i>collider</i> una malla aparte más simple.'''
+fuente = "U3"
+pag = 2
+cita = '''una malla adicional más simple'''
+
+[[nota]]
+id = "anim-006"
+tema = "unity"
+p = '''En Unity, ¿qué diferencia hay entre un <i>trigger</i> y un <i>collider</i> normal?'''
+r = '''El <i>trigger</i> detecta que un objeto entra en la zona, pero lo deja pasar. El <i>collider</i> normal lo frena.'''
+fuente = "U3"
+pag = 5
+cita = '''sólo se dispara el trigger pero la esfera atraviesa el trigger sin que colisione con ella'''
+
+[[nota]]
+id = "anim-007"
+tema = "unity"
+p = '''En Unity, ¿para qué se marca como <i>kinematic</i> una plataforma móvil?'''
+r = '''Para moverla desde el código sin que las físicas la desplacen. Aun así, empuja a los demás objetos.'''
+fuente = "U3"
+pag = 6
+cita = '''aunque otro objeto choque con él las físicas no le afectarán a él pero si a los demás'''
+ampliar = '''<a href="https://docs.unity3d.com/ScriptReference/Rigidbody-isKinematic.html">Unity: isKinematic</a>'''
+
+[[nota]]
+id = "anim-008"
+tema = "unity"
+p = '''En un videojuego, ¿por qué se multiplica la velocidad por el tiempo entre fotogramas (<code>Time.deltaTime</code>)?'''
+r = '''Para que el objeto avance lo mismo por segundo aunque cambien los fotogramas por segundo.'''
+fuente = "U3"
+pag = 11
+cita = '''vector3Position.z=2*Time.deltaTime'''
+ampliar = '''<a href="https://docs.unity3d.com/ScriptReference/Time-deltaTime.html">Unity: deltaTime</a>'''
+
+[[nota]]
+id = "anim-009"
+tema = "unity"
+p = '''En Unity, ¿por qué puede verse a tirones un objeto movido por las físicas?'''
+r = '''Porque las físicas se calculan a intervalos fijos y los fotogramas no. Se corrige interpolando.'''
+fuente = "U3"
+pag = 6
+cita = '''los gráficos se dibujan en fps variables mientras que las físicas se calculan a tiempos constantes'''
+
+[[nota]]
+id = "anim-010"
+tema = "unity"
+p = '''Una bala muy rápida atraviesa una pared sin chocar. ¿Qué se cambia en Unity?'''
+r = '''La detección de colisiones, de discreta a continua.'''
+fuente = "U3"
+pag = 7
+cita = '''en el caso de objetos rápidos que interactúan con objetos estáticos se selecciona continuos'''
