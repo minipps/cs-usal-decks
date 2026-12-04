@@ -25,7 +25,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] Estructuras de datos y algoritmos (137/150)
 - [x] Redes I+II (136/140)
 - [x] Seguridad (105/110)
-- [ ] Arquitectura (120)
+- [x] Arquitectura (115/120)
 - [ ] Computadores I+II (90)
 - [ ] Periféricos (40)
 - [ ] Sistemas distribuidos (130)
@@ -92,3 +92,6 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | Algoritmos II, Tema 1, p. 26 (teacher's) | A binary tree of N nodes has maximum height N | N − 1, counting edges as that topic does |
 | SSI Tema 1, p. 18 (teacher's) | 26 × 26 × 26 = 17,573 | 17,576 |
 | SSI Tema 2, second part, p. 17 (teacher's) | TLS is immune to man-in-the-middle attacks | Only if the client checks the server's certificate |
+| Arquitectura Tema 2, p. 22 (teacher's) | Consecutive marks in a column mean a stage is used for several cycles | Consecutive marks in a row |
+| Arquitectura Tema 4 L2, pp. 24 and 26 (teacher's) | Unrolled loops use new registers to avoid true dependences | To avoid name dependences (WAR and WAW) |
+| Arquitectura Tema 5 L3, p. 12 (teacher's) | Write-back updates memory at once (second case) | Write-through |

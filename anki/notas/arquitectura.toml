@@ -1,0 +1,1089 @@
+mazo = "Hardware::Arquitectura"
+
+[fuentes]
+T1A = "#APUNTES UNI/3Tercero/Segundo Cuatri/Arquitectura/Tema1_L1_2021NEW.pdf"
+T1B = "#APUNTES UNI/3Tercero/Segundo Cuatri/Arquitectura/Tema1_L2_2021NEW.pdf"
+T1C = "#APUNTES UNI/3Tercero/Segundo Cuatri/Arquitectura/Tema1_L3.pdf"
+T2 = "#APUNTES UNI/3Tercero/Segundo Cuatri/Arquitectura/Tema2_2021.pdf"
+T3A = "#APUNTES UNI/3Tercero/Segundo Cuatri/Arquitectura/tema3_L1_2021.pdf"
+T3B = "#APUNTES UNI/3Tercero/Segundo Cuatri/Arquitectura/tema3_L2_2021.pdf"
+T3C = "#APUNTES UNI/3Tercero/Segundo Cuatri/Arquitectura/tema3_L3_2021.pdf"
+T4A = "#APUNTES UNI/3Tercero/Segundo Cuatri/Arquitectura/tema4_L1_2021.pdf"
+T4B = "#APUNTES UNI/3Tercero/Segundo Cuatri/Arquitectura/tema4_L2_2021.pdf"
+T5A = "#APUNTES UNI/3Tercero/Segundo Cuatri/Arquitectura/tema5_L1_2021.pdf"
+T5B = "#APUNTES UNI/3Tercero/Segundo Cuatri/Arquitectura/tema5_L2_2021.pdf"
+T5C = "#APUNTES UNI/3Tercero/Segundo Cuatri/Arquitectura/tema5_L3_2021.pdf"
+T5D = "#APUNTES UNI/3Tercero/Segundo Cuatri/Arquitectura/tema5_L4_2021.pdf"
+E07 = "Examenes/Arquitectura/EXAMENES/Arquitectura2.pdf"
+E10 = "Examenes/Arquitectura/EXAMENES/Enero 2010.pdf"
+E13 = "Examenes/Arquitectura/EXAMENES/Examen Arquitectura 2013.pdf"
+
+[[nota]]
+id = "arquitectura-001"
+tema = "tecnologia"
+p = '''¿Qué dice la ley de Moore?'''
+r = '''Que el número de transistores de un chip se duplica cada dos años, más o menos.'''
+fuente = "T1A"
+pag = 17
+cita = '''Número de transistores que se puede integrar en un chip se duplica'''
+ampliar = '''Moore lo revisó en 1975. Los «18 meses» de las diapositivas se atribuyen a David House: <a href="https://www.britannica.com/technology/Moores-law">Britannica</a>'''
+
+[[nota]]
+id = "arquitectura-002"
+tema = "tecnologia"
+p = '''¿Qué es el muro de potencia (<i>power wall</i>)?'''
+r = '''Que subir la frecuencia de reloj consume y calienta demasiado.'''
+fuente = "T1A"
+pag = 19
+cita = '''mayores necesidades de disipación del calor generado'''
+
+[[nota]]
+id = "arquitectura-003"
+tema = "tecnologia"
+p = '''¿Qué es el muro de memoria (<i>memory wall</i>)?'''
+r = '''Que la memoria es mucho más lenta que el procesador, y lo frena.'''
+fuente = "T1A"
+pag = 20
+cita = '''El tiempo de acceso y la velocidad de transferencia de la memoria son'''
+
+[[nota]]
+id = "arquitectura-004"
+tema = "tecnologia"
+p = '''¿Por qué los procesadores pasaron a tener varios núcleos en vez de más frecuencia?'''
+r = '''Porque más frecuencia supone demasiado calor. Se gana rendimiento haciendo trabajo en paralelo.'''
+fuente = "T1A"
+pag = 20
+cita = '''Soluciones arquitectura a Power WALL, Memory WALL y retardos en'''
+
+[[nota]]
+id = "arquitectura-005"
+tema = "paralelismo"
+p = '''¿En qué se diferencian el paralelismo temporal y el espacial?'''
+r = '''El temporal solapa las fases de varias operaciones. El espacial repite el hardware.'''
+fuente = "T1B"
+pag = 4
+cita = '''Descomponer las operaciones que realizan las unidades de control y'''
+
+[[nota]]
+id = "arquitectura-006"
+tema = "paralelismo"
+p = '''¿Qué es un computador SIMD según Flynn?'''
+r = '''El que aplica la misma instrucción a muchos datos a la vez.'''
+fuente = "T1B"
+pag = 10
+cita = '''Todas UP reciben la misma instrucción emitida'''
+
+[[nota]]
+id = "arquitectura-007"
+tema = "paralelismo"
+p = '''¿Qué es un computador MIMD según Flynn?'''
+r = '''El que ejecuta a la vez programas distintos sobre datos distintos, como un procesador multinúcleo.'''
+fuente = "T1B"
+pag = 12
+cita = '''Esta organización incluye a sistemas con más de un procesador'''
+
+[[nota]]
+id = "arquitectura-008"
+tema = "paralelismo"
+p = '''¿Qué decide cuándo se ejecuta una instrucción en un computador de flujo de datos?'''
+r = '''Que sus datos estén disponibles, no el orden del programa.'''
+fuente = "T1B"
+pag = 13
+cita = '''Las operaciones sobre los datos se realizan cuando éstos están disponibles'''
+
+[[nota]]
+id = "arquitectura-009"
+tema = "paralelismo"
+p = '''¿En qué se diferencian un multiprocesador simétrico (SMP) y un clúster?'''
+r = '''En el SMP los procesadores comparten la memoria. En el clúster, cada nodo tiene la suya y se envían mensajes.'''
+fuente = "T1B"
+pag = 5
+cita = '''Múltiples nodos, donde cada nodo puede ser un multiprocesador'''
+examen = '''E13 | Pregunta 4'''
+ampliar = '''<a href="https://course.ccs.neu.edu/cs3650/ssl/TEXT-CD/Content/COD3e/CDSections/09HP.pdf">Patterson y Hennessy, cap. 9</a>'''
+
+[[nota]]
+id = "arquitectura-010"
+tema = "paralelismo"
+p = '''¿En qué se diferencian un sistema UMA y uno NUMA?'''
+r = '''En UMA se tarda lo mismo en acceder a toda la memoria. En NUMA depende de dónde esté el dato.'''
+fuente = "E10"
+pag = 1
+cita = '''Dibujar un UMA con red multietapa'''
+examen = '''E10 | Pregunta 9'''
+ampliar = '''<a href="https://course.ccs.neu.edu/cs3650/ssl/TEXT-CD/Content/COD3e/CDSections/09HP.pdf">Patterson y Hennessy, cap. 9</a>'''
+
+[[nota]]
+id = "arquitectura-011"
+tema = "paralelismo"
+p = '''¿Por qué un sumador con propagación de acarreo (<i>ripple carry</i>) es lento?'''
+r = '''Porque cada bit tiene que esperar el acarreo del anterior.'''
+fuente = "T1B"
+pag = 21
+cita = '''Sumador con propagación de acarreo'''
+
+[[nota]]
+id = "arquitectura-012"
+tema = "paralelismo"
+p = '''¿Qué ventaja tiene un sumador con anticipación de acarreo (<i>carry lookahead</i>)?'''
+r = '''Calcula los acarreos a la vez, sin esperar a los bits anteriores.'''
+fuente = "T1B"
+pag = 22
+cita = '''Sumador paralelo con anticipación de acarreo'''
+examen = '''E07 | Pregunta 14'''
+
+[[nota]]
+id = "arquitectura-013"
+tema = "paralelismo"
+p = '''En un sumador con anticipación de acarreo, ¿qué significa que un bit genere acarreo?'''
+r = '''Que produce acarreo aunque no le llegue ninguno, porque los dos sumandos son 1.'''
+fuente = "T1B"
+pag = 22
+cita = '''independientemente de ci'''
+examen = '''E07 | Pregunta 14'''
+
+[[nota]]
+id = "arquitectura-014"
+tema = "paralelismo"
+p = '''¿Qué ventaja tiene la E/S por interrupciones frente a la programada?'''
+r = '''La CPU no tiene que estar preguntando al dispositivo si ha terminado.'''
+fuente = "T1B"
+pag = 29
+cita = '''Ventaja: se libera a la CPU de sondear periódicamente'''
+
+[[nota]]
+id = "arquitectura-015"
+tema = "paralelismo"
+p = '''¿Para qué sirve el acceso directo a memoria (DMA)?'''
+r = '''Para mover bloques de datos entre un dispositivo y la memoria sin ocupar la CPU.'''
+fuente = "T1B"
+pag = 29
+cita = '''Técnica efectiva para transferencia de bloques de datos'''
+
+[[nota]]
+id = "arquitectura-016"
+tema = "rendimiento"
+p = '''¿En qué se diferencian la latencia y la productividad (<i>throughput</i>)?'''
+r = '''La latencia es lo que tarda una tarea. La productividad, cuántas se hacen por unidad de tiempo.'''
+fuente = "T1C"
+pag = 3
+cita = '''Tiempo desde inicio a finalización de una tarea'''
+
+[[nota]]
+id = "arquitectura-017"
+tema = "rendimiento"
+p = '''¿Qué dice la ley de Amdahl?'''
+r = '''Que lo que se gana con una mejora está limitado por el tiempo en que se usa.'''
+fuente = "T1C"
+pag = 6
+cita = '''ejecución más rápido está limitada por la fracción de tiempo que se'''
+
+[[nota]]
+id = "arquitectura-018"
+tema = "rendimiento"
+p = '''¿Cuál es la fórmula de la ley de Amdahl?'''
+r = '''\(S = \dfrac{1}{(1-f) + f/s}\), donde \(f\) es la fracción mejorada y \(s\), cuánto se acelera.'''
+fuente = "T1C"
+pag = 6
+cita = '''La mejora del rendimiento que se obtiene al utilizar un modo de'''
+
+[[nota]]
+id = "arquitectura-019"
+tema = "rendimiento"
+p = '''El 70 % de un programa se puede ejecutar en paralelo. ¿Cuál es la aceleración máxima con infinitos procesadores?'''
+r = '''\(1/0{,}3 \approx 3{,}3\)'''
+fuente = "T1C"
+pag = 9
+cita = '''código se puede ejecutar de forma paralela en los N procesadores'''
+
+[[nota]]
+id = "arquitectura-020"
+tema = "rendimiento"
+p = '''Una mejora afecta al 70 % del tiempo y el programa va el doble de rápido. ¿Cuánto se ha acelerado esa parte?'''
+r = '''3,5 veces, porque \(0{,}3 + 0{,}7/s = 0{,}5\).'''
+fuente = "T1C"
+pag = 6
+cita = '''La mejora del rendimiento que se obtiene al utilizar un modo de'''
+examen = '''E13 | Pregunta 3'''
+
+[[nota]]
+id = "arquitectura-021"
+tema = "rendimiento"
+p = '''¿Qué es el CPI de un programa?'''
+r = '''Los ciclos de reloj que tarda, de media, cada instrucción.'''
+fuente = "T1C"
+pag = 10
+cita = '''número medio de ciclos por instrucción'''
+
+[[nota]]
+id = "arquitectura-022"
+tema = "rendimiento"
+p = '''¿De qué tres factores depende el tiempo de CPU?'''
+r = '''Número de instrucciones, CPI y duración del ciclo: \(T = I \cdot CPI \cdot T_c\).'''
+fuente = "T1C"
+pag = 15
+cita = '''Número de instrucciones por tarea'''
+
+[[nota]]
+id = "arquitectura-023"
+tema = "rendimiento"
+p = '''La máquina A tiene un ciclo de 1 ns y CPI 2. La B, 2 ns y CPI 1,2. ¿Cuál es más rápida con el mismo programa?'''
+r = '''La A: tarda 2 ns por instrucción y la B, 2,4.'''
+fuente = "T1C"
+pag = 16
+cita = '''Máquina A tiene un tiempo de ciclo de reloj de 1ns'''
+
+[[nota]]
+id = "arquitectura-024"
+tema = "rendimiento"
+p = '''¿Por qué no sirven los MIPS para comparar dos procesadores con instrucciones distintas?'''
+r = '''Porque uno puede necesitar más instrucciones para hacer lo mismo.'''
+fuente = "T1C"
+pag = 11
+cita = '''Cómo se pueden comparar máquinas con distintos conjuntos de'''
+
+[[nota]]
+id = "arquitectura-025"
+tema = "rendimiento"
+p = '''¿Puede un programa optimizado tener menos MIPS y tardar menos?'''
+r = '''Sí, si se eliminan muchas instrucciones rápidas.'''
+fuente = "T1C"
+pag = 11
+cita = '''MIPS puede variar inversamente con el rendimiento'''
+
+[[nota]]
+id = "arquitectura-026"
+tema = "rendimiento"
+p = '''¿Qué es un <i>benchmark</i>?'''
+r = '''Un programa de referencia para comparar el rendimiento de varias máquinas.'''
+fuente = "T1C"
+pag = 17
+cita = '''a standard or point of reference against which things may be compared'''
+
+[[nota]]
+id = "arquitectura-027"
+tema = "segmentacion"
+p = '''¿En qué consiste la segmentación (<i>pipelining</i>)?'''
+r = '''En dividir un trabajo en etapas para empezar el siguiente antes de acabar el anterior.'''
+fuente = "T2"
+pag = 3
+cita = '''Técnica de diseño en la que la función F a realizar se subdivide en'''
+
+[[nota]]
+id = "arquitectura-028"
+tema = "segmentacion"
+p = '''¿Reduce la segmentación lo que tarda una instrucción?'''
+r = '''No. Aumenta cuántas se terminan por unidad de tiempo.'''
+fuente = "T2"
+pag = 4
+cita = '''No se mejora la latencia en ninguno de los dos casos'''
+
+[[nota]]
+id = "arquitectura-029"
+tema = "segmentacion"
+p = '''¿Qué etapa fija el ciclo de reloj de un cauce segmentado (<i>pipeline</i>)?'''
+r = '''La más lenta.'''
+fuente = "T2"
+pag = 9
+cita = '''Hay que darle tiempo a la etapa más lenta'''
+
+[[nota]]
+id = "arquitectura-030"
+tema = "segmentacion"
+p = '''¿Cuál es la aceleración de un cauce de \(k\) etapas con \(N\) tareas?'''
+r = '''\(\dfrac{Nk}{k + N - 1}\)'''
+fuente = "T2"
+pag = 14
+cita = '''Factor de aceleración de un cauce de k etapas sobre una unidad'''
+
+[[nota]]
+id = "arquitectura-031"
+tema = "segmentacion"
+p = '''¿Cuál es la aceleración máxima de un cauce de 5 etapas?'''
+r = '''5, cuando hay muchísimas tareas.'''
+fuente = "T2"
+pag = 14
+cita = '''Aceleración máxima coincide con el número de etapas'''
+
+[[nota]]
+id = "arquitectura-032"
+tema = "segmentacion"
+p = '''¿Qué mide la eficiencia de un cauce segmentado?'''
+r = '''La aceleración conseguida por cada etapa: \(E = S/k\).'''
+fuente = "T2"
+pag = 15
+cita = '''Representa la relación entre la ganancia'''
+examen = '''E07 | Pregunta 6'''
+
+[[nota]]
+id = "arquitectura-033"
+tema = "segmentacion"
+p = '''¿Qué es el sesgo de reloj (<i>clock skew</i>)?'''
+r = '''Que la señal de reloj no llega a todas las etapas a la vez.'''
+fuente = "T2"
+pag = 12
+cita = '''En la práctica el mismo pulso de reloj puede llegar a las diferentes'''
+
+[[nota]]
+id = "arquitectura-034"
+tema = "segmentacion"
+p = '''¿Qué indica una tabla de reserva?'''
+r = '''Qué etapas del cauce se usan en cada ciclo.'''
+fuente = "T2"
+pag = 19
+cita = '''Sirve para especificar el patrón de utilización de las sucesivas etapas'''
+
+[[nota]]
+id = "arquitectura-035"
+tema = "segmentacion"
+p = '''¿Cuándo hay una colisión en un cauce segmentado?'''
+r = '''Cuando dos tareas necesitan la misma etapa en el mismo ciclo.'''
+fuente = "T2"
+pag = 23
+cita = '''Dos datos diferentes llegan al mismo tiempo a la misma etapa'''
+
+[[nota]]
+id = "arquitectura-036"
+tema = "segmentacion"
+p = '''En una tabla de reserva, una etapa se usa en los ciclos 1, 3 y 5. ¿Qué latencias prohíbe?'''
+r = '''2 y 4, las distancias entre esos ciclos.'''
+fuente = "E10"
+pag = 1
+cita = '''diagrama de estados, ciclos óptimos, ciclos Greedy'''
+examen = '''E10 | Pregunta 12'''
+ampliar = '''<a href="https://www.d.umn.edu/~tkwon/course/3515/hw6/ch6_sol.htm">Ejercicios resueltos</a>'''
+
+[[nota]]
+id = "arquitectura-037"
+tema = "segmentacion"
+p = '''¿Qué es la latencia media mínima (MAL) de un cauce?'''
+r = '''El menor número medio de ciclos entre dos tareas sin que haya colisiones.'''
+fuente = "E10"
+pag = 1
+cita = '''diagrama de estados, ciclos óptimos, ciclos Greedy'''
+examen = '''E10 | Pregunta 12'''
+ampliar = '''<a href="https://www.d.umn.edu/~tkwon/course/3515/hw6/ch6_sol.htm">Ejercicios resueltos</a>'''
+
+[[nota]]
+id = "arquitectura-038"
+tema = "segmentacion"
+p = '''En una tabla de reserva, la fila con más marcas tiene 3. ¿Qué se sabe de la MAL?'''
+r = '''Que es al menos 3.'''
+fuente = "E10"
+pag = 1
+cita = '''diagrama de estados, ciclos óptimos, ciclos Greedy'''
+examen = '''E10 | Pregunta 12'''
+ampliar = '''<a href="https://www.d.umn.edu/~tkwon/course/3515/hw6/ch6_sol.htm">Ejercicios resueltos</a>'''
+
+[[nota]]
+id = "arquitectura-039"
+tema = "segmentacion"
+p = '''¿Qué se hace en las cinco etapas IF, ID, EX, MEM y WB?'''
+r = '''Buscar la instrucción, decodificarla, ejecutarla, acceder a memoria y guardar el resultado.'''
+fuente = "T2"
+pag = 29
+cita = '''Acceso a memoria (PC) y actualización de PC'''
+
+[[nota]]
+id = "arquitectura-040"
+tema = "segmentacion"
+p = '''¿Qué hace la etapa EX con una instrucción de carga (<i>load</i>)?'''
+r = '''Calcula la dirección de memoria.'''
+fuente = "T2"
+pag = 29
+cita = '''ALU calcula la dirección efectiva'''
+
+[[nota]]
+id = "arquitectura-041"
+tema = "segmentacion"
+p = '''¿Qué ventaja tiene un procesador vectorial?'''
+r = '''Una sola instrucción opera con vectores enteros.'''
+fuente = "T2"
+pag = 33
+cita = '''Manejan operandos vectoriales'''
+examen = '''E10 | Pregunta 7'''
+
+[[nota]]
+id = "arquitectura-042"
+tema = "conflictos-de-datos"
+p = '''¿Qué es una dependencia verdadera entre dos instrucciones?'''
+r = '''Que la segunda usa el resultado de la primera.'''
+fuente = "T3A"
+pag = 11
+cita = '''I2 usa el valor de A que se calcula en I1'''
+
+[[nota]]
+id = "arquitectura-043"
+tema = "conflictos-de-datos"
+p = '''¿Qué es una antidependencia?'''
+r = '''Que una instrucción escribe un dato que otra anterior tiene que leer antes.'''
+fuente = "T3A"
+pag = 12
+cita = '''Es necesario que I1 lea el valor de B antes de que lo modifique I2'''
+
+[[nota]]
+id = "arquitectura-044"
+tema = "conflictos-de-datos"
+p = '''¿Qué es una dependencia de salida?'''
+r = '''Que dos instrucciones escriben en el mismo sitio.'''
+fuente = "T3A"
+pag = 12
+cita = '''Es necesario que I3 asigne un nuevo valor a A después de que lo hace'''
+
+[[nota]]
+id = "arquitectura-045"
+tema = "conflictos-de-datos"
+p = '''¿Qué conflicto (<i>hazard</i>) corresponde a una dependencia verdadera?'''
+r = '''RAW (<i>read after write</i>): se lee antes de que se haya escrito el valor.'''
+fuente = "T3A"
+pag = 17
+cita = '''se relacionan con la dependencia'''
+
+[[nota]]
+id = "arquitectura-046"
+tema = "conflictos-de-datos"
+p = '''¿Qué conflicto corresponde a una antidependencia?'''
+r = '''WAR (<i>write after read</i>): se escribe antes de que la instrucción anterior lea.'''
+fuente = "T3A"
+pag = 18
+cita = '''Se produce cuando la instrucción j (posterior) modifica algún objeto que'''
+
+[[nota]]
+id = "arquitectura-047"
+tema = "conflictos-de-datos"
+p = '''¿Qué conflicto corresponde a una dependencia de salida?'''
+r = '''WAW (<i>write after write</i>): al final queda el valor de la instrucción anterior.'''
+fuente = "T3A"
+pag = 19
+cita = '''Se produce cuando ambas i y j deben modificar el mismo objeto'''
+
+[[nota]]
+id = "arquitectura-048"
+tema = "conflictos-de-datos"
+p = '''<code>R1 = R2 + R3</code><br><code>R2 = R4 + 1</code><br>¿Qué dependencia hay?'''
+r = '''Una antidependencia por R2.'''
+fuente = "T3A"
+pag = 12
+cita = '''Es necesario que I1 lea el valor de B antes de que lo modifique I2'''
+
+[[nota]]
+id = "arquitectura-049"
+tema = "conflictos-de-datos"
+p = '''¿Implica siempre un conflicto una dependencia de datos?'''
+r = '''No. Depende del procesador y de lo cerca que estén las instrucciones.'''
+fuente = "T3A"
+pag = 14
+cita = '''Una relación de dependencia por datos no siempre implica un conflicto'''
+
+[[nota]]
+id = "arquitectura-050"
+tema = "conflictos-de-datos"
+p = '''¿Por qué un procesador que ejecuta todo en orden solo suele tener conflictos RAW?'''
+r = '''Porque lee y escribe los registros en el mismo orden que el programa.'''
+fuente = "T3A"
+pag = 15
+cita = '''Si las instrucciones se inician y finalizan en el orden del programa entonces'''
+
+[[nota]]
+id = "arquitectura-051"
+tema = "conflictos-de-datos"
+p = '''¿Qué hace un <i>interlock</i>?'''
+r = '''Detecta un conflicto y detiene la instrucción hasta que se pueda ejecutar.'''
+fuente = "T3A"
+pag = 20
+cita = '''Consisten en detener o retardar la ejecución de una instrucción hasta que'''
+
+[[nota]]
+id = "arquitectura-052"
+tema = "conflictos-de-datos"
+p = '''¿Cómo evita una parada la técnica de <i>forwarding</i>?'''
+r = '''Pasa el resultado directamente a la instrucción que lo necesita, sin esperar a que se guarde en el registro.'''
+fuente = "T3A"
+pag = 39
+cita = '''Técnica similar a la de cortocircuito cuando el objeto causante del conflicto'''
+
+[[nota]]
+id = "arquitectura-053"
+tema = "conflictos-de-datos"
+p = '''¿Qué conflicto resuelve la técnica de <i>buffering</i>?'''
+r = '''El WAR, porque guarda una copia del dato antes de que otra instrucción lo cambie.'''
+fuente = "T3A"
+pag = 25
+cita = '''Buffering para conflictos WAR'''
+examen = '''E07 | Pregunta 13'''
+
+[[nota]]
+id = "arquitectura-054"
+tema = "conflictos-de-datos"
+p = '''¿Qué conflictos elimina el renombre de registros?'''
+r = '''WAR y WAW, porque cada resultado se guarda en un registro distinto.'''
+fuente = "T4B"
+pag = 16
+cita = '''El procesador normalmente asigna un nuevo registro para cada nuevo valor'''
+
+[[nota]]
+id = "arquitectura-055"
+tema = "conflictos-de-datos"
+p = '''¿Por qué el renombre de registros no elimina las dependencias verdaderas?'''
+r = '''Porque la segunda instrucción sigue necesitando el resultado de la primera.'''
+fuente = "T4B"
+pag = 15
+cita = '''Es una dependencia inherente al programa'''
+
+[[nota]]
+id = "arquitectura-056"
+tema = "conflictos-de-datos"
+p = '''¿Qué es un conflicto estructural?'''
+r = '''Que dos instrucciones necesitan el mismo recurso a la vez.'''
+fuente = "T3A"
+pag = 51
+cita = '''No pueden ejecutase simultáneamente porque ambas necesitan la unidad'''
+
+[[nota]]
+id = "arquitectura-057"
+tema = "conflictos-de-datos"
+p = '''¿Cómo se evita un conflicto estructural?'''
+r = '''Añadiendo recursos, como otra unidad de suma.'''
+fuente = "T3A"
+pag = 51
+cita = '''Se evitan añadiendo más recursos'''
+
+[[nota]]
+id = "arquitectura-058"
+tema = "saltos"
+p = '''¿Por qué frena un salto condicional a un procesador segmentado?'''
+r = '''Porque no sabe qué instrucción viene después hasta que comprueba la condición.'''
+fuente = "T3C"
+pag = 4
+cita = '''Las dependencias de control tienen un impacto enorme en el'''
+
+[[nota]]
+id = "arquitectura-059"
+tema = "saltos"
+p = '''¿Para qué sirve la prellamada de instrucciones (<i>prefetch</i>)?'''
+r = '''Para buscar la siguiente instrucción mientras se ejecuta la actual.'''
+fuente = "T3B"
+pag = 19
+cita = '''Ir a buscar la siguiente instrucción a memoria'''
+
+[[nota]]
+id = "arquitectura-060"
+tema = "saltos"
+p = '''¿Para qué sirve una cola entre la unidad que busca instrucciones y la que las ejecuta?'''
+r = '''Para que cada una trabaje a su ritmo.'''
+fuente = "T3B"
+pag = 30
+cita = '''Desacopla las dos unidades permitiendo que cada'''
+
+[[nota]]
+id = "arquitectura-061"
+tema = "saltos"
+p = '''¿En qué consiste el salto retardado (<i>delayed branch</i>)?'''
+r = '''En ejecutar siempre la instrucción que va detrás del salto. El compilador pone ahí una útil.'''
+fuente = "T3C"
+pag = 11
+cita = '''El procesador ejecuta siempre la'''
+
+[[nota]]
+id = "arquitectura-062"
+tema = "saltos"
+p = '''¿Qué ocurre si falla la predicción de un salto?'''
+r = '''Se descartan los resultados provisionales y se sigue por el camino correcto.'''
+fuente = "T3C"
+pag = 24
+cita = '''todos los resultados se'''
+
+[[nota]]
+id = "arquitectura-063"
+tema = "saltos"
+p = '''¿Por qué conviene predecir que un salto hacia atrás se toma?'''
+r = '''Porque suele ser el final de un bucle, que se repite.'''
+fuente = "T3C"
+pag = 19
+cita = '''Consigue un alto rendimiento para bucles con mu'''
+
+[[nota]]
+id = "arquitectura-064"
+tema = "saltos"
+p = '''¿En qué se diferencian la predicción estática y la dinámica de saltos?'''
+r = '''La dinámica tiene en cuenta lo que ha hecho el salto antes. La estática no.'''
+fuente = "T3C"
+pag = 23
+cita = '''El sistema debe de ser capaz de adaptarse al comportamiento de la ejecución'''
+
+[[nota]]
+id = "arquitectura-065"
+tema = "saltos"
+p = '''Un predictor repite lo último que hizo el salto. ¿Cuántas veces falla con un bucle de 10 vueltas que se ejecuta muchas veces?'''
+r = '''Dos en cada ejecución: al salir del bucle y al volver a entrar.'''
+fuente = "T3C"
+pag = 23
+cita = '''Una estrategia simple consiste en predecir que el salto se comportará tal y'''
+
+[[nota]]
+id = "arquitectura-066"
+tema = "saltos"
+p = '''¿Qué guarda un <i>branch target buffer</i> (BTB)?'''
+r = '''La dirección a la que saltó cada instrucción de salto.'''
+fuente = "T3C"
+pag = 25
+cita = '''dirección de la instrucción destino a la que nos envía el salto'''
+ampliar = '''Las diapositivas lo llaman tabla de historia de saltos (BHT). Los nombres varían: <a href="https://people.computing.clemson.edu/~mark/predict.html">Clemson</a>'''
+
+[[nota]]
+id = "arquitectura-067"
+tema = "saltos"
+p = '''¿Qué guarda la tabla de historia de decodificaciones?'''
+r = '''Un bit por salto, que indica si se tomó.'''
+fuente = "T3C"
+pag = 27
+cita = '''Sólo necesita contener un bit para indicar si se toma el salto o no'''
+examen = '''E07 | Pregunta 15'''
+
+[[nota]]
+id = "arquitectura-068"
+tema = "saltos"
+p = '''¿Cuándo tiene un procesador interrupciones precisas?'''
+r = '''Cuando el efecto de una interrupción es el mismo que si no hubiera segmentación.'''
+fuente = "T3C"
+pag = 30
+cita = '''El tratamiento de las interrupciones y sus efectos deben ser idénticos que en un'''
+examen = '''E07 | Pregunta 11'''
+
+[[nota]]
+id = "arquitectura-069"
+tema = "saltos"
+p = '''Dos instrucciones del cauce provocan una excepción a la vez. ¿Cuál se atiende primero?'''
+r = '''La de la instrucción que va antes en el programa.'''
+fuente = "T3C"
+pag = 32
+cita = '''Se atiende primero a la interrupción generada por la primera instrucción'''
+
+[[nota]]
+id = "arquitectura-070"
+tema = "saltos"
+p = '''¿Qué instrucciones acceden a memoria en una arquitectura RISC?'''
+r = '''Solo las de carga y almacenamiento (<i>load</i> y <i>store</i>).'''
+fuente = "T3C"
+pag = 35
+cita = '''LOAD y STORE únicas instrucciones para acceso a memoria'''
+
+[[nota]]
+id = "arquitectura-071"
+tema = "saltos"
+p = '''¿Por qué es más fácil segmentar un procesador RISC que uno CISC?'''
+r = '''Porque sus instrucciones son simples y miden todas lo mismo.'''
+fuente = "T3C"
+pag = 35
+cita = '''Todas las instrucciones tienen la misma longitud'''
+
+[[nota]]
+id = "arquitectura-072"
+tema = "superescalares"
+p = '''¿Qué hace un procesador superescalar?'''
+r = '''Empieza varias instrucciones en cada ciclo.'''
+fuente = "T4A"
+pag = 14
+cita = '''Se incrementa el número de pipelines de instrucciones para permitir la'''
+
+[[nota]]
+id = "arquitectura-073"
+tema = "superescalares"
+p = '''¿Puede un procesador segmentado normal tener un CPI menor que 1?'''
+r = '''No, porque termina como mucho una instrucción por ciclo.'''
+fuente = "T4A"
+pag = 11
+cita = '''No es posible conseguir un número medio de ciclos por'''
+
+[[nota]]
+id = "arquitectura-074"
+tema = "superescalares"
+p = '''¿En qué se diferencian un procesador superescalar y uno supersegmentado?'''
+r = '''El superescalar hace más instrucciones por ciclo. El supersegmentado tiene ciclos más cortos.'''
+fuente = "T4A"
+pag = 12
+cita = '''Las etapas principales de un procesador segmentado se dividen a su vez en'''
+
+[[nota]]
+id = "arquitectura-075"
+tema = "superescalares"
+p = '''¿Quién decide qué operaciones se hacen a la vez en un procesador VLIW?'''
+r = '''El compilador, que las junta en una instrucción muy larga.'''
+fuente = "T4A"
+pag = 13
+cita = '''Una instrucción en un VLIW especifica múltiples operaciones independientes'''
+examen = '''E10 | Pregunta 1'''
+
+[[nota]]
+id = "arquitectura-076"
+tema = "superescalares"
+p = '''¿En qué se diferencian la planificación dinámica y la estática de instrucciones?'''
+r = '''La dinámica la hace el hardware al ejecutar. La estática, el compilador.'''
+fuente = "T4B"
+pag = 4
+cita = '''El hardware decide dinámicamente en tiempo de ejecución el orden de'''
+
+[[nota]]
+id = "arquitectura-077"
+tema = "superescalares"
+p = '''¿Qué gana un procesador con la ejecución fuera de orden (<i>out-of-order</i>)?'''
+r = '''Puede adelantar instrucciones mientras otra está esperando.'''
+fuente = "T4B"
+pag = 13
+cita = '''Se permite la emisión de instrucciones en un orden diferente al marcado'''
+
+[[nota]]
+id = "arquitectura-078"
+tema = "superescalares"
+p = '''¿Para qué sirve la ventana de instrucciones?'''
+r = '''Para guardar las ya decodificadas y elegir cuáles se pueden ejecutar.'''
+fuente = "T4B"
+pag = 13
+cita = '''Aislamiento del decodificador de la etapa de ejecución'''
+
+[[nota]]
+id = "arquitectura-079"
+tema = "superescalares"
+p = '''¿Qué conflicto nuevo aparece si las instrucciones se emiten en orden pero acaban fuera de orden?'''
+r = '''El WAW, por las dependencias de salida.'''
+fuente = "T4B"
+pag = 11
+cita = '''Con esta política las dependencias de salida producen conflictos WAW'''
+
+[[nota]]
+id = "arquitectura-080"
+tema = "superescalares"
+p = '''¿En qué consiste desenrollar un bucle (<i>loop unrolling</i>)?'''
+r = '''En repetir su cuerpo varias veces para hacer menos saltos.'''
+fuente = "T4B"
+pag = 24
+cita = '''Se puede eliminar ciclos gastados en el bucle incrementando el número de'''
+
+[[nota]]
+id = "arquitectura-081"
+tema = "superescalares"
+p = '''Además de evitar saltos, ¿qué ventaja tiene desenrollar un bucle?'''
+r = '''El compilador tiene más instrucciones que reordenar para evitar paradas.'''
+fuente = "T4B"
+pag = 28
+cita = '''Al desenrollar aparecen más instrucciones que se pueden planificar'''
+
+[[nota]]
+id = "arquitectura-082"
+tema = "superescalares"
+p = '''¿Por qué se usan registros distintos en cada copia de un bucle desenrollado?'''
+r = '''Para que las copias no dependan unas de otras al usar el mismo registro.'''
+fuente = "T4B"
+pag = 26
+cita = '''Se han utilizado nuevos registros para evitar dependencias verdaderas'''
+ampliar = '''Son dependencias de nombre (WAR y WAW), no verdaderas como dice la diapositiva'''
+
+[[nota]]
+id = "arquitectura-083"
+tema = "memoria"
+p = '''¿Por qué hay que refrescar la memoria DRAM?'''
+r = '''Porque guarda cada bit en un condensador, que se descarga.'''
+fuente = "T5A"
+pag = 5
+cita = '''El bit se almacena como un carga en un condensador'''
+
+[[nota]]
+id = "arquitectura-084"
+tema = "memoria"
+p = '''¿Por qué se usa SRAM en la caché y DRAM en la memoria principal?'''
+r = '''La SRAM es más rápida. La DRAM es más barata y ocupa menos.'''
+fuente = "T5A"
+pag = 5
+cita = '''Utilizada en memoria principal'''
+
+[[nota]]
+id = "arquitectura-085"
+tema = "memoria"
+p = '''¿En qué se diferencian la localidad temporal y la espacial?'''
+r = '''Temporal: se vuelve a usar el mismo dato. Espacial: se usan los datos cercanos.'''
+fuente = "T5A"
+pag = 16
+cita = '''Si se consulta un dato es probable que se consultarán otros'''
+
+[[nota]]
+id = "arquitectura-086"
+tema = "memoria"
+p = '''¿Qué objetivo tiene la jerarquía de memoria?'''
+r = '''Que parezca tan grande como la más barata y casi tan rápida como la más cara.'''
+fuente = "T5A"
+pag = 14
+cita = '''Presentar al usuario la máxima capacidad'''
+
+[[nota]]
+id = "arquitectura-087"
+tema = "memoria"
+p = '''En C, ¿por qué es más rápido recorrer una matriz por filas que por columnas?'''
+r = '''Porque los elementos de una fila están seguidos en memoria, y la caché los trae juntos.'''
+fuente = "T5C"
+pag = 3
+cita = '''Explota la localidad espacial'''
+examen = '''E10 | Pregunta 10'''
+
+[[nota]]
+id = "arquitectura-088"
+tema = "memoria"
+p = '''¿Qué ventaja tiene la memoria entrelazada (<i>interleaved</i>)?'''
+r = '''Se accede a varios bancos a la vez sin ensanchar el bus.'''
+fuente = "T5C"
+pag = 24
+cita = '''No se necesita ampliar el ancho del bus'''
+examen = '''E13 | Pregunta 5'''
+
+[[nota]]
+id = "arquitectura-089"
+tema = "cache"
+p = '''¿Dónde puede ir un bloque en una caché de correspondencia directa (<i>direct mapped</i>)?'''
+r = '''En un solo sitio: su número módulo el número de bloques de la caché.'''
+fuente = "T5B"
+pag = 5
+cita = '''Cada ítem del nivel más bajo puede ir exactamente en una sola posición'''
+
+[[nota]]
+id = "arquitectura-090"
+tema = "cache"
+p = '''Una caché de correspondencia directa tiene 64 bloques de 16 bytes. ¿En cuál va el byte 1600?'''
+r = '''En el 36, porque \(1600/16 = 100\) y \(100 \bmod 64 = 36\).'''
+fuente = "T5C"
+pag = 4
+cita = '''La dirección de la entrada de caché se calcula en decimal como'''
+examen = '''E07 | Pregunta 3'''
+
+[[nota]]
+id = "arquitectura-091"
+tema = "cache"
+p = '''¿Para qué sirve la etiqueta (<i>tag</i>) de una entrada de caché?'''
+r = '''Para saber qué bloque de memoria hay guardado.'''
+fuente = "T5B"
+pag = 7
+cita = '''Las etiquetas contienen la parte alta de la dirección de memoria'''
+
+[[nota]]
+id = "arquitectura-092"
+tema = "cache"
+p = '''¿Para qué sirve el bit de validez de una entrada de caché?'''
+r = '''Para saber si contiene datos de verdad o está vacía.'''
+fuente = "T5B"
+pag = 8
+cita = '''Indica si la entrada contiene información válida'''
+
+[[nota]]
+id = "arquitectura-093"
+tema = "cache"
+p = '''Una caché directa tiene 1024 bloques de 4 bytes. ¿Cómo se reparte una dirección de 32 bits?'''
+r = '''20 bits de etiqueta, 10 de índice y 2 de desplazamiento.'''
+fuente = "T5B"
+pag = 12
+cita = '''Permite direccionar por byte'''
+
+[[nota]]
+id = "arquitectura-094"
+tema = "cache"
+p = '''¿En qué se diferencian <i>write-through</i> y <i>write-back</i>?'''
+r = '''<i>Write-through</i> escribe en la caché y en memoria. <i>Write-back</i>, solo en la caché hasta que se reemplaza el bloque.'''
+fuente = "T5B"
+pag = 16
+cita = '''El bloque modificado se escribe en el nivel inferior sólo cuando se reemplaza'''
+
+[[nota]]
+id = "arquitectura-095"
+tema = "cache"
+p = '''¿Para qué sirve el <i>dirty bit</i>?'''
+r = '''Para saber si un bloque se ha modificado y hay que escribirlo en memoria al reemplazarlo.'''
+fuente = "T5B"
+pag = 18
+cita = '''modificado mientras está en la caché'''
+
+[[nota]]
+id = "arquitectura-096"
+tema = "cache"
+p = '''¿Qué hace <i>write allocate</i> cuando se escribe en un bloque que no está en la caché?'''
+r = '''Primero lo carga en la caché y después escribe en él.'''
+fuente = "T5B"
+pag = 20
+cita = '''Cuando ocurre un fallo de escritura, el bloque se carga en caché y, a'''
+
+[[nota]]
+id = "arquitectura-097"
+tema = "cache"
+p = '''¿Por qué no conviene que los bloques de una caché sean demasiado grandes?'''
+r = '''Porque caben menos y se tarda más en traer cada uno.'''
+fuente = "T5C"
+pag = 14
+cita = '''Menor número de bloques en caché, lo que conlleva mayor competencia'''
+
+[[nota]]
+id = "arquitectura-098"
+tema = "cache"
+p = '''¿Qué mejora y qué empeora al aumentar la asociatividad de una caché?'''
+r = '''Hay menos fallos, pero se tarda más en comprobar si un dato está.'''
+fuente = "T5C"
+pag = 33
+cita = '''Disminuye la tasa de fallos (ventaja)'''
+examen = '''E07 | Pregunta 10'''
+
+[[nota]]
+id = "arquitectura-099"
+tema = "cache"
+p = '''¿Dónde puede ir un bloque en una caché asociativa de 4 vías?'''
+r = '''En cualquiera de los 4 sitios de su conjunto.'''
+fuente = "T5C"
+pag = 29
+cita = '''Un bloque se puede situar en n localizaciones'''
+
+[[nota]]
+id = "arquitectura-100"
+tema = "cache"
+p = '''¿Qué bloque se reemplaza con LRU (<i>least recently used</i>)?'''
+r = '''El que lleva más tiempo sin usarse.'''
+fuente = "T5C"
+pag = 38
+cita = '''Se reemplaza el bloque que hace más tiempo que no se ha utilizado'''
+
+[[nota]]
+id = "arquitectura-101"
+tema = "cache"
+p = '''¿Por qué no hace falta política de reemplazo en una caché de correspondencia directa?'''
+r = '''Porque cada bloque solo puede ir en un sitio.'''
+fuente = "T5C"
+pag = 26
+cita = '''Un bloque se puede situar exclusivamente en una localización de la caché'''
+
+[[nota]]
+id = "arquitectura-102"
+tema = "cache"
+p = '''¿Cómo se calcula el tiempo medio de acceso a memoria con una caché?'''
+r = '''Tiempo de acierto + tasa de fallos × penalización por fallo.'''
+fuente = "T5A"
+pag = 19
+cita = '''Tiempo para reemplazar un bloque del nivel superior por el del inferior'''
+examen = '''E07 | Pregunta 2'''
+
+[[nota]]
+id = "arquitectura-103"
+tema = "cache"
+p = '''Una caché acierta el 90 % de las veces, en 1 ciclo. Un fallo cuesta 50 ciclos más. ¿Cuál es el tiempo medio de acceso?'''
+r = '''6 ciclos: \(1 + 0{,}1 \cdot 50\).'''
+fuente = "T5A"
+pag = 19
+cita = '''Tiempo para reemplazar un bloque del nivel superior por el del inferior'''
+examen = '''E07 | Pregunta 2'''
+
+[[nota]]
+id = "arquitectura-104"
+tema = "cache"
+p = '''¿Qué se busca al diseñar la caché L1, y qué en la L2?'''
+r = '''En la L1, que responda rápido. En la L2, que falle poco.'''
+fuente = "T5D"
+pag = 9
+cita = '''Caché secundaria enfocada en la tasa de fallos'''
+examen = '''E07 | Pregunta 5'''
+
+[[nota]]
+id = "arquitectura-105"
+tema = "cache"
+p = '''¿En qué se diferencian la tasa de fallos local y la global de la caché L2?'''
+r = '''La local cuenta los accesos que llegan a L2. La global, todos los del procesador.'''
+fuente = "T5D"
+pag = 10
+cita = '''En cachés multinivel hay que distinguir entre la tasa de fallos'''
+
+[[nota]]
+id = "arquitectura-106"
+tema = "cache"
+p = '''¿Qué ventaja tiene separar la caché de instrucciones de la de datos?'''
+r = '''Se puede buscar una instrucción y acceder a un dato a la vez.'''
+fuente = "T5D"
+pag = 15
+cita = '''DCaché para datos'''
+ampliar = '''Evita un conflicto estructural entre las etapas IF y MEM'''
+
+[[nota]]
+id = "arquitectura-107"
+tema = "coherencia"
+p = '''¿Cuál es el problema de coherencia de caché?'''
+r = '''Que haya copias del mismo dato con valores distintos.'''
+fuente = "T5D"
+pag = 20
+cita = '''Los datos en caché pueden no ser los mismos que en memoria'''
+
+[[nota]]
+id = "arquitectura-108"
+tema = "coherencia"
+p = '''¿Resuelve <i>write-through</i> la coherencia entre varias cachés?'''
+r = '''No. La memoria se actualiza, pero las otras cachés pueden guardar el valor antiguo.'''
+fuente = "T5D"
+pag = 21
+cita = '''Con una política de escritura directa también hay problemas de coherencia'''
+
+[[nota]]
+id = "arquitectura-109"
+tema = "coherencia"
+p = '''¿Qué es un protocolo de sondeo (<i>snooping</i>)?'''
+r = '''Cada caché vigila las peticiones de las demás, para ver si tiene ese dato.'''
+fuente = "T5D"
+pag = 24
+cita = '''Todas las peticiones relativas a los datos se envían a todos los procesadores'''
+
+[[nota]]
+id = "arquitectura-110"
+tema = "coherencia"
+p = '''En MESI, ¿en qué se diferencian los estados modificado y exclusivo?'''
+r = '''En los dos es la única copia en caché, pero la modificada ya no coincide con la memoria.'''
+fuente = "T5D"
+pag = 26
+cita = '''La línea tiene el mismo contenido que en memoria principal y no está'''
+examen = '''E13 | Pregunta 10'''
+
+[[nota]]
+id = "arquitectura-111"
+tema = "coherencia"
+p = '''En MESI, ¿qué indica el estado compartido?'''
+r = '''Que la línea coincide con la memoria y puede estar en otras cachés.'''
+fuente = "T5D"
+pag = 26
+cita = '''La línea tiene el mismo contenido que en memoria principal y puede'''
+examen = '''E13 | Pregunta 10'''
+
+[[nota]]
+id = "arquitectura-112"
+tema = "coherencia"
+p = '''En MESI, un procesador lee un dato que no está en ninguna caché. ¿En qué estado queda?'''
+r = '''Exclusivo.'''
+fuente = "T5D"
+pag = 35
+cita = '''Procesador lee la línea y su estado pasa de no válido a exclusivo'''
+examen = '''E13 | Pregunta 10'''
+
+[[nota]]
+id = "arquitectura-113"
+tema = "coherencia"
+p = '''En MESI, un procesador lee un dato que otro tiene modificado. ¿Qué pasa?'''
+r = '''Se actualiza la memoria y los dos quedan en compartido.'''
+fuente = "T5D"
+pag = 34
+cita = '''Esta caché bloquea la lectura de memoria, proporciona la línea'''
+examen = '''E13 | Pregunta 10'''
+
+[[nota]]
+id = "arquitectura-114"
+tema = "coherencia"
+p = '''En MESI, un procesador escribe en una línea compartida. ¿Qué pasa con las demás copias?'''
+r = '''Se invalidan, y la suya pasa a modificada.'''
+fuente = "T5D"
+pag = 42
+cita = '''Procesador inicial actualiza la línea y pasa su estado a modificado'''
+examen = '''E13 | Pregunta 10'''
+
+[[nota]]
+id = "arquitectura-115"
+tema = "coherencia"
+p = '''En MESI, ¿por qué se puede escribir en una línea exclusiva sin avisar a nadie?'''
+r = '''Porque ninguna otra caché tiene una copia.'''
+fuente = "T5D"
+pag = 43
+cita = '''El procesador actualiza la línea (en exclusiva) y pasa su estado de'''
