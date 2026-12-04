@@ -28,7 +28,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] Arquitectura (115/120)
 - [x] Computadores I+II (90/90)
 - [x] Periféricos (40/40)
-- [ ] Sistemas distribuidos (130)
+- [x] Sistemas distribuidos (130/130)
 - [ ] Sistemas operativos (70): almost no slides, see the plan
 - [ ] Administración de sistemas (30)
 - [ ] Bases de datos (150)
@@ -103,3 +103,11 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | Computadores II Sesión 10, p. 12 (teacher's) | Indexed addressing can increment before and decrement after | Increment after and decrement before (Sesión 7, p. 12) |
 | Computadores II Sesión 12, p. 6 (teacher's) | FIRQ saves only the PC | PC and CC (Sesión 1, p. 22) |
 | `ejercicios2-3.pdf`, p. 3, item 8 | 10A1A1₁₆ = 1.0100000000110100001 · 2²⁰ | 1.00001010000110100001 · 2²⁰ (the final answer is right) |
+| Distribuidos 1-introduccion, p. 8 (teacher's) | IPv4 has 2^34 addresses | 2^32 |
+| Distribuidos 3-middleware, p. 22 (teacher's) | UPDATE is an HTTP request type | HTTP has no UPDATE method |
+| Distribuidos 3-middleware, p. 45 (teacher's) | PUT fails if the element doesn't exist | PUT can create it |
+| Distribuidos 4-tiempos, p. 9 (teacher's) | Leap seconds keep UTC in step with TAI, and UTC = TAI − 34 s | They keep it in step with UT1; UTC = TAI − 37 s |
+| Distribuidos 4-tiempos, p. 62 (teacher's) | A message's reception happens before its sending | Sending happens before reception |
+| Distribuidos 8-replicacion, p. 40 (teacher's) | Inserting after a deletion at the same position moves back one when n1 > n2 | The position doesn't change |
+| Distribuidos exam 2022, question 3 (student-solved) | P3 sends a NACK because P2 is missing messages | P3 is missing nothing, so it sends no NACK |
+| Distribuidos exam 2022, question 6 (student-solved) | With few writes, R = 9 and W = 5 | Small R and large W, as the teacher's correction says |

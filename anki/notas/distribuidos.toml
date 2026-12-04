@@ -1,0 +1,1222 @@
+mazo = "Sistemas::Distribuidos"
+
+[fuentes]
+IN = "#APUNTES UNI/4Cuarto/Sistemas Distribuidos/Teoria/1-introduccion.pdf"
+MO = "#APUNTES UNI/4Cuarto/Sistemas Distribuidos/Teoria/2-modelos.pdf"
+MI = "#APUNTES UNI/4Cuarto/Sistemas Distribuidos/Teoria/3-middleware.pdf"
+TI = "#APUNTES UNI/4Cuarto/Sistemas Distribuidos/Teoria/4-tiempos.pdf"
+CO = "#APUNTES UNI/4Cuarto/Sistemas Distribuidos/Teoria/5-coordinacion.pdf"
+AR = "#APUNTES UNI/4Cuarto/Sistemas Distribuidos/Teoria/6-archivos.pdf"
+PP = "#APUNTES UNI/4Cuarto/Sistemas Distribuidos/Teoria/7-p2p.pdf"
+RE = "#APUNTES UNI/4Cuarto/Sistemas Distribuidos/Teoria/8-replicacion.pdf"
+GO = "#APUNTES UNI/4Cuarto/Sistemas Distribuidos/Teoria/9-google.pdf"
+BL = "#APUNTES UNI/4Cuarto/Sistemas Distribuidos/Teoria/registroDistribuido.pdf"
+CB = "Examenes/Distribuidos/george-coulouris-distributed-systems-concepts-and-design-5th-edition.pdf"
+E22 = "#APUNTES UNI/4Cuarto/Sistemas Distribuidos/Examen 1a 2022.docx"
+E14 = "Examenes/Distribuidos/EXAMENES/Examen 05 de junio de 2014.docx"
+E13 = "Examenes/Distribuidos/EXAMENES/Examen 4 JUNIO 2013.docx"
+
+[[nota]]
+id = "distribuidos-001"
+tema = "introduccion"
+p = '''¿Qué distingue a un sistema distribuido de varios programas que comparten memoria?'''
+r = '''Sus componentes están en computadores unidos por una red y solo se comunican mediante paso de mensajes.'''
+fuente = "IN"
+pag = 2
+cita = '''Se comunican únicamente mediante paso de mensajes'''
+
+[[nota]]
+id = "distribuidos-002"
+tema = "introduccion"
+p = '''¿Qué tres características tiene todo sistema distribuido por estar repartido en varias máquinas?'''
+r = '''Concurrencia, ausencia de un reloj global y fallos independientes.'''
+fuente = "IN"
+pag = 3
+cita = '''Inexistencia de un reloj global'''
+
+[[nota]]
+id = "distribuidos-003"
+tema = "introduccion"
+p = '''¿Qué significa que los fallos de un sistema distribuido son parciales?'''
+r = '''Que unos componentes fallan mientras otros siguen funcionando.'''
+fuente = "IN"
+pag = 12
+cita = '''En un sistema distribuido, los fallos siempre son parciales'''
+
+[[nota]]
+id = "distribuidos-004"
+tema = "introduccion"
+p = '''¿Para qué sirve el <i>middleware</i>?'''
+r = '''Es una capa de software que oculta las diferencias de redes, hardware, sistemas operativos y lenguajes, y da a los programas un modelo común.'''
+fuente = "IN"
+pag = 5
+cita = '''estrato SW que enmascara la heterogeneidad subyacente'''
+examen = '''E13 | Pregunta 1'''
+
+[[nota]]
+id = "distribuidos-005"
+tema = "introduccion"
+p = '''¿Cuándo es escalable un sistema distribuido?'''
+r = '''Cuando sigue siendo eficaz aunque aumente mucho el número de recursos o de usuarios.'''
+fuente = "IN"
+pag = 8
+cita = '''Un sistema es escalable si conserva su efectividad ante un'''
+examen = '''E14 | Pregunta 1'''
+
+[[nota]]
+id = "distribuidos-006"
+tema = "introduccion"
+p = '''¿Qué tres técnicas evitan cuellos de botella cuando crece un sistema distribuido?'''
+r = '''Algoritmos descentralizados, replicación y cachés.'''
+fuente = "IN"
+pag = 8
+cita = '''Evitar cuellos de botella/pérdidas en prestaciones'''
+examen = '''E14 | Pregunta 1'''
+
+[[nota]]
+id = "distribuidos-007"
+tema = "introduccion"
+p = '''¿En qué se diferencian la transparencia de acceso y la de ubicación?'''
+r = '''De acceso: los recursos locales y remotos se usan igual.<br>De ubicación: no hace falta saber dónde está el recurso.'''
+fuente = "IN"
+pag = 15
+cita = '''Se accede a los recursos sin necesidad de conocer su localización'''
+
+[[nota]]
+id = "distribuidos-008"
+tema = "modelos"
+p = '''¿Qué se conoce en un sistema distribuido síncrono y no en uno asíncrono?'''
+r = '''Los límites del tiempo de ejecución de cada paso, del retardo de los mensajes y de la deriva de los relojes.'''
+fuente = "MO"
+pag = 28
+cita = '''Cada mensaje transmitido sobre un canal se recibe en un tiempo límite conocido'''
+
+[[nota]]
+id = "distribuidos-009"
+tema = "modelos"
+p = '''¿Es Internet un sistema síncrono o asíncrono?'''
+r = '''Asíncrono: no hay un límite garantizado para el retardo de los mensajes.'''
+fuente = "MO"
+pag = 29
+cita = '''Los sistemas distribuidos reales suelen ser asíncronos'''
+
+[[nota]]
+id = "distribuidos-010"
+tema = "modelos"
+p = '''Si un algoritmo funciona en un sistema asíncrono, ¿funciona también en uno síncrono?'''
+r = '''Sí, porque no depende de ningún límite de tiempo. Al revés no siempre se cumple.'''
+fuente = "MO"
+pag = 29
+cita = '''Una solución válida para un sistema asíncrono lo es también para uno síncrono'''
+
+[[nota]]
+id = "distribuidos-011"
+tema = "modelos"
+p = '''En un sistema asíncrono, ¿por qué un <i>timeout</i> no demuestra que un proceso haya caído?'''
+r = '''Porque puede estar vivo y tardar mucho en responder, o su mensaje puede ir con retraso.'''
+fuente = "MO"
+pag = 32
+cita = '''En sistemas asíncronos, nunca podemos estar seguros'''
+
+[[nota]]
+id = "distribuidos-012"
+tema = "modelos"
+p = '''¿En qué se diferencian un fallo-parada (<i>fail-stop</i>) y una ruptura (<i>crash</i>)?'''
+r = '''En los dos el proceso se para. En el fallo-parada los demás pueden detectarlo. En la ruptura quizá no.'''
+fuente = "MO"
+pag = 36
+cita = '''Otros procesos pueden no detectar la parada'''
+
+[[nota]]
+id = "distribuidos-013"
+tema = "modelos"
+p = '''¿Qué es un fallo bizantino (<i>Byzantine failure</i>)?'''
+r = '''Un fallo arbitrario: el proceso o el canal puede hacer cualquier cosa, incluso enviar datos falsos o contradictorios.'''
+fuente = "MO"
+pag = 31
+cita = '''Errores de cualquier tipo, fuera del esquema de mensajes'''
+
+[[nota]]
+id = "distribuidos-014"
+tema = "modelos"
+p = '''¿Cómo convierte un <i>checksum</i> un fallo arbitrario en un fallo por omisión?'''
+r = '''Detecta el mensaje corrupto y permite descartarlo. Para el receptor es como si no hubiera llegado.'''
+fuente = "MO"
+pag = 38
+cita = '''de fallo arbitrario a fallo por omisión'''
+
+[[nota]]
+id = "distribuidos-015"
+tema = "modelos"
+p = '''¿Qué dos propiedades definen una comunicación fiable entre dos procesos?'''
+r = '''Validez: todo mensaje enviado acaba llegando.<br>Integridad: llega igual que se envió y sin duplicados.'''
+fuente = "MO"
+pag = 39
+cita = '''El mensaje recibido es idéntico al enviado, y no se repiten mensajes'''
+examen = '''E13 | Pregunta 2'''
+
+[[nota]]
+id = "distribuidos-016"
+tema = "modelos"
+p = '''Un mensaje llega al búfer de entrada, pero el proceso nunca lo recibe. ¿Qué fallo es?'''
+r = '''Una omisión de recepción.'''
+fuente = "MO"
+pag = 36
+cita = '''El mensaje se coloca en el búfer de recepción'''
+examen = '''E13 | Pregunta 2'''
+
+[[nota]]
+id = "distribuidos-017"
+tema = "modelos"
+p = '''¿Por qué los fallos de temporización solo existen en sistemas síncronos?'''
+r = '''Porque consisten en superar un límite de tiempo, y un sistema asíncrono no fija ninguno.'''
+fuente = "MO"
+pag = 37
+cita = '''Sólo ocurren en sistemas síncronos y se pueden considerar fallos por omisión'''
+
+[[nota]]
+id = "distribuidos-018"
+tema = "middleware"
+p = '''¿Qué es el <i>marshalling</i>?'''
+r = '''Convertir los datos de un programa en un formato externo común para poder enviarlos en un mensaje.'''
+fuente = "MI"
+pag = 8
+cita = '''Traducción de los valores locales a una representación externa'''
+
+[[nota]]
+id = "distribuidos-019"
+tema = "middleware"
+p = '''¿Por qué deben conocer los tipos de antemano los dos extremos que usan CORBA CDR, y no los que usan XML?'''
+r = '''Porque CDR envía solo los valores. XML etiqueta cada dato.'''
+fuente = "MI"
+pag = 9
+cita = '''El tipo de dato no está incluido en la representación del dato'''
+
+[[nota]]
+id = "distribuidos-020"
+tema = "middleware"
+p = '''Un servidor recibe una petición repetida que ya había atendido. ¿Cuándo puede ejecutarla otra vez sin problema?'''
+r = '''Cuando la operación es idempotente: repetirla deja el mismo resultado. Si no lo es, debe reenviar la respuesta guardada.'''
+fuente = "MI"
+pag = 20
+cita = '''Si ya la ha realizado y la operación es idempotente, la realiza de nuevo'''
+
+[[nota]]
+id = "distribuidos-021"
+tema = "middleware"
+p = '''En el protocolo petición-respuesta, ¿qué gana el servidor si el cliente confirma la respuesta (RRA)?'''
+r = '''Puede borrar esa respuesta de su histórico.'''
+fuente = "MI"
+pag = 21
+cita = '''permite borrar del histórico las respuestas de las que obtiene acuse de recibo'''
+examen = '''E22 | Pregunta 1'''
+
+[[nota]]
+id = "distribuidos-022"
+tema = "middleware"
+p = '''¿Qué variante del protocolo petición-respuesta (R, RR o RRA) sigue HTTP GET?'''
+r = '''RR: el cliente pide una URI y el servidor devuelve el contenido o un código de error.'''
+fuente = "E22"
+pag = 5
+cita = '''GET es claramente un protocolo RR: se pide un valor'''
+examen = '''E22 | Pregunta 1'''
+
+[[nota]]
+id = "distribuidos-023"
+tema = "middleware"
+p = '''En RPC, ¿cuántas veces puede ejecutarse el procedimiento con la semántica «quizás» (<i>maybe</i>)?'''
+r = '''Cero o una, y el cliente no sabe cuál de las dos.'''
+fuente = "MI"
+pag = 27
+cita = '''El procedimiento remoto se ejecuta 0 ó 1 veces'''
+
+[[nota]]
+id = "distribuidos-024"
+tema = "middleware"
+p = '''En RPC, ¿qué sabe el cliente si recibe el resultado con semántica «al menos uno» (<i>at-least-once</i>)?'''
+r = '''Que el procedimiento se ejecutó una o más veces.'''
+fuente = "MI"
+pag = 27
+cita = '''El procedimiento remoto se ejecuta 1+ veces'''
+
+[[nota]]
+id = "distribuidos-025"
+tema = "middleware"
+p = '''En RPC, ¿qué sabe el cliente si recibe el resultado con semántica «como mucho uno» (<i>at-most-once</i>)?'''
+r = '''Que el procedimiento se ejecutó exactamente una vez.'''
+fuente = "CB"
+pag = 217
+cita = '''in which case the caller knows that the procedure was executed exactly once'''
+
+[[nota]]
+id = "distribuidos-026"
+tema = "middleware"
+p = '''Una web cobra por cada visita que notifica por RPC a un contador. ¿Por qué no conviene la semántica «al menos uno»?'''
+r = '''Porque un reintento puede contar dos veces la misma visita: incrementar no es idempotente.'''
+fuente = "MI"
+pag = 27
+cita = '''Fallos arbitrarios (re-ejecución de la operación remota)'''
+examen = '''E14 | Pregunta 3'''
+
+[[nota]]
+id = "distribuidos-027"
+tema = "middleware"
+p = '''¿Qué añade RMI a RPC?'''
+r = '''Objetos distribuidos: un objeto puede invocar métodos de otro que está en un nodo remoto.'''
+fuente = "MI"
+pag = 30
+cita = '''Extensión de RPC para objetos distribuidos'''
+
+[[nota]]
+id = "distribuidos-028"
+tema = "middleware"
+p = '''¿Qué hace el <i>stub</i> del cliente en una RPC?'''
+r = '''Se llama como un procedimiento local, pero empaqueta los argumentos, envía la petición y espera la respuesta.'''
+fuente = "MI"
+pag = 29
+cita = '''envía la petición y espera por la respuesta'''
+
+[[nota]]
+id = "distribuidos-029"
+tema = "middleware"
+p = '''¿Por qué no se pueden pasar punteros como argumentos en una RPC?'''
+r = '''Porque el cliente y el servidor están en procesos distintos y no comparten memoria.'''
+fuente = "MI"
+pag = 25
+cita = '''El paso de argumentos por referencia no está permitido'''
+
+[[nota]]
+id = "distribuidos-030"
+tema = "middleware"
+p = '''En Java RMI, ¿qué hace el <i>proxy</i> del cliente cuando se invoca uno de sus métodos?'''
+r = '''Envía la invocación al servidor en un mensaje, aunque para el cliente parezca un objeto local.'''
+fuente = "MI"
+pag = 33
+cita = '''en vez de ejecutar el método invocado, lo manda en un mensaje al servidor'''
+
+[[nota]]
+id = "distribuidos-031"
+tema = "middleware"
+p = '''¿Por qué una llamada remota no puede ser del todo transparente?'''
+r = '''Tarda más que una local y puede fallar sin que se sepa si falló la red o el proceso remoto.'''
+fuente = "MI"
+pag = 28
+cita = '''Tienen más posibilidades de fallar que las locales'''
+
+[[nota]]
+id = "distribuidos-032"
+tema = "middleware"
+p = '''¿En qué se centran SOAP y REST al diseñar un servicio web?'''
+r = '''SOAP, en operaciones (<code>getUserDetails</code>). REST, en recursos con una URI, que se manejan con los métodos de HTTP.'''
+fuente = "MI"
+pag = 43
+cita = '''Enfocado a los datos en vez de a las interfaces'''
+
+[[nota]]
+id = "distribuidos-033"
+tema = "middleware"
+p = '''En REST, ¿en qué se diferencian un recurso y una representación?'''
+r = '''El recurso es la información identificada por una URI. La representación es el formato en que se intercambia, por ejemplo JSON o XML.'''
+fuente = "MI"
+pag = 44
+cita = '''Una representación de un recurso es la forma en la que se intercambia dicho recurso'''
+
+[[nota]]
+id = "distribuidos-034"
+tema = "middleware"
+p = '''En REST, ¿cuándo se crea un elemento con POST y cuándo con PUT?'''
+r = '''POST sobre la colección: el servidor elige la URI.<br>PUT sobre una URI concreta: la elige el cliente. Si el elemento ya existe, lo reemplaza.'''
+fuente = "MI"
+pag = 45
+cita = '''le asigna una URI automáticamente y devuelve esa URI'''
+ampliar = '''<a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods/PUT">MDN: PUT</a>. La diapositiva dice que PUT falla si el elemento no existe, pero en HTTP puede crearlo.'''
+
+[[nota]]
+id = "distribuidos-035"
+tema = "middleware"
+p = '''¿Qué es una red superpuesta (<i>overlay network</i>)?'''
+r = '''Una red virtual de nodos reales y enlaces virtuales, construida sobre otra red, normalmente IP.'''
+fuente = "MI"
+pag = 14
+cita = '''Red virtual consistente en nodos reales y enlaces virtuales'''
+
+[[nota]]
+id = "distribuidos-036"
+tema = "tiempo"
+p = '''¿En qué se diferencian el sesgo (<i>skew</i>) y la deriva (<i>drift</i>) de un reloj?'''
+r = '''Sesgo: diferencia entre dos relojes en un instante.<br>Deriva: ritmo al que un reloj se aparta de la hora real.'''
+fuente = "TI"
+pag = 6
+cita = '''Tasa con la que el reloj se desvía respecto a la hora real'''
+
+[[nota]]
+id = "distribuidos-037"
+tema = "tiempo"
+p = '''Varios relojes están a menos de \(D\) de la hora UTC. ¿Cuánto pueden diferir entre sí como máximo?'''
+r = '''Menos de \(2D\): uno puede ir adelantado y otro atrasado.'''
+fuente = "TI"
+pag = 10
+cita = '''Un sistema sincronizado externamente con límite D'''
+
+[[nota]]
+id = "distribuidos-038"
+tema = "tiempo"
+p = '''¿Para qué se añadían segundos intercalares (<i>leap seconds</i>) a UTC?'''
+r = '''Para que UTC no se alejara más de un segundo de UT1, la hora que marca la rotación de la Tierra.'''
+fuente = "TI"
+pag = 9
+cita = '''Determinado a partir de TAI, pero sincronizado con UT1'''
+ampliar = '''<a href="https://www.bipm.org/documents/d/guest/statement-cctf-president-cgpm-2026">BIPM, octubre de 2026</a>. Se ha acordado eliminarlos y dejar que UTC y UT1 difieran hasta una hora.'''
+
+[[nota]]
+id = "distribuidos-039"
+tema = "tiempo"
+p = '''En el método de Cristian, el servidor responde con la hora \(C\) y la petición tarda \(T\) en ir y volver. ¿Qué hora pone el cliente?'''
+r = '''\(C + T/2\): supone que la ida y la vuelta tardan lo mismo.'''
+fuente = "TI"
+pag = 17
+cita = '''Es una estimación razonable, si los dos mensajes se enviaron por la misma red'''
+
+[[nota]]
+id = "distribuidos-040"
+tema = "tiempo"
+p = '''En el método de Cristian, la petición tarda 20 ms en ir y volver, y cada mensaje tarda al menos 8 ms. ¿Qué precisión se obtiene?'''
+r = '''\(\pm(20/2 - 8) = \pm 2\) ms.'''
+fuente = "TI"
+pag = 18
+cita = '''el cliente se sincroniza a un valor en el rango'''
+
+[[nota]]
+id = "distribuidos-041"
+tema = "tiempo"
+p = '''¿En qué se diferencia el algoritmo de Berkeley del de Cristian?'''
+r = '''En Cristian, el servidor da la hora correcta. En Berkeley, el maestro calcula una media con los relojes de todos y reparte la corrección.'''
+fuente = "TI"
+pag = 20
+cita = '''El maestro no provee su tiempo'''
+
+[[nota]]
+id = "distribuidos-042"
+tema = "tiempo"
+p = '''Unos equipos deben estar sincronizados entre sí, sin importar la hora exterior, y el coordinador debe ser reemplazable. ¿Qué algoritmo conviene?'''
+r = '''Berkeley: hace sincronización interna y, si cae el maestro, se elige otro.'''
+fuente = "E22"
+pag = 6
+cita = '''Berkeley parece adaptarse mejor'''
+examen = '''E22 | Pregunta 2'''
+
+[[nota]]
+id = "distribuidos-043"
+tema = "tiempo"
+p = '''¿Qué indica el estrato (<i>stratum</i>) de un servidor NTP?'''
+r = '''Su distancia a la fuente de hora: los de estrato 1 la reciben directamente de relojes atómicos o GPS, y los de estrato 2 se sincronizan con ellos.'''
+fuente = "TI"
+pag = 23
+cita = '''Servidores de estrato 2, sincronizados con uno o más servidores de estrato 1'''
+
+[[nota]]
+id = "distribuidos-044"
+tema = "tiempo"
+p = '''En NTP, A envía a las 10, B recibe a las 15 y responde a las 16, y A recibe a las 13 (en segundos, cada uno con su reloj). ¿Qué desfase y qué retardo se estiman?'''
+r = '''Desfase: \(\frac{(15-10)+(16-13)}{2} = 4\) s.<br>Retardo: \((15-10)+(13-16) = 2\) s.'''
+fuente = "TI"
+pag = 25
+cita = '''Sumando las ecuaciones obtenemos una estimación del retardo'''
+
+[[nota]]
+id = "distribuidos-045"
+tema = "tiempo"
+p = '''¿Por qué NTP no puede calcular el desfase exacto entre dos relojes?'''
+r = '''Porque solo mide el retardo total de ida y vuelta, no cuánto tardó cada mensaje.'''
+fuente = "TI"
+pag = 25
+cita = '''sabemos el retardo total'''
+
+[[nota]]
+id = "distribuidos-046"
+tema = "tiempo"
+p = '''Entre varias mediciones de NTP, ¿por qué se prefiere la de menor retardo?'''
+r = '''Porque el error del desfase es, como mucho, la mitad del retardo.'''
+fuente = "TI"
+pag = 27
+cita = '''elegimos el par que tenga el valor más pequeño'''
+
+[[nota]]
+id = "distribuidos-047"
+tema = "tiempo"
+p = '''¿Por qué se usan relojes lógicos para ordenar sucesos de máquinas distintas?'''
+r = '''Porque los relojes físicos no se pueden sincronizar perfectamente, así que sus horas no garantizan el orden.'''
+fuente = "TI"
+pag = 29
+cita = '''Como no podemos sincronizar perfectamente los relojes'''
+examen = '''E13 | Pregunta 3'''
+
+[[nota]]
+id = "distribuidos-048"
+tema = "tiempo"
+p = '''¿En qué dos hechos se basa la relación «sucede antes que» (<i>happened-before</i>) de Lamport?'''
+r = '''Los sucesos de un mismo proceso están ordenados, y un mensaje se envía antes de recibirse.'''
+fuente = "TI"
+pag = 29
+cita = '''El suceso de envío de un mensaje ocurre antes que el suceso de recepción de dicho mensaje'''
+examen = '''E13 | Pregunta 3'''
+
+[[nota]]
+id = "distribuidos-049"
+tema = "tiempo"
+p = '''¿Cuándo son concurrentes dos sucesos \(a\) y \(b\) según Lamport?'''
+r = '''Cuando no se cumple ni \(a \to b\) ni \(b \to a\).'''
+fuente = "TI"
+pag = 30
+cita = '''entonces a y b son concurrentes'''
+
+[[nota]]
+id = "distribuidos-050"
+tema = "tiempo"
+p = '''El reloj de Lamport de un proceso vale 5 y recibe un mensaje con marca 8. ¿Cuánto vale después?'''
+r = '''\(\max(8, 5) + 1 = 9\).'''
+fuente = "TI"
+pag = 33
+cita = '''recibe un mensaje (m,t)'''
+
+[[nota]]
+id = "distribuidos-051"
+tema = "tiempo"
+p = '''Con relojes de Lamport, si \(C(a) \lt C(b)\), ¿se puede asegurar que \(a \to b\)?'''
+r = '''No: pueden ser concurrentes. Solo vale al revés: si \(a \to b\), entonces \(C(a) \lt C(b)\).'''
+fuente = "TI"
+pag = 36
+cita = '''no implica necesariamente que'''
+
+[[nota]]
+id = "distribuidos-052"
+tema = "tiempo"
+p = '''¿Cómo se obtiene un orden total a partir de los relojes de Lamport?'''
+r = '''Los empates se deshacen con el identificador del proceso.'''
+fuente = "TI"
+pag = 35
+cita = '''iguales mediante el identificador de proceso'''
+
+[[nota]]
+id = "distribuidos-053"
+tema = "tiempo"
+p = '''El proceso 2 tiene el reloj vectorial \((0,1,0)\) y recibe un mensaje con \((2,0,0)\). ¿Cómo queda su reloj?'''
+r = '''\((2,2,0)\): suma uno a su posición y toma el máximo en cada una.'''
+fuente = "TI"
+pag = 37
+cita = '''tiene un evento de recepción con timestamp'''
+
+[[nota]]
+id = "distribuidos-054"
+tema = "tiempo"
+p = '''Dos sucesos tienen relojes vectoriales \((2,1,0)\) y \((0,0,2)\). ¿Cuál ocurrió antes?'''
+r = '''Ninguno: son concurrentes, porque ningún vector es menor o igual que el otro en todas las posiciones.'''
+fuente = "TI"
+pag = 38
+cita = '''luego e y c son concurrentes'''
+
+[[nota]]
+id = "distribuidos-055"
+tema = "tiempo"
+p = '''¿Qué coste tienen los relojes vectoriales frente a los de Lamport?'''
+r = '''Cada mensaje lleva un número por cada proceso, en vez de uno solo.'''
+fuente = "TI"
+pag = 38
+cita = '''carga en la transmisión de mensajes proporcional al número de procesos'''
+
+[[nota]]
+id = "distribuidos-056"
+tema = "tiempo"
+p = '''¿Es consistente un corte que incluye la recepción de un mensaje pero no su envío?'''
+r = '''No. Un corte consistente contiene todo lo que sucedió antes que cada uno de sus sucesos.'''
+fuente = "TI"
+pag = 44
+cita = '''también contiene todos los sucesos que'''
+
+[[nota]]
+id = "distribuidos-057"
+tema = "tiempo"
+p = '''En el algoritmo de Chandy y Lamport, ¿qué hace un proceso cuando le llega el primer marcador (<i>marker</i>)?'''
+r = '''Registra su estado, anota como vacío el canal por el que llegó, empieza a grabar los demás canales de entrada y envía marcadores por los de salida.'''
+fuente = "TI"
+pag = 47
+cita = '''registra el estado de c como vacío'''
+examen = '''E13 | Pregunta 4'''
+
+[[nota]]
+id = "distribuidos-058"
+tema = "tiempo"
+p = '''En el algoritmo de Chandy y Lamport, un proceso que ya registró su estado recibe un marcador por el canal \(c\). ¿Qué anota?'''
+r = '''Los mensajes que han llegado por \(c\) desde que registró su estado: estaban en tránsito.'''
+fuente = "TI"
+pag = 47
+cita = '''Pi registra el estado de c como el conjunto de mensajes'''
+examen = '''E13 | Pregunta 4'''
+
+[[nota]]
+id = "distribuidos-059"
+tema = "tiempo"
+p = '''Un proceso P envía un mensaje \(m\) a Q e inmediatamente después inicia una instantánea de Chandy y Lamport. ¿Aparece \(m\) como mensaje en tránsito de P a Q?'''
+r = '''No. El canal es FIFO, así que \(m\) llega antes que el marcador y ya cuenta en el estado de Q.'''
+fuente = "TI"
+pag = 46
+cita = '''Los canales son unidireccionales con entrega tipo FIFO'''
+examen = '''E13 | Pregunta 4'''
+
+[[nota]]
+id = "distribuidos-060"
+tema = "tiempo"
+p = '''En depuración distribuida, ¿en qué se diferencian «posiblemente \(\phi\)» y «sin duda alguna \(\phi\)»?'''
+r = '''Posiblemente: \(\phi\) se cumple en algún estado de al menos una linealización.<br>Sin duda: todas las linealizaciones pasan por algún estado en que se cumple.'''
+fuente = "TI"
+pag = 55
+cita = '''del que pasan todas las linealizaciones'''
+
+[[nota]]
+id = "distribuidos-061"
+tema = "exclusion-eleccion"
+p = '''¿Qué tres requisitos se piden a un algoritmo de exclusión mutua distribuida?'''
+r = '''Seguridad (solo un proceso dentro), pervivencia (toda petición se acaba atendiendo) y ordenación (se entra en el orden «sucede antes que»).'''
+fuente = "CO"
+pag = 9
+cita = '''A lo sumo un proceso puede estar ejecutándose a la vez en la SC'''
+
+[[nota]]
+id = "distribuidos-062"
+tema = "exclusion-eleccion"
+p = '''¿Qué requisito no cumple la exclusión mutua con un servidor central?'''
+r = '''La ordenación: atiende las peticiones según llegan, no según se enviaron.'''
+fuente = "CO"
+pag = 12
+cita = '''No considera los tiempos locales en que se enviaron los mensajes'''
+
+[[nota]]
+id = "distribuidos-063"
+tema = "exclusion-eleccion"
+p = '''¿Qué inconveniente tiene la exclusión mutua en anillo cuando nadie quiere entrar en la sección crítica?'''
+r = '''El testigo sigue circulando y consume ancho de banda.'''
+fuente = "CO"
+pag = 13
+cita = '''consumo continuo salvo'''
+
+[[nota]]
+id = "distribuidos-064"
+tema = "exclusion-eleccion"
+p = '''En Ricart y Agrawala, ¿cuándo aplaza un proceso su respuesta a una petición?'''
+r = '''Cuando está en la sección crítica, o quiere entrar y su propia petición tiene una marca menor.'''
+fuente = "CO"
+pag = 15
+cita = '''pon en la cola la petición de'''
+
+[[nota]]
+id = "distribuidos-065"
+tema = "exclusion-eleccion"
+p = '''En Ricart y Agrawala, \(p_1\) pide entrar con marca 41 y \(p_2\) con marca 34. ¿Quién entra primero?'''
+r = '''\(p_2\), que tiene la marca menor. \(p_1\) le responde, y \(p_2\) aplaza su respuesta hasta salir.'''
+fuente = "CO"
+pag = 16
+cita = '''observando que su tiempo lógico es mayor que el de p2, le responde'''
+
+[[nota]]
+id = "distribuidos-066"
+tema = "exclusion-eleccion"
+p = '''¿Cuántos mensajes necesita un proceso para entrar en la sección crítica con Ricart y Agrawala si hay 5 procesos?'''
+r = '''\(2(5-1) = 8\): cuatro peticiones y cuatro respuestas.'''
+fuente = "CO"
+pag = 17
+cita = '''mensajes de concesión de entrada'''
+
+[[nota]]
+id = "distribuidos-067"
+tema = "exclusion-eleccion"
+p = '''En Ricart y Agrawala, ¿qué pasa si cae un proceso cualquiera?'''
+r = '''Nadie más puede entrar en la sección crítica, porque hace falta la respuesta de todos.'''
+fuente = "CO"
+pag = 15
+cita = '''Espera hasta que (nº de respuestas = (N-1))'''
+
+[[nota]]
+id = "distribuidos-068"
+tema = "exclusion-eleccion"
+p = '''En el algoritmo de Maekawa, ¿por qué deben solaparse los conjuntos de voto de cada par de procesos?'''
+r = '''Porque el proceso común solo vota a uno a la vez, y eso impide que entren los dos.'''
+fuente = "CO"
+pag = 18
+cita = '''siempre que los subconjuntos usados por cualquier par de procesos se solapen'''
+
+[[nota]]
+id = "distribuidos-069"
+tema = "exclusion-eleccion"
+p = '''¿Qué problema tiene el algoritmo básico de Maekawa?'''
+r = '''Puede producir interbloqueos, porque cada proceso puede quedarse esperando el voto que ya tiene otro.'''
+fuente = "CO"
+pag = 21
+cita = '''No cumple con la pervivencia, pues puede producir interbloqueos'''
+
+[[nota]]
+id = "distribuidos-070"
+tema = "exclusion-eleccion"
+p = '''En la elección en anillo, ¿cómo sabe un proceso que ha ganado?'''
+r = '''Le vuelve un mensaje de elección con su propio identificador.'''
+fuente = "CO"
+pag = 29
+cita = '''Igual al suyo: se convierte en coordinador'''
+
+[[nota]]
+id = "distribuidos-071"
+tema = "exclusion-eleccion"
+p = '''¿Cuántos mensajes requiere en el peor caso la elección en anillo con \(N\) procesos?'''
+r = '''\(3N-1\): \(N-1\) hasta llegar al ganador, \(N\) para que su identificador dé la vuelta y \(N\) para anunciarlo.'''
+fuente = "CO"
+pag = 32
+cita = '''mensajes elección hasta alcanzar el vecino antihorario'''
+
+[[nota]]
+id = "distribuidos-072"
+tema = "exclusion-eleccion"
+p = '''En el algoritmo abusón (<i>bully</i>), ¿a quién envía el mensaje de elección el proceso que detecta la caída?'''
+r = '''Solo a los procesos con identificador mayor que el suyo. Si ninguno responde, él es el coordinador.'''
+fuente = "CO"
+pag = 33
+cita = '''El convocante envía mensajes elección a los procesos de id mayor'''
+examen = '''E13 | Pregunta 5'''
+
+[[nota]]
+id = "distribuidos-073"
+tema = "exclusion-eleccion"
+p = '''¿Por qué el algoritmo abusón (<i>bully</i>) puede acabar con dos coordinadores en un sistema asíncrono?'''
+r = '''Porque depende de <i>timeouts</i>: puede dar por caído a un proceso que solo va lento.'''
+fuente = "CO"
+pag = 38
+cita = '''los valores de timeout son imprecisos'''
+
+[[nota]]
+id = "distribuidos-074"
+tema = "multidifusion"
+p = '''En multidifusión, ¿en qué se diferencian recibir y entregar (<i>deliver</i>) un mensaje?'''
+r = '''Recibirlo es que llegue a la máquina. Entregarlo es pasárselo a la aplicación, quizá más tarde para respetar el orden.'''
+fuente = "CO"
+pag = 41
+cita = '''Un proceso obtiene mensajes mediante una orden entrega'''
+
+[[nota]]
+id = "distribuidos-075"
+tema = "multidifusion"
+p = '''¿Qué garantiza la multidifusión fiable que no garantiza la básica si el emisor cae a mitad del envío?'''
+r = '''El acuerdo: si un proceso correcto recibe el mensaje, lo reciben todos los correctos.'''
+fuente = "CO"
+pag = 45
+cita = '''si un proceso recibe un mensaje, todo el grupo lo recibe'''
+
+[[nota]]
+id = "distribuidos-076"
+tema = "multidifusion"
+p = '''En la multidifusión fiable sobre IP, ¿cuándo envía un proceso un acuse negativo (<i>NACK</i>)?'''
+r = '''Cuando los números de secuencia le muestran que le faltan mensajes.'''
+fuente = "CO"
+pag = 49
+cita = '''significa que se han perdido uno o más mensajes'''
+
+[[nota]]
+id = "distribuidos-077"
+tema = "multidifusion"
+p = '''Multidifusión fiable sobre IP: P3 ha entregado hasta el mensaje 2 de P1, el 2 de P2 y el 7 propio. Recibe de P2 el mensaje 3, con acuses \((0,2,7)\). ¿Qué hace?'''
+r = '''Lo entrega, porque \(3 = 2+1\). No envía NACK: a quien le faltan mensajes de P1 es a P2.'''
+fuente = "CO"
+pag = 49
+cita = '''F-entrega el mensaje'''
+examen = '''E22 | Pregunta 3'''
+
+[[nota]]
+id = "distribuidos-078"
+tema = "multidifusion"
+p = '''¿Qué garantiza la ordenación FIFO en una multidifusión?'''
+r = '''Que los mensajes de un mismo emisor se entregan en el orden en que los envió.'''
+fuente = "CO"
+pag = 52
+cita = '''si un proceso realiza multicast(g,m) y luego'''
+examen = '''E13 | Pregunta 6'''
+
+[[nota]]
+id = "distribuidos-079"
+tema = "multidifusion"
+p = '''¿Qué garantiza la ordenación causal en una multidifusión?'''
+r = '''Que si un envío sucedió antes que otro, aunque sean de emisores distintos, se entregan en ese orden.'''
+fuente = "CO"
+pag = 52
+cita = '''entonces m debe entregarse siempre antes que'''
+examen = '''E13 | Pregunta 6'''
+
+[[nota]]
+id = "distribuidos-080"
+tema = "multidifusion"
+p = '''¿Qué garantiza la ordenación total en una multidifusión?'''
+r = '''Que todos los procesos entregan los mensajes en el mismo orden, sea cual sea.'''
+fuente = "CO"
+pag = 52
+cita = '''si un proceso entrega m antes que'''
+examen = '''E13 | Pregunta 6'''
+
+[[nota]]
+id = "distribuidos-081"
+tema = "multidifusion"
+p = '''¿Respeta siempre una ordenación total el orden en que un emisor envió sus mensajes?'''
+r = '''No. Todos pueden entregar el segundo antes que el primero, siempre que lo hagan igual.'''
+fuente = "CO"
+pag = 54
+cita = '''Una ordenación total no respeta orden FIFO o causal'''
+
+[[nota]]
+id = "distribuidos-082"
+tema = "multidifusion"
+p = '''Multidifusión causal: el proceso 3 tiene el vector \((2,0,1)\) y recibe del proceso 2 un mensaje con \((3,1,1)\). ¿Lo entrega?'''
+r = '''Todavía no: el emisor ya había visto 3 mensajes del proceso 1, y el vector local solo cuenta 2.'''
+fuente = "CO"
+pag = 58
+cita = '''Para recibir un mensaje de A tengo que haber recibido'''
+examen = '''E13 | Pregunta 6'''
+
+[[nota]]
+id = "distribuidos-083"
+tema = "multidifusion"
+p = '''En la multidifusión total de ISIS, los receptores proponen los números 3, 5 y 4. ¿Cuál se acuerda?'''
+r = '''El 5: el emisor elige el mayor de los propuestos.'''
+fuente = "CO"
+pag = 60
+cita = '''selecciona el mayor (a) como acuerdo'''
+
+[[nota]]
+id = "distribuidos-084"
+tema = "consenso"
+p = '''¿Qué tres condiciones debe cumplir un algoritmo de consenso?'''
+r = '''Terminación: todo proceso correcto decide.<br>Acuerdo: todos deciden lo mismo.<br>Integridad: si todos los correctos proponen un valor, se decide ese.'''
+fuente = "CO"
+pag = 68
+cita = '''El valor de decisión de los procesos correctos es el mismo'''
+
+[[nota]]
+id = "distribuidos-085"
+tema = "consenso"
+p = '''¿Cuántos procesos hacen falta para llegar a un acuerdo con 2 procesos bizantinos y mensajes sin firmar?'''
+r = '''Siete: \(N \ge 3f+1\).'''
+fuente = "CO"
+pag = 69
+cita = '''y el sistema es síncrono'''
+
+[[nota]]
+id = "distribuidos-086"
+tema = "consenso"
+p = '''¿Por qué tres generales no pueden ponerse de acuerdo si uno es un traidor?'''
+r = '''Porque un general leal recibe dos versiones contradictorias y no puede saber si miente el comandante o el otro general.'''
+fuente = "CO"
+pag = 70
+cita = '''ni qué proceso es el que ha fallado'''
+
+[[nota]]
+id = "distribuidos-087"
+tema = "consenso"
+p = '''¿Qué demostraron Fischer, Lynch y Paterson (FLP) sobre el consenso?'''
+r = '''Que en un sistema asíncrono ningún algoritmo puede garantizarlo siempre si puede caer aunque sea un proceso.'''
+fuente = "CO"
+pag = 73
+cita = '''Basta con que un proceso falle por parada'''
+
+[[nota]]
+id = "distribuidos-088"
+tema = "consenso"
+p = '''En Paxos, ¿por qué deben tener algún miembro en común dos quórums cualesquiera?'''
+r = '''Para que ese miembro informe a la propuesta nueva de lo que ya se aceptó, y no se elijan dos valores distintos.'''
+fuente = "CO"
+pag = 74
+cita = '''todos tengan intersección no nula'''
+
+[[nota]]
+id = "distribuidos-089"
+tema = "consenso"
+p = '''En Paxos, ¿a qué se compromete un oyente (<i>acceptor</i>) que responde «promesa» a la propuesta \(N\)?'''
+r = '''A ignorar las propuestas con número menor que \(N\).'''
+fuente = "CO"
+pag = 75
+cita = '''de ignorar todas las futuras propuestas con número menor que N'''
+
+[[nota]]
+id = "distribuidos-090"
+tema = "consenso"
+p = '''En Paxos, ¿cuándo no puede el postulante (<i>proposer</i>) elegir libremente el valor?'''
+r = '''Cuando algún oyente ya había aceptado otro. Debe usar el de la propuesta aceptada con número más alto.'''
+fuente = "CO"
+pag = 76
+cita = '''debe elegir como valor el de la propuesta de número más alto'''
+
+[[nota]]
+id = "distribuidos-091"
+tema = "consenso"
+p = '''¿Cómo puede Paxos no terminar nunca aunque no caiga nadie?'''
+r = '''Dos postulantes se interrumpen sin parar, cada uno con un número de propuesta mayor que el del otro.'''
+fuente = "GO"
+pag = 45
+cita = '''El algoritmo podría no terminar si dos candidatos compiten'''
+
+[[nota]]
+id = "distribuidos-092"
+tema = "consenso"
+p = '''¿Tolera el Paxos básico procesos bizantinos?'''
+r = '''No, solo caídas: con \(2f+1\) nodos soporta \(f\). Para fallos bizantinos hay variantes como PBFT, que necesita \(3f+1\).'''
+fuente = "CO"
+pag = 80
+cita = '''Byzantine Paxos: permite llegar a consensos aunque haya f procesos'''
+ampliar = '''<a href="https://courses.cs.washington.edu/courses/cse452/18sp/BFT.pdf">Univ. de Washington: BFT</a>'''
+
+[[nota]]
+id = "distribuidos-093"
+tema = "archivos"
+p = '''En un sistema de archivos distribuido sin estado, ¿por qué <code>leer</code> indica la posición dentro del archivo?'''
+r = '''Para que sea idempotente: repetirla devuelve lo mismo, y el servidor no guarda ningún puntero.'''
+fuente = "AR"
+pag = 7
+cita = '''Debe especificarse la posición dentro del archivo'''
+
+[[nota]]
+id = "distribuidos-094"
+tema = "archivos"
+p = '''En NFS, ¿para qué lleva el identificador de archivo (<i>file handle</i>) un número de generación?'''
+r = '''Para distinguir el archivo original de otro que reutilice su i-nodo después de borrarlo.'''
+fuente = "AR"
+pag = 16
+cita = '''para evitar identificadores iguales'''
+
+[[nota]]
+id = "distribuidos-095"
+tema = "archivos"
+p = '''En NFS, ¿qué diferencia hay entre escribir con <i>write-through</i> y con <i>commit</i>?'''
+r = '''Con write-through el servidor escribe en disco antes de responder. Con commit guarda en caché y escribe cuando el cliente lo pide, normalmente al cerrar.'''
+fuente = "AR"
+pag = 23
+cita = '''Sólo se escriben a disco cuando se recibe una operación commit'''
+
+[[nota]]
+id = "distribuidos-096"
+tema = "archivos"
+p = '''En NFS, ¿cuándo puede usar el cliente un bloque de su caché sin preguntar al servidor?'''
+r = '''Cuando lo validó hace menos tiempo que el intervalo de refresco.'''
+fuente = "AR"
+pag = 26
+cita = '''No requiere acceso al servidor'''
+
+[[nota]]
+id = "distribuidos-097"
+tema = "archivos"
+p = '''¿Guarda el servidor NFS información sobre sus clientes?'''
+r = '''Hasta NFSv3, no: es un protocolo sin estado (<i>stateless</i>). NFSv4 sí guarda estado, como los archivos abiertos y los bloqueos.'''
+fuente = "AR"
+pag = 41
+cita = '''sin estado, no debe mantener información de los clientes'''
+ampliar = '''<a href="https://docs.oracle.com/cd/E18476_01/doc.220/e18478/GUID-8D52DB09-1FD4-4033-9182-843881653B86.htm">Oracle: NFSv3 y NFSv4</a>. Las diapositivas describen NFSv3.'''
+
+[[nota]]
+id = "distribuidos-098"
+tema = "archivos"
+p = '''En AFS, ¿qué promete el servidor con una <i>callback promise</i>?'''
+r = '''Avisar al cliente si otro proceso modifica el archivo que tiene en caché.'''
+fuente = "AR"
+pag = 40
+cita = '''Le garantiza que le avisará si otro proceso modifica el archivo'''
+
+[[nota]]
+id = "distribuidos-099"
+tema = "archivos"
+p = '''En AFS, dos clientes modifican a la vez el mismo archivo. ¿Qué cambios quedan?'''
+r = '''Los del último que haga <code>close</code>.'''
+fuente = "AR"
+pag = 41
+cita = '''sólo persistirán las modificaciones del último que haga close'''
+
+[[nota]]
+id = "distribuidos-100"
+tema = "archivos"
+p = '''En AFS, A y B abren F, B escribe en él y A lo cierra. ¿Ha cambiado F en el servidor?'''
+r = '''No: B escribió en su copia local, que no se envía hasta que B haga <code>close</code>.'''
+fuente = "AR"
+pag = 35
+cita = '''si la copia ha sido actualizada se envía al servidor'''
+examen = '''E22 | Pregunta 4'''
+
+[[nota]]
+id = "distribuidos-101"
+tema = "archivos"
+p = '''¿Cuándo conviene el control de concurrencia optimista y cuándo el pesimista?'''
+r = '''El optimista, cuando hay pocos conflictos: no bloquea y los comprueba al final. El pesimista, cuando son frecuentes: bloquea antes.'''
+fuente = "AR"
+pag = 42
+cita = '''La mayoría de las transacciones se completan sin interferencias'''
+
+[[nota]]
+id = "distribuidos-102"
+tema = "archivos"
+p = '''¿Cómo evita HTTP que un PUT pise los cambios de otro usuario sin bloquear el archivo?'''
+r = '''El cliente envía en <code>If-Match</code> el <code>ETag</code> que leyó. Si el recurso ha cambiado, el servidor rechaza el PUT.'''
+fuente = "AR"
+pag = 44
+cita = '''para comprobar si el archivo ha sido modificado'''
+
+[[nota]]
+id = "distribuidos-103"
+tema = "p2p"
+p = '''¿Qué parte de Napster estaba centralizada?'''
+r = '''El índice que decía qué usuario tenía cada archivo. Los archivos estaban en los equipos de los usuarios.'''
+fuente = "PP"
+pag = 15
+cita = '''Archivos proporcionados por los usuarios y almacenados en sus equipos'''
+examen = '''E14 | Pregunta 7'''
+
+[[nota]]
+id = "distribuidos-104"
+tema = "p2p"
+p = '''En BitTorrent, ¿qué hace el <i>tracker</i>?'''
+r = '''Informa de qué usuarios tienen partes del archivo. La descarga va directamente entre ellos.'''
+fuente = "PP"
+pag = 25
+cita = '''El peer se comunica con el tracker para obtener información'''
+
+[[nota]]
+id = "distribuidos-105"
+tema = "p2p"
+p = '''En BitTorrent, ¿por qué se comparten antes los trozos menos frecuentes (<i>rarest first</i>)?'''
+r = '''Para que no desaparezcan si se desconectan los pocos usuarios que los tienen.'''
+fuente = "PP"
+pag = 29
+cita = '''Cada peer prioriza la compartición de los chunks menos frecuentes'''
+
+[[nota]]
+id = "distribuidos-106"
+tema = "p2p"
+p = '''En BitTorrent, ¿qué problema de <i>tit-for-tat</i> resuelve el <i>optimistic unchoking</i>?'''
+r = '''Que quien acaba de llegar no tiene nada que ofrecer y no recibiría nada. Se reserva ancho de banda para usuarios al azar.'''
+fuente = "PP"
+pag = 29
+cita = '''De esta manera se previene la inanición de peers'''
+
+[[nota]]
+id = "distribuidos-107"
+tema = "p2p"
+p = '''¿Qué identifica un enlace magnético (<i>magnet link</i>)?'''
+r = '''El contenido del archivo, mediante su hash, y no el lugar donde está.'''
+fuente = "PP"
+pag = 30
+cita = '''Identificación de archivo por contenido'''
+
+[[nota]]
+id = "distribuidos-108"
+tema = "p2p"
+p = '''¿Qué ventaja tiene el enrutado superpuesto (<i>routing overlay</i>) frente al de IP para localizar un objeto?'''
+r = '''Un identificador puede llevar a cualquiera de sus réplicas, normalmente la más cercana. Una IP lleva a un solo nodo.'''
+fuente = "PP"
+pag = 41
+cita = '''Enrutado al más cercano'''
+examen = '''E13 | Pregunta 7'''
+
+[[nota]]
+id = "distribuidos-109"
+tema = "p2p"
+p = '''En una tabla hash distribuida (<i>DHT</i>), ¿qué nodo se encarga de una clave?'''
+r = '''Aquel cuyo identificador está más cerca de ella, según la distancia que use la tabla.'''
+fuente = "PP"
+pag = 44
+cita = '''A cada nodo se le da un identificador'''
+
+[[nota]]
+id = "distribuidos-110"
+tema = "p2p"
+p = '''En una DHT, ¿a qué nodos afecta que entre o salga uno?'''
+r = '''Solo a sus vecinos en el espacio de claves.'''
+fuente = "PP"
+pag = 44
+cita = '''Cambia sólo el conjunto de claves propiedad de los nodos'''
+
+[[nota]]
+id = "distribuidos-111"
+tema = "p2p"
+p = '''En Kademlia, ¿a qué distancia están los nodos 10000011 y 11110011?'''
+r = '''A 01110000, es decir, 112: la distancia es el XOR de los identificadores.'''
+fuente = "PP"
+pag = 49
+cita = '''la distancia entre claves es el XOR'''
+examen = '''E13 | Pregunta 7'''
+
+[[nota]]
+id = "distribuidos-112"
+tema = "p2p"
+p = '''¿Cuántos pasos necesita como máximo una búsqueda en una red Kademlia de \(2^n\) nodos?'''
+r = '''\(n\), porque cada paso acierta al menos un bit más.'''
+fuente = "PP"
+pag = 49
+cita = '''Cada iteración de búsqueda está 1 bit más cerca del objetivo'''
+
+[[nota]]
+id = "distribuidos-113"
+tema = "p2p"
+p = '''Enrutado superpuesto con distancia \(|a-b|\). El nodo 10 conoce 7, 15, 20 y 30; el 30 conoce 20, 32, 40 y 50; el 40 conoce 44. ¿A qué nodos se pregunta para localizar el 44 si se empieza por el 10?'''
+r = '''Al 10, al 30 y al 40: cada uno devuelve el nodo más cercano a 44 que conoce.'''
+fuente = "CB"
+pag = 451
+cita = '''takes responsibility for locating nodes and objects'''
+examen = '''E22 | Pregunta 5'''
+
+[[nota]]
+id = "distribuidos-114"
+tema = "replicacion"
+p = '''Un servidor está caído el 10 % del tiempo. ¿Qué disponibilidad dan tres réplicas con fallos independientes?'''
+r = '''\(1 - 0{,}1^3 = 99{,}9\,\%\).'''
+fuente = "RE"
+pag = 5
+cita = '''Si replicamos n veces el servidor'''
+
+[[nota]]
+id = "distribuidos-115"
+tema = "replicacion"
+p = '''¿En qué se diferencian la replicación pasiva y la activa?'''
+r = '''Pasiva: un gestor primario ejecuta las peticiones y actualiza a los respaldos.<br>Activa: todos ejecutan todas las peticiones.'''
+fuente = "RE"
+pag = 21
+cita = '''Todos los gestores de réplicas procesan la petición de manera independiente, pero idéntica'''
+
+[[nota]]
+id = "distribuidos-116"
+tema = "replicacion"
+p = '''¿Por qué necesita la replicación activa una multidifusión con orden total?'''
+r = '''Para que todas las réplicas ejecuten las peticiones en el mismo orden y acaben en el mismo estado.'''
+fuente = "RE"
+pag = 22
+cita = '''utiliza multidifusión fiable y de ordenación total'''
+
+[[nota]]
+id = "distribuidos-117"
+tema = "replicacion"
+p = '''¿En qué se diferencian la linealizabilidad y la consistencia secuencial?'''
+r = '''La linealizabilidad respeta el orden en tiempo real de las operaciones. La secuencial solo respeta el orden de cada cliente.'''
+fuente = "RE"
+pag = 16
+cita = '''el orden de programa que ejecuta cada cliente individual'''
+
+[[nota]]
+id = "distribuidos-118"
+tema = "replicacion"
+p = '''En la arquitectura «cotilla» (<i>gossip</i>), ¿qué se sacrifica para responder rápido?'''
+r = '''La consistencia entre réplicas: un cliente puede ver datos antiguos, pero nunca anteriores a los que ya vio.'''
+fuente = "RE"
+pag = 28
+cita = '''Un cliente puede observar datos antiguos'''
+examen = '''E14 | Pregunta 8'''
+
+[[nota]]
+id = "distribuidos-119"
+tema = "replicacion"
+p = '''Dos réplicas de un contador creciente (<i>G-counter</i>) guardan \((3,0,1)\) y \((2,4,1)\). ¿Cuánto vale el contador al fusionarlas?'''
+r = '''8: el máximo de cada posición da \((3,4,1)\), y se suman.'''
+fuente = "RE"
+pag = 36
+cita = '''El valor del contador es el sumatorio del vector'''
+
+[[nota]]
+id = "distribuidos-120"
+tema = "replicacion"
+p = '''¿Por qué deben cumplir los quórums de lectura y escritura \(r + w \gt n\)?'''
+r = '''Para que toda lectura consulte al menos una copia con la última escritura.'''
+fuente = "RE"
+pag = 47
+cita = '''Hay al menos una copia actualizada en cualquier quórum'''
+
+[[nota]]
+id = "distribuidos-121"
+tema = "replicacion"
+p = '''En un sistema de quórum, ¿por qué se exige también \(w \gt n/2\)?'''
+r = '''Para que dos escrituras compartan siempre alguna copia y no puedan hacerse a la vez por separado.'''
+fuente = "CB"
+pag = 827
+cita = '''two write quora must contain common copies'''
+
+[[nota]]
+id = "distribuidos-122"
+tema = "replicacion"
+p = '''Hay 10 réplicas, muchas lecturas y muy pocas escrituras. ¿Qué quórums convienen?'''
+r = '''Uno de lectura pequeño y otro de escritura grande, como \(r=1\) y \(w=10\): se paga más en lo que ocurre poco.'''
+fuente = "E22"
+pag = 5
+cita = '''yo me inclinaría por un sistema parecido a uno lee'''
+examen = '''E22 | Pregunta 6'''
+
+[[nota]]
+id = "distribuidos-123"
+tema = "replicacion"
+p = '''En el <i>commit</i> de dos fases (<i>2PC</i>), ¿qué pasa si un solo participante vota que no?'''
+r = '''El coordinador ordena a todos deshacer la transacción.'''
+fuente = "RE"
+pag = 53
+cita = '''Si el coordinador recibe al menos un abort'''
+
+[[nota]]
+id = "distribuidos-124"
+tema = "replicacion"
+p = '''¿Por qué se dice que el <i>commit</i> de dos fases (<i>2PC</i>) es bloqueante?'''
+r = '''Porque quien ha votado que sí no puede decidir solo: si cae el coordinador, se queda esperando.'''
+fuente = "CB"
+pag = 752
+cita = '''cannot proceed any further until it gets the outcome of the vote'''
+
+[[nota]]
+id = "distribuidos-125"
+tema = "google-blockchain"
+p = '''En MapReduce, ¿qué hacen <i>map</i> y <i>reduce</i> para contar palabras?'''
+r = '''Map emite el par (palabra, 1) por cada aparición. Reduce suma los pares de cada palabra.'''
+fuente = "GO"
+pag = 51
+cita = '''Se cuenta el nº de pares para cada palabra'''
+
+[[nota]]
+id = "distribuidos-126"
+tema = "google-blockchain"
+p = '''¿Para qué tipo de archivos se diseñó Google File System (GFS)?'''
+r = '''Para archivos muy grandes, que se leen y modifican de forma secuencial.'''
+fuente = "GO"
+pag = 37
+cita = '''Consultas y modificaciones secuenciales, no aleatorias'''
+ampliar = '''<a href="https://cloud.google.com/blog/products/storage-data-transfer/a-peek-behind-colossus-googles-file-system">Google Cloud: Colossus</a>, el sistema que ha sustituido a GFS.'''
+
+[[nota]]
+id = "distribuidos-127"
+tema = "google-blockchain"
+p = '''¿Qué permite un puntero hash que no permite un puntero normal?'''
+r = '''Comprobar si el contenido al que apunta ha cambiado.'''
+fuente = "BL"
+pag = 9
+cita = '''si su contenido ha sido alterado'''
+
+[[nota]]
+id = "distribuidos-128"
+tema = "google-blockchain"
+p = '''¿Por qué Bitcoin no necesita una votación como la de Paxos para validar un bloque?'''
+r = '''Porque cada nodo puede comprobar por sí mismo el hash y las transacciones del bloque.'''
+fuente = "E22"
+pag = 6
+cita = '''el consenso lo da el hash sobre el bloque'''
+examen = '''E22 | Pregunta 7'''
+
+[[nota]]
+id = "distribuidos-129"
+tema = "google-blockchain"
+p = '''¿Cómo dificulta la prueba de trabajo (<i>proof-of-work</i>) el doble gasto?'''
+r = '''Crear bloques cuesta mucho cálculo, y para cambiar un pago habría que rehacer su bloque y los siguientes más rápido que el resto de la red.'''
+fuente = "BL"
+pag = 24
+cita = '''crear nuevos bloques'''
+examen = '''E22 | Pregunta 7'''
+
+[[nota]]
+id = "distribuidos-130"
+tema = "google-blockchain"
+p = '''¿En qué se diferencian <i>proof-of-work</i> y <i>proof-of-stake</i>?'''
+r = '''En la primera se gana el derecho a crear bloques gastando cálculo. En la segunda, depositando dinero, que se pierde en parte si se hace trampa.'''
+fuente = "BL"
+pag = 29
+cita = '''pierde parte de su'''
+ampliar = '''<a href="https://ethereum.org/en/energy-consumption/">ethereum.org</a>. Ethereum usa <i>proof-of-stake</i> desde 2022. Las diapositivas, de 2021, aún lo ponen como ejemplo de <i>proof-of-work</i>.'''
