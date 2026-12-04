@@ -29,7 +29,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] Computadores I+II (90/90)
 - [x] Periféricos (40/40)
 - [x] Sistemas distribuidos (130/130)
-- [ ] Sistemas operativos (70): almost no slides, see the plan
+- [x] Sistemas operativos (67/70): almost no slides, mostly from the summary and solved questions
 - [ ] Administración de sistemas (30)
 - [ ] Bases de datos (150)
 - [ ] Señales y sistemas (80)
@@ -111,3 +111,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | Distribuidos 8-replicacion, p. 40 (teacher's) | Inserting after a deletion at the same position moves back one when n1 > n2 | The position doesn't change |
 | Distribuidos exam 2022, question 3 (student-solved) | P3 sends a NACK because P2 is missing messages | P3 is missing nothing, so it sends no NACK |
 | Distribuidos exam 2022, question 6 (student-solved) | With few writes, R = 9 and W = 5 | Small R and large W, as the teacher's correction says |
+| Operativos T2-Procesos, p. 55 (slides) | Ctrl+C sends SIGTERM | SIGINT |
+| `Resumen SSOOI.docx`, p. 12 (own notes) | A larger `nice` value gives more priority | Less priority |
+| `Preguntas largas.pdf`, p. 2 (student-solved) | `wait` adds one to a semaphore and `signal` subtracts one | The other way round |
+| `Preguntas cortas.pdf`, p. 5, question 39 (student-solved) | The TLB works thanks to the resident set | Thanks to locality |

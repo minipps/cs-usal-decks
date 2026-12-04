@@ -1,0 +1,668 @@
+mazo = "Sistemas::Operativos"
+
+[fuentes]
+T2 = "#APUNTES UNI/2º CURSO/1º CUATRI/SSOO I/T2-Procesos.pdf"
+RS = "#APUNTES UNI/2Segundo/Sistemas Operativos I/Resumen SSOOI.docx"
+QC = "#APUNTES UNI/2º CURSO/1º CUATRI/SSOO I/Preguntas cortas.pdf"
+QL = "#APUNTES UNI/2º CURSO/1º CUATRI/SSOO I/Preguntas largas.pdf"
+E16 = "#APUNTES UNI/2º CURSO/1º CUATRI/SSOO I/Preguntas examen 21.pdf"
+E12 = "#APUNTES UNI/2º CURSO/1º CUATRI/SSOO I/Preguntas Examen SS.OO Ene12.pdf"
+PR = "#APUNTES UNI/3Tercero/Segundo Cuatri/AdSys/Procesos.pdf"
+
+[[nota]]
+id = "operativos-001"
+tema = "procesos"
+p = '''¿En qué se diferencian un programa y un proceso?'''
+r = '''El programa es un archivo con código y datos. El proceso es ese programa en ejecución, con su memoria, sus registros y sus recursos.'''
+fuente = "T2"
+pag = 4
+cita = '''Un proceso es la representación del SO de un programa en ejecución'''
+
+[[nota]]
+id = "operativos-002"
+tema = "procesos"
+p = '''¿Qué guarda el sistema en el bloque de control de un proceso (<i>PCB</i>)?'''
+r = '''Todo lo que necesita para gestionarlo: identificador, usuario, estado, registros guardados, memoria y archivos que usa.'''
+fuente = "T2"
+pag = 62
+cita = '''Es la información asociada con cada proceso'''
+
+[[nota]]
+id = "operativos-003"
+tema = "procesos"
+p = '''¿En qué se diferencian la concurrencia y el paralelismo?'''
+r = '''Concurrentes: los procesos pueden avanzar a la vez, aunque sea turnándose en una CPU.<br>Paralelos: se ejecutan en el mismo instante en varias CPU.'''
+fuente = "T2"
+pag = 7
+cita = '''Si realmente hay varios a la vez es paralelismo'''
+
+[[nota]]
+id = "operativos-004"
+tema = "procesos"
+p = '''¿Por qué aprovecha mejor la CPU un sistema que ejecuta varios procesos a la vez?'''
+r = '''Porque mientras uno espera a un dispositivo, otro puede usar la CPU.'''
+fuente = "T2"
+pag = 6
+cita = '''Aprovechar el tiempo de acceso a dispositivos'''
+
+[[nota]]
+id = "operativos-005"
+tema = "procesos"
+p = '''¿En qué se diferencian un proceso listo (<i>ready</i>) y uno bloqueado (<i>blocked</i>)?'''
+r = '''Al listo solo le falta la CPU. El bloqueado espera un dato o un evento y no podría usarla.'''
+fuente = "T2"
+pag = 10
+cita = '''El proceso está preparado para ejecutarse pero está esperando'''
+
+[[nota]]
+id = "operativos-006"
+tema = "procesos"
+p = '''Termina la lectura de disco por la que esperaba un proceso. ¿A qué estado pasa?'''
+r = '''A listo (<i>ready</i>), no directamente a ejecución.'''
+fuente = "T2"
+pag = 63
+cita = '''el proceso se mueve de la cola del dispositivo a la cola de ready'''
+
+[[nota]]
+id = "operativos-007"
+tema = "procesos"
+p = '''¿Por qué es mejor suspender a disco un proceso bloqueado que uno listo?'''
+r = '''Porque el bloqueado no puede usar la CPU todavía, y el listo sí.'''
+fuente = "QC"
+pag = 6
+cita = '''Porque es preferible pasar a memoria secundaria un proceso que no quiere CPU'''
+
+[[nota]]
+id = "operativos-008"
+tema = "procesos"
+p = '''¿Qué devuelve <code>fork</code> al padre y al hijo?'''
+r = '''Al padre, el PID del hijo. Al hijo, 0.'''
+fuente = "T2"
+pag = 20
+cita = '''Padre recibe el PID del hijo'''
+
+[[nota]]
+id = "operativos-009"
+tema = "procesos"
+p = '''Un programa ejecuta tres <code>fork()</code> seguidos. ¿Cuántos procesos hay al final?'''
+r = '''Ocho, contando el original: cada <code>fork</code> duplica los que hay.'''
+fuente = "T2"
+pag = 30
+cita = '''Cuántos procesos se crean en este fragmento de código'''
+
+[[nota]]
+id = "operativos-010"
+tema = "procesos"
+p = '''Tras un <code>fork</code>, el hijo cambia una variable. ¿La ve cambiada el padre?'''
+r = '''No: el hijo tiene su propia copia de la memoria.'''
+fuente = "T2"
+pag = 20
+cita = '''La memoria del hijo se inicializa con una copia de la memoria del padre'''
+
+[[nota]]
+id = "operativos-011"
+tema = "procesos"
+p = '''¿Por qué <code>fork</code> es rápido en Linux aunque el proceso ocupe mucha memoria?'''
+r = '''Porque padre e hijo comparten las páginas hasta que uno escribe en ellas, y solo entonces se copian (<i>copy-on-write</i>).'''
+fuente = "T2"
+pag = 21
+cita = '''La memoria física es nueva, y contiene una copia de la del padre'''
+ampliar = '''<a href="https://man7.org/linux/man-pages/man2/fork.2.html">fork(2)</a>'''
+
+[[nota]]
+id = "operativos-012"
+tema = "procesos"
+p = '''¿Crea <code>exec</code> un proceso nuevo?'''
+r = '''No: cambia el programa que ejecuta el proceso actual, que conserva su PID.'''
+fuente = "T2"
+pag = 23
+cita = '''Un proceso cambia (muta) su propio ejecutable por otro ejecutable'''
+
+[[nota]]
+id = "operativos-013"
+tema = "procesos"
+p = '''¿Qué llamadas hace un shell para ejecutar <code>ls</code> y esperar a que termine?'''
+r = '''<code>fork</code> para crear un hijo, <code>exec</code> en el hijo para cargar <code>ls</code> y <code>waitpid</code> en el padre.'''
+fuente = "T2"
+pag = 37
+cita = '''El nuevo proceso cambia la imagen, y ejecuta el programa ls'''
+
+[[nota]]
+id = "operativos-014"
+tema = "procesos"
+p = '''¿Qué es un proceso zombi (<i>zombie</i>)?'''
+r = '''Uno que ha terminado, pero cuyo padre aún no ha recogido su código de salida.'''
+fuente = "T2"
+pag = 22
+cita = '''Mientras el padre no la consulta, el PCB no se libera'''
+
+[[nota]]
+id = "operativos-015"
+tema = "procesos"
+p = '''¿Cómo se elimina un proceso zombi si su padre nunca llama a <code>wait</code>?'''
+r = '''Terminando el padre: <code>init</code> adopta al zombi y recoge su código de salida.'''
+fuente = "QC"
+pag = 2
+cita = '''el proceso zombie quedara huérfano'''
+examen = '''E16 | Pregunta 5'''
+ampliar = '''<a href="https://man7.org/linux/man-pages/man2/wait.2.html">wait(2)</a>'''
+
+[[nota]]
+id = "operativos-016"
+tema = "procesos"
+p = '''¿En qué se diferencian <code>SIGINT</code>, <code>SIGTERM</code> y <code>SIGKILL</code>?'''
+r = '''<code>SIGINT</code> la envía Ctrl+C. <code>SIGTERM</code> pide al proceso que termine. <code>SIGKILL</code> lo mata sin que pueda evitarlo.'''
+fuente = "T2"
+pag = 55
+cita = '''Terminar el proceso'''
+ampliar = '''<a href="https://man7.org/linux/man-pages/man7/signal.7.html">signal(7)</a>. La diapositiva asigna Ctrl+C a SIGTERM.'''
+
+[[nota]]
+id = "operativos-017"
+tema = "procesos"
+p = '''Un proceso recibe tres veces la misma señal antes de poder tratarla. ¿Cuántas veces la trata?'''
+r = '''Una: solo se guarda si hay alguna pendiente, no cuántas.'''
+fuente = "T2"
+pag = 52
+cita = '''No es un contador, actúa como un booleano'''
+
+[[nota]]
+id = "operativos-018"
+tema = "procesos"
+p = '''¿Qué puede pasar si una señal llega justo antes de que el proceso ejecute <code>pause()</code>?'''
+r = '''Que el proceso se quede bloqueado para siempre, esperando una señal que ya llegó.'''
+fuente = "T2"
+pag = 57
+cita = '''Hemos de asegurar que el evento llegará'''
+
+[[nota]]
+id = "operativos-019"
+tema = "procesos"
+p = '''¿Qué inconveniente tiene la espera activa (<i>busy waiting</i>)?'''
+r = '''Gasta CPU comprobando una condición, en vez de bloquearse hasta que se cumpla.'''
+fuente = "T2"
+pag = 57
+cita = '''El proceso consume cpu para comprobar si ha llegado o no'''
+
+[[nota]]
+id = "operativos-020"
+tema = "procesos"
+p = '''¿Qué tiene que hacer el sistema en un cambio de contexto (<i>context switch</i>)?'''
+r = '''Guardar el estado del proceso que deja la CPU y restaurar el del que entra.'''
+fuente = "T2"
+pag = 68
+cita = '''El sistema tiene que salvar el estado del proceso que deja la cpu'''
+
+[[nota]]
+id = "operativos-021"
+tema = "hilos"
+p = '''¿Qué comparten los hilos (<i>threads</i>) de un proceso y qué tiene cada uno?'''
+r = '''Comparten la memoria y los archivos abiertos. Cada uno tiene su pila, sus registros y su contador de programa.'''
+fuente = "RS"
+pag = 6
+cita = '''Un hilo es una unidad de ejecución dentro del propio proceso'''
+ampliar = '''<a href="https://none.cs.umass.edu/~shenoy/courses/fall12/lectures/notes/Lec06_notes.pdf">Univ. de Massachusetts: hilos</a>'''
+
+[[nota]]
+id = "operativos-022"
+tema = "hilos"
+p = '''Para hacer varias tareas a la vez, ¿cuándo convienen hilos y cuándo procesos?'''
+r = '''Hilos, si importa la velocidad: cambiar de uno a otro cuesta menos. Procesos, si importa el aislamiento: un fallo no corrompe la memoria de los demás.'''
+fuente = "QC"
+pag = 1
+cita = '''Depende de si lo que queremos es más seguridad o más eficiencia'''
+examen = '''E16 | Preguntas 12 y 13'''
+ampliar = '''<a href="https://none.cs.umass.edu/~shenoy/courses/fall12/lectures/notes/Lec06_notes.pdf">Univ. de Massachusetts: hilos</a>'''
+
+[[nota]]
+id = "operativos-023"
+tema = "hilos"
+p = '''Si un hilo se bloquea en una lectura, ¿se bloquea todo su proceso?'''
+r = '''Con hilos del núcleo, no. Con hilos de usuario, sí, porque el núcleo solo ve el proceso.'''
+fuente = "E16"
+pag = 2
+cita = '''Si un hilo se queda bloqueado'''
+examen = '''E16 | Pregunta 11'''
+ampliar = '''<a href="https://www.cs.unc.edu/~porter/courses/cse306/s16/slides/03.Threads.pdf">Univ. de Carolina del Norte: hilos</a>'''
+
+[[nota]]
+id = "operativos-024"
+tema = "planificacion"
+p = '''¿En qué se diferencian una planificación apropiativa (<i>preemptive</i>) y una no apropiativa?'''
+r = '''La apropiativa puede quitarle la CPU a un proceso. En la no apropiativa, el proceso la conserva hasta que se bloquea o termina.'''
+fuente = "T2"
+pag = 66
+cita = '''La política le quita la cpu al proceso'''
+examen = '''E16 | Pregunta 21'''
+
+[[nota]]
+id = "operativos-025"
+tema = "planificacion"
+p = '''¿Qué evita que un proceso en un bucle infinito acapare la CPU?'''
+r = '''La interrupción de reloj: devuelve el control al sistema operativo cada cierto tiempo.'''
+fuente = "T2"
+pag = 71
+cita = '''ningún proceso monopoliza la CPU'''
+
+[[nota]]
+id = "operativos-026"
+tema = "planificacion"
+p = '''¿Qué problema tiene FCFS (<i>first come, first served</i>) cuando llega antes un proceso largo?'''
+r = '''Todos los cortos que llegan después tienen que esperarlo.'''
+fuente = "RS"
+pag = 9
+cita = '''ya que los procesos largos pueden evitar que procesos cortos se ejecuten'''
+ampliar = '''<a href="https://pages.cs.wisc.edu/~remzi/OSTEP/Educators-Slides/Youjip/Part1.Virtualization/pdf/07.Scheduling_Introduction.pdf">OSTEP: planificación</a>, donde se llama <i>convoy effect</i>.'''
+
+[[nota]]
+id = "operativos-027"
+tema = "planificacion"
+p = '''En <i>round robin</i>, ¿qué pasa si el cuanto (<i>quantum</i>) es demasiado grande? ¿Y si es demasiado pequeño?'''
+r = '''Grande: se comporta como FCFS.<br>Pequeño: se pierde mucho tiempo en cambios de contexto.'''
+fuente = "T2"
+pag = 73
+cita = '''se comporta como en orden secuencial'''
+
+[[nota]]
+id = "operativos-028"
+tema = "planificacion"
+p = '''En <i>round robin</i> hay 5 procesos listos y un cuanto de 20 ms. ¿Cuánto espera como máximo un proceso entre dos turnos?'''
+r = '''\((5-1) \cdot 20 = 80\) ms.'''
+fuente = "T2"
+pag = 73
+cita = '''Ningún proceso espera más de'''
+
+[[nota]]
+id = "operativos-029"
+tema = "planificacion"
+p = '''¿En qué se diferencian SPN y SRT?'''
+r = '''SPN (<i>shortest process next</i>) elige el más corto y lo deja terminar. SRT (<i>shortest remaining time</i>) lo interrumpe si llega otro al que le quede menos.'''
+fuente = "RS"
+pag = 10
+cita = '''Es una versión apropiativa del SPN'''
+ampliar = '''<a href="https://pages.cs.wisc.edu/~remzi/OSTEP/Educators-Slides/Youjip/Part1.Virtualization/pdf/07.Scheduling_Introduction.pdf">OSTEP: planificación</a>, donde se llaman SJF y STCF.'''
+
+[[nota]]
+id = "operativos-030"
+tema = "planificacion"
+p = '''¿Qué dos problemas tiene elegir siempre el proceso más corto?'''
+r = '''Hay que estimar cuánto durará cada uno, y los largos pueden no ejecutarse nunca (inanición, <i>starvation</i>).'''
+fuente = "RS"
+pag = 10
+cita = '''cuánto tardará cada proceso, y además los procesos largos'''
+examen = '''E12 | Pregunta 17'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Highest_response_ratio_next">Wikipedia: HRRN</a>'''
+
+[[nota]]
+id = "operativos-031"
+tema = "planificacion"
+p = '''Planificación HRRN: A ha esperado 9 s y necesita 3 s; B ha esperado 4 s y necesita 2 s. ¿Cuál se ejecuta?'''
+r = '''A: su tasa es \(\frac{9+3}{3} = 4\), y la de B, \(\frac{4+2}{2} = 3\).'''
+fuente = "RS"
+pag = 10
+cita = '''Pasará a ejecución el proceso con mayor RR'''
+examen = '''E16 | Pregunta 8'''
+ampliar = '''<a href="https://www.student.cs.uwaterloo.ca/~cs350/F07/notes/sched.pdf">Univ. de Waterloo: planificación</a>'''
+
+[[nota]]
+id = "operativos-032"
+tema = "planificacion"
+p = '''¿Por qué HRRN (<i>highest response ratio next</i>) no deja sin ejecutar a los procesos largos?'''
+r = '''Porque la tasa de un proceso crece mientras espera, hasta ser la mayor.'''
+fuente = "RS"
+pag = 10
+cita = '''se consigue no causar inanición a los procesos largos'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Highest_response_ratio_next">Wikipedia: HRRN</a>'''
+
+[[nota]]
+id = "operativos-033"
+tema = "planificacion"
+p = '''¿Qué ventaja tiene la planificación con realimentación (<i>feedback</i>) frente a SPN, SRT y HRRN?'''
+r = '''No hay que estimar la duración de los procesos: baja la prioridad de los que van gastando CPU.'''
+fuente = "RS"
+pag = 11
+cita = '''no necesitar hacer cálculos ni estimaciones'''
+examen = '''E12 | Pregunta 17'''
+ampliar = '''<a href="https://www.student.cs.uwaterloo.ca/~cs350/F07/notes/sched.pdf">Univ. de Waterloo: planificación</a>'''
+
+[[nota]]
+id = "operativos-034"
+tema = "planificacion"
+p = '''¿Qué es el envejecimiento (<i>aging</i>) en planificación?'''
+r = '''Subir la prioridad de un proceso cuanto más espera, para evitar la inanición.'''
+fuente = "QL"
+pag = 1
+cita = '''cuanto más tiempo un proceso tiene que esperar'''
+tags = ["sin-contrastar"]
+
+[[nota]]
+id = "operativos-035"
+tema = "planificacion"
+p = '''En Unix, ¿tiene más prioridad un proceso con <code>nice</code> 10 o con <code>nice</code> −5?'''
+r = '''El de −5: cuanto menor es el valor, más prioridad.'''
+fuente = "PR"
+pag = 11
+cita = '''Los niveles negativos'''
+
+[[nota]]
+id = "operativos-036"
+tema = "planificacion"
+p = '''¿Puede un usuario normal subir la prioridad de su proceso con <code>nice</code>?'''
+r = '''No: solo puede bajarla. Los valores negativos están reservados a <code>root</code>.'''
+fuente = "PR"
+pag = 11
+cita = '''puede utilizar estos niveles negativos'''
+examen = '''QC | Pregunta 15'''
+
+[[nota]]
+id = "operativos-037"
+tema = "planificacion"
+p = '''¿Cómo reparte Linux la CPU entre los procesos normales?'''
+r = '''Con EEVDF: da a cada uno una parte justa y, entre los que han recibido menos de la suya, elige el de plazo virtual más próximo.'''
+fuente = "RS"
+pag = 12
+cita = '''SCHED_OTHER: Otros hilos'''
+ampliar = '''<a href="https://docs.kernel.org/scheduler/sched-eevdf.html">Documentación del núcleo: EEVDF</a>. Empezó a sustituir a CFS en Linux 6.6.'''
+
+[[nota]]
+id = "operativos-038"
+tema = "planificacion"
+p = '''Tres tareas periódicas usan 4 ms de cada 10, 5 de cada 20 y 10 de cada 40. ¿Caben en una CPU?'''
+r = '''Sí: ocupan \(0{,}4 + 0{,}25 + 0{,}25 = 0{,}9\) de la CPU. Si la suma pasara de 1, sería imposible.'''
+fuente = "QC"
+pag = 2
+cita = '''Si la suma es mayor que la unidad'''
+
+[[nota]]
+id = "operativos-039"
+tema = "concurrencia"
+p = '''¿Qué es una sección crítica (<i>critical section</i>)?'''
+r = '''Una parte del código que usa un recurso compartido y que no deben ejecutar dos procesos a la vez.'''
+fuente = "QC"
+pag = 4
+cita = '''Es un segmento de codigo que puede ser ejecutado por un'''
+ampliar = '''<a href="https://courses.grainger.illinois.edu/cs241/fa2011/lectures/14-Semaphores.pdf">Univ. de Illinois: semáforos</a>'''
+
+[[nota]]
+id = "operativos-040"
+tema = "concurrencia"
+p = '''¿Por qué deshabilitar las interrupciones no garantiza la exclusión mutua con varias CPU?'''
+r = '''Porque solo afecta a la CPU que lo hace. Las demás siguen ejecutándose y pueden entrar en la sección crítica.'''
+fuente = "QC"
+pag = 3
+cita = '''No funciona con multiprocesadores'''
+examen = '''E12 | Pregunta 13'''
+ampliar = '''<a href="https://www.cs.ucr.edu/~heng/teaching/cs153-fall18/lec06.pdf">Univ. de California, Riverside: sincronización</a>'''
+
+[[nota]]
+id = "operativos-041"
+tema = "concurrencia"
+p = '''¿Qué hacen <code>wait</code> y <code>signal</code> sobre un semáforo?'''
+r = '''<code>wait</code> resta uno, y bloquea al proceso si no quedaban unidades. <code>signal</code> suma uno y despierta a un proceso que espere.'''
+fuente = "QC"
+pag = 3
+cita = '''accede y decrementa el valor del semaforo con la operacion wait'''
+ampliar = '''<a href="https://courses.grainger.illinois.edu/cs241/fa2011/lectures/14-Semaphores.pdf">Univ. de Illinois: semáforos</a>'''
+
+[[nota]]
+id = "operativos-042"
+tema = "concurrencia"
+p = '''¿Por qué deben ser atómicas las operaciones de un semáforo?'''
+r = '''Porque si dos procesos leen el valor antes de que ninguno lo cambie, los dos pueden entrar en la sección crítica.'''
+fuente = "QL"
+pag = 2
+cita = '''Es necesario que sean operaciones atómicas'''
+ampliar = '''<a href="https://courses.grainger.illinois.edu/cs241/fa2011/lectures/14-Semaphores.pdf">Univ. de Illinois: semáforos</a>'''
+
+[[nota]]
+id = "operativos-043"
+tema = "concurrencia"
+p = '''¿Con qué valor se inicializa un semáforo para que usen un recurso hasta 3 procesos a la vez?'''
+r = '''Con 3.'''
+fuente = "QC"
+pag = 3
+cita = '''que es el numero maximo de procesos que podran acceder a el'''
+
+[[nota]]
+id = "operativos-044"
+tema = "concurrencia"
+p = '''En la cena de los filósofos, ¿cómo se llega a un interbloqueo (<i>deadlock</i>)?'''
+r = '''Si todos cogen a la vez el tenedor de un lado, cada uno espera para siempre el que tiene su vecino.'''
+fuente = "QL"
+pag = 3
+cita = '''Algoritmo de los filósofos'''
+examen = '''E12 | Pregunta 9'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Dining_philosophers_problem">Wikipedia: la cena de los filósofos</a>'''
+
+[[nota]]
+id = "operativos-045"
+tema = "concurrencia"
+p = '''¿Qué cuatro condiciones hacen falta para un interbloqueo (<i>deadlock</i>)?'''
+r = '''Exclusión mutua, retención y espera, no expropiación y espera circular.'''
+fuente = "E12"
+pag = 2
+cita = '''espera circular, retención y espera y no expropiación'''
+ampliar = '''<a href="https://www.cs.uic.edu/~jbell/CourseNotes/OperatingSystems/7_Deadlocks">Univ. de Illinois en Chicago: interbloqueos</a>'''
+
+[[nota]]
+id = "operativos-046"
+tema = "concurrencia"
+p = '''¿Cómo evita los interbloqueos pedir siempre los recursos en un mismo orden?'''
+r = '''Impide la espera circular: nadie espera un recurso anterior a los que ya tiene.'''
+fuente = "E12"
+pag = 2
+cita = '''espera circular'''
+ampliar = '''<a href="https://www.cs.uic.edu/~jbell/CourseNotes/OperatingSystems/7_Deadlocks">Univ. de Illinois en Chicago: interbloqueos</a>'''
+
+[[nota]]
+id = "operativos-047"
+tema = "concurrencia"
+p = '''En el algoritmo del banquero, ¿cuándo es seguro un estado?'''
+r = '''Cuando hay un orden en que todos los procesos pueden terminar aunque pidan su máximo de recursos.'''
+fuente = "QL"
+pag = 3
+cita = '''Existe al menos una secuencia segura'''
+ampliar = '''<a href="https://www.cs.uic.edu/~jbell/CourseNotes/OperatingSystems/7_Deadlocks">Univ. de Illinois en Chicago: interbloqueos</a>'''
+
+[[nota]]
+id = "operativos-048"
+tema = "concurrencia"
+p = '''¿Lleva siempre a un interbloqueo un estado inseguro?'''
+r = '''No: solo es posible. Los procesos pueden no llegar a pedir su máximo.'''
+fuente = "QL"
+pag = 3
+cita = '''consiste en mantener al sistema en un estado seguro'''
+ampliar = '''<a href="https://www.cs.uic.edu/~jbell/CourseNotes/OperatingSystems/7_Deadlocks">Univ. de Illinois en Chicago: interbloqueos</a>'''
+
+[[nota]]
+id = "operativos-049"
+tema = "memoria"
+p = '''¿En qué se diferencian la fragmentación interna y la externa?'''
+r = '''Interna: sobra espacio dentro de un bloque asignado.<br>Externa: hay memoria libre, pero en trozos separados demasiado pequeños.'''
+fuente = "RS"
+pag = 15
+cita = '''algunas particiones son demasiado pequeñas para cualquier proceso'''
+ampliar = '''<a href="https://www.cs.umd.edu/users/shankar/412-Notes/os-virtualmemory-slides.pdf">Univ. de Maryland: memoria virtual</a>'''
+
+[[nota]]
+id = "operativos-050"
+tema = "memoria"
+p = '''¿Para qué sirve la compactación (<i>compaction</i>) de la memoria, y qué inconveniente tiene?'''
+r = '''Junta los huecos libres moviendo los bloques ocupados. Es lenta.'''
+fuente = "RS"
+pag = 15
+cita = '''pero es un proceso muy costoso de tiempo de ejecución'''
+examen = '''E16 | Pregunta 17'''
+ampliar = '''<a href="https://www.cs.umd.edu/users/shankar/412-Notes/os-virtualmemory-slides.pdf">Univ. de Maryland: memoria virtual</a>'''
+
+[[nota]]
+id = "operativos-051"
+tema = "memoria"
+p = '''¿Qué tipo de fragmentación tiene la paginación?'''
+r = '''Solo interna: la última página de un proceso puede quedar medio vacía.'''
+fuente = "RS"
+pag = 16
+cita = '''dividir la memoria lógica de un proceso en fragmentos de igual tamaño'''
+examen = '''E16 | Pregunta 16'''
+ampliar = '''<a href="https://www.cs.unc.edu/~porter/courses/comp530/f24/slides/paging.pdf">Univ. de Carolina del Norte: paginación</a>'''
+
+[[nota]]
+id = "operativos-052"
+tema = "memoria"
+p = '''Páginas de 2048 bytes; la página 2 está en el marco 4. ¿Qué dirección física tiene la dirección lógica 5000?'''
+r = '''9096. Es la página 2 (\(2 \cdot 2048 = 4096\)), desplazamiento 904, y \(4 \cdot 2048 + 904 = 9096\).'''
+fuente = "RS"
+pag = 16
+cita = '''tabla con la correspondencia de sus páginas con los marcos'''
+examen = '''E12 | Pregunta 16'''
+
+[[nota]]
+id = "operativos-053"
+tema = "memoria"
+p = '''Un segmento empieza en 4000 y mide 1000 bytes. ¿Qué pasa al acceder a su desplazamiento 1200?'''
+r = '''Hay un error de acceso, porque supera la longitud del segmento.'''
+fuente = "RS"
+pag = 16
+cita = '''información sobre la longitud e inicio de cada uno'''
+examen = '''E16 | Pregunta 18'''
+ampliar = '''<a href="https://www.cs.umd.edu/users/shankar/412-Notes/os-virtualmemory-slides.pdf">Univ. de Maryland: memoria virtual</a>'''
+
+[[nota]]
+id = "operativos-054"
+tema = "memoria"
+p = '''¿Para qué sirve la TLB (<i>translation lookaside buffer</i>)?'''
+r = '''Guarda las traducciones recientes de página a marco, para no leer la tabla de páginas en cada acceso.'''
+fuente = "QC"
+pag = 4
+cita = '''Es una memoria cache que se utiliza para obtener la traduccion rapida'''
+ampliar = '''<a href="https://www.cs.unc.edu/~porter/courses/comp530/f24/slides/paging.pdf">Univ. de Carolina del Norte: paginación</a>'''
+
+[[nota]]
+id = "operativos-055"
+tema = "memoria"
+p = '''Con tablas de páginas de dos niveles, ¿cuántos accesos a memoria requiere leer un dato si acierta la TLB? ¿Y si falla?'''
+r = '''Uno si acierta. Tres si falla: dos a las tablas y uno al dato.'''
+fuente = "QC"
+pag = 5
+cita = '''Si hay acierto de TLB solo se accede una vez a memoria'''
+examen = '''QC | Pregunta 36'''
+
+[[nota]]
+id = "operativos-056"
+tema = "memoria"
+p = '''¿Qué es un fallo de página (<i>page fault</i>)?'''
+r = '''El acceso a una página que no está en memoria principal. El sistema operativo la carga y repite la instrucción.'''
+fuente = "RS"
+pag = 18
+cita = '''Se dice que se ha producido un fallo de página cuando'''
+ampliar = '''<a href="https://www.cs.umd.edu/users/shankar/412-Notes/os-virtualmemory-slides.pdf">Univ. de Maryland: memoria virtual</a>'''
+
+[[nota]]
+id = "operativos-057"
+tema = "memoria"
+p = '''Al reemplazar una página, ¿para qué sirve el bit de modificación (<i>dirty bit</i>)?'''
+r = '''Si vale 0, no hace falta copiarla al disco.'''
+fuente = "RS"
+pag = 19
+cita = '''si no fue modificada no hace falta volver a copiarla a memoria secundaria'''
+ampliar = '''<a href="https://pages.cs.wisc.edu/~remzi/OSTEP/Educators-Slides/Youjip/Part1.Virtualization/pdf/22.Swapping_Policies.pdf">OSTEP: reemplazo de páginas</a>'''
+
+[[nota]]
+id = "operativos-058"
+tema = "memoria"
+p = '''Con 3 marcos vacíos se accede a las páginas 1, 2, 3, 1 y 4. ¿Qué página sale con FIFO y cuál con LRU?'''
+r = '''FIFO, la 1: es la que lleva más tiempo cargada.<br>LRU, la 2: es la que lleva más tiempo sin usarse.'''
+fuente = "RS"
+pag = 19
+cita = '''Se reemplaza la página que ha permanecido sin usarse el mayor tiempo'''
+
+[[nota]]
+id = "operativos-059"
+tema = "memoria"
+p = '''¿Por qué no se puede implementar el reemplazo óptimo de páginas?'''
+r = '''Porque exige saber qué página tardará más en volver a usarse.'''
+fuente = "RS"
+pag = 19
+cita = '''Es el óptimo teórico, pero requiere saber el futuro'''
+
+[[nota]]
+id = "operativos-060"
+tema = "memoria"
+p = '''¿Qué es la anomalía de Belady?'''
+r = '''Que con FIFO, dar más marcos a un proceso puede aumentar sus fallos de página.'''
+fuente = "QC"
+pag = 5
+cita = '''es posible tener mas fallos de pagina al aumentar el número de marcos'''
+ampliar = '''<a href="https://pages.cs.wisc.edu/~remzi/OSTEP/Educators-Slides/Youjip/Part1.Virtualization/pdf/22.Swapping_Policies.pdf">OSTEP: reemplazo de páginas</a>'''
+
+[[nota]]
+id = "operativos-061"
+tema = "memoria"
+p = '''En el algoritmo de segunda oportunidad, ¿qué pasa si la página elegida tiene el bit de referencia a 1?'''
+r = '''Se pone a 0, la página se salva y se mira la siguiente.'''
+fuente = "RS"
+pag = 20
+cita = '''en cuyo caso se pondrá a cero y se pasará a la siguiente víctima'''
+ampliar = '''<a href="https://pages.cs.wisc.edu/~remzi/OSTEP/Educators-Slides/Youjip/Part1.Virtualization/pdf/22.Swapping_Policies.pdf">OSTEP: reemplazo de páginas</a>, donde se llama algoritmo del reloj.'''
+
+[[nota]]
+id = "operativos-062"
+tema = "memoria"
+p = '''¿Qué es la hiperpaginación (<i>thrashing</i>)?'''
+r = '''Que los procesos necesitan más memoria de la que hay, y el sistema pasa casi todo el tiempo moviendo páginas.'''
+fuente = "RS"
+pag = 22
+cita = '''Consiste en evitar la hiperpaginación'''
+ampliar = '''<a href="https://pages.cs.wisc.edu/~remzi/OSTEP/Educators-Slides/Youjip/Part1.Virtualization/pdf/22.Swapping_Policies.pdf">OSTEP: reemplazo de páginas</a>'''
+
+[[nota]]
+id = "operativos-063"
+tema = "memoria"
+p = '''¿Qué dice el criterio L = S de Denning?'''
+r = '''Que debe haber tantos procesos en memoria como para que el tiempo medio entre fallos de página iguale al de atender uno.'''
+fuente = "QL"
+pag = 3
+cita = '''el tiempo medio entre fallos de página sea del mismo orden'''
+examen = '''E12 | Pregunta 18'''
+tags = ["sin-contrastar"]
+
+[[nota]]
+id = "operativos-064"
+tema = "otros"
+p = '''¿Para qué tiene una CPU modo usuario y modo supervisor (<i>kernel mode</i>)?'''
+r = '''Para que solo el sistema operativo pueda ejecutar instrucciones delicadas, como las de E/S.'''
+fuente = "QL"
+pag = 1
+cita = '''Desde el modo usuario no se pueden efectuar operaciones de E/S'''
+tags = ["sin-contrastar"]
+
+[[nota]]
+id = "operativos-065"
+tema = "otros"
+p = '''Se borra un archivo al que apunta un enlace simbólico (<i>symbolic link</i>). ¿Qué pasa con el enlace?'''
+r = '''Sigue existiendo, pero roto: guarda la ruta de un archivo que ya no está.'''
+fuente = "QL"
+pag = 4
+cita = '''en el enlace blando existe la ruta del fichero original'''
+ampliar = '''<a href="https://man7.org/linux/man-pages/man7/symlink.7.html">symlink(7)</a>'''
+
+[[nota]]
+id = "operativos-066"
+tema = "otros"
+p = '''¿En qué se diferencian la paravirtualización y la virtualización nativa?'''
+r = '''La paravirtualización exige modificar el sistema operativo invitado. La nativa lo ejecuta sin cambios.'''
+fuente = "RS"
+pag = 26
+cita = '''hay que modificar el sistema operativo para realizar esto'''
+examen = '''E16 | Pregunta 10'''
+ampliar = '''<a href="https://www.techtarget.com/searchitoperations/definition/paravirtualization">TechTarget: paravirtualización</a>'''
+
+[[nota]]
+id = "operativos-067"
+tema = "otros"
+p = '''¿Es la máquina virtual de Java de proceso o de sistema?'''
+r = '''De proceso: ejecuta un programa, no un sistema operativo completo.'''
+fuente = "RS"
+pag = 24
+cita = '''La máquina virtual de Java (JVM), que ejecuta el bytecode compilado'''
+examen = '''E16 | Pregunta 9'''
