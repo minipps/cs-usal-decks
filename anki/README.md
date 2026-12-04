@@ -23,7 +23,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
   - Cards use the current editions: PMBOK 8 (2025), ISO 9001:2026, ISO/IEC 25010:2023
 - [x] IPO (40/40)
 - [x] Estructuras de datos y algoritmos (137/150)
-- [ ] Redes I+II (140)
+- [x] Redes I+II (136/140)
 - [ ] Seguridad (110)
 - [ ] Arquitectura (120)
 - [ ] Computadores I+II (90)

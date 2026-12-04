@@ -1,0 +1,1264 @@
+mazo = "Redes y seguridad::Redes"
+
+[fuentes]
+RI = "#APUNTES UNI/3Tercero/Primer Cuatri/RedesI/RedesI.pdf"
+RII = "#APUNTES UNI/3Tercero/Segundo Cuatri/RedesII/RedesII.pdf"
+E18 = "#APUNTES UNI/3Tercero/Primer Cuatri/RedesI/Examenes/Test/2018 Febrero/Test 2018 Febrero (resuelto).docx"
+E21 = "#APUNTES UNI/Tercero/RedesI/Examenes/Test/2021 Enero/TestRedes.docx"
+EII = "Examenes/Redes de Computadores II/Test.docx"
+
+[[nota]]
+id = "redes-001"
+tema = "modelo-osi"
+p = '''¿Cuáles son las siete capas del modelo OSI, de abajo arriba?'''
+r = '''Física, enlace, red, transporte, sesión, presentación y aplicación.'''
+fuente = "RI"
+pag = 19
+cita = '''Arquitectura en una estratificación de 7 niveles'''
+
+[[nota]]
+id = "redes-002"
+tema = "modelo-osi"
+p = '''¿En qué se diferencian un servicio y un protocolo?'''
+r = '''El servicio es lo que una capa ofrece a la de encima. El protocolo son las reglas con las que habla con la misma capa de otra máquina.'''
+fuente = "RI"
+pag = 25
+cita = '''El servicio define que operaciones puede ejecutar el nivel'''
+
+[[nota]]
+id = "redes-003"
+tema = "modelo-osi"
+p = '''¿Cómo pide una capa los servicios de la que tiene debajo?'''
+r = '''Con primitivas (<i>primitives</i>), que son operaciones elementales.'''
+fuente = "RI"
+pag = 26
+cita = '''Las primitivas son funciones elementales que se utilizan por las entidades'''
+examen = '''E18 | Pregunta 16'''
+
+[[nota]]
+id = "redes-004"
+tema = "modelo-osi"
+p = '''¿Qué pasa con las cabeceras cuando un mensaje sube por las capas del receptor?'''
+r = '''Cada capa quita la suya. En el emisor, cada capa la añade.'''
+fuente = "RI"
+pag = 29
+cita = '''Reducción de una PDU'''
+examen = '''E21 | Pregunta 22'''
+
+[[nota]]
+id = "redes-005"
+tema = "modelo-osi"
+p = '''¿Cómo se llaman las unidades de datos de TCP, IP y la capa de enlace?'''
+r = '''Segmento, datagrama y trama (<i>frame</i>).'''
+fuente = "RI"
+pag = 32
+cita = '''Trama de nivel de'''
+
+[[nota]]
+id = "redes-006"
+tema = "modelo-osi"
+p = '''¿Qué capa OSI lleva los datos de un proceso a otro, y cuál de una máquina a otra por la red?'''
+r = '''De proceso a proceso, la de transporte. De máquina a máquina, la de red.'''
+fuente = "RI"
+pag = 24
+cita = '''Ofrecer un sistema de transferencia de datos fiable y homogéneo entre dos'''
+
+[[nota]]
+id = "redes-007"
+tema = "modelo-osi"
+p = '''¿Por qué triunfó TCP/IP sobre OSI?'''
+r = '''Porque sus productos salieron antes, estaban más probados y a menudo eran gratis.'''
+fuente = "RI"
+pag = 34
+cita = '''En TCP/IP los productos aparecían rápido'''
+
+[[nota]]
+id = "redes-008"
+tema = "enlace"
+p = '''¿Qué problema resuelve el control de flujo (<i>flow control</i>)?'''
+r = '''Que el emisor no sature al receptor.'''
+fuente = "RI"
+pag = 43
+cita = '''El flujo de datos no debe desbordar al receptor'''
+
+[[nota]]
+id = "redes-009"
+tema = "enlace"
+p = '''¿Para qué sirve el bit insertado (<i>bit stuffing</i>) de HDLC?'''
+r = '''Para que los datos no se confundan con la marca 01111110. Se añade un 0 tras cada cinco unos.'''
+fuente = "RI"
+pag = 58
+cita = '''En la parte de información cada 5 unos se inserta un 0'''
+
+[[nota]]
+id = "redes-010"
+tema = "enlace"
+p = '''¿Cómo se envía 01111110 como dato en HDLC?'''
+r = '''011111010, con un 0 añadido tras los cinco unos.'''
+fuente = "RI"
+pag = 58
+cita = '''En la parte de información cada 5 unos se inserta un 0'''
+
+[[nota]]
+id = "redes-011"
+tema = "enlace"
+p = '''¿Qué añade el emisor a una trama para detectar errores con CRC?'''
+r = '''El resto de dividir los datos entre un polinomio acordado.'''
+fuente = "RI"
+pag = 42
+cita = '''Se define un polinomio divisor G(x), también conocido como'''
+
+[[nota]]
+id = "redes-012"
+tema = "enlace"
+p = '''¿Qué CRC lleva el mensaje 1101 con el generador 1011?'''
+r = '''001, el resto de dividir 1101000 entre 1011.'''
+fuente = "RI"
+pag = 42
+cita = '''Se define un polinomio divisor G(x), también conocido como'''
+
+[[nota]]
+id = "redes-013"
+tema = "enlace"
+p = '''¿Por qué necesita un temporizador (<i>timeout</i>) el método de parada y espera?'''
+r = '''Porque la confirmación puede perderse, y el emisor esperaría para siempre.'''
+fuente = "RI"
+pag = 43
+cita = '''Para prever que el reconocimiento se pierda en la línea'''
+
+[[nota]]
+id = "redes-014"
+tema = "enlace"
+p = '''¿Por qué hay que numerar las tramas en parada y espera?'''
+r = '''Para que el receptor detecte las repetidas cuando se pierde una confirmación.'''
+fuente = "RI"
+pag = 43
+cita = '''Para evitar que el receptor pueda recibir tramas duplicadas'''
+
+[[nota]]
+id = "redes-015"
+tema = "enlace"
+p = '''Una trama tarda 10 ms en enviarse y su confirmación llega a los 50 ms de empezar. ¿Qué eficiencia tiene parada y espera?'''
+r = '''10/50 = 20 %.'''
+fuente = "RI"
+pag = 44
+cita = '''La eficiencia de un enlace es la proporción entre el tiempo'''
+
+[[nota]]
+id = "redes-016"
+tema = "enlace"
+p = '''¿Qué mejora la ventana deslizante (<i>sliding window</i>) frente a parada y espera?'''
+r = '''Permite enviar varias tramas sin esperar la confirmación de cada una.'''
+fuente = "RI"
+pag = 45
+cita = '''Se envían un cierto número de tramas sin esperar su asentimiento'''
+
+[[nota]]
+id = "redes-017"
+tema = "enlace"
+p = '''¿Qué tamaño de ventana aprovecha al máximo un enlace?'''
+r = '''\(W = \dfrac{2\tau v}{t} + 1\), con \(\tau\) el tiempo de propagación, \(v\) la velocidad y \(t\) el tamaño de trama.'''
+fuente = "RI"
+pag = 46
+cita = '''La ventana mínima para 100% de ocupación es la que'''
+
+[[nota]]
+id = "redes-018"
+tema = "enlace"
+p = '''Con tramas numeradas del 0 al 7, ¿cuál es la ventana máxima en vuelta atrás N?'''
+r = '''7. Con 8, el receptor no distinguiría tramas nuevas de repetidas.'''
+fuente = "RI"
+pag = 47
+cita = '''Para evitar confundir la confirmación de una trama con la petición de'''
+examen = '''E21 | Pregunta 23'''
+
+[[nota]]
+id = "redes-019"
+tema = "enlace"
+p = '''El receptor ha recibido bien las tramas 4, 5 y 6. ¿Qué número lleva su confirmación?'''
+r = '''7, el de la trama que espera.'''
+fuente = "RI"
+pag = 46
+cita = '''Los ACKs incluyen el número de la próxima trama esperada'''
+examen = '''E18 | Pregunta 4'''
+
+[[nota]]
+id = "redes-020"
+tema = "enlace"
+p = '''¿En qué se diferencian vuelta atrás N (<i>go-back-N</i>) y la retransmisión selectiva?'''
+r = '''La primera reenvía la trama errónea y todas las posteriores. La selectiva, solo la errónea.'''
+fuente = "RI"
+pag = 48
+cita = '''se retransmiten todos los'''
+
+[[nota]]
+id = "redes-021"
+tema = "enlace"
+p = '''¿Qué coste tiene la retransmisión selectiva para el receptor?'''
+r = '''Necesita memoria para guardar las tramas posteriores hasta que llegue la que falta.'''
+fuente = "RI"
+pag = 49
+cita = '''colocar el i reenviado en su'''
+
+[[nota]]
+id = "redes-022"
+tema = "enlace"
+p = '''¿Qué es <i>piggybacking</i> en un protocolo de enlace?'''
+r = '''Enviar la confirmación dentro de una trama de datos.'''
+fuente = "RI"
+pag = 47
+cita = '''Las confirmaciones se incluyen en las tramas de datos'''
+
+[[nota]]
+id = "redes-023"
+tema = "ethernet"
+p = '''¿En qué dos subcapas se divide el nivel de enlace de una LAN, y qué hace cada una?'''
+r = '''MAC reparte el acceso al medio. LLC da a la capa de red un servicio que no depende del medio.'''
+fuente = "RI"
+pag = 72
+cita = '''Al dividirlo en dos se persigue conseguir que LLC sea independiente de la'''
+
+[[nota]]
+id = "redes-024"
+tema = "ethernet"
+p = '''¿Cómo evita CSMA/CD que las estaciones de una Ethernet se pisen?'''
+r = '''Escuchan antes de transmitir. Si detectan una colisión, paran y reintentan tras un tiempo aleatorio.'''
+fuente = "RI"
+pag = 82
+cita = '''Oír antes de hablar y hablar solo cuando los demás callan'''
+
+[[nota]]
+id = "redes-025"
+tema = "ethernet"
+p = '''¿Por qué una trama Ethernet tiene un tamaño mínimo de 64 bytes?'''
+r = '''Para que el emisor siga transmitiendo si hay una colisión y pueda detectarla.'''
+fuente = "RI"
+pag = 86
+cita = '''Para evitar que una estación complete la emisión de una trama corta'''
+examen = '''E18 | Pregunta 22'''
+
+[[nota]]
+id = "redes-026"
+tema = "ethernet"
+p = '''¿Cuántos datos caben como máximo en una trama Ethernet normal?'''
+r = '''1500 bytes.'''
+fuente = "RI"
+pag = 86
+cita = '''indica cuantos octetos están presentes en el campo de datos'''
+
+[[nota]]
+id = "redes-027"
+tema = "ethernet"
+p = '''¿Qué indica la primera mitad de una dirección MAC?'''
+r = '''El fabricante (OUI).'''
+fuente = "RI"
+pag = 85
+cita = '''Los OUIs los asigna el IEEE a cada fabricante'''
+
+[[nota]]
+id = "redes-028"
+tema = "ethernet"
+p = '''¿Qué dirección MAC usa una trama de difusión (<i>broadcast</i>)?'''
+r = '''FF:FF:FF:FF:FF:FF'''
+fuente = "RI"
+pag = 84
+cita = '''se envía a todas las estaciones de la red y se'''
+
+[[nota]]
+id = "redes-029"
+tema = "ethernet"
+p = '''¿Cómo se sabe si una dirección MAC es de grupo (<i>multicast</i>)?'''
+r = '''Su segundo dígito hexadecimal es impar.'''
+fuente = "RII"
+pag = 63
+cita = '''En Ethernet una dirección es multicast si y solo si el segundo dígito'''
+examen = '''EII | Pregunta 11'''
+
+[[nota]]
+id = "redes-030"
+tema = "ethernet"
+p = '''¿Para qué sirve el campo <i>Ethertype</i> de una trama Ethernet?'''
+r = '''Para saber a qué protocolo entregar los datos, por ejemplo IP o ARP.'''
+fuente = "RI"
+pag = 86
+cita = '''En Ethernet este campo identifica el tipo de trama'''
+
+[[nota]]
+id = "redes-031"
+tema = "ethernet"
+p = '''¿Qué cable se usa normalmente en el cableado horizontal de un edificio, y cuál es su longitud máxima?'''
+r = '''Par trenzado, con 100 m como máximo entre el equipo y la electrónica de red.'''
+fuente = "RI"
+pag = 78
+cita = '''Distancia máxima de 100 metros entre el controlador Ethernet'''
+examen = '''E21 | Pregunta 12'''
+
+[[nota]]
+id = "redes-032"
+tema = "interconexion"
+p = '''¿En qué capa trabajan un <i>hub</i>, un <i>switch</i> y un <i>router</i>?'''
+r = '''En la física, la de enlace y la de red.'''
+fuente = "RI"
+pag = 107
+cita = '''Almacenan y reexpiden paquetes entre redes que no son similares'''
+
+[[nota]]
+id = "redes-033"
+tema = "interconexion"
+p = '''¿Qué diferencia hay entre un <i>hub</i> y un <i>switch</i>?'''
+r = '''El <i>hub</i> repite todo por todos los puertos. El <i>switch</i> lo envía solo por el que hace falta.'''
+fuente = "RI"
+pag = 108
+cita = '''sólo reexpiden aquellas que necesitan llegar al otro'''
+
+[[nota]]
+id = "redes-034"
+tema = "interconexion"
+p = '''¿Separa un <i>switch</i> los dominios de colisión? ¿Y los de difusión?'''
+r = '''Los de colisión, sí. Los de difusión, no: para eso hace falta un <i>router</i> o una VLAN.'''
+fuente = "RI"
+pag = 109
+cita = '''No filtran tramas de difusión'''
+examen = '''E21 | Pregunta 27'''
+
+[[nota]]
+id = "redes-035"
+tema = "interconexion"
+p = '''¿Cómo aprende un <i>switch</i> dónde está cada equipo?'''
+r = '''Anota la MAC de origen de cada trama y el puerto por el que llega.'''
+fuente = "RI"
+pag = 110
+cita = '''Al ver la dirección de origen, pueden decir qué máquina es accesible'''
+
+[[nota]]
+id = "redes-036"
+tema = "interconexion"
+p = '''¿Qué hace un <i>switch</i> si no conoce la MAC de destino?'''
+r = '''Envía la trama por todos los puertos menos por el que llegó (<i>flooding</i>).'''
+fuente = "RI"
+pag = 110
+cita = '''se envía la trama por todos los puertos del'''
+
+[[nota]]
+id = "redes-037"
+tema = "interconexion"
+p = '''¿Por qué un bucle entre <i>switches</i> bloquea la red?'''
+r = '''Porque las tramas de difusión se reenvían sin fin: Ethernet no cuenta los saltos.'''
+fuente = "RI"
+pag = 115
+cita = '''Cuando reenvían una trama la copia es indistinguible del original'''
+
+[[nota]]
+id = "redes-038"
+tema = "interconexion"
+p = '''¿Qué hace el protocolo <i>spanning tree</i>?'''
+r = '''Desactiva algunos puertos para que no haya bucles. Si falla un enlace, los vuelve a usar.'''
+fuente = "RI"
+pag = 116
+cita = '''spanning tree es desactivar lógicamente interfaces para evitar que la red tenga'''
+examen = '''EII | Pregunta 4'''
+
+[[nota]]
+id = "redes-039"
+tema = "interconexion"
+p = '''¿Qué <i>switch</i> es la raíz en <i>spanning tree</i>?'''
+r = '''El que tiene el identificador más bajo.'''
+fuente = "RI"
+pag = 117
+cita = '''eligen como raíz del árbol al que tiene el ID más bajo'''
+
+[[nota]]
+id = "redes-040"
+tema = "interconexion"
+p = '''¿Qué es una VLAN?'''
+r = '''Una red local lógica: sus equipos se comunican como si estuvieran en la misma LAN, aunque estén en <i>switches</i> distintos.'''
+fuente = "RII"
+pag = 237
+cita = '''se comunican como si'''
+
+[[nota]]
+id = "redes-041"
+tema = "interconexion"
+p = '''¿Qué hace falta para comunicar dos VLAN?'''
+r = '''Un <i>router</i> u otro equipo de nivel 3.'''
+fuente = "RII"
+pag = 238
+cita = '''Para unir dos VLAN el tráfico debe pasar por un dispositivo de nivel 3'''
+
+[[nota]]
+id = "redes-042"
+tema = "interconexion"
+p = '''¿Por qué conviene dividir una LAN grande en varias VLAN?'''
+r = '''Reduce el tráfico de difusión y mejora la seguridad.'''
+fuente = "RII"
+pag = 238
+cita = '''Ayuda a controlar el tráfico de broadcast'''
+
+[[nota]]
+id = "redes-043"
+tema = "interconexion"
+p = '''¿Para qué sirve un enlace <i>trunk</i> entre dos <i>switches</i>?'''
+r = '''Para llevar varias VLAN por un solo cable. Cada trama se etiqueta con la suya (802.1Q).'''
+fuente = "RII"
+pag = 245
+cita = '''Las tramas Ethernet de ambas VLANs'''
+
+[[nota]]
+id = "redes-044"
+tema = "interconexion"
+p = '''¿Qué se consigue con la agregación de enlaces (<i>link aggregation</i>)?'''
+r = '''Que varios cables funcionen como uno solo, con más capacidad y más fiabilidad.'''
+fuente = "RII"
+pag = 235
+cita = '''Consiste en agrupar varios enlaces para conseguir mayor capacidad'''
+
+[[nota]]
+id = "redes-045"
+tema = "wifi"
+p = '''¿Por qué una red Wi-Fi no puede usar CSMA/CD?'''
+r = '''Porque quien transmite no detecta la colisión. Solo nota que no llega la confirmación.'''
+fuente = "RII"
+pag = 203
+cita = '''transmiten a la vez no'''
+
+[[nota]]
+id = "redes-046"
+tema = "wifi"
+p = '''¿Qué método de acceso usa Wi-Fi, y cómo confirma que una trama ha llegado?'''
+r = '''CSMA/CA, que intenta evitar colisiones. Cada trama se confirma con un ACK.'''
+fuente = "RII"
+pag = 203
+cita = '''Todos los envíos son confirmados'''
+
+[[nota]]
+id = "redes-047"
+tema = "wifi"
+p = '''¿Qué es el problema de la estación oculta (<i>hidden node</i>)?'''
+r = '''Dos equipos no se oyen entre sí, transmiten a la vez y colisionan en el punto de acceso.'''
+fuente = "RII"
+pag = 207
+cita = '''El problema de la estación oculta'''
+
+[[nota]]
+id = "redes-048"
+tema = "wifi"
+p = '''¿Cómo resuelven RTS y CTS el problema de la estación oculta?'''
+r = '''El emisor pide permiso (RTS) y el punto de acceso lo concede (CTS). Todos oyen el CTS y callan.'''
+fuente = "RII"
+pag = 207
+cita = '''Solución al problema de la estación oculta'''
+
+[[nota]]
+id = "redes-049"
+tema = "wifi"
+p = '''¿Por qué no se usan siempre RTS y CTS en Wi-Fi?'''
+r = '''Porque añaden dos mensajes a cada envío y bajan el rendimiento.'''
+fuente = "RII"
+pag = 209
+cita = '''cada envío ha de ir precedido del'''
+
+[[nota]]
+id = "redes-050"
+tema = "wifi"
+p = '''¿En qué se diferencian el SSID y el BSSID?'''
+r = '''El SSID es el nombre de la red. El BSSID identifica a un punto de acceso concreto.'''
+fuente = "RII"
+pag = 219
+cita = '''Cada AP tiene un BSSID y todos comparten el mismo SSID'''
+
+[[nota]]
+id = "redes-051"
+tema = "wifi"
+p = '''¿Cómo recibe datos un dispositivo Wi-Fi que estaba dormido para ahorrar energía?'''
+r = '''El punto de acceso se los guarda y avisa en sus balizas (<i>beacons</i>).'''
+fuente = "RII"
+pag = 225
+cita = '''Cada baliza lleva un bitmap que indica que estaciones'''
+
+[[nota]]
+id = "redes-052"
+tema = "wifi"
+p = '''¿Por qué se usan los canales 1, 6 y 11 en Wi-Fi de 2,4 GHz?'''
+r = '''Porque no se solapan: cada canal ocupa unos 22 MHz.'''
+fuente = "RII"
+pag = 196
+cita = '''Utilizando canales no solapados se pueden cubrir áreas'''
+
+[[nota]]
+id = "redes-053"
+tema = "conmutacion"
+p = '''¿En qué se diferencian la conmutación de circuitos y la de paquetes?'''
+r = '''La de circuitos reserva un camino para toda la comunicación. La de paquetes comparte los enlaces.'''
+fuente = "RI"
+pag = 129
+cita = '''Un único enlace entre dos nodos se puede compartir dinámicamente'''
+
+[[nota]]
+id = "redes-054"
+tema = "conmutacion"
+p = '''¿En qué se diferencian un circuito virtual y un datagrama?'''
+r = '''En un circuito virtual todos los paquetes siguen la misma ruta. Los datagramas se encaminan por separado.'''
+fuente = "RI"
+pag = 133
+cita = '''Cada paquete se encamina independientemente de sus predecesores'''
+
+[[nota]]
+id = "redes-055"
+tema = "conmutacion"
+p = '''¿Qué tipo de red puede entregar los paquetes desordenados: la de circuitos virtuales o la de datagramas?'''
+r = '''La de datagramas, como IP.'''
+fuente = "RI"
+pag = 133
+cita = '''Es posible que los paquetes se reciban en distinto orden al que se enviaron'''
+examen = '''E18 | Pregunta 25'''
+
+[[nota]]
+id = "redes-056"
+tema = "conmutacion"
+p = '''¿Qué pasa si falla un <i>router</i> en una red de circuitos virtuales, y en una de datagramas?'''
+r = '''Se cortan los circuitos que pasaban por él. Los datagramas pueden ir por otra ruta.'''
+fuente = "RI"
+pag = 136
+cita = '''Todos los CV que pasan a través'''
+
+[[nota]]
+id = "redes-057"
+tema = "ip"
+p = '''¿Garantiza IP que los datagramas lleguen?'''
+r = '''No. Es un protocolo sin conexión: la fiabilidad la pone TCP.'''
+fuente = "RI"
+pag = 148
+cita = '''El protocolo de red no está orientado a conexión y se denomina IP'''
+
+[[nota]]
+id = "redes-058"
+tema = "ip"
+p = '''¿Para qué sirve la máscara de red (<i>subnet mask</i>)?'''
+r = '''Indica qué parte de la dirección IP es la red y cuál el equipo.'''
+fuente = "RI"
+pag = 154
+cita = '''La máscara de red se utiliza para especificar la longitud de la parte de red'''
+
+[[nota]]
+id = "redes-059"
+tema = "ip"
+p = '''¿A qué subred pertenece 195.21.43.65 con máscara 255.255.255.192?'''
+r = '''A 195.21.43.64. Las subredes van de 64 en 64.'''
+fuente = "RI"
+pag = 154
+cita = '''La máscara de red se utiliza para especificar la longitud de la parte de red'''
+examen = '''E18 | Pregunta 24'''
+
+[[nota]]
+id = "redes-060"
+tema = "ip"
+p = '''¿Cuántos equipos caben en una red /26?'''
+r = '''62. Quedan 6 bits: \(2^6 - 2\), sin las direcciones de red y de difusión.'''
+fuente = "RI"
+pag = 154
+cita = '''Para indicar la red, todos los bits de la parte host a 0'''
+
+[[nota]]
+id = "redes-061"
+tema = "ip"
+p = '''¿Puede un equipo tener la dirección 200.200.202.0/22?'''
+r = '''Sí. La red es 200.200.200.0 y la difusión 200.200.203.255, así que está en medio.'''
+fuente = "RI"
+pag = 154
+cita = '''Todos los nodos de una red (difusión o broadcast)'''
+examen = '''E18 | Pregunta 23'''
+
+[[nota]]
+id = "redes-062"
+tema = "ip"
+p = '''¿Por qué un equipo no puede tener la dirección 147.156.1.163/30?'''
+r = '''Porque es la dirección de difusión de la subred 147.156.1.160.'''
+fuente = "RI"
+pag = 154
+cita = '''Todos los nodos de una red (difusión o broadcast)'''
+examen = '''E18 | Pregunta 23'''
+
+[[nota]]
+id = "redes-063"
+tema = "ip"
+p = '''¿Para qué se reservan las direcciones 127.x.x.x?'''
+r = '''Para que un equipo se hable a sí mismo (<i>loopback</i>).'''
+fuente = "RI"
+pag = 154
+cita = '''se reservan para pruebas de realimentación'''
+
+[[nota]]
+id = "redes-064"
+tema = "ip"
+p = '''¿Qué se gana al dividir una red en subredes?'''
+r = '''Menos congestión en cada una. Desde fuera se sigue viendo como una sola red.'''
+fuente = "RI"
+pag = 155
+cita = '''Consiste en hacer que múltiples redes físicas compartan una sola dirección Internet'''
+
+[[nota]]
+id = "redes-065"
+tema = "ip"
+p = '''¿Qué es la MTU de una red?'''
+r = '''El máximo de datos que cabe en una trama. En Ethernet, 1500 bytes.'''
+fuente = "RI"
+pag = 152
+cita = '''El tamaño de las tramas varia según el tipo de red que utilicemos'''
+
+[[nota]]
+id = "redes-066"
+tema = "ip"
+p = '''¿Dónde se reensamblan los fragmentos de un datagrama IPv4?'''
+r = '''Solo en el destino. Si falta uno, se descarta el datagrama entero.'''
+fuente = "RI"
+pag = 152
+cita = '''Los fragmentos son reensamblados en un datagrama IP sólo cuando estos'''
+
+[[nota]]
+id = "redes-067"
+tema = "ip"
+p = '''¿Para qué sirve el TTL de un datagrama IP?'''
+r = '''Para que no circule sin fin. Cada <i>router</i> le resta 1 y, si llega a 0, lo descarta.'''
+fuente = "RI"
+pag = 161
+cita = '''se utiliza para limitar el tiempo de vida de los paquetes'''
+
+[[nota]]
+id = "redes-068"
+tema = "ip"
+p = '''¿Cómo decide un equipo si envía un datagrama directamente o al <i>router</i>?'''
+r = '''Aplica su máscara al destino. Si la red es la suya, lo envía directamente.'''
+fuente = "RI"
+pag = 162
+cita = '''IP asume que un sistema que pertenece a una red determinada sabe como enviar'''
+
+[[nota]]
+id = "redes-069"
+tema = "ip"
+p = '''¿Qué guarda cada fila de una tabla de rutas?'''
+r = '''La red de destino, su máscara y el siguiente <i>router</i>.'''
+fuente = "RI"
+pag = 164
+cita = '''El software IP de encaminamiento basa la decisión de direcciones de red de destino'''
+
+[[nota]]
+id = "redes-070"
+tema = "ip"
+p = '''¿Para qué sirve ARP?'''
+r = '''Para averiguar la dirección MAC de un equipo de la misma red a partir de su IP.'''
+fuente = "RI"
+pag = 169
+cita = '''Permite a un host encontrar la dirección física de un host'''
+
+[[nota]]
+id = "redes-071"
+tema = "ip"
+p = '''¿Se envían por difusión la pregunta y la respuesta de ARP?'''
+r = '''La pregunta, sí. La respuesta va solo a quien preguntó.'''
+fuente = "RI"
+pag = 169
+cita = '''Todos los host de la red lo leen pero sólo B'''
+
+[[nota]]
+id = "redes-072"
+tema = "ip"
+p = '''Si un equipo envía un datagrama a otra red, ¿qué MAC de destino lleva la trama?'''
+r = '''La del <i>router</i>. La IP de destino sigue siendo la del equipo final.'''
+fuente = "RI"
+pag = 201
+cita = '''datagrama al router predeterminado'''
+examen = '''E18 | Pregunta 8'''
+
+[[nota]]
+id = "redes-073"
+tema = "ip"
+p = '''¿Qué mensajes usa la orden <code>ping</code>?'''
+r = '''Una petición de eco ICMP y su respuesta.'''
+fuente = "RI"
+pag = 173
+cita = '''para ver si un destino es o no alcanzable'''
+
+[[nota]]
+id = "redes-074"
+tema = "ip"
+p = '''¿Qué hace NAT?'''
+r = '''Cambia las direcciones privadas por una pública para salir a Internet.'''
+fuente = "RII"
+pag = 104
+cita = '''Hacer posible la comunicación entre las redes privadas e Internet'''
+
+[[nota]]
+id = "redes-075"
+tema = "ip"
+p = '''¿Cómo comparten varios equipos una sola IP pública con NAT?'''
+r = '''El <i>router</i> asigna a cada comunicación un puerto distinto (NAPT).'''
+fuente = "RII"
+pag = 104
+cita = '''Cambiando también el número de puerto TCP o UDP'''
+
+[[nota]]
+id = "redes-076"
+tema = "ip"
+p = '''¿Por qué algunas aplicaciones fallan con NAT?'''
+r = '''Porque llevan la IP o el puerto dentro de los datos, y NAT solo cambia las cabeceras.'''
+fuente = "RII"
+pag = 106
+cita = '''Cualquier protocolo del nivel de aplicación que incluya en la parte de'''
+
+[[nota]]
+id = "redes-077"
+tema = "ipv6"
+p = '''¿Cuántos bits tienen las direcciones IPv4 e IPv6?'''
+r = '''32 y 128.'''
+fuente = "RII"
+pag = 132
+cita = '''Notación hexadecimal'''
+
+[[nota]]
+id = "redes-078"
+tema = "ipv6"
+p = '''Abrevia la dirección 2001:0db8:0000:0000:0000:0000:0000:0001.'''
+r = '''2001:db8::1'''
+fuente = "RII"
+pag = 119
+cita = '''eliminación de ceros a la izquierda'''
+
+[[nota]]
+id = "redes-079"
+tema = "ipv6"
+p = '''¿Por qué <code>::</code> solo puede aparecer una vez en una dirección IPv6?'''
+r = '''Porque con dos no se sabría cuántos ceros sustituye cada uno.'''
+fuente = "RII"
+pag = 119
+cita = '''Solo se puede utilizar una vez'''
+
+[[nota]]
+id = "redes-080"
+tema = "ipv6"
+p = '''¿Qué es una dirección <i>anycast</i>?'''
+r = '''La que comparten varios equipos. El paquete llega solo al más cercano.'''
+fuente = "RII"
+pag = 118
+cita = '''El paquete se envía a una de las interfaces identificadas por esa dirección'''
+
+[[nota]]
+id = "redes-081"
+tema = "ipv6"
+p = '''¿Qué usa IPv6 en lugar de la difusión (<i>broadcast</i>)?'''
+r = '''Direcciones de grupo (<i>multicast</i>).'''
+fuente = "RII"
+pag = 118
+cita = '''No existe difusión o broadcast'''
+
+[[nota]]
+id = "redes-082"
+tema = "ipv6"
+p = '''¿Quién fragmenta los paquetes en IPv6?'''
+r = '''Solo el emisor. Los <i>routers</i> no fragmentan.'''
+fuente = "RII"
+pag = 133
+cita = '''Los routers IPv6 no hacen fragmentación'''
+
+[[nota]]
+id = "redes-083"
+tema = "ipv6"
+p = '''¿Qué sustituye a ARP en IPv6?'''
+r = '''El descubrimiento de vecinos (<i>neighbor discovery</i>), con mensajes ICMPv6.'''
+fuente = "RII"
+pag = 134
+cita = '''Gestiona el aprendizaje de nodos vecinos en un mismo enlace'''
+
+[[nota]]
+id = "redes-084"
+tema = "ipv6"
+p = '''¿Para qué sirve una dirección IPv6 que empieza por <code>fe80</code>?'''
+r = '''Para comunicarse solo dentro del mismo enlace. Cada interfaz se la asigna sola.'''
+fuente = "RII"
+pag = 121
+cita = '''Se asignan automáticamente y dependen de la dirección física de la'''
+
+[[nota]]
+id = "redes-085"
+tema = "ipv6"
+p = '''¿Por qué ya no se recomienda formar la dirección IPv6 a partir de la MAC?'''
+r = '''Porque permite seguir a un equipo de una red a otra. Hoy se usan identificadores que no la revelan.'''
+fuente = "RII"
+pag = 130
+cita = '''Auto configurado por medio de un EUI'''
+ampliar = '''<a href="https://www.rfc-editor.org/rfc/rfc8064">RFC 8064</a> (2017). Las diapositivas aún usan la MAC'''
+
+[[nota]]
+id = "redes-086"
+tema = "ipv6"
+p = '''¿Cómo obtiene un equipo su dirección IPv6 global sin servidor DHCP?'''
+r = '''El <i>router</i> anuncia el prefijo de la red y el equipo añade el resto.'''
+fuente = "RII"
+pag = 141
+cita = '''Cero o mas prefijos de subred para que las maquinas finales puedan configurar sus'''
+
+[[nota]]
+id = "redes-087"
+tema = "ipv6"
+p = '''¿Qué es la pila dual (<i>dual stack</i>)?'''
+r = '''Que un equipo use IPv4 e IPv6 a la vez.'''
+fuente = "RII"
+pag = 143
+cita = '''Consiste en proveer en hosts y routers un soporte completo tanto'''
+
+[[nota]]
+id = "redes-088"
+tema = "ipv6"
+p = '''¿Cómo cruza un paquete IPv6 una red que solo admite IPv4?'''
+r = '''Por un túnel: viaja dentro de un paquete IPv4.'''
+fuente = "RII"
+pag = 143
+cita = '''Consiste en encapsular los paquetes de IPv6 dentro de las cabeceras'''
+
+[[nota]]
+id = "redes-089"
+tema = "encaminamiento"
+p = '''¿Qué envía un <i>router</i>, y a quién, en vector de distancias y en estado del enlace?'''
+r = '''En vector de distancias, su tabla, solo a los vecinos. En estado del enlace, el coste de sus enlaces, a toda la red.'''
+fuente = "RII"
+pag = 57
+cita = '''Cada encaminador envía a todos los encaminadores de la red el'''
+examen = '''EII | Pregunta 9'''
+
+[[nota]]
+id = "redes-090"
+tema = "encaminamiento"
+p = '''¿Qué algoritmo usa OSPF para calcular las rutas, y cuál RIP?'''
+r = '''OSPF, Dijkstra. RIP, Bellman-Ford.'''
+fuente = "RII"
+pag = 89
+cita = '''El Algoritmo de Dijkstra se computa localmente en cada router'''
+
+[[nota]]
+id = "redes-091"
+tema = "encaminamiento"
+p = '''¿Qué métrica usa RIP, y cuál OSPF?'''
+r = '''RIP, el número de saltos. OSPF, un coste que suele depender del ancho de banda.'''
+fuente = "RII"
+pag = 61
+cita = '''El coste predeterminado se basa en el ancho de banda de la interfaz'''
+
+[[nota]]
+id = "redes-092"
+tema = "encaminamiento"
+p = '''¿Qué significa un coste de 16 en RIP?'''
+r = '''Que el destino es inalcanzable. El máximo son 15 saltos.'''
+fuente = "RII"
+pag = 72
+cita = '''Un coste 16 representa un coste infinito'''
+
+[[nota]]
+id = "redes-093"
+tema = "encaminamiento"
+p = '''Un <i>router</i> RIP llega a N en 7 saltos por B. Su vecino C le anuncia N a 8. ¿Qué hace?'''
+r = '''Nada: por C serían 9 saltos.'''
+fuente = "RII"
+pag = 74
+cita = '''Cuando recibe información para alcanzar ese destino con una distancia estrictamente'''
+examen = '''EII | Pregunta 8'''
+
+[[nota]]
+id = "redes-094"
+tema = "encaminamiento"
+p = '''Un <i>router</i> RIP llega a N por B, y B le anuncia ahora un coste mayor. ¿Qué hace?'''
+r = '''Lo acepta, porque B es su siguiente salto hacia N.'''
+fuente = "RII"
+pag = 74
+cita = '''Siempre que recibe información del router que es su siguiente salto para él'''
+
+[[nota]]
+id = "redes-095"
+tema = "encaminamiento"
+p = '''¿Qué es la cuenta al infinito (<i>count to infinity</i>) en RIP?'''
+r = '''Cae una red y los <i>routers</i> se siguen anunciando la ruta unos a otros, cada vez con más coste.'''
+fuente = "RII"
+pag = 80
+cita = '''Split Horizon mejora la situación de la cuenta al infinito'''
+
+[[nota]]
+id = "redes-096"
+tema = "encaminamiento"
+p = '''¿Qué hace <i>split horizon</i> en RIP?'''
+r = '''No anuncia una ruta por la interfaz por la que se aprendió.'''
+fuente = "RII"
+pag = 80
+cita = '''por una interfaz NO se anuncian las rutas que se han'''
+
+[[nota]]
+id = "redes-097"
+tema = "encaminamiento"
+p = '''¿Qué añade <i>poison reverse</i> a <i>split horizon</i>?'''
+r = '''Sí anuncia esas rutas, pero con coste infinito.'''
+fuente = "RII"
+pag = 81
+cita = '''por una interfaz SÍ se anuncian las'''
+
+[[nota]]
+id = "redes-098"
+tema = "encaminamiento"
+p = '''¿Cuándo envía información de rutas un <i>router</i> RIP, y cuándo uno OSPF?'''
+r = '''RIP, cada 30 segundos. OSPF, cuando algo cambia, y la refresca cada media hora.'''
+fuente = "RII"
+pag = 100
+cita = '''Los routers OSPF deben refrescar cada media hora los'''
+examen = '''EII | Pregunta 5'''
+
+[[nota]]
+id = "redes-099"
+tema = "encaminamiento"
+p = '''¿Para qué sirven los mensajes HELLO de OSPF?'''
+r = '''Para descubrir a los <i>routers</i> vecinos y comprobar que siguen activos.'''
+fuente = "RII"
+pag = 90
+cita = '''Comprobar permanentemente su accesibilidad'''
+
+[[nota]]
+id = "redes-100"
+tema = "encaminamiento"
+p = '''¿Para qué sirve el <i>router</i> designado (DR) en OSPF?'''
+r = '''Para que solo uno anuncie la red que comparten varios <i>routers</i>.'''
+fuente = "RII"
+pag = 91
+cita = '''Evita que todos los routers conectados a la misma red generen un mensaje con la'''
+examen = '''EII | Pregunta 6'''
+
+[[nota]]
+id = "redes-101"
+tema = "encaminamiento"
+p = '''¿Por qué OSPF divide una red grande en áreas?'''
+r = '''Para que cada <i>router</i> solo tenga que conocer en detalle la suya.'''
+fuente = "RII"
+pag = 88
+cita = '''La topología de un área se mantiene oculta'''
+
+[[nota]]
+id = "redes-102"
+tema = "encaminamiento"
+p = '''¿Qué es un sistema autónomo (<i>autonomous system</i>)?'''
+r = '''Un conjunto de redes administrado por una sola organización, como un proveedor de Internet.'''
+fuente = "RII"
+pag = 60
+cita = '''Un AS es una interred bajo el control administrativo de una única organización'''
+
+[[nota]]
+id = "redes-103"
+tema = "encaminamiento"
+p = '''¿Dónde se usan OSPF y BGP?'''
+r = '''OSPF, dentro de un sistema autónomo. BGP, entre sistemas autónomos.'''
+fuente = "RII"
+pag = 59
+cita = '''Los routers representantes de cada AS ejecutan un Protocolo Exterior de Encaminamiento'''
+
+[[nota]]
+id = "redes-104"
+tema = "multicast"
+p = '''¿En qué se diferencian <i>unicast</i>, <i>broadcast</i> y <i>multicast</i>?'''
+r = '''Van a un equipo, a todos los de la red y solo a los que se han apuntado al grupo.'''
+fuente = "RII"
+pag = 65
+cita = '''Sólo reciben el datagrama aquellas estaciones realmente interesadas'''
+
+[[nota]]
+id = "redes-105"
+tema = "multicast"
+p = '''¿Qué direcciones IPv4 son de grupo (<i>multicast</i>)?'''
+r = '''De 224.0.0.0 a 239.255.255.255.'''
+fuente = "RII"
+pag = 65
+cita = '''En IPv4 son las direcciones de clase D'''
+
+[[nota]]
+id = "redes-106"
+tema = "multicast"
+p = '''¿Para qué sirve IGMP?'''
+r = '''Para que un <i>router</i> sepa qué grupos <i>multicast</i> interesan en su LAN.'''
+fuente = "RII"
+pag = 69
+cita = '''Objetivo: permite a los routers averiguar los grupos multicast'''
+examen = '''EII | Pregunta 20'''
+
+[[nota]]
+id = "redes-107"
+tema = "multicast"
+p = '''¿Sabe un <i>router</i> con IGMPv2 cuántos equipos hay en un grupo?'''
+r = '''No, solo sabe si hay alguno.'''
+fuente = "RII"
+pag = 159
+cita = '''pero no sabe cuantos ni'''
+examen = '''EII | Pregunta 20'''
+
+[[nota]]
+id = "redes-108"
+tema = "multicast"
+p = '''¿Qué añadió IGMPv3?'''
+r = '''Elegir de qué emisores se quiere recibir.'''
+fuente = "RII"
+pag = 163
+cita = '''también se puede especificar la dirección de origen'''
+examen = '''EII | Pregunta 25'''
+
+[[nota]]
+id = "redes-109"
+tema = "multicast"
+p = '''¿Qué pasa si dos grupos <i>multicast</i> comparten la misma MAC?'''
+r = '''La tarjeta acepta los dos y el nivel de red descarta el que no interesa.'''
+fuente = "RII"
+pag = 67
+cita = '''El nivel de red filtra los paquetes que no son suyos'''
+examen = '''EII | Pregunta 21'''
+
+[[nota]]
+id = "redes-110"
+tema = "multicast"
+p = '''¿En qué se diferencian los modos denso y disperso del encaminamiento <i>multicast</i>?'''
+r = '''El denso envía a todos y poda a quien no quiere. El disperso solo envía a quien lo pide.'''
+fuente = "RII"
+pag = 169
+cita = '''Requiere que los emisores y receptores indiquen de forma'''
+
+[[nota]]
+id = "redes-111"
+tema = "transporte"
+p = '''¿En qué se diferencian TCP y UDP?'''
+r = '''TCP tiene conexión y entrega todo en orden. UDP solo envía mensajes, sin garantías.'''
+fuente = "RI"
+pag = 185
+cita = '''Proporciona un servicio de transporte no'''
+
+[[nota]]
+id = "redes-112"
+tema = "transporte"
+p = '''¿Para qué usan UDP aplicaciones como DNS?'''
+r = '''Para preguntas y respuestas cortas, donde abrir una conexión costaría más que el propio mensaje.'''
+fuente = "RI"
+pag = 185
+cita = '''Aplicaciones con intercambio de mensajes de pregunta respuesta'''
+
+[[nota]]
+id = "redes-113"
+tema = "transporte"
+p = '''¿Quién reenvía un mensaje UDP que se pierde?'''
+r = '''Nadie, salvo que lo haga la propia aplicación.'''
+fuente = "RI"
+pag = 185
+cita = '''No proporciona asentimiento de los'''
+examen = '''E18 | Pregunta 13'''
+
+[[nota]]
+id = "redes-114"
+tema = "transporte"
+p = '''¿Para qué sirven los números de puerto?'''
+r = '''Para saber a qué proceso del equipo va cada mensaje.'''
+fuente = "RI"
+pag = 184
+cita = '''Identificador único para cada comunicación en un host'''
+
+[[nota]]
+id = "redes-115"
+tema = "transporte"
+p = '''¿Pueden un servidor TCP y otro UDP usar el mismo número de puerto?'''
+r = '''Sí, porque cada protocolo tiene sus propios puertos.'''
+fuente = "RI"
+pag = 196
+cita = '''es la 5‐tupla que especifica completamente dos procesos'''
+examen = '''E18 | Pregunta 11'''
+
+[[nota]]
+id = "redes-116"
+tema = "transporte"
+p = '''¿Qué cinco datos identifican una comunicación TCP o UDP?'''
+r = '''El protocolo, y la IP y el puerto de cada extremo.'''
+fuente = "RI"
+pag = 196
+cita = '''es la 5‐tupla que especifica completamente dos procesos'''
+
+[[nota]]
+id = "redes-117"
+tema = "transporte"
+p = '''¿Cómo distingue un servidor web a dos clientes conectados a su puerto 80?'''
+r = '''Por la IP y el puerto de cada cliente.'''
+fuente = "RI"
+pag = 187
+cita = '''Un puerto TCP se pueden compartir entre varias conexiones'''
+
+[[nota]]
+id = "redes-118"
+tema = "transporte"
+p = '''¿Qué es un puerto efímero (<i>ephemeral port</i>)?'''
+r = '''El que el sistema asigna a un cliente mientras dura la comunicación.'''
+fuente = "RI"
+pag = 196
+cita = '''puerto efímero (de corta vida)'''
+examen = '''E21 | Pregunta 19'''
+
+[[nota]]
+id = "redes-119"
+tema = "transporte"
+p = '''¿Qué tres mensajes abren una conexión TCP?'''
+r = '''SYN, SYN+ACK y ACK (<i>three-way handshake</i>).'''
+fuente = "RI"
+pag = 190
+cita = '''Evitar el problema de los duplicados retardados'''
+
+[[nota]]
+id = "redes-120"
+tema = "transporte"
+p = '''¿Por qué TCP necesita tres mensajes para abrir una conexión?'''
+r = '''Para que una petición antigua que llega tarde no abra una conexión falsa.'''
+fuente = "RI"
+pag = 182
+cita = '''El punto crítico del problema está en los duplicados retardados'''
+
+[[nota]]
+id = "redes-121"
+tema = "transporte"
+p = '''¿Para qué sirve la ventana de la cabecera TCP?'''
+r = '''El receptor indica cuántos datos puede aceptar.'''
+fuente = "RI"
+pag = 187
+cita = '''Proporcionar un control de flujo extremo a extremo utilizando la técnica de ventana deslizante'''
+
+[[nota]]
+id = "redes-122"
+tema = "transporte"
+p = '''¿Por qué quien cierra una conexión TCP espera un tiempo (TIME-WAIT)?'''
+r = '''Por si se pierde su última confirmación y tiene que repetirla.'''
+fuente = "RI"
+pag = 192
+cita = '''Pérdida de ACK final'''
+
+[[nota]]
+id = "redes-123"
+tema = "transporte"
+p = '''¿Qué llamadas hace un servidor TCP con <i>sockets</i> antes de recibir datos?'''
+r = '''<code>socket</code>, <code>bind</code>, <code>listen</code> y <code>accept</code>.'''
+fuente = "RI"
+pag = 206
+cita = '''Esperar y aceptar conexión'''
+examen = '''E21 | Pregunta 20'''
+
+[[nota]]
+id = "redes-124"
+tema = "transporte"
+p = '''¿Qué devuelve <code>accept</code> en un servidor TCP?'''
+r = '''Un <i>socket</i> nuevo, conectado a ese cliente. El original sigue escuchando.'''
+fuente = "RI"
+pag = 207
+cita = '''Se bloquea hasta'''
+examen = '''E21 | Pregunta 21'''
+
+[[nota]]
+id = "redes-125"
+tema = "transporte"
+p = '''¿Qué llamada falla si se lanza dos veces el mismo servidor?'''
+r = '''<code>bind</code>, porque el puerto ya está ocupado.'''
+fuente = "RI"
+pag = 206
+cita = '''Asociar dirección'''
+examen = '''E21 | Pregunta 16'''
+
+[[nota]]
+id = "redes-126"
+tema = "aplicacion"
+p = '''¿Qué cuatro mensajes intercambian un cliente y un servidor DHCP para conseguir una IP?'''
+r = '''DISCOVER, OFFER, REQUEST y ACK.'''
+fuente = "RII"
+pag = 36
+cita = '''Elige uno basándose en los parámetros de configuración ofertados'''
+
+[[nota]]
+id = "redes-127"
+tema = "aplicacion"
+p = '''¿Por qué un cliente DHCP envía su REQUEST por difusión si ya ha elegido servidor?'''
+r = '''Para que los demás servidores sepan que no han sido elegidos.'''
+fuente = "RII"
+pag = 36
+cita = '''Los servidores no seleccionados utilizan el mensaje como notificación de que el'''
+
+[[nota]]
+id = "redes-128"
+tema = "aplicacion"
+p = '''¿Qué hace falta si el servidor DHCP está en otra red?'''
+r = '''Que el <i>router</i> reenvíe las peticiones (<i>DHCP relay</i>), porque normalmente no deja pasar la difusión.'''
+fuente = "RII"
+pag = 41
+cita = '''Los mensajes de difusión en DHCP no son avanzados por los'''
+
+[[nota]]
+id = "redes-129"
+tema = "aplicacion"
+p = '''¿Cómo averigua un servidor DNS la IP de diaweb.usal.es si no la tiene guardada?'''
+r = '''Pregunta a un servidor raíz, luego al de <code>es</code> y luego al de <code>usal.es</code>.'''
+fuente = "RII"
+pag = 7
+cita = '''Pregunta a un servidor del dominio raíz'''
+
+[[nota]]
+id = "redes-130"
+tema = "aplicacion"
+p = '''¿En qué se diferencian una consulta DNS recursiva y una iterativa?'''
+r = '''En la recursiva, el servidor busca la respuesta completa. En la iterativa, dice a quién preguntar.'''
+fuente = "RII"
+pag = 8
+cita = '''Si el servidor no puede resolver localmente, contacta con otro servidor'''
+
+[[nota]]
+id = "redes-131"
+tema = "aplicacion"
+p = '''¿Qué es una respuesta DNS con autoridad (<i>authoritative</i>)?'''
+r = '''La que da un servidor responsable del dominio, no una caché.'''
+fuente = "RII"
+pag = 8
+cita = '''Tiene la información “original” para el dominio consultado'''
+
+[[nota]]
+id = "redes-132"
+tema = "aplicacion"
+p = '''¿Qué guardan los registros DNS de tipo A, AAAA, MX y NS?'''
+r = '''Una dirección IPv4, una IPv6, el servidor de correo y el servidor de nombres.'''
+fuente = "RII"
+pag = 11
+cita = '''Define una dirección IPv6 de la estación'''
+
+[[nota]]
+id = "redes-133"
+tema = "aplicacion"
+p = '''¿Cuándo usa DNS TCP en vez de UDP?'''
+r = '''Cuando la respuesta no cabe en un mensaje UDP y en las copias de zona entre servidores.'''
+fuente = "RII"
+pag = 9
+cita = '''Las transferencias de zona de primario a secundario utilizan'''
+ampliar = '''Las diapositivas dan un límite de 512 bytes. Con <a href="https://www.rfc-editor.org/rfc/rfc6891">EDNS(0)</a> puede ser mayor'''
+
+[[nota]]
+id = "redes-134"
+tema = "aplicacion"
+p = '''¿Para qué sirve el dominio <code>in-addr.arpa</code>?'''
+r = '''Para la consulta inversa: obtener el nombre a partir de la IP.'''
+fuente = "RII"
+pag = 4
+cita = '''Dominio inverso: proporciona para cada dirección IP un nombre'''
+examen = '''EII | Pregunta 2'''
+
+[[nota]]
+id = "redes-135"
+tema = "aplicacion"
+p = '''¿Qué significa que HTTP no tiene estado (<i>stateless</i>)?'''
+r = '''Que el servidor no relaciona una petición con las anteriores.'''
+fuente = "RI"
+pag = 210
+cita = '''HTTP no mantiene estado'''
+
+[[nota]]
+id = "redes-136"
+tema = "aplicacion"
+p = '''¿Usa HTTP siempre TCP?'''
+r = '''No. HTTP/3 usa QUIC, que funciona sobre UDP.'''
+fuente = "RI"
+pag = 210
+cita = '''Funciona sobre TCP, con el servidor (normalmente) en el puerto 80'''
+ampliar = '''<a href="https://www.rfc-editor.org/rfc/rfc9114">RFC 9114</a> (2022). Las diapositivas solo hablan de TCP'''
