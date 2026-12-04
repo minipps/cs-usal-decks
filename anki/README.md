@@ -32,7 +32,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] Sistemas operativos (67/70): almost no slides, mostly from the summary and solved questions
 - [x] Administración de sistemas (30/30)
 - [x] Bases de datos (147/150)
-- [ ] Señales y sistemas (80)
+- [x] Señales y sistemas (77/80)
 - [ ] Fundamentos físicos (70)
 - [ ] Derecho informático (60): check against current law
 - [ ] OGE (40)
@@ -124,3 +124,6 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | SBD `2Eficiencia-INTEGRIDAD.pdf`, p. 23 (slides) | The second subquery filters by `préstamo.nombre-sucursal` | `cuenta.nombre-sucursal` |
 | SBD `4Concurrencia.pdf`, p. 32 (slides) | A read is rejected if MT(T) ≤ E(Q) | If MT(T) < E(Q) |
 | SBD `4Concurrencia.pdf`, p. 45 (slides) | T2 locks Y and writes X | It writes Y |
+| SyS `tema3_2017_final.pdf`, p. 12 (slides) | 100BASE-TX uses all 4 pairs | Two pairs, as `tema4_2017_d.pdf` p. 16 says |
+| SyS `tema4_2017_a.pdf`, p. 6 (slides) | Sampling at exactly 2B is enough | It must be more than 2B |
+| SyS `tema4_2017_b.pdf`, p. 1 (slides) | A unipolar signal has the states +V and −V | +V and 0; that one is polar |

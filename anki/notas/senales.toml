@@ -1,0 +1,708 @@
+mazo = "Física y señales::Señales y sistemas"
+
+[fuentes]
+A = "#APUNTES UNI/2Segundo/Señales y Sistemas/tema2_2017_a.pdf"
+B = "#APUNTES UNI/2Segundo/Señales y Sistemas/tema2_2017_b_final.pdf"
+M = "#APUNTES UNI/2Segundo/Señales y Sistemas/tema3_2017_final.pdf"
+C1 = "#APUNTES UNI/2Segundo/Señales y Sistemas/tema4_2017_a.pdf"
+C2 = "#APUNTES UNI/2Segundo/Señales y Sistemas/tema4_2017_b.pdf"
+C3 = "#APUNTES UNI/2Segundo/Señales y Sistemas/tema4_2017_c.pdf"
+C4 = "#APUNTES UNI/2Segundo/Señales y Sistemas/tema4_2017_d.pdf"
+D = "#APUNTES UNI/2Segundo/Señales y Sistemas/tema5_2017_a.pdf"
+AU = "#APUNTES UNI/2Segundo/Señales y Sistemas/Seminario Audio SyS.pdf"
+PF = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T2/2.05. Acondicionamiento de señales - Filtrado.pdf"
+PC = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T2/2.06. Acondicionamiento de señales - Conversión.pdf"
+
+[[nota]]
+id = "senales-001"
+tema = "espectros"
+p = '''¿En qué se diferencian una señal analógica y una digital?'''
+r = '''La analógica puede tomar infinitos valores. La digital, solo unos pocos.'''
+fuente = "A"
+pag = 4
+cita = '''que pueden tomar un número finito de valores'''
+
+[[nota]]
+id = "senales-002"
+tema = "espectros"
+p = '''¿En qué se diferencian una señal discreta y una digital?'''
+r = '''La discreta solo está definida en ciertos instantes. La digital solo toma ciertos valores.'''
+fuente = "A"
+pag = 5
+cita = '''definidas en ciertos instantes predeterminados'''
+
+[[nota]]
+id = "senales-003"
+tema = "espectros"
+p = '''¿Qué longitud de onda tiene en el vacío una señal de radio de 100 MHz?'''
+r = '''3 m: \(\lambda = c/f = 3\cdot 10^8 / 10^8\).'''
+fuente = "A"
+pag = 10
+cita = '''la distancia que una señal simple puede'''
+
+[[nota]]
+id = "senales-004"
+tema = "espectros"
+p = '''¿Qué muestra el espectro de una señal que no se ve en su gráfica en el tiempo?'''
+r = '''De qué frecuencias está compuesta, y con qué amplitud y fase.'''
+fuente = "A"
+pag = 11
+cita = '''Representa la variación de la amplitud y la fase de la señal en función de la'''
+
+[[nota]]
+id = "senales-005"
+tema = "espectros"
+p = '''¿En qué se diferencian el espectro de una señal periódica y el de una no periódica?'''
+r = '''El de la periódica es discreto: solo tiene múltiplos de la frecuencia fundamental. El de la no periódica es continuo.'''
+fuente = "A"
+pag = 31
+cita = '''Señal con infinitos armónicos cuya frecuencia es múltiplo de la frecuencia'''
+
+[[nota]]
+id = "senales-006"
+tema = "espectros"
+p = '''¿Cómo se llega de la serie de Fourier a la transformada de Fourier?'''
+r = '''Haciendo que el periodo tienda a infinito: los armónicos se juntan hasta formar un espectro continuo.'''
+fuente = "A"
+pag = 34
+cita = '''Si se aumenta el intervalo en el límite hasta infinito'''
+
+[[nota]]
+id = "senales-007"
+tema = "espectros"
+p = '''¿Por qué no sirve una señal periódica para transmitir datos?'''
+r = '''Porque siempre repite lo mismo: conocido un periodo, el resto no aporta información.'''
+fuente = "A"
+pag = 34
+cita = '''no se utilizan las señales periódicas porque no'''
+
+[[nota]]
+id = "senales-008"
+tema = "espectros"
+p = '''Un pulso rectangular dura 1 ms. ¿Cuál es su ancho de banda, hasta el primer cero del espectro?'''
+r = '''1 kHz: \(1/\tau = 1/0{,}001\).'''
+fuente = "A"
+pag = 39
+cita = '''se obtiene resolviendo la ecuación'''
+
+[[nota]]
+id = "senales-009"
+tema = "espectros"
+p = '''¿Qué le pasa al espectro de un pulso si el pulso se hace más corto?'''
+r = '''Se ensancha. Por eso enviar más deprisa exige más ancho de banda.'''
+fuente = "A"
+pag = 32
+cita = '''Existe una relación inversa entre el ancho del pulso y la dispersión en'''
+
+[[nota]]
+id = "senales-010"
+tema = "espectros"
+p = '''¿Qué representa el valor \(F(0)\) de la transformada de Fourier de \(f(t)\)?'''
+r = '''El área bajo \(f(t)\), es decir, \(\int f(t)\,dt\).'''
+fuente = "A"
+pag = 42
+cita = '''coincide con el área bajo la curva que representa a la señal en el dominio del tiempo'''
+
+[[nota]]
+id = "senales-011"
+tema = "espectros"
+p = '''Se retrasa una señal sin cambiarla. ¿Qué cambia en su espectro?'''
+r = '''Solo la fase. Las amplitudes no cambian.'''
+fuente = "A"
+pag = 43
+cita = '''Teorema de desplazamiento en el tiempo'''
+
+[[nota]]
+id = "senales-012"
+tema = "espectros"
+p = '''¿Qué le pasa al espectro de una señal al multiplicarla por \(\cos \omega_0 t\)?'''
+r = '''Aparecen dos copias con la mitad de amplitud, centradas en \(\omega_0\) y \(-\omega_0\).'''
+fuente = "A"
+pag = 44
+cita = '''Teorema de desplazamiento en frecuencia'''
+
+[[nota]]
+id = "senales-013"
+tema = "espectros"
+p = '''La voz ocupa de 200 a 15&nbsp;000 Hz. ¿Cuál es su ancho de banda?'''
+r = '''14&nbsp;800 Hz: la diferencia entre la frecuencia más alta y la más baja.'''
+fuente = "A"
+pag = 25
+cita = '''la diferencia entre la frecuencia más alta y más baja'''
+
+[[nota]]
+id = "senales-014"
+tema = "sistemas-lineales"
+p = '''¿Puede un sistema lineal estacionario añadir a una señal frecuencias que no tenía?'''
+r = '''No: solo cambia la amplitud y la fase de las que ya hay.'''
+fuente = "B"
+pag = 3
+cita = '''La respuesta contiene nuevas componentes de frecuencia'''
+
+[[nota]]
+id = "senales-015"
+tema = "sistemas-lineales"
+p = '''¿Qué es la función de transferencia \(H(\omega)\) de un sistema?'''
+r = '''El cociente entre las transformadas de Fourier de la salida y de la entrada: \(H = G/F\).'''
+fuente = "B"
+pag = 4
+cita = '''La función de transferencia es única para cada sistema y no depende de la'''
+
+[[nota]]
+id = "senales-016"
+tema = "sistemas-lineales"
+p = '''Un sistema tiene \(|H| = 10\) y fase \(\pi/4\) a 50 Hz. ¿Qué sale si entra \(3\cos(100\pi t)\)?'''
+r = '''\(30\cos(100\pi t + \pi/4)\)'''
+fuente = "B"
+pag = 7
+cita = '''La salida tiene la misma frecuencia que la entrada'''
+
+[[nota]]
+id = "senales-017"
+tema = "sistemas-lineales"
+p = '''¿Qué dice el principio de superposición de los sistemas lineales?'''
+r = '''Que la respuesta a una suma de señales es la suma de las respuestas a cada una.'''
+fuente = "B"
+pag = 11
+cita = '''Principio de superposición'''
+
+[[nota]]
+id = "senales-018"
+tema = "sistemas-lineales"
+p = '''¿Qué es la invariancia en el tiempo de un sistema?'''
+r = '''Que si la entrada se retrasa, la salida es la misma, pero con ese mismo retraso.'''
+fuente = "B"
+pag = 11
+cita = '''ya que los elementos del sistema no se modifican con el tiempo'''
+
+[[nota]]
+id = "senales-019"
+tema = "sistemas-lineales"
+p = '''En un circuito RC se toma la salida en el condensador. ¿Qué tipo de filtro es?'''
+r = '''Pasa baja: \(|H(\omega)| = \frac{1}{\sqrt{1+(\omega RC)^2}}\) baja al subir la frecuencia.'''
+fuente = "B"
+pag = 5
+cita = '''la salida es la tensión'''
+
+[[nota]]
+id = "senales-020"
+tema = "sistemas-lineales"
+p = '''¿Qué es la frecuencia de corte de un filtro?'''
+r = '''La frecuencia a la que la potencia baja a la mitad (−3 dB). La amplitud baja al 70,7&nbsp;%.'''
+fuente = "PF"
+pag = 9
+cita = '''lo cual corresponde a una atenuación de 3 dB'''
+
+[[nota]]
+id = "senales-021"
+tema = "sistemas-lineales"
+p = '''¿En qué se diferencian un filtro pasa banda y uno de banda eliminada?'''
+r = '''El pasa banda solo deja pasar un intervalo de frecuencias. El otro deja pasar todas menos ese intervalo.'''
+fuente = "PF"
+pag = 7
+cita = '''según los rangos de frecuencia'''
+
+[[nota]]
+id = "senales-022"
+tema = "sistemas-lineales"
+p = '''Una señal tiene mucho más ancho de banda que el medio por el que pasa. ¿Qué ocurre?'''
+r = '''Sale muy distorsionada, porque el medio elimina parte de sus frecuencias.'''
+fuente = "B"
+pag = 17
+cita = '''La salida estará fuertemente distorsionada'''
+
+[[nota]]
+id = "senales-023"
+tema = "sistemas-lineales"
+p = '''¿Por qué suena peor la música por el teléfono de siempre?'''
+r = '''Porque el canal solo deja pasar de 300 a 3400 Hz, y la música llega hasta unos 20 kHz.'''
+fuente = "D"
+pag = 4
+cita = '''El canal telefónico transporta en principio señales cuyo espectro está comprendido'''
+
+[[nota]]
+id = "senales-024"
+tema = "sistemas-lineales"
+p = '''¿Qué debe cumplir un sistema para transmitir cualquier señal sin distorsión?'''
+r = '''Amplitud igual para todas las frecuencias y fase proporcional a la frecuencia. Así solo la retrasa y la escala.'''
+fuente = "B"
+pag = 19
+cita = '''produce una réplica retrasada de la señal de entrada'''
+
+[[nota]]
+id = "senales-025"
+tema = "perturbaciones"
+p = '''Una señal pierde 20 dB en un cable. ¿Qué parte de su potencia llega?'''
+r = '''La centésima parte: \(10\log_{10} 100 = 20\).'''
+fuente = "B"
+pag = 21
+cita = '''Se cuantifica como una relación logarítmica entre la potencia enviada y la'''
+
+[[nota]]
+id = "senales-026"
+tema = "perturbaciones"
+p = '''¿A qué cambio de potencia equivalen +3 dB? ¿Y +10 dB?'''
+r = '''+3 dB es aproximadamente el doble. +10 dB es diez veces más.'''
+fuente = "B"
+pag = 15
+cita = '''Relación entre la potencia de una señal A'''
+
+[[nota]]
+id = "senales-027"
+tema = "perturbaciones"
+p = '''¿En qué se diferencian los dB y los dBm?'''
+r = '''Los dB comparan dos potencias cualesquiera. Los dBm comparan una con 1 mW, así que indican una potencia concreta.'''
+fuente = "B"
+pag = 15
+cita = '''Valor de potencia con respecto a un mili Watio'''
+
+[[nota]]
+id = "senales-028"
+tema = "perturbaciones"
+p = '''¿En qué se diferencian la atenuación y la distorsión de una señal?'''
+r = '''La atenuación reduce su amplitud, pero conserva la forma. La distorsión cambia la forma.'''
+fuente = "B"
+pag = 21
+cita = '''La atenuación no distorsiona la señal'''
+
+[[nota]]
+id = "senales-029"
+tema = "perturbaciones"
+p = '''¿Qué causa la distorsión de retardo?'''
+r = '''Que cada frecuencia viaja a distinta velocidad por el medio, y llegan desajustadas.'''
+fuente = "B"
+pag = 23
+cita = '''cada armónico llegará al receptor en'''
+
+[[nota]]
+id = "senales-030"
+tema = "perturbaciones"
+p = '''¿Por qué se llama «blanco» el ruido térmico?'''
+r = '''Porque su potencia se reparte por igual entre todas las frecuencias.'''
+fuente = "B"
+pag = 25
+cita = '''Se denomina blanco porque su potencia está distribuida de forma'''
+
+[[nota]]
+id = "senales-031"
+tema = "perturbaciones"
+p = '''¿Qué es la diafonía (<i>crosstalk</i>)?'''
+r = '''La interferencia entre cables próximos: la señal de uno se cuela en el otro.'''
+fuente = "B"
+pag = 25
+cita = '''Acoplamiento indeseado de señales entre líneas próximas'''
+
+[[nota]]
+id = "senales-032"
+tema = "perturbaciones"
+p = '''¿Por qué daña más el ruido impulsivo a los datos que a la voz?'''
+r = '''En la voz es un chasquido breve. En una transmisión de datos, puede estropear muchos bits seguidos.'''
+fuente = "B"
+pag = 26
+cita = '''Muy perjudicial en la transmisión de datos'''
+
+[[nota]]
+id = "senales-033"
+tema = "medios-de-transmision"
+p = '''¿Por qué se trenzan los hilos de un par?'''
+r = '''Para que las interferencias afecten igual a los dos, y así se puedan cancelar.'''
+fuente = "M"
+pag = 5
+cita = '''no afecte siempre más a uno de los cables'''
+
+[[nota]]
+id = "senales-034"
+tema = "medios-de-transmision"
+p = '''¿Cómo elimina el ruido la transmisión diferencial (balanceada)?'''
+r = '''Envía la señal por un hilo y su inversa por el otro. Al restarlas en el receptor, el ruido común se cancela.'''
+fuente = "M"
+pag = 5
+cita = '''la misma señal pero con polaridad invertida'''
+
+[[nota]]
+id = "senales-035"
+tema = "medios-de-transmision"
+p = '''¿Qué ventaja y qué inconveniente tiene el par apantallado (STP) frente al UTP?'''
+r = '''Resiste mejor las interferencias, pero es más caro y difícil de instalar.'''
+fuente = "M"
+pag = 8
+cita = '''Más inmune a interferencias electromagnéticas externas y presenta una'''
+
+[[nota]]
+id = "senales-036"
+tema = "medios-de-transmision"
+p = '''¿Por qué no se escapa la luz por los lados de una fibra óptica?'''
+r = '''Porque se refleja por completo en el revestimiento, que tiene menor índice de refracción que el núcleo.'''
+fuente = "M"
+pag = 18
+cita = '''quedando atrapada dentro del núcleo'''
+
+[[nota]]
+id = "senales-037"
+tema = "medios-de-transmision"
+p = '''¿Por qué llega más lejos una fibra monomodo que una multimodo?'''
+r = '''Porque la luz sigue un solo camino. En la multimodo sigue varios, y los pulsos se ensanchan.'''
+fuente = "M"
+pag = 20
+cita = '''El pulso se ensancha cuando se propaga por la'''
+
+[[nota]]
+id = "senales-038"
+tema = "medios-de-transmision"
+p = '''¿Por qué es inmune la fibra óptica a las interferencias electromagnéticas?'''
+r = '''Porque transmite luz, no corriente eléctrica.'''
+fuente = "M"
+pag = 17
+cita = '''bastante inmunes a interferencias, ruido o diafonía'''
+
+[[nota]]
+id = "senales-039"
+tema = "medios-de-transmision"
+p = '''¿Qué radiación es más direccional: la de baja o la de alta frecuencia?'''
+r = '''La de alta: se concentra en un haz, y las antenas tienen que estar alineadas.'''
+fuente = "M"
+pag = 27
+cita = '''las señales de frecuencia más alta son direccionales'''
+
+[[nota]]
+id = "senales-040"
+tema = "muestreo"
+p = '''¿Qué dos pasos convierten una señal analógica en digital?'''
+r = '''El muestreo toma valores cada cierto tiempo. La cuantización redondea cada valor a un nivel.'''
+fuente = "C1"
+pag = 3
+cita = '''convertir las muestras obtenidas en el primer paso en muestras de'''
+
+[[nota]]
+id = "senales-041"
+tema = "muestreo"
+p = '''¿Qué dice el teorema de muestreo de Nyquist?'''
+r = '''Que una señal sin frecuencias superiores a \(B\) se puede reconstruir si se muestrea a más de \(2B\).'''
+fuente = "PC"
+pag = 9
+cita = '''debe ser mayor que el doble de la frecuencia más alta presente en la señal'''
+
+[[nota]]
+id = "senales-042"
+tema = "muestreo"
+p = '''Muestreas \(\operatorname{sen}(2\pi B t)\) exactamente a \(2B\), empezando en \(t=0\). ¿Qué obtienes?'''
+r = '''Solo ceros: las muestras caen donde la señal se anula. Por eso hay que muestrear a más de \(2B\).'''
+fuente = "C1"
+pag = 9
+cita = '''En la práctica se muestrea a una velocidad superior a la de Nyquist'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem">Wikipedia: teorema de muestreo</a> (apartado «Critical frequency»)'''
+
+[[nota]]
+id = "senales-043"
+tema = "muestreo"
+p = '''¿Qué es el solapamiento (<i>aliasing</i>)?'''
+r = '''Al muestrear demasiado despacio, una frecuencia alta parece otra más baja.'''
+fuente = "PC"
+pag = 15
+cita = '''parecen haber sido producidas por una señal de frecuencia más baja que la original'''
+
+[[nota]]
+id = "senales-044"
+tema = "muestreo"
+p = '''Un tono de 7 kHz se muestrea a 10 kHz. ¿Qué frecuencia parece tener?'''
+r = '''3 kHz: \(10 - 7\).'''
+fuente = "PC"
+pag = 14
+cita = '''puede haber una falsa interpretación de las componentes de alta frecuencia'''
+
+[[nota]]
+id = "senales-045"
+tema = "muestreo"
+p = '''¿Por qué se pone un filtro pasa baja antes de muestrear, y no después?'''
+r = '''Porque después el solapamiento (<i>aliasing</i>) ya no se puede separar de la señal.'''
+fuente = "PC"
+pag = 18
+cita = '''Dicho filtro se denomina filtro antisolapamiento'''
+
+[[nota]]
+id = "senales-046"
+tema = "muestreo"
+p = '''¿Qué le hace el muestreo al espectro de una señal?'''
+r = '''Lo repite alrededor de cada múltiplo de la frecuencia de muestreo.'''
+fuente = "C1"
+pag = 7
+cita = '''desplazado en múltiplos de la frecuencia de muestreo'''
+
+[[nota]]
+id = "senales-047"
+tema = "muestreo"
+p = '''¿Cómo se recupera la señal original a partir de sus muestras?'''
+r = '''Con un filtro pasa baja, que se queda solo con la copia central del espectro.'''
+fuente = "C1"
+pag = 8
+cita = '''Utilizando un filtro pasabaja que deje pasar'''
+
+[[nota]]
+id = "senales-048"
+tema = "muestreo"
+p = '''¿Qué paso de la digitalización pierde siempre información: muestrear o cuantizar?'''
+r = '''Cuantizar: al redondear, ya no se sabe el valor exacto.'''
+fuente = "C1"
+pag = 16
+cita = '''Este proceso produce una pérdida irrecuperable de información'''
+
+[[nota]]
+id = "senales-049"
+tema = "muestreo"
+p = '''¿Cuánto mejora la relación señal/ruido de cuantización por cada bit más por muestra?'''
+r = '''Unos 6 dB: cada bit duplica los niveles, y \(20\log_{10} 2 \approx 6\).'''
+fuente = "C1"
+pag = 18
+cita = '''aumentando el número de niveles'''
+
+[[nota]]
+id = "senales-050"
+tema = "muestreo"
+p = '''La voz se muestrea a 8 kHz con 256 niveles. ¿Cuántos bits por segundo ocupa?'''
+r = '''64&nbsp;000: \(8000 \cdot 8\), porque \(256 = 2^8\).'''
+fuente = "C1"
+pag = 19
+cita = '''En general cualquier muestra cuantizada se puede codificar con un'''
+
+[[nota]]
+id = "senales-051"
+tema = "muestreo"
+p = '''¿Por qué aguanta mejor el ruido una señal digital al pasar por muchos repetidores?'''
+r = '''Porque cada repetidor la reconstruye limpia. Una analógica se amplifica con su ruido.'''
+fuente = "C1"
+pag = 2
+cita = '''regeneran la señal'''
+
+[[nota]]
+id = "senales-052"
+tema = "muestreo"
+p = '''¿Cómo comparten un canal varias señales con multiplexación por tiempo (<i>TDM</i>)? ¿Y por frecuencia (<i>FDM</i>)?'''
+r = '''<i>TDM</i>: por turnos.<br><i>FDM</i>: a la vez, cada una en su banda.'''
+fuente = "D"
+pag = 17
+cita = '''dividiéndose el ancho de banda del canal de salida en bandas'''
+
+[[nota]]
+id = "senales-053"
+tema = "velocidad"
+p = '''¿En qué se diferencian los baudios y los bits por segundo?'''
+r = '''Los baudios cuentan símbolos por segundo. Cada símbolo puede llevar varios bits.'''
+fuente = "C2"
+pag = 2
+cita = '''1 Baudio = 1 intervalo significativo por segundo'''
+
+[[nota]]
+id = "senales-054"
+tema = "velocidad"
+p = '''Una línea transmite a 1600 baudios con 8 niveles. ¿Cuántos bits por segundo son?'''
+r = '''4800: cada símbolo lleva \(\log_2 8 = 3\) bits.'''
+fuente = "C2"
+pag = 5
+cita = '''Para una velocidad de 1600 baudios'''
+
+[[nota]]
+id = "senales-055"
+tema = "velocidad"
+p = '''¿Por qué no se puede aumentar sin límite el número de niveles de una señal?'''
+r = '''Porque, sin más potencia, los niveles quedan más juntos y el ruido los confunde.'''
+fuente = "C2"
+pag = 6
+cita = '''limitado por el ruido presente en la tr'''
+
+[[nota]]
+id = "senales-056"
+tema = "velocidad"
+p = '''¿Qué capacidad tiene un canal sin ruido de 3 kHz con señales de 4 niveles?'''
+r = '''12 kbit/s: \(C = 2W\log_2 n = 2 \cdot 3000 \cdot 2\).'''
+fuente = "C2"
+pag = 10
+cita = '''Se considera un canal ideal aquel que no tiene ruido'''
+
+[[nota]]
+id = "senales-057"
+tema = "velocidad"
+p = '''¿Qué límite da el teorema de Shannon, \(C = W\log_2(1 + S/N)\)?'''
+r = '''La velocidad máxima sin errores por un canal con ruido.'''
+fuente = "C2"
+pag = 11
+cita = '''Proporciona un límite superior para la velocidad de transmisión por un'''
+
+[[nota]]
+id = "senales-058"
+tema = "velocidad"
+p = '''¿Qué capacidad tiene una línea de 3100 Hz con 30 dB de relación señal/ruido?'''
+r = '''Unos 31 kbit/s: 30 dB son \(S/N = 1000\), y \(3100 \log_2 1001 \approx 31\,000\).'''
+fuente = "C2"
+pag = 11
+cita = '''Se garantiza una transmisión libre de errores por una línea telefónica si'''
+
+[[nota]]
+id = "senales-059"
+tema = "velocidad"
+p = '''Según Shannon, ¿qué aumenta más la capacidad: duplicar el ancho de banda o duplicar la potencia de la señal, si \(S/N\) es alta?'''
+r = '''El ancho de banda: la duplica si no cambia \(S/N\). Duplicar la potencia solo suma 1 bit/s por hercio.'''
+fuente = "C2"
+pag = 11
+cita = '''es más eficiente aumentar'''
+
+[[nota]]
+id = "senales-060"
+tema = "codificacion"
+p = '''¿Por qué conviene que una señal digital no tenga componente continua?'''
+r = '''Porque gasta potencia sin llevar información, y no pasa por transformadores.'''
+fuente = "C3"
+pag = 2
+cita = '''La componente DC no contiene información y consume potencia'''
+
+[[nota]]
+id = "senales-061"
+tema = "codificacion"
+p = '''¿Qué problema da una secuencia larga de ceros en un código NRZ?'''
+r = '''La señal no cambia, y el receptor puede perder la sincronización.'''
+fuente = "C3"
+pag = 3
+cita = '''la señal permanezca constante durante largos períodos de tiempo'''
+
+[[nota]]
+id = "senales-062"
+tema = "codificacion"
+p = '''En el código AMI, los unos alternan polaridad. ¿Cómo permite detectar errores?'''
+r = '''Si llegan dos pulsos seguidos con la misma polaridad, ha habido un error.'''
+fuente = "C3"
+pag = 10
+cita = '''Si se reciben dos pulsos seguidos de la misma polaridad'''
+
+[[nota]]
+id = "senales-063"
+tema = "codificacion"
+p = '''¿Qué gana y qué pierde un código con retorno a cero (RZ) frente a uno NRZ?'''
+r = '''El polar RZ mejora la sincronización, pero sus pulsos más cortos necesitan más ancho de banda.'''
+fuente = "C3"
+pag = 11
+cita = '''Siempre se produce una transición en cada bit'''
+
+[[nota]]
+id = "senales-064"
+tema = "codificacion"
+p = '''¿Por qué no le afecta a un código diferencial que se inviertan los cables?'''
+r = '''Porque la información está en si la señal cambia o no, no en su valor.'''
+fuente = "C4"
+pag = 1
+cita = '''La información no varía si la señal transmitida sufre'''
+
+[[nota]]
+id = "senales-065"
+tema = "codificacion"
+p = '''¿Por qué no necesita el código Manchester un cable para el reloj?'''
+r = '''Porque la señal cambia en mitad de cada bit, y el receptor se sincroniza con esos cambios.'''
+fuente = "C4"
+pag = 2
+cita = '''La señal codificada lleva incluida la señal de reloj'''
+
+[[nota]]
+id = "senales-066"
+tema = "codificacion"
+p = '''¿Qué añade el código HDB3 al AMI?'''
+r = '''Sustituye cada cuatro ceros seguidos por un patrón con pulsos, para no perder la sincronización.'''
+fuente = "C4"
+pag = 4
+cita = '''Para mejorar el sincronismo cuando hay largas cadenas de'''
+
+[[nota]]
+id = "senales-067"
+tema = "codificacion"
+p = '''¿Para qué añade USB un cero tras seis unos seguidos (<i>bit stuffing</i>)?'''
+r = '''Para que la señal cambie y el receptor no pierda la sincronización.'''
+fuente = "C4"
+pag = 15
+cita = '''para solucionar el sincronismo'''
+
+[[nota]]
+id = "senales-068"
+tema = "codificacion"
+p = '''¿En qué se diferencian <i>half-duplex</i> y <i>full-duplex</i>?'''
+r = '''En <i>half-duplex</i> se transmite en los dos sentidos, pero por turnos. En <i>full-duplex</i>, a la vez.'''
+fuente = "C4"
+pag = 13
+cita = '''No hay transmisión simultánea en ambos sentidos'''
+
+[[nota]]
+id = "senales-069"
+tema = "modulacion"
+p = '''¿En qué se diferencian transmitir en banda base y modular?'''
+r = '''En banda base la señal se envía tal cual. Al modular, se traslada a frecuencias más altas.'''
+fuente = "D"
+pag = 2
+cita = '''cuando no se realiza modulación de la señal'''
+
+[[nota]]
+id = "senales-070"
+tema = "modulacion"
+p = '''¿Por qué no se puede emitir por radio el sonido sin modular?'''
+r = '''Porque harían falta antenas enormes: a 1 kHz, la longitud de onda es de 300 km.'''
+fuente = "D"
+pag = 16
+cita = '''el tamaño de la antena debe ser del orden de la'''
+
+[[nota]]
+id = "senales-071"
+tema = "modulacion"
+p = '''¿Qué cambia en la portadora con las modulaciones ASK, FSK y PSK?'''
+r = '''ASK, la amplitud; FSK, la frecuencia; PSK, la fase.'''
+fuente = "D"
+pag = 8
+cita = '''Consiste en modificar la fase de la portadora de acuerdo con el bit'''
+
+[[nota]]
+id = "senales-072"
+tema = "modulacion"
+p = '''¿Qué combina la modulación QAM, y cuántos bits lleva cada símbolo de 16-QAM?'''
+r = '''Combina amplitud y fase. Cada símbolo lleva 4 bits, porque \(16 = 2^4\).'''
+fuente = "D"
+pag = 11
+cita = '''Se trata de una modulación que combina ASK y PSK'''
+
+[[nota]]
+id = "senales-073"
+tema = "modulacion"
+p = '''Una señal con ancho de banda \(B\) se modula en amplitud. ¿Cuánto ocupa?'''
+r = '''\(2B\): una banda a cada lado de la portadora.'''
+fuente = "D"
+pag = 20
+cita = '''Contiene bandas laterales distribuidas de forma simétrica alrededor de'''
+
+[[nota]]
+id = "senales-074"
+tema = "modulacion"
+p = '''¿Qué exige la demodulación coherente, y por qué es difícil?'''
+r = '''Generar en el receptor una portadora con la misma frecuencia y fase. Es difícil mantenerla sincronizada.'''
+fuente = "D"
+pag = 24
+cita = '''la portadora generada localmente en el receptor debe tener la misma frecuencia'''
+
+[[nota]]
+id = "senales-075"
+tema = "modulacion"
+p = '''¿Por qué no sirve un detector de envolvente para demodular PSK?'''
+r = '''Porque solo sigue la amplitud, y en PSK no cambia.'''
+fuente = "D"
+pag = 26
+cita = '''No puede utilizarse para demodular señales moduladas mediante PSK'''
+
+[[nota]]
+id = "senales-076"
+tema = "audio"
+p = '''¿Por qué se calcula el espectro de una canción por trozos cortos?'''
+r = '''Porque el sonido cambia con el tiempo: un solo espectro no diría cuándo suena cada nota.'''
+fuente = "AU"
+pag = 7
+cita = '''El audio se fragmenta mediante ventanas'''
+
+[[nota]]
+id = "senales-077"
+tema = "audio"
+p = '''¿Cómo identifica Shazam una canción sin comparar el audio entero?'''
+r = '''Compara una huella hecha con los picos del espectro y sus tiempos.'''
+fuente = "AU"
+pag = 36
+cita = '''Por cada par escogido, tenemos las frecuencias y la'''
