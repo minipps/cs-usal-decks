@@ -21,7 +21,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] Informática teórica (129/150)
 - [x] Gestión de proyectos (103/110)
   - Cards use the current editions: PMBOK 8 (2025), ISO 9001:2026, ISO/IEC 25010:2023
-- [ ] IPO (40)
+- [x] IPO (40/40)
 - [ ] Estructuras de datos y algoritmos (150)
 - [ ] Redes I+II (140)
 - [ ] Seguridad (110)
@@ -86,3 +86,4 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | Informática Teórica T2.docx, p. 4 (own notes) | Infinite if it accepts a word with n ≤ length ≤ 2n | n ≤ length < 2n |
 | GP Tema 2, p. 92 (teacher's) | Coupling factor = maximum possible couplings / actual couplings | Actual / maximum possible |
 | GP Tema 3, p. 19 (teacher's) | COCOMO: low ratings always have a multiplier below 1 | Not for staff attributes: low ability raises the effort |
+| IPO Tema 2, p. 97 (teacher's) | Working memory holds 7 ± 2 items | Outdated: about 4 chunks (Cowan, 2001) |

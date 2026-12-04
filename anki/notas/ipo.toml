@@ -1,0 +1,372 @@
+mazo = "Ingeniería del software::IPO"
+
+[fuentes]
+I1 = "#APUNTES UNI/3Tercero/Segundo Cuatri/IPO/IPO_01_Intro.pdf"
+I2 = "#APUNTES UNI/3Tercero/Segundo Cuatri/IPO/IPO_02_Factores_Humanos.pdf"
+I4 = "#APUNTES UNI/3Tercero/Segundo Cuatri/IPO/IPO_04_Diseño Centrado Usuario.pdf"
+IJ = "#APUNTES UNI/3Tercero/Segundo Cuatri/IPO/IPO_04_JourneyMaps.pdf"
+I5 = "#APUNTES UNI/3Tercero/Segundo Cuatri/IPO/IPO_05_Evaluación.pdf"
+
+[[nota]]
+id = "ipo-001"
+tema = "usabilidad"
+p = '''¿Qué tres cosas mide la usabilidad (<i>usability</i>) según la definición de ISO?'''
+r = '''Efectividad, eficiencia y satisfacción, para unos usuarios, objetivos y contexto concretos.'''
+fuente = "I5"
+pag = 3
+cita = '''determinados usuarios para conseguir objetivos específicos con'''
+
+[[nota]]
+id = "ipo-002"
+tema = "usabilidad"
+p = '''¿Por qué no tiene sentido decir que un producto es usable sin más?'''
+r = '''Porque depende de quién lo usa, para qué y en qué contexto.'''
+fuente = "I1"
+pag = 67
+cita = '''por determinados usuarios para conseguir objetivos'''
+
+[[nota]]
+id = "ipo-003"
+tema = "usabilidad"
+p = '''¿Qué diferencia hay entre usabilidad y accesibilidad (<i>accessibility</i>)?'''
+r = '''La usabilidad es que sea fácil de usar. La accesibilidad, que todo el mundo pueda usarlo, también con una discapacidad.'''
+fuente = "I1"
+pag = 66
+cita = '''Asegurar que las'''
+
+[[nota]]
+id = "ipo-004"
+tema = "usabilidad"
+p = '''¿Por qué la accesibilidad también ayuda a personas sin discapacidad?'''
+r = '''Porque cualquiera puede tener la misma limitación un rato: conducir ocupa la vista, y un bar ruidoso impide oír.'''
+fuente = "I1"
+pag = 81
+cita = '''De hecho para cada necesidad'''
+
+[[nota]]
+id = "ipo-005"
+tema = "usabilidad"
+p = '''¿Qué es la <i>affordance</i> de un objeto?'''
+r = '''Lo que su aspecto sugiere que se puede hacer con él. Un botón con relieve invita a pulsarlo.'''
+fuente = "I2"
+pag = 66
+cita = '''funciones de un objeto que se perciben directamente'''
+
+[[nota]]
+id = "ipo-006"
+tema = "usabilidad"
+p = '''¿Qué es la consistencia en una interfaz?'''
+r = '''Que lo mismo funcione siempre igual, para que lo aprendido en una pantalla sirva en las demás.'''
+fuente = "I1"
+pag = 75
+cita = '''Para que un sistema interactivo sea consistente'''
+
+[[nota]]
+id = "ipo-007"
+tema = "usabilidad"
+p = '''¿Por qué mejorar la usabilidad puede reducir costes?'''
+r = '''Porque evita rediseños, formación y soporte, y la gente trabaja más rápido.'''
+fuente = "I5"
+pag = 5
+cita = '''Los sistemas usables requieren menos entrenamiento'''
+
+[[nota]]
+id = "ipo-008"
+tema = "percepcion"
+p = '''¿Por qué no se debe indicar un error solo con el color rojo?'''
+r = '''Porque cerca del 8 % de los hombres y el 1 % de las mujeres distinguen mal los colores. Hay que añadir un icono o un texto.'''
+fuente = "I2"
+pag = 43
+cita = '''No se debe abusar del color como medio de codificación'''
+
+[[nota]]
+id = "ipo-009"
+tema = "percepcion"
+p = '''¿Qué contraste mínimo pide WCAG 2.2 (nivel AA) entre el texto normal y el fondo?'''
+r = '''4,5:1. Para texto grande basta con 3:1.'''
+fuente = "I2"
+pag = 42
+cita = '''Usar altos contrastes de color entre la letra y el fondo'''
+ampliar = '''La diapositiva solo pide contraste alto. Valores: https://webaim.org/articles/contrast/'''
+
+[[nota]]
+id = "ipo-010"
+tema = "percepcion"
+p = '''¿Qué dice el principio de proximidad de la Gestalt?'''
+r = '''Que percibimos como un grupo los elementos que están cerca.'''
+fuente = "I2"
+pag = 53
+cita = '''Presentar los nuevos libros junto al adquirido'''
+ampliar = '''Los principios se ven en las pp. 52-58'''
+
+[[nota]]
+id = "ipo-011"
+tema = "percepcion"
+p = '''¿Qué diferencia hay entre los principios de similitud y de cierre de la Gestalt?'''
+r = '''Similitud: agrupamos lo que se parece. Cierre: completamos las figuras a las que les falta una parte.'''
+fuente = "I2"
+pag = 54
+cita = '''Percepción: Principios de la Gestalt'''
+ampliar = '''El cierre aparece en la p. 56'''
+
+[[nota]]
+id = "ipo-012"
+tema = "percepcion"
+p = '''¿Qué es la ceguera a los <i>banners</i> (<i>banner blindness</i>)?'''
+r = '''Que los usuarios ignoran lo que parece publicidad, aunque sea llamativo.'''
+fuente = "I2"
+pag = 64
+cita = '''Los usuarios con frecuencia no prestan atención a los'''
+
+[[nota]]
+id = "ipo-013"
+tema = "percepcion"
+p = '''¿Qué diferencia hay entre sensación y percepción?'''
+r = '''La sensación capta el estímulo. La percepción le da significado.'''
+fuente = "I2"
+pag = 36
+cita = '''Asignación de significado al estímulo que ha entrado'''
+
+[[nota]]
+id = "ipo-014"
+tema = "percepcion"
+p = '''¿Por qué marea a veces la realidad virtual?'''
+r = '''Porque lo que se ve no coincide con lo que notan el equilibrio y la posición del cuerpo.'''
+fuente = "I2"
+pag = 75
+cita = '''encontramos con problemas de'''
+
+[[nota]]
+id = "ipo-015"
+tema = "memoria"
+p = '''¿Cuáles son los tres tipos de memoria del modelo de procesamiento humano?'''
+r = '''La sensorial, la de trabajo (<i>working memory</i>) y la de largo plazo.'''
+fuente = "I2"
+pag = 81
+cita = '''información para que pueda ser transferida a la'''
+
+[[nota]]
+id = "ipo-016"
+tema = "memoria"
+p = '''¿Cuántos elementos caben en la memoria de trabajo?'''
+r = '''Unos 4 grupos (<i>chunks</i>), según las estimaciones actuales.'''
+fuente = "I2"
+pag = 97
+cita = '''La cantidad máxima de elementos o de unidades'''
+ampliar = '''La diapositiva da el valor clásico de Miller, 7 ± 2. Revisión de Cowan (2001): https://pubmed.ncbi.nlm.nih.gov/11515286/'''
+
+[[nota]]
+id = "ipo-017"
+tema = "memoria"
+p = '''¿Por qué es más fácil recordar un teléfono como 923 29 44 00 que como nueve cifras seguidas?'''
+r = '''Porque al agrupar las cifras (<i>chunking</i>) hay menos elementos que recordar.'''
+fuente = "I2"
+pag = 97
+cita = '''Estos elementos pueden ser asociaciones de'''
+
+[[nota]]
+id = "ipo-018"
+tema = "memoria"
+p = '''¿Por qué el cajero devuelve la tarjeta antes de dar el dinero?'''
+r = '''Porque al conseguir lo que queríamos damos la tarea por terminada, y olvidaríamos la tarjeta.'''
+fuente = "I2"
+pag = 99
+cita = '''se toma el dinero y se olvida la tarjeta'''
+
+[[nota]]
+id = "ipo-019"
+tema = "memoria"
+p = '''¿Por qué un menú suele ser más fácil de usar que una línea de comandos?'''
+r = '''Porque reconocer una opción cuesta menos que recordarla (<i>recognition over recall</i>).'''
+fuente = "I2"
+pag = 109
+cita = '''suministra pistas acerca de ella'''
+
+[[nota]]
+id = "ipo-020"
+tema = "memoria"
+p = '''¿Por qué molesta más leer con una canción con letra que con ruido de fondo?'''
+r = '''Porque la letra ocupa la parte de la memoria de trabajo que procesa las palabras.'''
+fuente = "I2"
+pag = 102
+cita = '''Si es un ruido en lugar de un texto hablado no'''
+
+[[nota]]
+id = "ipo-021"
+tema = "memoria"
+p = '''¿Qué es un modelo mental (<i>mental model</i>)?'''
+r = '''La idea que tiene una persona de cómo funciona algo. Puede ser incompleta o falsa.'''
+fuente = "I2"
+pag = 111
+cita = '''Un modelo mental es el modelo que las personas'''
+
+[[nota]]
+id = "ipo-022"
+tema = "memoria"
+p = '''¿Cuándo comete errores un usuario, según la teoría de los modelos mentales?'''
+r = '''Cuando el sistema no funciona como esa persona cree que funciona.'''
+fuente = "I2"
+pag = 113
+cita = '''cuando la operación del sistema difiere del modelo mental'''
+
+[[nota]]
+id = "ipo-023"
+tema = "diseno"
+p = '''¿Qué ventajas tiene un prototipo en papel frente a uno programado?'''
+r = '''Es barato, se cambia al momento y la gente se atreve más a criticarlo.'''
+fuente = "I4"
+pag = 26
+cita = '''no se sienten cohibidos a dar sus opiniones'''
+
+[[nota]]
+id = "ipo-024"
+tema = "diseno"
+p = '''¿Qué es un escenario (<i>scenario</i>) en diseño de interfaces?'''
+r = '''Una historia inventada de alguien que usa el producto en una situación concreta.'''
+fuente = "I4"
+pag = 12
+cita = '''Una historia de ficción con representación de'''
+
+[[nota]]
+id = "ipo-025"
+tema = "diseno"
+p = '''¿Qué es un <i>user journey map</i>?'''
+r = '''Un mapa de todos los pasos que da una persona con un producto, con lo que hace, piensa y siente en cada uno.'''
+fuente = "IJ"
+pag = 3
+cita = '''Abarca todos los pasos que implica el'''
+
+[[nota]]
+id = "ipo-026"
+tema = "diseno"
+p = '''¿Qué estudia el análisis de tareas (<i>task analysis</i>)?'''
+r = '''Cómo hace la gente su trabajo: qué hace, con qué cosas y qué necesita saber.'''
+fuente = "I4"
+pag = 35
+cita = '''Es el proceso de analizar la manera en'''
+
+[[nota]]
+id = "ipo-027"
+tema = "diseno"
+p = '''En el análisis jerárquico de tareas (HTA), ¿para qué sirven los planes?'''
+r = '''Para indicar en qué orden y bajo qué condiciones se hacen las subtareas.'''
+fuente = "I4"
+pag = 43
+cita = '''descripción de las condiciones que se tienen que dar'''
+
+[[nota]]
+id = "ipo-028"
+tema = "diseno"
+p = '''¿Qué significan las siglas GOMS?'''
+r = '''Objetivos (<i>goals</i>), operadores (<i>operators</i>), métodos (<i>methods</i>) y reglas de selección (<i>selection rules</i>).'''
+fuente = "I4"
+pag = 52
+cita = '''GOMS es un acrónimo que significa'''
+
+[[nota]]
+id = "ipo-029"
+tema = "diseno"
+p = '''En GOMS, cerrar una ventana con Alt+F4 o con el ratón, ¿son dos objetivos o dos métodos?'''
+r = '''Dos métodos para el mismo objetivo. Una regla de selección dice cuál se usa.'''
+fuente = "I4"
+pag = 55
+cita = '''Existen diferentes alternativas para la'''
+
+[[nota]]
+id = "ipo-030"
+tema = "evaluacion"
+p = '''¿En qué se diferencian los métodos de evaluación por inspección, indagación y test?'''
+r = '''Inspección: expertos revisan la interfaz. Indagación: se pregunta u observa a los usuarios. Test: los usuarios hacen tareas y se mide el resultado.'''
+fuente = "I5"
+pag = 36
+cita = '''Usuarios representativos realizan sus tareas usando'''
+
+[[nota]]
+id = "ipo-031"
+tema = "evaluacion"
+p = '''¿Qué es una evaluación heurística (<i>heuristic evaluation</i>)?'''
+r = '''Varios expertos comprueban si la interfaz cumple unos principios de usabilidad conocidos.'''
+fuente = "I5"
+pag = 13
+cita = '''Consiste en analizar la conformidad de la interfaz'''
+
+[[nota]]
+id = "ipo-032"
+tema = "evaluacion"
+p = '''¿Cuántos evaluadores se recomiendan para una evaluación heurística?'''
+r = '''De tres a cinco.'''
+fuente = "I5"
+pag = 13
+cita = '''Se recomienda utilizar de tres a cinco evaluadores'''
+
+[[nota]]
+id = "ipo-033"
+tema = "evaluacion"
+p = '''¿Qué heurística de Nielsen incumple una web que no muestra nada mientras sube un archivo?'''
+r = '''La visibilidad del estado del sistema.'''
+fuente = "I5"
+pag = 14
+cita = '''El estado del sistema debe ser siempre visible'''
+
+[[nota]]
+id = "ipo-034"
+tema = "evaluacion"
+p = '''¿Qué heurística de Nielsen cumple un botón de deshacer?'''
+r = '''La de control y libertad del usuario.'''
+fuente = "I5"
+pag = 14
+cita = '''Control y libertad para el usuario'''
+
+[[nota]]
+id = "ipo-035"
+tema = "evaluacion"
+p = '''¿En qué se diferencian un recorrido cognitivo (<i>cognitive walkthrough</i>) y una evaluación heurística?'''
+r = '''El recorrido sigue los pasos de tareas concretas para ver si son fáciles de aprender. La heurística revisa la interfaz según unos principios.'''
+fuente = "I5"
+pag = 16
+cita = '''Unos evaluadores examinan la interfaz realizando un'''
+
+[[nota]]
+id = "ipo-036"
+tema = "evaluacion"
+p = '''¿Para qué sirve el <i>card sorting</i>?'''
+r = '''Para organizar la información, como las secciones de una web, según la agrupan los usuarios.'''
+fuente = "I5"
+pag = 33
+cita = '''El agrupamiento de tarjetas se utiliza para'''
+
+[[nota]]
+id = "ipo-037"
+tema = "evaluacion"
+p = '''¿Qué aporta pedir al usuario que piense en voz alta (<i>thinking aloud</i>) durante una prueba?'''
+r = '''Muestra por qué se equivoca, no solo dónde.'''
+fuente = "I5"
+pag = 42
+cita = '''Se pide a los usuarios que'''
+
+[[nota]]
+id = "ipo-038"
+tema = "evaluacion"
+p = '''¿Qué ventaja tiene un cuestionario frente a una entrevista, y cuál pierde?'''
+r = '''Llega a más gente y se analiza con más rigor, pero es menos flexible.'''
+fuente = "I5"
+pag = 28
+cita = '''El cuestionario es menos flexible que la'''
+
+[[nota]]
+id = "ipo-039"
+tema = "evaluacion"
+p = '''¿Qué diferencia hay entre una medida de rendimiento y una subjetiva en una prueba de usabilidad?'''
+r = '''La de rendimiento se observa, como el tiempo o los errores. La subjetiva es la opinión del usuario.'''
+fuente = "I5"
+pag = 38
+cita = '''contar las acciones y los'''
+
+[[nota]]
+id = "ipo-040"
+tema = "evaluacion"
+p = '''¿Cuándo hay que evaluar la usabilidad de un producto?'''
+r = '''Durante todo el desarrollo, no solo al final.'''
+fuente = "I5"
+pag = 50
+cita = '''diseño y ha de hacerse durante todo el ciclo de'''
