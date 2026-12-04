@@ -488,7 +488,7 @@ p = '''En COCOMO, ¿qué significa que el exponente del tamaño sea mayor que 1?
 r = '''Que el doble de código cuesta más del doble de esfuerzo.'''
 fuente = "T3"
 pag = 23
-cita = '''Arquitectura/resolución de riesgo'''
+cita = '''Las estimaciones del esfuerzo en meses-persona (PM) se obtienen a partir del'''
 
 [[nota]]
 id = "gestion-proyectos-052"

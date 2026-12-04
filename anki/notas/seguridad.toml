@@ -1,0 +1,988 @@
+mazo = "Redes y seguridad::Seguridad"
+
+[fuentes]
+C = "#APUNTES UNI/4Cuarto/SSI/1_Cifrado_v2021.pdf"
+S1 = "#APUNTES UNI/4Cuarto/SSI/2_ServiciosSeguridad_v2021(01-30).pdf"
+S2 = "#APUNTES UNI/4Cuarto/SSI/2_ServiciosSeguridad_v2021(31-60).pdf"
+O = "#APUNTES UNI/4Cuarto/SSI/3_SistemaOperativosv2021.pdf"
+N = "#APUNTES UNI/4Cuarto/SSI/4_SeguridadenRedes2021v2.pdf"
+G = "#APUNTES UNI/4Cuarto/SSI/6_GestionSeguridad2021.pdf"
+EX = "#APUNTES UNI/4Cuarto/SSI/Examenes/61760346Examenes2012_14.pdf"
+
+[[nota]]
+id = "seguridad-001"
+tema = "conceptos"
+p = '''¿Qué tres propiedades protege la seguridad de la información?'''
+r = '''Confidencialidad, integridad y disponibilidad (<i>CIA triad</i>).'''
+fuente = "G"
+pag = 15
+cita = '''Protección de la CONFIDENCIALIDAD, INTEGRIDAD y'''
+
+[[nota]]
+id = "seguridad-002"
+tema = "conceptos"
+p = '''¿En qué se diferencian una amenaza y una vulnerabilidad?'''
+r = '''La amenaza es lo que puede causar el daño. La vulnerabilidad, la debilidad que lo permite.'''
+fuente = "O"
+pag = 3
+cita = '''Deficiencia o debilidad de un sistema'''
+
+[[nota]]
+id = "seguridad-003"
+tema = "conceptos"
+p = '''¿Qué es un <i>exploit</i>?'''
+r = '''Una técnica o programa que aprovecha una vulnerabilidad.'''
+fuente = "O"
+pag = 3
+cita = '''Técnica que permite aprovechar una'''
+
+[[nota]]
+id = "seguridad-004"
+tema = "conceptos"
+p = '''¿En qué se diferencian CVE y CVSS?'''
+r = '''CVE da un identificador a cada vulnerabilidad. CVSS mide su gravedad.'''
+fuente = "O"
+pag = 7
+cita = '''Proporcionan un identificador universal para las vulnerabilidades'''
+
+[[nota]]
+id = "seguridad-005"
+tema = "conceptos"
+p = '''¿En qué se diferencian un ataque pasivo y uno activo?'''
+r = '''El pasivo solo escucha. El activo modifica, inventa o interrumpe los mensajes.'''
+fuente = "N"
+pag = 5
+cita = '''El atacante no interfiere al sistema'''
+
+[[nota]]
+id = "seguridad-006"
+tema = "conceptos"
+p = '''¿Qué es más difícil en un ataque pasivo: detectarlo o prevenirlo?'''
+r = '''Detectarlo, porque no cambia nada. Se previene cifrando.'''
+fuente = "N"
+pag = 5
+cita = '''El atacante no interfiere al sistema'''
+
+[[nota]]
+id = "seguridad-007"
+tema = "conceptos"
+p = '''¿Qué es un ataque de repetición (<i>replay</i>)?'''
+r = '''Capturar un mensaje legítimo y volver a enviarlo más tarde.'''
+fuente = "N"
+pag = 6
+cita = '''Se capturan datos de una transmisión legítima y se inyectan de nuevo en el sistema'''
+
+[[nota]]
+id = "seguridad-008"
+tema = "conceptos"
+p = '''¿Qué es la ingeniería social?'''
+r = '''Engañar a las personas para conseguir información o acceso.'''
+fuente = "O"
+pag = 4
+cita = '''Técnicas de persuasión para obtener información sensible'''
+
+[[nota]]
+id = "seguridad-009"
+tema = "cifrado-simetrico"
+p = '''¿Qué debe mantenerse secreto en un cifrado: la clave o el algoritmo?'''
+r = '''La clave. Debe ser seguro aunque se conozca el algoritmo.'''
+fuente = "C"
+pag = 5
+cita = '''Clave secreta, no así el algoritmo'''
+
+[[nota]]
+id = "seguridad-010"
+tema = "cifrado-simetrico"
+p = '''¿En qué se diferencian el cifrado simétrico y el asimétrico?'''
+r = '''El simétrico usa la misma clave para cifrar y descifrar. El asimétrico, una pública y otra privada.'''
+fuente = "C"
+pag = 52
+cita = '''Uso de dos claves en lugar de una única clave'''
+examen = '''EX | Febrero 2014, pregunta 1'''
+
+[[nota]]
+id = "seguridad-011"
+tema = "cifrado-simetrico"
+p = '''¿Qué problema tiene el cifrado simétrico que resuelve el asimétrico?'''
+r = '''Cómo hacer llegar la clave al otro sin que nadie la vea.'''
+fuente = "C"
+pag = 5
+cita = '''La clave debería intercambiarse de forma segura'''
+
+[[nota]]
+id = "seguridad-012"
+tema = "cifrado-simetrico"
+p = '''¿En qué se diferencian la sustitución y la transposición?'''
+r = '''La sustitución cambia los símbolos. La transposición solo los cambia de sitio.'''
+fuente = "C"
+pag = 13
+cita = '''Consiste en la permutación de los símbolos del texto'''
+
+[[nota]]
+id = "seguridad-013"
+tema = "cifrado-simetrico"
+p = '''¿Por qué es fácil romper un cifrado que cambia cada letra siempre por la misma?'''
+r = '''Porque se conserva la frecuencia de las letras y los patrones del idioma.'''
+fuente = "C"
+pag = 7
+cita = '''Patrones de múltiples letras sobreviven'''
+
+[[nota]]
+id = "seguridad-014"
+tema = "cifrado-simetrico"
+p = '''¿Qué mejora el cifrado de Vigenère respecto al de César?'''
+r = '''Usa varios desplazamientos, según la clave, así que una letra no se cifra siempre igual.'''
+fuente = "C"
+pag = 10
+cita = '''Usar distintas sustituciones monoalfabéticas a medida que se'''
+
+[[nota]]
+id = "seguridad-015"
+tema = "cifrado-simetrico"
+p = '''¿Qué condiciones debe cumplir la clave de un solo uso (<i>one-time pad</i>)?'''
+r = '''Ser aleatoria, tan larga como el mensaje y no repetirse nunca.'''
+fuente = "C"
+pag = 12
+cita = '''Usar una clave de longitud tan larga como el texto'''
+
+[[nota]]
+id = "seguridad-016"
+tema = "cifrado-simetrico"
+p = '''¿Por qué no se usa siempre la clave de un solo uso, si es irrompible?'''
+r = '''Porque hay que compartir en secreto una clave tan larga como los mensajes.'''
+fuente = "C"
+pag = 12
+cita = '''Problema de tenencia y protección'''
+
+[[nota]]
+id = "seguridad-017"
+tema = "cifrado-simetrico"
+p = '''¿Por qué ya no es seguro DES?'''
+r = '''Porque su clave de 56 bits es tan corta que se pueden probar todas.'''
+fuente = "C"
+pag = 35
+cita = '''Actualmente una clave de 56 bits se considera corta'''
+
+[[nota]]
+id = "seguridad-018"
+tema = "cifrado-simetrico"
+p = '''¿Por qué no basta con cifrar dos veces con DES?'''
+r = '''Por el ataque de encuentro a la mitad (<i>meet in the middle</i>): cuesta poco más que romper uno.'''
+fuente = "C"
+pag = 35
+cita = '''Criptoanálisis de encuentro a la mitad'''
+
+[[nota]]
+id = "seguridad-019"
+tema = "cifrado-simetrico"
+p = '''¿Se puede usar hoy Triple DES?'''
+r = '''No para cifrar datos nuevos: NIST lo retiró después de 2023. Se usa AES.'''
+fuente = "C"
+pag = 35
+cita = '''Triple DES: tres etapas'''
+ampliar = '''<a href="https://csrc.nist.gov/news/2023/nist-to-withdraw-sp-800-67-rev-2">NIST</a>. Las diapositivas aún lo dan por válido'''
+
+[[nota]]
+id = "seguridad-020"
+tema = "cifrado-simetrico"
+p = '''¿Qué tamaños de bloque y de clave usa AES?'''
+r = '''Bloques de 128 bits y claves de 128, 192 o 256.'''
+fuente = "C"
+pag = 44
+cita = '''El tamaño de la clave puede ser de 128, 192 y 256 bits'''
+
+[[nota]]
+id = "seguridad-021"
+tema = "cifrado-simetrico"
+p = '''¿Para qué sirven los modos de operación de un cifrador de bloques?'''
+r = '''Para cifrar mensajes de cualquier longitud.'''
+fuente = "C"
+pag = 30
+cita = '''Necesarios para cifrar bloques de datos de cualquier longitud'''
+examen = '''EX | Enero 2014, pregunta 1'''
+
+[[nota]]
+id = "seguridad-022"
+tema = "cifrado-simetrico"
+p = '''¿Qué problema tiene el modo ECB?'''
+r = '''Que dos bloques iguales se cifran igual, así que se ven los patrones del mensaje.'''
+fuente = "C"
+pag = 31
+cita = '''Es el más sencillo. Cifra por bloques'''
+
+[[nota]]
+id = "seguridad-023"
+tema = "cifrado-simetrico"
+p = '''¿Qué hace el modo CBC con cada bloque antes de cifrarlo?'''
+r = '''Lo combina (XOR) con el bloque cifrado anterior.'''
+fuente = "C"
+pag = 32
+cita = '''Encadenamiento de bloques de cifrado (CBC)'''
+examen = '''EX | Enero 2013, pregunta 2'''
+
+[[nota]]
+id = "seguridad-024"
+tema = "cifrado-simetrico"
+p = '''¿Para qué sirve el vector de inicialización (IV) en CBC?'''
+r = '''Para el primer bloque, que no tiene anterior. Así dos mensajes iguales se cifran distinto.'''
+fuente = "C"
+pag = 32
+cita = '''Necesita un bloque inicial'''
+
+[[nota]]
+id = "seguridad-025"
+tema = "cifrado-simetrico"
+p = '''¿Qué permiten los modos CFB y OFB que no permite ECB?'''
+r = '''Cifrar datos de cualquier tamaño sin rellenar el último bloque.'''
+fuente = "C"
+pag = 34
+cita = '''Permite cifrar información de cualquier tamaño'''
+examen = '''EX | Enero 2014, pregunta 1'''
+
+[[nota]]
+id = "seguridad-026"
+tema = "cifrado-asimetrico"
+p = '''¿Con qué clave se cifra un mensaje para que solo lo lea Ana?'''
+r = '''Con la clave pública de Ana.'''
+fuente = "C"
+pag = 54
+cita = '''con otro, cifra el mensaje con la clave pública del'''
+examen = '''EX | Febrero 2013, pregunta 2'''
+
+[[nota]]
+id = "seguridad-027"
+tema = "cifrado-asimetrico"
+p = '''¿Por qué se combinan el cifrado simétrico y el asimétrico?'''
+r = '''El asimétrico es lento, así que solo se usa para acordar la clave. Los datos van con el simétrico.'''
+fuente = "C"
+pag = 58
+cita = '''El algoritmo es costoso en tiempo de computación'''
+
+[[nota]]
+id = "seguridad-028"
+tema = "cifrado-asimetrico"
+p = '''¿En qué problema matemático se basa la seguridad de RSA?'''
+r = '''En que es muy difícil factorizar números grandes.'''
+fuente = "C"
+pag = 58
+cita = '''Basado en la complejidad de factorización de números grandes'''
+
+[[nota]]
+id = "seguridad-029"
+tema = "cifrado-asimetrico"
+p = '''¿Cómo se cifra y se descifra un mensaje \(M\) con RSA?'''
+r = '''\(C = M^e \bmod n\) y \(M = C^d \bmod n\).'''
+fuente = "C"
+pag = 59
+cita = '''Esquemas de cifrado-descifrado con operaciones'''
+
+[[nota]]
+id = "seguridad-030"
+tema = "cifrado-asimetrico"
+p = '''En RSA, ¿qué forma la clave pública y qué la privada?'''
+r = '''La pública es \((e, n)\). La privada, \((d, n)\).'''
+fuente = "C"
+pag = 59
+cita = '''Esquemas de cifrado-descifrado con operaciones'''
+examen = '''EX | Febrero 2013, pregunta 2'''
+
+[[nota]]
+id = "seguridad-031"
+tema = "cifrado-asimetrico"
+p = '''En RSA, ¿cómo se obtiene \(d\) a partir de \(e\)?'''
+r = '''Es su inverso módulo \((p-1)(q-1)\).'''
+fuente = "C"
+pag = 62
+cita = '''Calcular d como inverso de e aritmética modular'''
+
+[[nota]]
+id = "seguridad-032"
+tema = "cifrado-asimetrico"
+p = '''En RSA, con \(p = 3\), \(q = 11\) y \(e = 3\), ¿cuánto vale \(d\)?'''
+r = '''7, porque \(3 \cdot 7 = 21 \equiv 1 \pmod{20}\).'''
+fuente = "C"
+pag = 62
+cita = '''Calcular d como inverso de e aritmética modular'''
+
+[[nota]]
+id = "seguridad-033"
+tema = "cifrado-asimetrico"
+p = '''En RSA, ¿por qué hay que mantener en secreto \(p\) y \(q\)?'''
+r = '''Porque con ellos cualquiera calcula la clave privada.'''
+fuente = "C"
+pag = 62
+cita = '''Mantener en privado'''
+
+[[nota]]
+id = "seguridad-034"
+tema = "cifrado-asimetrico"
+p = '''¿Qué ventaja tienen las curvas elípticas frente a RSA?'''
+r = '''La misma seguridad con claves más cortas.'''
+fuente = "C"
+pag = 58
+cita = '''Con claves de longitud más corta con el mismo nivel de'''
+
+[[nota]]
+id = "seguridad-035"
+tema = "cifrado-asimetrico"
+p = '''¿Por qué amenazan a RSA los ordenadores cuánticos?'''
+r = '''Porque podrían factorizar números grandes. Ya hay estándares para sustituirlo, como ML-KEM.'''
+fuente = "C"
+pag = 68
+cita = '''Ordenadores cuánticos'''
+ampliar = '''<a href="https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards">NIST, 2024</a>'''
+
+[[nota]]
+id = "seguridad-036"
+tema = "cifrado-asimetrico"
+p = '''¿Para qué sirve Diffie-Hellman?'''
+r = '''Para que dos partes acuerden una clave secreta por un canal que otros pueden escuchar.'''
+fuente = "N"
+pag = 45
+cita = '''protocolo original de intercambio de claves de'''
+
+[[nota]]
+id = "seguridad-037"
+tema = "cifrado-asimetrico"
+p = '''¿Por qué es vulnerable Diffie-Hellman si no hay autenticación?'''
+r = '''Porque un intermediario puede acordar una clave distinta con cada parte.'''
+fuente = "N"
+pag = 45
+cita = '''cuando éste se emplea sin autenticación'''
+
+[[nota]]
+id = "seguridad-038"
+tema = "hash-y-firma"
+p = '''¿Qué es una función <i>hash</i> criptográfica?'''
+r = '''La que convierte cualquier mensaje en un resumen de tamaño fijo, sin que se pueda volver atrás.'''
+fuente = "S1"
+pag = 19
+cita = '''H puede aplicarse a mensajes de cualquier longitud'''
+
+[[nota]]
+id = "seguridad-039"
+tema = "hash-y-firma"
+p = '''¿Qué es una colisión en una función <i>hash</i>?'''
+r = '''Dos mensajes distintos con el mismo resumen.'''
+fuente = "S1"
+pag = 19
+cita = '''Es computacionalmente infactible encontrar x e y'''
+
+[[nota]]
+id = "seguridad-040"
+tema = "hash-y-firma"
+p = '''¿Por qué no sirve un CRC para detectar cambios intencionados?'''
+r = '''Porque es fácil modificar el mensaje y mantener el mismo CRC. Solo detecta errores accidentales.'''
+fuente = "S1"
+pag = 20
+cita = '''no es proteger contra cambios intencionados'''
+
+[[nota]]
+id = "seguridad-041"
+tema = "hash-y-firma"
+p = '''¿Son seguros MD5 y SHA-1?'''
+r = '''No, se han encontrado colisiones. Hoy se usan SHA-2 o SHA-3.'''
+fuente = "S1"
+pag = 21
+cita = '''Mejoras al MD4 y MD2'''
+ampliar = '''<a href="https://www.nist.gov/news-events/news/2022/12/nist-retires-sha-1-cryptographic-algorithm">NIST retira SHA-1</a> antes de 2031'''
+
+[[nota]]
+id = "seguridad-042"
+tema = "hash-y-firma"
+p = '''¿Cómo se firma un documento digitalmente?'''
+r = '''Se calcula su <i>hash</i> y se cifra con la clave privada de quien firma.'''
+fuente = "S1"
+pag = 12
+cita = '''Firma de resumen'''
+examen = '''EX | Enero 2014, pregunta 2'''
+
+[[nota]]
+id = "seguridad-043"
+tema = "hash-y-firma"
+p = '''¿Cómo se comprueba una firma digital?'''
+r = '''Se descifra con la clave pública de quien firmó y se compara con el <i>hash</i> del documento.'''
+fuente = "S1"
+pag = 12
+cita = '''Firma de resumen'''
+examen = '''EX | Enero 2014, pregunta 2'''
+
+[[nota]]
+id = "seguridad-044"
+tema = "hash-y-firma"
+p = '''¿Por qué se firma el <i>hash</i> y no el documento entero?'''
+r = '''Porque el cifrado asimétrico es lento y el <i>hash</i> es pequeño.'''
+fuente = "S1"
+pag = 12
+cita = '''Firma de resumen'''
+
+[[nota]]
+id = "seguridad-045"
+tema = "hash-y-firma"
+p = '''¿Qué garantiza una firma digital, y qué no?'''
+r = '''Garantiza quién firmó y que nada ha cambiado. No oculta el contenido.'''
+fuente = "C"
+pag = 57
+cita = '''No proporciona confidencialidad (secreto)'''
+
+[[nota]]
+id = "seguridad-046"
+tema = "hash-y-firma"
+p = '''¿Qué es el no repudio (<i>non-repudiation</i>)?'''
+r = '''Que el emisor no pueda negar que envió el mensaje.'''
+fuente = "S1"
+pag = 10
+cita = '''el emisor no puede negar el envío'''
+
+[[nota]]
+id = "seguridad-047"
+tema = "hash-y-firma"
+p = '''¿Por qué un código MAC no da no repudio, y una firma sí?'''
+r = '''Porque la clave del MAC la tienen los dos, así que cualquiera pudo generarlo.'''
+fuente = "S1"
+pag = 10
+cita = '''La firma digital necesita un sistema de clave pública'''
+
+[[nota]]
+id = "seguridad-048"
+tema = "hash-y-firma"
+p = '''¿Qué añade un código MAC a un simple <i>hash</i>?'''
+r = '''Una clave secreta: garantiza también quién lo envió.'''
+fuente = "S1"
+pag = 7
+cita = '''Autenticación por generación de un bloque de datos pequeño'''
+
+[[nota]]
+id = "seguridad-049"
+tema = "certificados"
+p = '''¿Para qué sirve un certificado digital?'''
+r = '''Para garantizar que una clave pública es de quien dice ser.'''
+fuente = "S2"
+pag = 2
+cita = '''Vincula unos datos a una entidad'''
+examen = '''EX | Febrero 2014, pregunta 2'''
+
+[[nota]]
+id = "seguridad-050"
+tema = "certificados"
+p = '''¿Quién firma un certificado digital?'''
+r = '''Una autoridad de certificación (CA), en la que confían las dos partes.'''
+fuente = "S2"
+pag = 5
+cita = '''Entidad u organismo de confianza responsable de emitir'''
+examen = '''EX | Febrero 2014, pregunta 2'''
+
+[[nota]]
+id = "seguridad-051"
+tema = "certificados"
+p = '''¿Contiene un certificado digital la clave privada?'''
+r = '''No, solo la pública, la identidad del titular y la firma de la autoridad.'''
+fuente = "S2"
+pag = 3
+cita = '''Información de la clave pública del sujeto'''
+
+[[nota]]
+id = "seguridad-052"
+tema = "certificados"
+p = '''¿Cómo se verifica un certificado firmado por una autoridad desconocida?'''
+r = '''Subiendo por quienes la certifican hasta llegar a una de confianza (<i>chain of trust</i>).'''
+fuente = "S2"
+pag = 6
+cita = '''Clave pública verificada por una AC desconocida certificada'''
+
+[[nota]]
+id = "seguridad-053"
+tema = "certificados"
+p = '''¿Quién firma el certificado de una autoridad raíz (<i>root CA</i>)?'''
+r = '''Ella misma. Se confía en ella porque ya viene instalada en el sistema.'''
+fuente = "S2"
+pag = 6
+cita = '''Nos fiamos. Certificados autofirmados'''
+
+[[nota]]
+id = "seguridad-054"
+tema = "protocolos-seguros"
+p = '''¿Qué diferencia hay entre SSL y TLS?'''
+r = '''TLS es el sucesor de SSL, que ya no es seguro.'''
+fuente = "S2"
+pag = 17
+cita = '''Basado en la versión 3.0 de SSL'''
+ampliar = '''<a href="https://www.rfc-editor.org/info/rfc7568">RFC 7568</a> prohíbe SSL 3.0'''
+
+[[nota]]
+id = "seguridad-055"
+tema = "protocolos-seguros"
+p = '''¿Qué versiones de TLS se pueden usar hoy?'''
+r = '''La 1.2 y la 1.3. Las anteriores están retiradas desde 2021.'''
+fuente = "S2"
+pag = 17
+cita = '''Descrito en los documento RFC 2246, 5246'''
+ampliar = '''<a href="https://www.rfc-editor.org/info/rfc8996">RFC 8996</a>'''
+
+[[nota]]
+id = "seguridad-056"
+tema = "protocolos-seguros"
+p = '''¿Qué ocurre en la negociación (<i>handshake</i>) de TLS?'''
+r = '''Se eligen los algoritmos, el servidor demuestra su identidad y se acuerda una clave.'''
+fuente = "S2"
+pag = 14
+cita = '''Determinación de los algoritmos y longitud de la clave a partir'''
+
+[[nota]]
+id = "seguridad-057"
+tema = "protocolos-seguros"
+p = '''¿De qué depende que TLS evite los ataques de intermediario?'''
+r = '''De que el cliente compruebe el certificado del servidor.'''
+fuente = "S2"
+pag = 14
+cita = '''Autenticación mutua mediante certificados digitales'''
+ampliar = '''En las páginas web, normalmente solo se autentica el servidor'''
+
+[[nota]]
+id = "seguridad-058"
+tema = "protocolos-seguros"
+p = '''¿En qué capa trabajan TLS e IPsec?'''
+r = '''TLS, sobre el transporte. IPsec, en la capa de red.'''
+fuente = "S2"
+pag = 19
+cita = '''Colección de protocolos de seguridad a nivel de red'''
+
+[[nota]]
+id = "seguridad-059"
+tema = "protocolos-seguros"
+p = '''¿En qué se diferencian los modos transporte y túnel de IPsec?'''
+r = '''El modo transporte protege solo los datos. El modo túnel, el paquete IP entero, como en una VPN.'''
+fuente = "S2"
+pag = 19
+cita = '''Protege el datagrama IP original completo'''
+
+[[nota]]
+id = "seguridad-060"
+tema = "protocolos-seguros"
+p = '''¿Qué da ESP que no da AH en IPsec?'''
+r = '''Confidencialidad, porque cifra los datos.'''
+fuente = "S2"
+pag = 24
+cita = '''AH proporciona autenticación de origen e integridad, pero no privacidad'''
+
+[[nota]]
+id = "seguridad-061"
+tema = "contrasenas"
+p = '''¿Qué tres tipos de prueba sirven para autenticar a una persona?'''
+r = '''Algo que sabe, algo que tiene y algo que es.'''
+fuente = "O"
+pag = 22
+cita = '''Algo que el usuario sabe'''
+
+[[nota]]
+id = "seguridad-062"
+tema = "contrasenas"
+p = '''¿Son dos factores una contraseña y un PIN?'''
+r = '''No, los dos son algo que se sabe.'''
+fuente = "S1"
+pag = 18
+cita = '''factor podría provenir de una de las'''
+
+[[nota]]
+id = "seguridad-063"
+tema = "contrasenas"
+p = '''¿Cómo funciona la autenticación por desafío (<i>challenge-response</i>)?'''
+r = '''El verificador envía un valor nuevo y el otro lo cifra o firma con su clave, sin enviarla.'''
+fuente = "S1"
+pag = 16
+cita = '''El verificador envía una información (valor), denominada reto'''
+
+[[nota]]
+id = "seguridad-064"
+tema = "contrasenas"
+p = '''¿Por qué se guarda el <i>hash</i> de una contraseña y no la contraseña?'''
+r = '''Para que quien robe la base de datos no la obtenga directamente.'''
+fuente = "O"
+pag = 24
+cita = '''Se validan mediante funciones resumen'''
+
+[[nota]]
+id = "seguridad-065"
+tema = "contrasenas"
+p = '''¿Para qué sirve la sal (<i>salt</i>) en una contraseña?'''
+r = '''Para que dos contraseñas iguales tengan <i>hash</i> distinto y no sirvan las tablas precalculadas.'''
+fuente = "O"
+pag = 24
+cita = '''Salt dificulta estos ataques'''
+examen = '''EX | Enero 2013, pregunta 3'''
+
+[[nota]]
+id = "seguridad-066"
+tema = "contrasenas"
+p = '''¿Tiene que ser secreta la sal de una contraseña?'''
+r = '''No, se guarda junto al <i>hash</i>.'''
+fuente = "O"
+pag = 24
+cita = '''El sistema almacena los siguientes campos'''
+examen = '''EX | Enero 2013, pregunta 3'''
+
+[[nota]]
+id = "seguridad-067"
+tema = "contrasenas"
+p = '''¿Por qué no es buena idea guardar contraseñas con SHA-256?'''
+r = '''Porque es muy rápido, y permite probar muchas por segundo. Se usan funciones lentas, como Argon2id.'''
+fuente = "O"
+pag = 24
+cita = '''Vulnerables a ataques de diccionario'''
+ampliar = '''<a href="https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html">OWASP</a>'''
+
+[[nota]]
+id = "seguridad-068"
+tema = "contrasenas"
+p = '''¿Conviene obligar a cambiar la contraseña cada cierto tiempo?'''
+r = '''No, solo si hay indicios de que se ha filtrado.'''
+fuente = "O"
+pag = 24
+cita = '''La responsabilidad es del usuario'''
+ampliar = '''<a href="https://pages.nist.gov/800-63-4/sp800-63b/passwords">NIST SP 800-63B-4</a> (2025)'''
+
+[[nota]]
+id = "seguridad-069"
+tema = "sistemas-operativos"
+p = '''¿Qué es una escalada de privilegios?'''
+r = '''Que un proceso consiga permisos que no le corresponden.'''
+fuente = "O"
+pag = 11
+cita = '''cuando un proceso logra fraudulentamente el acceso a recursos que no'''
+
+[[nota]]
+id = "seguridad-070"
+tema = "sistemas-operativos"
+p = '''¿Por qué no basta con borrar un archivo para eliminar sus datos?'''
+r = '''Porque solo se marca el espacio como libre. Los datos siguen en el disco.'''
+fuente = "O"
+pag = 13
+cita = '''Cuando se borra un archivo, no se eliminan los datos del dispositivo'''
+examen = '''EX | Enero 2013, pregunta 4'''
+
+[[nota]]
+id = "seguridad-071"
+tema = "sistemas-operativos"
+p = '''¿Por qué sobrescribir un archivo no lo elimina con seguridad en un SSD?'''
+r = '''Porque el disco escribe en otra zona y los datos antiguos pueden quedar.'''
+fuente = "O"
+pag = 13
+cita = '''Se recomienda una serie de sobrescrituras aleatorias'''
+examen = '''EX | Enero 2013, pregunta 4'''
+ampliar = '''<a href="https://csrc.nist.gov/files/pubs/shared/itlb/itlbul2015-02.pdf">NIST</a>. Las diapositivas solo hablan de sobrescribir'''
+
+[[nota]]
+id = "seguridad-072"
+tema = "sistemas-operativos"
+p = '''¿Cómo se detecta si alguien ha modificado los programas de un sistema?'''
+r = '''Comparando su <i>hash</i> con uno guardado antes.'''
+fuente = "O"
+pag = 17
+cita = '''Detectan alteraciones de archivos en el propio sistema'''
+examen = '''EX | Enero 2014, pregunta 3'''
+
+[[nota]]
+id = "seguridad-073"
+tema = "sistemas-operativos"
+p = '''¿Para qué sirven los archivos de registro (<i>logs</i>) en seguridad?'''
+r = '''Para detectar fallos o intrusiones y averiguar cómo ocurrieron.'''
+fuente = "O"
+pag = 18
+cita = '''Constituyen una de las fuentes de información básicas para detectar fallos en el sistema'''
+examen = '''EX | Febrero 2013, pregunta 4'''
+
+[[nota]]
+id = "seguridad-074"
+tema = "sistemas-operativos"
+p = '''¿Por qué conviene guardar los registros en otra máquina?'''
+r = '''Porque un intruso con permisos de administrador puede borrar los locales.'''
+fuente = "O"
+pag = 18
+cita = '''Pueden almacenarse de forma local o remota'''
+
+[[nota]]
+id = "seguridad-075"
+tema = "programacion-segura"
+p = '''¿Qué es un desbordamiento de <i>buffer</i>?'''
+r = '''Escribir más datos de los que caben, de forma que se pisa la memoria vecina.'''
+fuente = "O"
+pag = 30
+cita = '''Escritura en un array de una cadena de longitud mayor a'''
+
+[[nota]]
+id = "seguridad-076"
+tema = "programacion-segura"
+p = '''¿Cómo permite un desbordamiento de <i>buffer</i> ejecutar código?'''
+r = '''Cambiando la dirección de retorno que está guardada en la pila.'''
+fuente = "O"
+pag = 30
+cita = '''Manipulando la dirección de retorno, se puede ejecutar'''
+
+[[nota]]
+id = "seguridad-077"
+tema = "programacion-segura"
+p = '''¿Qué es un canario en la pila (<i>stack canary</i>)?'''
+r = '''Un valor aleatorio que se comprueba antes de volver de la función. Si ha cambiado, hubo desbordamiento.'''
+fuente = "O"
+pag = 33
+cita = '''Genera una cadena aleatoria cuando arranca el programa'''
+
+[[nota]]
+id = "seguridad-078"
+tema = "programacion-segura"
+p = '''Un programa comprueba los permisos de un archivo y después lo abre. ¿Qué puede pasar entre ambos pasos?'''
+r = '''Que otro proceso lo cambie por un archivo distinto. Es una condición de carrera (<i>race condition</i>).'''
+fuente = "O"
+pag = 36
+cita = '''El programa escribiría en un fichero distinto del que'''
+
+[[nota]]
+id = "seguridad-079"
+tema = "programacion-segura"
+p = '''¿Qué es la inyección SQL?'''
+r = '''Meter código SQL en un dato de entrada para que la base de datos lo ejecute.'''
+fuente = "O"
+pag = 39
+cita = '''Si la entrada no se verifica correctamente, puede dar'''
+
+[[nota]]
+id = "seguridad-080"
+tema = "programacion-segura"
+p = '''¿Cómo se evita la inyección SQL?'''
+r = '''Con consultas parametrizadas, no uniendo cadenas.'''
+fuente = "O"
+pag = 40
+cita = '''Usar consultas preparadas y parametrizables'''
+
+[[nota]]
+id = "seguridad-081"
+tema = "programacion-segura"
+p = '''¿Qué es un ataque XSS (<i>cross-site scripting</i>)?'''
+r = '''Meter código en una página web para que lo ejecute el navegador de otra persona.'''
+fuente = "O"
+pag = 37
+cita = '''Consiste en inyectar código HTML o Javascript'''
+
+[[nota]]
+id = "seguridad-082"
+tema = "malware"
+p = '''¿En qué se diferencian un virus y un troyano?'''
+r = '''El virus se propaga. El troyano parece inofensivo y espera a que lo instalen.'''
+fuente = "O"
+pag = 42
+cita = '''los troyanos no propagan la infección a otros sistemas por sí mismos'''
+
+[[nota]]
+id = "seguridad-083"
+tema = "malware"
+p = '''¿Qué es una puerta trasera (<i>backdoor</i>)?'''
+r = '''Una entrada oculta que evita las medidas de seguridad.'''
+fuente = "O"
+pag = 43
+cita = '''Diseñadas con la intención de tener una entrada secreta'''
+
+[[nota]]
+id = "seguridad-084"
+tema = "malware"
+p = '''¿Qué hace un <i>rootkit</i>?'''
+r = '''Da acceso de administrador y oculta archivos y procesos.'''
+fuente = "O"
+pag = 45
+cita = '''permiten ocultar al Sistema'''
+examen = '''EX | Febrero 2014, pregunta 4'''
+
+[[nota]]
+id = "seguridad-085"
+tema = "malware"
+p = '''¿Qué es una bomba lógica?'''
+r = '''Código que hace daño cuando se cumple cierta condición, como una fecha.'''
+fuente = "O"
+pag = 42
+cita = '''Provocan un daño cuando se cumple cierta condición'''
+
+[[nota]]
+id = "seguridad-086"
+tema = "ataques-de-red"
+p = '''¿Qué es un ataque de denegación de servicio (DoS)?'''
+r = '''El que satura un sistema para que nadie pueda usarlo.'''
+fuente = "N"
+pag = 24
+cita = '''un servicio o recurso sea inaccesible a los usuarios legítimos'''
+
+[[nota]]
+id = "seguridad-087"
+tema = "ataques-de-red"
+p = '''¿Cómo funciona un ataque <i>SYN flood</i>?'''
+r = '''Abre muchas conexiones TCP y no las completa, hasta llenar la tabla del servidor.'''
+fuente = "N"
+pag = 26
+cita = '''Se llena la tabla de conexiones entrantes pendiente de TCP'''
+examen = '''EX | Enero 2014, pregunta 5'''
+
+[[nota]]
+id = "seguridad-088"
+tema = "ataques-de-red"
+p = '''¿Cómo defienden las <i>SYN cookies</i> de un <i>SYN flood</i>?'''
+r = '''El servidor no reserva memoria hasta que el cliente completa la conexión.'''
+fuente = "N"
+pag = 40
+cita = '''Reserva espacio para la conexión'''
+examen = '''EX | Enero 2014, pregunta 5'''
+
+[[nota]]
+id = "seguridad-089"
+tema = "ataques-de-red"
+p = '''¿Qué limitación tiene falsificar la IP de origen (<i>IP spoofing</i>)?'''
+r = '''Que las respuestas van a la IP falsificada, no al atacante.'''
+fuente = "N"
+pag = 27
+cita = '''reciba los paquetes alterados irán dirigidas a la IP'''
+
+[[nota]]
+id = "seguridad-090"
+tema = "ataques-de-red"
+p = '''¿Qué hace un ataque de <i>ARP spoofing</i>?'''
+r = '''Convence a un equipo de que la IP del <i>router</i> corresponde a la MAC del atacante.'''
+fuente = "N"
+pag = 31
+cita = '''Normalmente la finalidad es asociar la dirección MAC del atacante con la'''
+examen = '''EX | Enero 2014, pregunta 6'''
+
+[[nota]]
+id = "seguridad-091"
+tema = "ataques-de-red"
+p = '''¿Por qué hace falta <i>ARP spoofing</i> para escuchar en una red con <i>switches</i>?'''
+r = '''Porque un <i>switch</i> no envía a un equipo el tráfico de los demás.'''
+fuente = "N"
+pag = 31
+cita = '''Técnica usada para infiltrarse en una red Ethernet conmutada'''
+examen = '''EX | Enero 2014, pregunta 6'''
+
+[[nota]]
+id = "seguridad-092"
+tema = "ataques-de-red"
+p = '''¿Cómo se puede proteger un equipo del <i>ARP spoofing</i>?'''
+r = '''Fijando la MAC del <i>router</i> o vigilando los cambios con <code>arpwatch</code>.'''
+fuente = "N"
+pag = 36
+cita = '''ataques ARP spoofing, es establecer la dirección MAC'''
+
+[[nota]]
+id = "seguridad-093"
+tema = "ataques-de-red"
+p = '''¿Qué es un ataque de intermediario (<i>man in the middle</i>)?'''
+r = '''El atacante se pone entre dos partes y puede leer o cambiar sus mensajes sin que lo noten.'''
+fuente = "N"
+pag = 45
+cita = '''enemigo adquiere la capacidad de leer, insertar y'''
+examen = '''EX | Enero 2013, pregunta 5'''
+
+[[nota]]
+id = "seguridad-094"
+tema = "ataques-de-red"
+p = '''¿Qué es <i>DNS spoofing</i>?'''
+r = '''Dar una IP falsa para un nombre de dominio.'''
+fuente = "N"
+pag = 42
+cita = '''Se trata de falsear la relación'''
+
+[[nota]]
+id = "seguridad-095"
+tema = "ataques-de-red"
+p = '''¿Por qué es más lento explorar puertos UDP que TCP?'''
+r = '''Porque un puerto UDP abierto no suele responder, y hay que esperar.'''
+fuente = "N"
+pag = 23
+cita = '''nmap no puede saber el estado si están filtrados'''
+examen = '''EX | Febrero 2014, pregunta 5'''
+
+[[nota]]
+id = "seguridad-096"
+tema = "defensa-de-red"
+p = '''¿Qué hace un cortafuegos (<i>firewall</i>)?'''
+r = '''Decide qué tráfico entra o sale de una red o un equipo.'''
+fuente = "N"
+pag = 7
+cita = '''El propósito de un cortafuegos (firewall) es controlar el flujo de datos que'''
+
+[[nota]]
+id = "seguridad-097"
+tema = "defensa-de-red"
+p = '''¿Qué política por defecto es más segura en un cortafuegos?'''
+r = '''Rechazar todo y permitir solo lo necesario.'''
+fuente = "N"
+pag = 56
+cita = '''En un sistema seguro, la política suele decir al kernel que tire el paquete'''
+
+[[nota]]
+id = "seguridad-098"
+tema = "defensa-de-red"
+p = '''¿Qué es un cortafuegos con estado (<i>stateful</i>)?'''
+r = '''El que recuerda las conexiones y deja pasar los paquetes de las ya permitidas.'''
+fuente = "N"
+pag = 52
+cita = '''Realiza un seguimiento de las conexiones'''
+
+[[nota]]
+id = "seguridad-099"
+tema = "defensa-de-red"
+p = '''¿Qué tráfico pasa por las cadenas INPUT, OUTPUT y FORWARD de <code>iptables</code>?'''
+r = '''El que llega al equipo, el que sale de él y el que solo lo atraviesa.'''
+fuente = "N"
+pag = 56
+cita = '''Si está destinado a esta máquina, el paquete baja a la cadena INPUT'''
+
+[[nota]]
+id = "seguridad-100"
+tema = "defensa-de-red"
+p = '''¿En qué se diferencian un cortafuegos y un sistema de detección de intrusiones (IDS)?'''
+r = '''El cortafuegos bloquea tráfico. El IDS busca ataques y avisa.'''
+fuente = "N"
+pag = 71
+cita = '''Busca patrones que indiquen actividad sospechosa o maliciosa'''
+
+[[nota]]
+id = "seguridad-101"
+tema = "defensa-de-red"
+p = '''¿Qué vigilan un HIDS y un NIDS?'''
+r = '''Un solo equipo y el tráfico de una red.'''
+fuente = "N"
+pag = 73
+cita = '''protegen un único sistema, o host'''
+
+[[nota]]
+id = "seguridad-102"
+tema = "gestion"
+p = '''¿Qué diferencia hay entre ISO 27001 e ISO 27002?'''
+r = '''La 27001 fija los requisitos y se puede certificar. La 27002 es una guía de buenas prácticas.'''
+fuente = "G"
+pag = 6
+cita = '''Requisitos de un SGSI'''
+
+[[nota]]
+id = "seguridad-103"
+tema = "gestion"
+p = '''¿En qué grupos organiza los controles ISO 27002 desde 2022?'''
+r = '''Organizativos, de personas, físicos y tecnológicos.'''
+fuente = "G"
+pag = 13
+cita = '''14 dominios 35 objetivos de seguridad'''
+ampliar = '''<a href="https://cloudsecurityalliance.org/articles/iso-iec-27002-2022-understanding-the-update">Cambios de 2022</a>. La edición de 2013, que dan las diapositivas, tenía 14 dominios'''
+
+[[nota]]
+id = "seguridad-104"
+tema = "gestion"
+p = '''¿Qué es una salvaguarda en un análisis de riesgos?'''
+r = '''Una medida que reduce el riesgo de una amenaza.'''
+fuente = "G"
+pag = 19
+cita = '''Medida de control para reducir el riesgo asociado a una determinada'''
+
+[[nota]]
+id = "seguridad-105"
+tema = "gestion"
+p = '''¿Qué se puede hacer con un riesgo de seguridad además de reducirlo?'''
+r = '''Pasarlo a otro, por ejemplo con un seguro, o asumirlo.'''
+fuente = "G"
+pag = 18
+cita = '''externalizar con seguros o asumir'''

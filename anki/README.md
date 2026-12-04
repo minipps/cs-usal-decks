@@ -24,7 +24,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] IPO (40/40)
 - [x] Estructuras de datos y algoritmos (137/150)
 - [x] Redes I+II (136/140)
-- [ ] Seguridad (110)
+- [x] Seguridad (105/110)
 - [ ] Arquitectura (120)
 - [ ] Computadores I+II (90)
 - [ ] Periféricos (40)
@@ -90,3 +90,5 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | Algoritmos I, Tema 1, p. 22 (teacher's) | Russian multiplication adds 2 to the multiplier | It doubles it (the table beside it is right) |
 | Algoritmos I, Tema 5, p. 38 (teacher's) | 8! = 42,320 | 40,320 |
 | Algoritmos II, Tema 1, p. 26 (teacher's) | A binary tree of N nodes has maximum height N | N − 1, counting edges as that topic does |
+| SSI Tema 1, p. 18 (teacher's) | 26 × 26 × 26 = 17,573 | 17,576 |
+| SSI Tema 2, second part, p. 17 (teacher's) | TLS is immune to man-in-the-middle attacks | Only if the client checks the server's certificate |
