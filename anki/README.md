@@ -26,7 +26,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] Redes I+II (136/140)
 - [x] Seguridad (105/110)
 - [x] Arquitectura (115/120)
-- [ ] Computadores I+II (90)
+- [x] Computadores I+II (90/90)
 - [ ] Periféricos (40)
 - [ ] Sistemas distribuidos (130)
 - [ ] Sistemas operativos (70): almost no slides, see the plan
@@ -95,3 +95,11 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | Arquitectura Tema 2, p. 22 (teacher's) | Consecutive marks in a column mean a stage is used for several cycles | Consecutive marks in a row |
 | Arquitectura Tema 4 L2, pp. 24 and 26 (teacher's) | Unrolled loops use new registers to avoid true dependences | To avoid name dependences (WAR and WAW) |
 | Arquitectura Tema 5 L3, p. 12 (teacher's) | Write-back updates memory at once (second case) | Write-through |
+| Resumen Computadores I, p. 2 (own notes) | Endianness orders bits | It orders bytes |
+| Resumen Computadores I, p. 4 (own notes) | Overflow happens when there is a carry in the sign bit | When the carries into and out of the sign bit differ |
+| Resumen Computadores I, p. 8 (own notes) | A half adder's carry is a NOR | AND |
+| Resumen Computadores I, p. 23 (own notes) | A flash A/D converter has n comparators, one per bit | 2ⁿ − 1 comparators, one per voltage level |
+| Computadores II Tema 5, p. 2 (own notes) | "Bus paralelo" has no clock signal | Asynchronous bus |
+| Computadores II Sesión 10, p. 12 (teacher's) | Indexed addressing can increment before and decrement after | Increment after and decrement before (Sesión 7, p. 12) |
+| Computadores II Sesión 12, p. 6 (teacher's) | FIRQ saves only the PC | PC and CC (Sesión 1, p. 22) |
+| `ejercicios2-3.pdf`, p. 3, item 8 | 10A1A1₁₆ = 1.0100000000110100001 · 2²⁰ | 1.00001010000110100001 · 2²⁰ (the final answer is right) |

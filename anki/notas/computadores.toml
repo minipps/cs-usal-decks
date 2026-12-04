@@ -1,0 +1,880 @@
+mazo = "Hardware::Computadores"
+
+[fuentes]
+EX = "#APUNTES UNI/1Primero/Computadores I/Computadores 2012.pdf"
+R = "#APUNTES UNI/1Primero/Computadores I/RESUMEN COMPUTADORES I.docx"
+V2 = "#APUNTES UNI/1Primero/Computadores I/PCI_-_Sesion_2.pdf"
+E2 = "#EJERCICIOS/Primero/ComputadoresI/ejercicios2-2.pdf"
+E3 = "#EJERCICIOS/Primero/ComputadoresI/ejercicios2-3.pdf"
+E8 = "#EJERCICIOS/Primero/ComputadoresI/EjerciciosUTF8.pdf"
+C4 = "#APUNTES UNI/1Primero/Computadores II/TEMA 4.pdf"
+S1 = "#APUNTES UNI/1Primero/Computadores II/Sesion_01.pdf"
+S3 = "#APUNTES UNI/1Primero/Computadores II/Sesion_03.pdf"
+S4 = "#APUNTES UNI/1Primero/Computadores II/Sesion_04.pdf"
+S5 = "#APUNTES UNI/1Primero/Computadores II/Sesion_05.pdf"
+S6 = "#APUNTES UNI/1Primero/Computadores II/Sesion_06.pdf"
+S7 = "#APUNTES UNI/1Primero/Computadores II/Sesion_07.pdf"
+S8 = "#APUNTES UNI/1Primero/Computadores II/Sesion_08.pdf"
+S10 = "#APUNTES UNI/1Primero/Computadores II/Sesion_10.pdf"
+S11 = "#APUNTES UNI/1Primero/Computadores II/Sesion_11.pdf"
+S12 = "#APUNTES UNI/1Primero/Computadores II/Sesion_12.pdf"
+P2 = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T1/1.2. El sistema de memoria - Generalidades.pdf"
+P3 = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T1/1.3. Tecnologías de memorias.pdf"
+P4 = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T1/1.4. Unidades del microprocesador, Arquitectura.pdf"
+P5 = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T1/1.5. Mapas de memoria.pdf"
+P6 = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T1/1.06. Jerarquía de memoria.pdf"
+P8 = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T1/1.08. Elementos de diseño de un bus.pdf"
+P9 = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T1/1.09. Jerarquía de buses.pdf"
+P10 = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T1/1.10. Interfaz con el bus.pdf"
+P11 = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T1/1.11. Entradas y salidas digitales - Conceptos .pdf"
+P12 = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T1/1.12. Direccionamiento de puertos de E-S.pdf"
+P15 = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T1/1.15. Control de E-S.pdf"
+PC = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T2/2.06. Acondicionamiento de señales - Conversión.pdf"
+PA = "#APUNTES UNI/3Tercero/Segundo Cuatri/Perifericos/T5/Periféricos de almacenamiento de información (c.pdf"
+
+[[nota]]
+id = "computadores-001"
+tema = "representacion"
+p = '''¿Por qué 0,1 no se puede guardar exactamente en binario?'''
+r = '''Porque en base 2 es periódico: 0,000110011…'''
+fuente = "R"
+pag = 1
+cita = '''decimales períodicos en otros sistemas'''
+
+[[nota]]
+id = "computadores-002"
+tema = "representacion"
+p = '''¿Cómo se pasa un número de hexadecimal a octal sin usar el decimal?'''
+r = '''Se escribe en binario y se agrupan los bits de tres en tres, desde la coma.<br>\(6E_{16} = 1\,101\,110_2 = 156_8\)'''
+fuente = "E2"
+pag = 2
+cita = '''Hexadecimal a octal'''
+examen = '''EX | Tema 2'''
+
+[[nota]]
+id = "computadores-003"
+tema = "representacion"
+p = '''Escribe −87 en complemento a 2 con 8 bits.'''
+r = '''10101001. Se escribe 87 (01010111), se invierten los bits y se suma 1.'''
+fuente = "R"
+pag = 3
+cita = '''sumándole uno al número obtenido'''
+examen = '''EX | Tema 2'''
+
+[[nota]]
+id = "computadores-004"
+tema = "representacion"
+p = '''¿Qué número es 10001110 en complemento a 2?'''
+r = '''−114'''
+fuente = "E3"
+pag = 1
+cita = '''Convertir a decimal el número 10001110'''
+
+[[nota]]
+id = "computadores-005"
+tema = "representacion"
+p = '''¿Qué ventajas tiene el complemento a 2 frente a signo y magnitud?'''
+r = '''El 0 tiene una sola representación y se suma igual que sin signo.'''
+fuente = "R"
+pag = 3
+cita = '''El 0 tiene una sola representación'''
+
+[[nota]]
+id = "computadores-006"
+tema = "representacion"
+p = '''En complemento a 2 con 8 bits, ¿por qué se llega a −128 pero solo a +127?'''
+r = '''Porque el 0 ocupa uno de los 128 códigos que empiezan por 0.'''
+fuente = "S4"
+pag = 10
+cita = '''posiciones situadas entre -128 y'''
+
+[[nota]]
+id = "computadores-007"
+tema = "representacion"
+p = '''¿Cómo se pasa un número en complemento a 2 de 8 a 16 bits?'''
+r = '''Copiando el bit de signo en los 8 bits nuevos (<i>sign extension</i>).'''
+fuente = "R"
+pag = 3
+cita = '''Si es negativo, se translada y completa con 1'''
+
+[[nota]]
+id = "computadores-008"
+tema = "representacion"
+p = '''En 8 bits con signo, ¿qué da 100 + 50?'''
+r = '''−106: hay desbordamiento (<i>overflow</i>), porque el máximo es 127.'''
+fuente = "S1"
+pag = 23
+cita = '''Activo si existe desbordamiento en una operación en'''
+ampliar = '''<a href="https://www.uvm.edu/~cbcafier/cs2210/content/03_bits_bytes_words/overflow.html">UVM</a>'''
+
+[[nota]]
+id = "computadores-009"
+tema = "representacion"
+p = '''En 8 bits con signo, ¿hay desbordamiento al sumar −1 + 1?'''
+r = '''No. Hay acarreo (<i>carry</i>), pero el resultado, 0, es correcto.'''
+fuente = "S1"
+pag = 23
+cita = '''almacena el bit de acarreo en las operaciones de resta/suma'''
+ampliar = '''<a href="https://www.uvm.edu/~cbcafier/cs2210/content/03_bits_bytes_words/overflow.html">UVM</a>'''
+
+[[nota]]
+id = "computadores-010"
+tema = "representacion"
+p = '''¿Puede desbordarse la suma de un positivo y un negativo en complemento a 2?'''
+r = '''No. Solo puede desbordarse la suma de dos números del mismo signo.'''
+fuente = "S1"
+pag = 23
+cita = '''Activo si existe desbordamiento en una operación en'''
+ampliar = '''<a href="https://www.uvm.edu/~cbcafier/cs2210/content/03_bits_bytes_words/overflow.html">UVM</a>'''
+
+[[nota]]
+id = "computadores-011"
+tema = "representacion"
+p = '''¿Qué partes tiene un número IEEE 754 de precisión simple, y de cuántos bits?'''
+r = '''Signo (1), exponente (8) y mantisa (23).'''
+fuente = "E3"
+pag = 1
+cita = '''127 e irá en los bits del 23 al 30'''
+
+[[nota]]
+id = "computadores-012"
+tema = "representacion"
+p = '''¿Por qué IEEE 754 no guarda el primer 1 de la mantisa?'''
+r = '''Porque en un número normalizado siempre es 1. Así se gana un bit de precisión.'''
+fuente = "R"
+pag = 4
+cita = '''número en binario, menos su primer bit ya'''
+ampliar = '''<a href="https://docs.oracle.com/cd/E37069_01/html/E39019/z4000ac019178.html">Guía de cálculo numérico de Oracle</a>'''
+
+[[nota]]
+id = "computadores-013"
+tema = "representacion"
+p = '''¿Qué se guarda en el campo exponente de −6,5 en IEEE 754 de precisión simple?'''
+r = '''129. \(6{,}5 = 1{,}101_2 \cdot 2^2\), y al exponente se le suma 127.'''
+fuente = "E3"
+pag = 1
+cita = '''Todos los bits forman el exponente menos el mas significativo'''
+examen = '''EX | Tema 2'''
+
+[[nota]]
+id = "computadores-014"
+tema = "representacion"
+p = '''¿Qué se gana y qué se pierde al guardar un número decimal en BCD?'''
+r = '''Los decimales como 0,1 son exactos, pero ocupa más que en binario.'''
+fuente = "R"
+pag = 4
+cita = '''decimales en binario que permite almacenar números con'''
+
+[[nota]]
+id = "computadores-015"
+tema = "representacion"
+p = '''¿Por qué un texto ASCII ya es UTF-8 válido?'''
+r = '''Porque UTF-8 codifica esos 128 caracteres con el mismo byte que ASCII.'''
+fuente = "E8"
+pag = 4
+cita = '''LATIN SMALL LETTER A'''
+ampliar = '''<a href="https://www.rfc-editor.org/rfc/rfc3629.html">RFC 3629</a>'''
+
+[[nota]]
+id = "computadores-016"
+tema = "representacion"
+p = '''¿Cómo se reconoce un byte de continuación en UTF-8?'''
+r = '''Empieza por 10.'''
+fuente = "E8"
+pag = 3
+cita = '''Obtener la codificación UTF-8 del carácter'''
+ampliar = '''<a href="https://www.rfc-editor.org/rfc/rfc3629.html">RFC 3629</a>'''
+
+[[nota]]
+id = "computadores-017"
+tema = "representacion"
+p = '''¿En qué orden guarda 0x1234 en memoria una máquina <i>little-endian</i>?'''
+r = '''34 12: el byte menos significativo va en la dirección más baja.'''
+fuente = "R"
+pag = 2
+cita = '''son little-endian y otros big-endian'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Endianness">Endianness</a>. El resumen habla de bits, pero lo que se ordena son bytes'''
+
+[[nota]]
+id = "computadores-018"
+tema = "operaciones-bits"
+p = '''¿Cómo se ponen a 0 algunos bits de un registro sin tocar los demás?'''
+r = '''Con un AND y una máscara que tenga 0 en esos bits y 1 en el resto.'''
+fuente = "S5"
+pag = 4
+cita = '''Operación AND con 0 en los bits a desactivar'''
+
+[[nota]]
+id = "computadores-019"
+tema = "operaciones-bits"
+p = '''¿Cómo se ponen a 1 algunos bits de un registro sin tocar los demás?'''
+r = '''Con un OR y una máscara que tenga 1 en esos bits y 0 en el resto.'''
+fuente = "S5"
+pag = 4
+cita = '''Operación OR con 1 en los bits a activar'''
+
+[[nota]]
+id = "computadores-020"
+tema = "operaciones-bits"
+p = '''¿Cómo se invierten algunos bits de un registro sin tocar los demás?'''
+r = '''Con un XOR y una máscara que tenga 1 en esos bits y 0 en el resto.'''
+fuente = "S5"
+pag = 4
+cita = '''Operación EOR con 1 en los bits a voltear'''
+
+[[nota]]
+id = "computadores-021"
+tema = "operaciones-bits"
+p = '''¿Cuánto da 11110000 (−16) con un desplazamiento aritmético a la derecha? ¿Y con uno lógico?'''
+r = '''Aritmético: 11111000 (−8), porque repite el signo.<br>Lógico: 01111000 (120), porque mete un 0.'''
+fuente = "S3"
+pag = 7
+cita = '''Desplazamiento a la derecha aritmético'''
+
+[[nota]]
+id = "computadores-022"
+tema = "operaciones-bits"
+p = '''¿Cómo se multiplica por 8 sin usar una multiplicación?'''
+r = '''Desplazando 3 bits a la izquierda.'''
+fuente = "S3"
+pag = 14
+cita = '''A veces es más rápido realizar multiplicaciones con'''
+
+[[nota]]
+id = "computadores-023"
+tema = "operaciones-bits"
+p = '''¿Qué bit de paridad par le corresponde a 1011000?'''
+r = '''1, porque tiene un número impar de unos.'''
+fuente = "V2"
+pag = 8
+cita = '''1, si el número de bits 1 en el registro es impar'''
+examen = '''EX | Tema 4'''
+
+[[nota]]
+id = "computadores-024"
+tema = "operaciones-bits"
+p = '''¿Qué errores no detecta un bit de paridad?'''
+r = '''Los que cambian un número par de bits.'''
+fuente = "V2"
+pag = 8
+cita = '''Estos bits se usan para detectar errores de transmisión'''
+
+[[nota]]
+id = "computadores-025"
+tema = "combinacionales"
+p = '''¿Qué puertas lógicas forman un semisumador (<i>half adder</i>)?'''
+r = '''Una XOR para la suma y una AND para el acarreo.'''
+fuente = "R"
+pag = 11
+cita = '''Desarrollando las fórmulas, obtenemos'''
+ampliar = '''<a href="https://www.math.umd.edu/~immortal/CMSC250/notes/adders.pdf">UMD</a>. La página 8 del resumen dice NOR, por error'''
+
+[[nota]]
+id = "computadores-026"
+tema = "combinacionales"
+p = '''¿Cómo se construye un sumador completo (<i>full adder</i>) con semisumadores?'''
+r = '''Con dos en serie y una OR que une sus acarreos.'''
+fuente = "R"
+pag = 11
+cita = '''semisumadores en serie, con la salida de uno alimentando el'''
+ampliar = '''<a href="https://en.wikibooks.org/wiki/Practical_Electronics/Adders">Wikibooks</a>'''
+
+[[nota]]
+id = "computadores-027"
+tema = "combinacionales"
+p = '''¿Qué hace un decodificador (<i>decoder</i>) de 3 entradas?'''
+r = '''Activa una sola de sus 8 salidas: la que indica el número de la entrada.'''
+fuente = "R"
+pag = 8
+cita = '''para cada entrada se activa una sola salida'''
+examen = '''EX | Tema 4'''
+
+[[nota]]
+id = "computadores-028"
+tema = "combinacionales"
+p = '''¿Cómo se construye una función lógica con un decodificador?'''
+r = '''Uniendo con una OR las salidas de sus minitérminos (<i>minterms</i>).'''
+fuente = "R"
+pag = 8
+cita = '''generar funciones lógicas'''
+ampliar = '''<a href="https://courses.cs.washington.edu/education/courses/370/06sp/pdfs/lecture10.pdf">Universidad de Washington</a>'''
+
+[[nota]]
+id = "computadores-029"
+tema = "combinacionales"
+p = '''¿Qué devuelve un codificador con prioridad (<i>priority encoder</i>) si hay varias entradas activas?'''
+r = '''El número de la entrada activa con más prioridad.'''
+fuente = "P15"
+pag = 72
+cita = '''Se pueden utilizar circuitos especiales externos al procesador'''
+examen = '''EX | Tema 4'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Priority_encoder">Priority encoder</a>'''
+
+[[nota]]
+id = "computadores-030"
+tema = "combinacionales"
+p = '''¿Cuántas líneas de control necesita un multiplexor de 8 entradas?'''
+r = '''3, porque \(2^3 = 8\).'''
+fuente = "R"
+pag = 9
+cita = '''suficientes líneas de control para poder seleccionar'''
+
+[[nota]]
+id = "computadores-031"
+tema = "combinacionales"
+p = '''¿Cómo se construye una función de 3 variables con un multiplexor de 8 entradas?'''
+r = '''Las variables van a las líneas de control y la tabla de verdad, a las entradas.'''
+fuente = "EX"
+pag = 1
+cita = '''Dada una función : circuito multiplexor'''
+ampliar = '''<a href="https://courses.cs.washington.edu/education/courses/370/06sp/pdfs/lecture10.pdf">Universidad de Washington</a>'''
+
+[[nota]]
+id = "computadores-032"
+tema = "secuenciales"
+p = '''¿Qué tiene un circuito secuencial que no tiene uno combinacional?'''
+r = '''Memoria: su salida depende también de lo que pasó antes.'''
+fuente = "R"
+pag = 12
+cita = '''estables, que pueden almacenar información en ausencia de'''
+
+[[nota]]
+id = "computadores-033"
+tema = "secuenciales"
+p = '''¿En qué se diferencian un circuito biestable, uno monoestable y uno astable?'''
+r = '''En sus estados estables: dos, uno y ninguno.'''
+fuente = "EX"
+pag = 1
+cita = '''Clasificación de circuitos binarios (biestables, monoestables, astables)'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Multivibrator">Multivibrator</a>'''
+
+[[nota]]
+id = "computadores-034"
+tema = "secuenciales"
+p = '''¿En qué se diferencian un biestable activado por nivel (<i>latch</i>) y uno por flanco (<i>flip-flop</i>)?'''
+r = '''El primero puede cambiar mientras el reloj está activo. El segundo, solo cuando el reloj cambia.'''
+fuente = "R"
+pag = 12
+cita = '''activados por flanco (de subida o bajada) o de'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Flip-flop_(electronics)">Flip-flop</a>'''
+
+[[nota]]
+id = "computadores-035"
+tema = "secuenciales"
+p = '''¿Qué hace un <i>latch</i> D cuando su entrada de control está activa?'''
+r = '''Es transparente: la salida copia la entrada.'''
+fuente = "P11"
+pag = 10
+cita = '''el biestable se vuelve transparente'''
+
+[[nota]]
+id = "computadores-036"
+tema = "secuenciales"
+p = '''¿Qué problema del biestable RS resuelve el JK?'''
+r = '''La combinación prohibida. Con las dos entradas a 1, el JK invierte su salida.'''
+fuente = "R"
+pag = 13
+cita = '''Complemento de la salida'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Flip-flop_(electronics)">Flip-flop</a>'''
+
+[[nota]]
+id = "computadores-037"
+tema = "secuenciales"
+p = '''¿Cómo se construye un biestable JK con un RS?'''
+r = '''Con dos AND: \(S = J\,\overline{Q}\) y \(R = K\,Q\).'''
+fuente = "R"
+pag = 13
+cita = '''construir con un biestable RS y dos puertas AND que unen'''
+examen = '''EX | Tema 6'''
+
+[[nota]]
+id = "computadores-038"
+tema = "secuenciales"
+p = '''¿Cómo se convierte un biestable JK en uno T?'''
+r = '''Uniendo J y K en una sola entrada.'''
+fuente = "R"
+pag = 13
+cita = '''construir con un biestable JK, dándole 1 a las dos'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Flip-flop_(electronics)">Flip-flop</a>'''
+
+[[nota]]
+id = "computadores-039"
+tema = "secuenciales"
+p = '''¿Cómo se convierte un biestable JK en uno D?'''
+r = '''Con \(J = D\) y \(K = \overline{D}\).'''
+fuente = "R"
+pag = 13
+cita = '''construir con un JK, poniendo entrada a reloj y uniendo'''
+
+[[nota]]
+id = "computadores-040"
+tema = "secuenciales"
+p = '''Un biestable T con la entrada a 1 recibe un reloj de 8 MHz. ¿Qué frecuencia tiene su salida?'''
+r = '''4 MHz: cambia una vez por ciclo, así que divide la frecuencia entre 2.'''
+fuente = "R"
+pag = 13
+cita = '''se obtiene un doblador de señal de tiempo'''
+
+[[nota]]
+id = "computadores-041"
+tema = "secuenciales"
+p = '''¿Cuántos biestables hacen falta para contar de 0 a 9?'''
+r = '''4. Con 3 solo hay 8 estados.'''
+fuente = "R"
+pag = 14
+cita = '''Un contador es un circuito que almacena un numero entero y'''
+
+[[nota]]
+id = "computadores-042"
+tema = "secuenciales"
+p = '''En un contador de biestables T en serie, activos por flanco de bajada, ¿cómo se consigue que cuente hacia atrás?'''
+r = '''Conectando al reloj de cada biestable la salida \(\overline{Q}\) del anterior, en vez de \(Q\).'''
+fuente = "R"
+pag = 15
+cita = '''negamos las entradas de todos los biestables menos el'''
+examen = '''EX | Tema 6'''
+
+[[nota]]
+id = "computadores-043"
+tema = "secuenciales"
+p = '''¿Por qué un contador asíncrono es más lento que uno síncrono?'''
+r = '''Porque cada biestable espera a que cambie el anterior y los retardos se suman.'''
+fuente = "R"
+pag = 14
+cita = '''biestables T en serie, hacer que su entrada sea una señal'''
+ampliar = '''<a href="https://www.tutorialspoint.com/digital-electronics/difference-between-synchronous-and-asynchronous-counter.htm">Tutorialspoint</a>'''
+
+[[nota]]
+id = "computadores-044"
+tema = "secuenciales"
+p = '''¿Cuántos estados recorre un contador en anillo (<i>ring counter</i>) de 4 biestables?'''
+r = '''4: un único 1 va dando la vuelta.'''
+fuente = "R"
+pag = 15
+cita = '''introducir un uno, el uno se mueve por el SISO hasta'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Ring_counter">Ring counter</a>'''
+
+[[nota]]
+id = "computadores-045"
+tema = "secuenciales"
+p = '''¿Qué tipo de registro convierte datos en serie en datos en paralelo?'''
+r = '''Uno SIPO (<i>serial in, parallel out</i>).'''
+fuente = "R"
+pag = 14
+cita = '''Se clasifican en SISO (entrada serie, salida'''
+
+[[nota]]
+id = "computadores-046"
+tema = "procesador"
+p = '''¿Qué hace el procesador en la fase de extracción (<i>fetch</i>)?'''
+r = '''Lee de memoria la siguiente instrucción.'''
+fuente = "P4"
+pag = 8
+cita = '''la memoria lee una instrucción'''
+
+[[nota]]
+id = "computadores-047"
+tema = "procesador"
+p = '''¿Qué guarda el contador de programa (<i>program counter</i>)?'''
+r = '''La dirección de la próxima instrucción.'''
+fuente = "P4"
+pag = 25
+cita = '''que apunta a la posición de memoria'''
+
+[[nota]]
+id = "computadores-048"
+tema = "procesador"
+p = '''¿Qué cambia en el procesador una instrucción de salto?'''
+r = '''El contador de programa.'''
+fuente = "P4"
+pag = 28
+cita = '''Las instrucciones que cambian'''
+
+[[nota]]
+id = "computadores-049"
+tema = "procesador"
+p = '''¿Para qué sirve el registro de estado (<i>flags</i>)?'''
+r = '''Guarda cómo fue el último resultado: cero, negativo, con acarreo… Los saltos condicionales lo consultan.'''
+fuente = "P4"
+pag = 29
+cita = '''utilizando los bits de estado'''
+
+[[nota]]
+id = "computadores-050"
+tema = "procesador"
+p = '''¿Por qué un salto relativo funciona aunque el programa se cargue en otra dirección?'''
+r = '''Porque guarda la distancia hasta el destino, no su dirección.'''
+fuente = "S4"
+pag = 10
+cita = '''El código máquina una vez ensamblado no depende de qué dirección'''
+
+[[nota]]
+id = "computadores-051"
+tema = "procesador"
+p = '''¿Qué número es mayor, 0xFF o 0x07?'''
+r = '''Depende. Sin signo, 0xFF (255). Con signo, 0x07, porque 0xFF es −1.'''
+fuente = "S4"
+pag = 17
+cita = '''dependiendo de si los interpretamos como números con o sin signo'''
+
+[[nota]]
+id = "computadores-052"
+tema = "procesador"
+p = '''¿En qué se diferencian comparar (CMP) y restar (SUB)?'''
+r = '''CMP hace la misma resta, pero solo guarda los indicadores (<i>flags</i>).'''
+fuente = "S4"
+pag = 18
+cita = '''realiza la resta al igual'''
+
+[[nota]]
+id = "computadores-053"
+tema = "procesador"
+p = '''¿Por qué «saltar si son iguales» mira el indicador de cero?'''
+r = '''Porque comparar es restar, y dos números iguales dan 0.'''
+fuente = "S4"
+pag = 16
+cita = '''preparadas para ejecutarse después de haber hecho una resta'''
+
+[[nota]]
+id = "computadores-054"
+tema = "procesador"
+p = '''¿Qué ventaja tiene la microprogramación frente a una unidad de control cableada (<i>hardwired</i>)?'''
+r = '''Es más fácil de modificar, aunque más lenta.'''
+fuente = "C4"
+pag = 2
+cita = '''complicado y costoso, y además difícil de modificar'''
+ampliar = '''<a href="https://www.britannica.com/technology/microprogramming">Britannica</a>'''
+
+[[nota]]
+id = "computadores-055"
+tema = "procesador"
+p = '''¿En qué se diferencian la microprogramación horizontal y la vertical?'''
+r = '''La horizontal usa un bit por señal de control. La vertical codifica las señales: ocupa menos, pero hay que decodificarlas.'''
+fuente = "C4"
+pag = 3
+cita = '''La microprogramación se distingue en horizontal y'''
+ampliar = '''<a href="https://courses.cs.washington.edu/courses/cse378/02au/Lectures/15microprogramming.pdf">Universidad de Washington</a>'''
+
+[[nota]]
+id = "computadores-056"
+tema = "ensamblador"
+p = '''¿Qué hace un enlazador (<i>linker</i>)?'''
+r = '''Une los módulos objeto de un programa en un ejecutable.'''
+fuente = "S1"
+pag = 15
+cita = '''reunir todos los módulos objeto de'''
+
+[[nota]]
+id = "computadores-057"
+tema = "ensamblador"
+p = '''En el 6809, ¿hacia dónde crece la pila?'''
+r = '''Hacia direcciones más bajas.'''
+fuente = "S6"
+pag = 6
+cita = '''La pila crece siempre hacia abajo'''
+
+[[nota]]
+id = "computadores-058"
+tema = "ensamblador"
+p = '''¿Se borra de la memoria un dato al sacarlo de la pila?'''
+r = '''No. Solo se mueve el puntero de pila.'''
+fuente = "S6"
+pag = 6
+cita = '''puntero, pero no se pierde el tiempo en borrarlo de la'''
+
+[[nota]]
+id = "computadores-059"
+tema = "ensamblador"
+p = '''¿Por qué la dirección de retorno se guarda en una pila y no en una posición fija?'''
+r = '''Porque una subrutina puede llamar a otra, y la segunda dirección borraría la primera.'''
+fuente = "P4"
+pag = 31
+cita = '''la posición a la cual debe retornar para continuar la ejecución'''
+
+[[nota]]
+id = "computadores-060"
+tema = "ensamblador"
+p = '''¿Por qué suele una subrutina guardar en la pila los registros que va a usar?'''
+r = '''Para devolverlos como estaban, porque quien la llamó puede necesitarlos.'''
+fuente = "S6"
+pag = 11
+cita = '''salvaguardar los registros para'''
+
+[[nota]]
+id = "computadores-061"
+tema = "ensamblador"
+p = '''¿Qué límite tiene pasar los parámetros de una subrutina en registros?'''
+r = '''El número de registros del procesador.'''
+fuente = "S8"
+pag = 5
+cita = '''Esta técnica está limitada al número de registros'''
+
+[[nota]]
+id = "computadores-062"
+tema = "ensamblador"
+p = '''¿En qué se diferencian el direccionamiento inmediato y el directo?'''
+r = '''En el inmediato, la instrucción lleva el dato. En el directo, lleva su dirección.'''
+fuente = "S10"
+pag = 7
+cita = '''el operando es un valor numérico que se especifica directamente'''
+
+[[nota]]
+id = "computadores-063"
+tema = "ensamblador"
+p = '''¿Qué contiene la dirección que da una instrucción con direccionamiento indirecto?'''
+r = '''Un puntero: la dirección donde está el dato.'''
+fuente = "S10"
+pag = 8
+cita = '''se especifica una dirección de memoria donde se encuentra un'''
+
+[[nota]]
+id = "computadores-064"
+tema = "ensamblador"
+p = '''¿Por qué el direccionamiento indexado es útil para recorrer un array?'''
+r = '''Porque basta con cambiar el registro índice para pasar al siguiente elemento.'''
+fuente = "S7"
+pag = 4
+cita = '''apoyo para acceder a la dirección de memoria a la que apuntan'''
+
+[[nota]]
+id = "computadores-065"
+tema = "ensamblador"
+p = '''¿Qué carga en el registro una instrucción LEA (<i>load effective address</i>)?'''
+r = '''La dirección del dato, no el dato.'''
+fuente = "S10"
+pag = 15
+cita = '''La dirección efectiva es la que finalmente contiene el dato'''
+
+[[nota]]
+id = "computadores-066"
+tema = "ensamblador"
+p = '''¿Qué es el código reubicable (<i>position-independent</i>)?'''
+r = '''El que funciona en cualquier dirección de memoria sin cambiar ni un byte.'''
+fuente = "S11"
+pag = 7
+cita = '''cualquier posición de memoria, pero sin modificar ni uno solo de sus bytes'''
+
+[[nota]]
+id = "computadores-067"
+tema = "memoria"
+p = '''¿Cuánta memoria puede direccionar un procesador con 16 líneas de dirección, si cada dirección es un byte?'''
+r = '''64 KB, porque \(2^{16} = 65\,536\).'''
+fuente = "P5"
+pag = 3
+cita = '''Un procesador con 16 líneas de dirección tiene la capacidad de'''
+
+[[nota]]
+id = "computadores-068"
+tema = "memoria"
+p = '''Un procesador con 16 líneas de dirección usa una memoria de 32 KB y deja A15 sin conectar. ¿Qué ocurre?'''
+r = '''La memoria aparece dos veces en el mapa: cada byte responde a dos direcciones.'''
+fuente = "P5"
+pag = 5
+cita = '''se presenta dos veces la misma memoria'''
+
+[[nota]]
+id = "computadores-069"
+tema = "memoria"
+p = '''¿Cómo se forma una memoria de 64 KB con cuatro chips de 16 KB?'''
+r = '''14 líneas de dirección van a todos los chips. Las otras 2 van a un decodificador que elige uno.'''
+fuente = "P5"
+pag = 8
+cita = '''El decodificador puede seleccionar una de las 4 posibles salidas'''
+
+[[nota]]
+id = "computadores-070"
+tema = "memoria"
+p = '''¿Cómo puede un procesador usar más memoria de la que permiten sus líneas de dirección?'''
+r = '''Con bancos de memoria (<i>bank switching</i>): un registro indica cuál está activo.'''
+fuente = "P5"
+pag = 11
+cita = '''El número del banco a utilizar se almacena en un registro'''
+
+[[nota]]
+id = "computadores-071"
+tema = "memoria"
+p = '''En los primeros x86, ¿qué dirección física es 1234:0010 (en hexadecimal)?'''
+r = '''12350. El segmento se multiplica por 16 y se le suma el desplazamiento.'''
+fuente = "P5"
+pag = 15
+cita = '''los 4 menos significativos que faltaban se consideraban en cero'''
+
+[[nota]]
+id = "computadores-072"
+tema = "memoria"
+p = '''¿Cuál es la memoria más cara por bit de un ordenador?'''
+r = '''Los registros.'''
+fuente = "P6"
+pag = 10
+cita = '''se implementa con una tecnología más rápida y más costosa'''
+examen = '''EX | Tema 7'''
+
+[[nota]]
+id = "computadores-073"
+tema = "memoria"
+p = '''¿Qué ocurre en las celdas de una EPROM al borrarla?'''
+r = '''La luz ultravioleta da energía a los electrones atrapados en la puerta flotante (<i>floating gate</i>) y escapan.'''
+fuente = "P3"
+pag = 5
+cita = '''Pueden ser borradas mediante exposición a luz ultravioleta'''
+examen = '''EX | Tema 8'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/EPROM">EPROM</a>'''
+
+[[nota]]
+id = "computadores-074"
+tema = "memoria"
+p = '''¿En qué se diferencian al borrar una memoria EEPROM y una Flash?'''
+r = '''La EEPROM se borra palabra a palabra. La Flash, por bloques.'''
+fuente = "P3"
+pag = 7
+cita = '''Las Flash se borran selectivamente a nivel de bloque'''
+
+[[nota]]
+id = "computadores-075"
+tema = "memoria"
+p = '''¿Cómo se graba un CD-R?'''
+r = '''Un láser quema puntos de un tinte, que pasan a reflejar menos luz.'''
+fuente = "PA"
+pag = 60
+cita = '''Las zonas marcadas reflejan menos luz'''
+examen = '''EX | Tema 9'''
+
+[[nota]]
+id = "computadores-076"
+tema = "buses"
+p = '''¿Qué mejora al ensanchar el bus de datos? ¿Y el de direcciones?'''
+r = '''El de datos transmite más bits a la vez. El de direcciones permite usar más memoria.'''
+fuente = "P8"
+pag = 19
+cita = '''Cuanto más ancho es el bus de direcciones'''
+
+[[nota]]
+id = "computadores-077"
+tema = "buses"
+p = '''¿Para qué sirve el estado de alta impedancia de una salida triestado (<i>tri-state</i>)?'''
+r = '''Para desconectarla del bus y que otro dispositivo pueda usarlo.'''
+fuente = "P10"
+pag = 7
+cita = '''actúa como un interruptor abierto'''
+
+[[nota]]
+id = "computadores-078"
+tema = "buses"
+p = '''¿Qué se gana y qué se pierde al enviar datos y direcciones por las mismas líneas?'''
+r = '''Hacen falta menos líneas, pero no se pueden enviar a la vez.'''
+fuente = "P8"
+pag = 14
+cita = '''no se pueden producir en paralelo'''
+
+[[nota]]
+id = "computadores-079"
+tema = "buses"
+p = '''¿Qué ventaja tiene un bus asíncrono frente a uno síncrono?'''
+r = '''Puede mezclar dispositivos lentos y rápidos, porque no comparten un reloj.'''
+fuente = "P8"
+pag = 41
+cita = '''pueden compartir el bus una mezcla de dispositivos lentos y rápidos'''
+
+[[nota]]
+id = "computadores-080"
+tema = "buses"
+p = '''¿Para qué sirve el arbitraje de un bus?'''
+r = '''Para decidir qué dispositivo lo controla, porque solo uno puede transmitir a la vez.'''
+fuente = "P8"
+pag = 18
+cita = '''es designar un dispositivo como maestro del bus'''
+
+[[nota]]
+id = "computadores-081"
+tema = "entrada-salida"
+p = '''¿Cómo accede el procesador a un periférico con E/S mapeada en memoria (<i>memory-mapped</i>)?'''
+r = '''Con las mismas instrucciones con que lee y escribe en memoria.'''
+fuente = "P12"
+pag = 4
+cita = '''son tratados exactamente igual que posiciones de memoria'''
+
+[[nota]]
+id = "computadores-082"
+tema = "entrada-salida"
+p = '''¿Por qué una rutina de interrupción debe conservar todos los registros?'''
+r = '''Porque puede saltar en cualquier punto del programa, que no está preparado para ello.'''
+fuente = "P15"
+pag = 80
+cita = '''Las interrupciones pueden ocurrir en cualquier punto del programa'''
+
+[[nota]]
+id = "computadores-083"
+tema = "entrada-salida"
+p = '''¿Qué contiene la tabla de vectores de interrupción?'''
+r = '''La dirección de la rutina que atiende cada interrupción.'''
+fuente = "S12"
+pag = 7
+cita = '''almacenan las direcciones de las subrutinas de servicio de'''
+
+[[nota]]
+id = "computadores-084"
+tema = "entrada-salida"
+p = '''¿Qué es enmascarar una interrupción?'''
+r = '''Hacer que el procesador la ignore por ahora.'''
+fuente = "P15"
+pag = 65
+cita = '''La acción de bloquear los efectos de una interrupción determinada'''
+
+[[nota]]
+id = "computadores-085"
+tema = "entrada-salida"
+p = '''¿Por qué la interrupción FIRQ del 6809 es más rápida que una normal?'''
+r = '''Porque solo guarda en la pila dos registros (PC y CC), no todos.'''
+fuente = "S1"
+pag = 22
+cita = '''en la pila. Un 0 cuando ocurre una interrupción rápida y se almacena'''
+
+[[nota]]
+id = "computadores-086"
+tema = "conversores"
+p = '''¿Cuál es el menor cambio de tensión que distingue un conversor A/D de 8 bits con referencia de 2,56 V?'''
+r = '''10 mV: \(2{,}56 / 2^8\).'''
+fuente = "PC"
+pag = 22
+cita = '''es el denominado intervalo de cuantización'''
+
+[[nota]]
+id = "computadores-087"
+tema = "conversores"
+p = '''¿Qué ventaja tiene un conversor D/A en escalera R-2R frente a uno de resistencias ponderadas?'''
+r = '''Solo usa dos valores de resistencia, así que es más fácil hacerlo preciso.'''
+fuente = "R"
+pag = 22
+cita = '''solo necesitas resistencias de valores R y 2R'''
+examen = '''EX | Tema 10'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Resistor_ladder">Resistor ladder</a>'''
+
+[[nota]]
+id = "computadores-088"
+tema = "conversores"
+p = '''¿Qué es el tiempo de establecimiento (<i>settling time</i>) de un conversor D/A?'''
+r = '''Lo que tarda su salida en ser estable.'''
+fuente = "R"
+pag = 22
+cita = '''Tiempo de establecimiento: Lo que tarda en generar'''
+examen = '''EX | Tema 10'''
+tags = ["sin-contrastar"]
+
+[[nota]]
+id = "computadores-089"
+tema = "conversores"
+p = '''¿Por qué un conversor A/D <i>flash</i> es rápido pero caro?'''
+r = '''Compara con todos los niveles a la vez, y con \(n\) bits necesita \(2^n - 1\) comparadores.'''
+fuente = "PC"
+pag = 37
+cita = '''con cada uno de los escalones de voltaje'''
+ampliar = '''<a href="https://www.eecis.udel.edu/~vsaxena/courses/ece614/Handouts/Flash%20ADCs.pdf">Universidad de Delaware</a>'''
+
+[[nota]]
+id = "computadores-090"
+tema = "conversores"
+p = '''¿Para qué necesita un conversor A/D un circuito de muestreo y retención (<i>sample and hold</i>)?'''
+r = '''Para que la señal no cambie mientras la convierte.'''
+fuente = "PC"
+pag = 19
+cita = '''Si la señal analógica cambia durante el tiempo de conversión'''
