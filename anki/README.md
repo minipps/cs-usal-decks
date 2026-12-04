@@ -22,7 +22,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] Gestión de proyectos (103/110)
   - Cards use the current editions: PMBOK 8 (2025), ISO 9001:2026, ISO/IEC 25010:2023
 - [x] IPO (40/40)
-- [ ] Estructuras de datos y algoritmos (150)
+- [x] Estructuras de datos y algoritmos (137/150)
 - [ ] Redes I+II (140)
 - [ ] Seguridad (110)
 - [ ] Arquitectura (120)
@@ -87,3 +87,6 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | GP Tema 2, p. 92 (teacher's) | Coupling factor = maximum possible couplings / actual couplings | Actual / maximum possible |
 | GP Tema 3, p. 19 (teacher's) | COCOMO: low ratings always have a multiplier below 1 | Not for staff attributes: low ability raises the effort |
 | IPO Tema 2, p. 97 (teacher's) | Working memory holds 7 ± 2 items | Outdated: about 4 chunks (Cowan, 2001) |
+| Algoritmos I, Tema 1, p. 22 (teacher's) | Russian multiplication adds 2 to the multiplier | It doubles it (the table beside it is right) |
+| Algoritmos I, Tema 5, p. 38 (teacher's) | 8! = 42,320 | 40,320 |
+| Algoritmos II, Tema 1, p. 26 (teacher's) | A binary tree of N nodes has maximum height N | N − 1, counting edges as that topic does |

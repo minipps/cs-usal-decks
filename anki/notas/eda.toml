@@ -1,0 +1,1267 @@
+mazo = "Teoría y algoritmos::Estructuras de datos y algoritmos"
+
+[fuentes]
+A1 = "#APUNTES UNI/2Segundo/Algoritmos I/T1.Introducción.pdf"
+A2 = "#APUNTES UNI/2Segundo/Algoritmos I/T2.NotaciónAsintótica.pdf"
+A3 = "#APUNTES UNI/2Segundo/Algoritmos I/T3.AnálisisAlgoritmos.pdf"
+A4 = "#APUNTES UNI/2Segundo/Algoritmos I/T4.BúsquedayOrdenación.pdf"
+A5 = "#APUNTES UNI/2Segundo/Algoritmos I/T5.EsquemasAlgorítmicos.pdf"
+A6 = "#APUNTES UNI/2Segundo/Algoritmos I/T6.TAD.pdf"
+B1 = "#APUNTES UNI/2Segundo/Algoritmos II/T1.Árboles.pdf"
+B2 = "#APUNTES UNI/2Segundo/Algoritmos II/T2.Montículos.pdf"
+B3 = "#APUNTES UNI/2Segundo/Algoritmos II/T3.ConjuntosDisjuntos.pdf"
+B4 = "#APUNTES UNI/2Segundo/Algoritmos II/T4.Grafos.pdf"
+B5 = "#APUNTES UNI/2Segundo/Algoritmos II/T5.ÁrbolesBinariosBusqueda.pdf"
+B6 = "#APUNTES UNI/2Segundo/Algoritmos II/T6.Archivos.pdf"
+B7 = "#APUNTES UNI/2Segundo/Algoritmos II/T7.Indices.pdf"
+EX = "#APUNTES UNI/2º CURSO/1º CUATRI/EDyA/ExamenesEDA98-02.pdf"
+
+[[nota]]
+id = "eda-001"
+tema = "eficiencia"
+p = '''¿Qué dice el principio de invariancia?'''
+r = '''Que dos implementaciones del mismo algoritmo solo se diferencian en una constante. Un ordenador mejor no cambia el orden.'''
+fuente = "A1"
+pag = 31
+cita = '''La eficiencia de dos implementaciones del'''
+examen = '''EX | 2002, cuestión 9'''
+
+[[nota]]
+id = "eda-002"
+tema = "eficiencia"
+p = '''¿Por qué se prefiere analizar un algoritmo en teoría antes que medirlo?'''
+r = '''Porque el resultado no depende del ordenador ni del lenguaje, y vale para cualquier tamaño.'''
+fuente = "A1"
+pag = 29
+cita = '''No depende del ordenador, ni del lenguaje de programación ni de la'''
+
+[[nota]]
+id = "eda-003"
+tema = "eficiencia"
+p = '''¿Qué es una operación elemental?'''
+r = '''Una cuyo tiempo está acotado por una constante, sin depender del tamaño de los datos.'''
+fuente = "A1"
+pag = 36
+cita = '''Es aquella cuyo tiempo de ejecución se puede acotar superiormente'''
+examen = '''EX | 2002, cuestión 10'''
+
+[[nota]]
+id = "eda-004"
+tema = "eficiencia"
+p = '''¿Es el mejor caso de un algoritmo el que tiene pocos datos?'''
+r = '''No. Se comparan entradas del mismo tamaño: es la más favorable de ellas.'''
+fuente = "A1"
+pag = 35
+cita = '''El mejor caso no significa tamaño pequeño'''
+
+[[nota]]
+id = "eda-005"
+tema = "eficiencia"
+p = '''¿Por qué el caso medio es más difícil de calcular que el peor?'''
+r = '''Porque hay que saber cómo de probable es cada entrada.'''
+fuente = "A1"
+pag = 34
+cita = '''siempre se puede calcular (habría que saber cuáles son las'''
+
+[[nota]]
+id = "eda-006"
+tema = "eficiencia"
+p = '''¿Qué significa que \(t(n) \in O(f(n))\)?'''
+r = '''Que, a partir de cierto \(n\), \(t(n)\) no supera a \(f(n)\) multiplicada por una constante.'''
+fuente = "A2"
+pag = 7
+cita = '''acotadas superiormente por un múltiplo real positivo de'''
+
+[[nota]]
+id = "eda-007"
+tema = "eficiencia"
+p = '''¿Qué diferencia hay entre \(O\), \(\Omega\) y \(\Theta\)?'''
+r = '''\(O\) acota por arriba, \(\Omega\) por abajo y \(\Theta\) por ambos lados.'''
+fuente = "A2"
+pag = 14
+cita = '''encontrar que su tiempo de ejecución está acotado tanto por encima'''
+
+[[nota]]
+id = "eda-008"
+tema = "eficiencia"
+p = '''¿Es correcto decir que un algoritmo que tarda \(5n\) es \(O(n^2)\)?'''
+r = '''Sí, porque \(O\) es solo una cota superior. Pero \(O(n)\) informa más.'''
+fuente = "A2"
+pag = 9
+cita = '''En general, se tratará de encontrar la función'''
+
+[[nota]]
+id = "eda-009"
+tema = "eficiencia"
+p = '''¿De qué orden es \(3n^2 + 100n + 7\)?'''
+r = '''\(\Theta(n^2)\): solo cuenta el término que más crece.'''
+fuente = "A2"
+pag = 11
+cita = '''Regla útil para demostrar que una función es del orden de otra'''
+
+[[nota]]
+id = "eda-010"
+tema = "eficiencia"
+p = '''Si \(\lim_{n\to\infty} f(n)/g(n) = 0\), ¿cuál crece más rápido?'''
+r = '''\(g\). Entonces \(f \in O(g)\), pero \(g \notin O(f)\).'''
+fuente = "A2"
+pag = 12
+cita = '''Herramienta potente y versátil para demostrar que algunas funciones están'''
+
+[[nota]]
+id = "eda-011"
+tema = "eficiencia"
+p = '''Ordena de menor a mayor: \(n^2\), \(\log n\), \(2^n\), \(n\log n\), \(n\).'''
+r = '''\(\log n\), \(n\), \(n\log n\), \(n^2\), \(2^n\).'''
+fuente = "A2"
+pag = 21
+cita = '''se observa la relación de inclusión entre diferentes'''
+
+[[nota]]
+id = "eda-012"
+tema = "eficiencia"
+p = '''¿Puede un algoritmo cuadrático ser más rápido que uno lineal?'''
+r = '''Sí, con pocos datos: \(2n^2\) es menor que \(100n + 10\) si \(n \le 50\).'''
+fuente = "A2"
+pag = 3
+cita = '''un algoritmo que sea superior asintóticamente suele ser, aunque'''
+
+[[nota]]
+id = "eda-013"
+tema = "eficiencia"
+p = '''¿Por qué no se indica la base del logaritmo en \(O(\log n)\)?'''
+r = '''Porque cambiar de base solo multiplica por una constante.'''
+fuente = "A1"
+pag = 32
+cita = '''hablaremos de un tiempo requerido, salvo una constante'''
+
+[[nota]]
+id = "eda-014"
+tema = "eficiencia"
+p = '''¿Qué es la instrucción barómetro de un algoritmo?'''
+r = '''Una que se ejecuta al menos tantas veces como cualquier otra. Contarla da el orden.'''
+fuente = "A3"
+pag = 5
+cita = '''Una instrucción barómetro es aquella que se ejecuta, por lo menos'''
+
+[[nota]]
+id = "eda-015"
+tema = "eficiencia"
+p = '''¿De qué orden es un bucle de \(n\) vueltas seguido de otro de \(n^2\)?'''
+r = '''\(\Theta(n^2)\): uno tras otro se suman, y gana el mayor.'''
+fuente = "A3"
+pag = 9
+cita = '''Regla de la composición secuencial'''
+
+[[nota]]
+id = "eda-016"
+tema = "eficiencia"
+p = '''En un <code>if-else</code>, una rama es \(O(n)\) y la otra \(O(n^2)\). ¿De qué orden es el caso peor?'''
+r = '''\(O(n^2)\): se toma la rama más lenta.'''
+fuente = "A3"
+pag = 11
+cita = '''El tiempo de ejecución de la estructura será el correspondiente a la'''
+
+[[nota]]
+id = "eda-017"
+tema = "eficiencia"
+p = '''¿De qué orden es este código?<br><code>para i = 1 hasta n<br>&nbsp;&nbsp;para j = 1 hasta i<br>&nbsp;&nbsp;&nbsp;&nbsp;x = x + 1</code>'''
+r = '''\(\Theta(n^2)\): hace \(1 + 2 + \dots + n = n(n+1)/2\) sumas.'''
+fuente = "A3"
+pag = 18
+cita = '''El orden de P(i) depende de'''
+examen = '''EX | 1998, problema 1c'''
+
+[[nota]]
+id = "eda-018"
+tema = "eficiencia"
+p = '''¿De qué orden es un bucle que empieza en \(n\) y divide la variable entre 2 en cada vuelta?'''
+r = '''\(\Theta(\log n)\).'''
+fuente = "A3"
+pag = 20
+cita = '''Se debe estudiar la evolución de i con la ejecución del bucle'''
+examen = '''EX | 2002, cuestión 14'''
+
+[[nota]]
+id = "eda-019"
+tema = "eficiencia"
+p = '''Un bucle de \(n\) vueltas contiene otro que multiplica su variable por 3 hasta llegar a \(n\). ¿De qué orden es?'''
+r = '''\(\Theta(n \log n)\).'''
+fuente = "A3"
+pag = 21
+cita = '''Bucle externo "repetir" equivale a bucle "para"'''
+examen = '''EX | 2002, cuestión 15'''
+
+[[nota]]
+id = "eda-020"
+tema = "eficiencia"
+p = '''¿De qué orden es un bucle que siempre da 1000 vueltas, con un cuerpo de tiempo constante?'''
+r = '''\(\Theta(1)\), porque no depende de \(n\).'''
+fuente = "A3"
+pag = 16
+cita = '''De qué orden es un bucle si m es constante'''
+
+[[nota]]
+id = "eda-021"
+tema = "recursividad"
+p = '''¿Qué dos cosas necesita un algoritmo recursivo para terminar?'''
+r = '''Un caso base, y que cada llamada se acerque a él.'''
+fuente = "A3"
+pag = 25
+cita = '''Descomponer el caso general en función de casos más simples que'''
+
+[[nota]]
+id = "eda-022"
+tema = "recursividad"
+p = '''¿Por qué una recursión muy profunda puede agotar la memoria?'''
+r = '''Porque cada llamada guarda sus variables en la pila (<i>stack overflow</i>).'''
+fuente = "A3"
+pag = 38
+cita = '''Puede dar lugar a un desbordamiento de pila'''
+
+[[nota]]
+id = "eda-023"
+tema = "recursividad"
+p = '''¿Por qué es tan lenta la versión recursiva directa de Fibonacci?'''
+r = '''Porque repite los mismos cálculos muchas veces. Es exponencial, y la iterativa es lineal.'''
+fuente = "A3"
+pag = 42
+cita = '''Comportamiento LINEAL frente a EXPONENCIAL'''
+examen = '''EX | 1998, problema 3'''
+
+[[nota]]
+id = "eda-024"
+tema = "recursividad"
+p = '''¿Cuándo conviene la recursividad, según el árbol de llamadas?'''
+r = '''Cuando tiene muchas ramas, no repite cálculos y es poco profundo.'''
+fuente = "A3"
+pag = 44
+cita = '''Si el árbol de recursividad presenta muchas ramas sin repetir'''
+
+[[nota]]
+id = "eda-025"
+tema = "recursividad"
+p = '''¿Puede hacerse sin recursividad cualquier algoritmo recursivo?'''
+r = '''Sí, simulándola con una pila.'''
+fuente = "A3"
+pag = 43
+cita = '''Siempre se puede simular utilizando una pila'''
+
+[[nota]]
+id = "eda-026"
+tema = "recursividad"
+p = '''¿Por qué es fácil eliminar la recursividad de cola (<i>tail recursion</i>)?'''
+r = '''Porque la llamada es lo último que hace la función: no hay nada que guardar y basta un bucle.'''
+fuente = "A4"
+pag = 50
+cita = '''La recursividad por cola se puede eliminar fácilmente'''
+
+[[nota]]
+id = "eda-027"
+tema = "recursividad"
+p = '''¿De qué orden es \(T(n) = T(n/2) + c\)?'''
+r = '''\(\Theta(\log n)\). Es el caso de la búsqueda binaria.'''
+fuente = "A4"
+pag = 16
+cita = '''Ecuación de recurrencia que expresa el consumo de tiempo'''
+
+[[nota]]
+id = "eda-028"
+tema = "recursividad"
+p = '''¿De qué orden es \(T(n) = 2T(n/2) + n\)?'''
+r = '''\(\Theta(n\log n)\): hay \(\log n\) niveles y cada uno cuesta \(n\).'''
+fuente = "A4"
+pag = 46
+cita = '''Se resuelve mediante desplegado como hemos visto en tema de análisis'''
+
+[[nota]]
+id = "eda-029"
+tema = "recursividad"
+p = '''¿De qué orden es \(T(n) = T(n-1) + n\)?'''
+r = '''\(\Theta(n^2)\), porque suma \(1 + 2 + \dots + n\).'''
+fuente = "A4"
+pag = 43
+cita = '''De forma gráfica, mediante el árbol de recursividad'''
+
+[[nota]]
+id = "eda-030"
+tema = "recursividad"
+p = '''¿Cuántos movimientos hacen falta para resolver las torres de Hanói con \(n\) discos?'''
+r = '''\(2^n - 1\). Con 4 discos, 15.'''
+fuente = "A5"
+pag = 15
+cita = '''Excepto los nodos hoja, cada nodo realiza dos llamadas recursivas'''
+
+[[nota]]
+id = "eda-031"
+tema = "recursividad"
+p = '''¿Cómo se mueven \(n\) discos en las torres de Hanói?'''
+r = '''Se mueven \(n-1\) a la aguja auxiliar, el mayor al destino y los \(n-1\) encima.'''
+fuente = "A5"
+pag = 9
+cita = '''El paso clave es concentrarse en mover el último disco'''
+examen = '''EX | 2002, cuestión 29'''
+
+[[nota]]
+id = "eda-032"
+tema = "busqueda-y-ordenacion"
+p = '''¿Qué condición exige la búsqueda binaria?'''
+r = '''Que la lista esté ordenada.'''
+fuente = "A4"
+pag = 9
+cita = '''lista de valores debe estar ordenada'''
+examen = '''EX | 2002, cuestión 18'''
+
+[[nota]]
+id = "eda-033"
+tema = "busqueda-y-ordenacion"
+p = '''¿Cuántas comparaciones hace como mucho una búsqueda binaria entre un millón de elementos?'''
+r = '''Unas 20, porque cada paso descarta la mitad y \(2^{20} \approx 10^6\).'''
+fuente = "A4"
+pag = 14
+cita = '''Si cada iteración necesita un tiempo constante'''
+
+[[nota]]
+id = "eda-035"
+tema = "busqueda-y-ordenacion"
+p = '''¿En qué se diferencian la ordenación por selección y por inserción?'''
+r = '''La selección busca el menor de los que faltan. La inserción coloca el siguiente en su sitio entre los ya ordenados.'''
+fuente = "A4"
+pag = 27
+cita = '''Se basa en colocar ("insertar") el primer elemento de la lista'''
+
+[[nota]]
+id = "eda-036"
+tema = "busqueda-y-ordenacion"
+p = '''¿Por qué la inserción es buena para listas casi ordenadas?'''
+r = '''Porque mueve pocos elementos. Con la lista ya ordenada es \(\Theta(n)\).'''
+fuente = "A4"
+pag = 34
+cita = '''El algoritmo de inserción tiene un comportamiento natural'''
+examen = '''EX | 2002, cuestión 19'''
+
+[[nota]]
+id = "eda-037"
+tema = "busqueda-y-ordenacion"
+p = '''¿Es más rápida la selección si la lista ya está ordenada?'''
+r = '''No, siempre hace las mismas comparaciones: \(\Theta(n^2)\).'''
+fuente = "A4"
+pag = 24
+cita = '''Será neceario revisar la lista desordenada'''
+
+[[nota]]
+id = "eda-038"
+tema = "busqueda-y-ordenacion"
+p = '''¿Por qué usar búsqueda binaria en la ordenación por inserción no la hace \(O(n\log n)\)?'''
+r = '''Porque hace menos comparaciones, pero sigue desplazando los mismos elementos.'''
+fuente = "A4"
+pag = 34
+cita = '''se puede sustituir la búsqueda secuencial por una búsqueda binaria'''
+examen = '''EX | 2002, cuestión 21'''
+
+[[nota]]
+id = "eda-039"
+tema = "busqueda-y-ordenacion"
+p = '''¿Qué mejora Shellsort respecto a la inserción?'''
+r = '''Primero compara elementos lejanos, así que cada uno llega antes cerca de su sitio.'''
+fuente = "A4"
+pag = 34
+cita = '''dividir el vector inicial en subvectores y'''
+
+[[nota]]
+id = "eda-040"
+tema = "busqueda-y-ordenacion"
+p = '''¿Qué hace Quicksort con el pivote?'''
+r = '''Pone los menores a su izquierda y los mayores a su derecha. El pivote queda en su sitio definitivo.'''
+fuente = "A4"
+pag = 36
+cita = '''De esta forma el pivote queda colocado en su posición definitiva'''
+
+[[nota]]
+id = "eda-041"
+tema = "busqueda-y-ordenacion"
+p = '''¿Cuándo es cuadrático Quicksort si el pivote es el primer elemento?'''
+r = '''Cuando la lista ya está ordenada, del derecho o del revés, o cuando todos los elementos son iguales.'''
+fuente = "A4"
+pag = 47
+cita = '''tres casos desfavorables'''
+
+[[nota]]
+id = "eda-042"
+tema = "busqueda-y-ordenacion"
+p = '''¿Cómo se evita el caso peor de Quicksort en la práctica?'''
+r = '''Eligiendo como pivote un elemento al azar o la mediana de tres.'''
+fuente = "A4"
+pag = 47
+cita = '''Elegir como pivote un valor aleatorio, el valor de la posición mitad'''
+
+[[nota]]
+id = "eda-043"
+tema = "busqueda-y-ordenacion"
+p = '''¿Por qué Quicksort suele cambiar a otro método con listas pequeñas?'''
+r = '''Porque ahí las llamadas recursivas cuestan más de lo que ahorran.'''
+fuente = "A4"
+pag = 47
+cita = '''Para un tamaño pequeño puede resultar menos eficiente'''
+
+[[nota]]
+id = "eda-044"
+tema = "busqueda-y-ordenacion"
+p = '''¿Dónde hacen el trabajo Quicksort y Mergesort: al dividir o al combinar?'''
+r = '''Quicksort al dividir (colocar el pivote). Mergesort al combinar (fusionar).'''
+fuente = "A4"
+pag = 52
+cita = '''Fusionar las sublistas ordenadas manteniendo el orden'''
+examen = '''EX | 2002, cuestión 23'''
+
+[[nota]]
+id = "eda-045"
+tema = "busqueda-y-ordenacion"
+p = '''¿Qué ventaja y qué inconveniente tiene Mergesort frente a Quicksort?'''
+r = '''Es \(\Theta(n\log n)\) incluso en el peor caso, pero necesita memoria extra.'''
+fuente = "A4"
+pag = 58
+cita = '''Presenta como desventaja la memoria necesaria en el proceso de'''
+
+[[nota]]
+id = "eda-046"
+tema = "busqueda-y-ordenacion"
+p = '''¿Cuánto cuesta fusionar dos listas ordenadas con \(n\) elementos en total?'''
+r = '''\(\Theta(n)\): como mucho, \(n-1\) comparaciones.'''
+fuente = "A4"
+pag = 56
+cita = '''Fusionar es de orden lineal respecto a la suma de los tamaños'''
+
+[[nota]]
+id = "eda-047"
+tema = "busqueda-y-ordenacion"
+p = '''¿Por qué Radix Sort puede ser más rápido que Quicksort?'''
+r = '''Porque no compara los números entre sí: los reparte según sus cifras.'''
+fuente = "A4"
+pag = 59
+cita = '''algo más sobre los elementos que se van a ordenar'''
+
+[[nota]]
+id = "eda-048"
+tema = "busqueda-y-ordenacion"
+p = '''¿Por qué cifra empieza Radix Sort, y por qué funciona?'''
+r = '''Por la menos significativa. Cada pasada conserva el orden de las anteriores.'''
+fuente = "A4"
+pag = 68
+cita = '''Se mantiene el orden al pasar de cifras menos significativas a más'''
+examen = '''EX | 2002, cuestión 24'''
+
+[[nota]]
+id = "eda-049"
+tema = "busqueda-y-ordenacion"
+p = '''Ordena 32, 15, 12 y 25 por su última cifra, como en la primera pasada de Radix Sort.'''
+r = '''32, 12, 15, 25. Los que empatan mantienen el orden que tenían.'''
+fuente = "A4"
+pag = 66
+cita = '''Distribuir los elementos de la lista en el grupo correspondiente a la'''
+
+[[nota]]
+id = "eda-050"
+tema = "busqueda-y-ordenacion"
+p = '''¿Cuál es el peor caso de la ordenación por distribución (<i>bucket sort</i>)?'''
+r = '''Que todos los elementos caigan en el mismo grupo.'''
+fuente = "A4"
+pag = 64
+cita = '''elementos del conjunto inicial en un único grupo'''
+
+[[nota]]
+id = "eda-051"
+tema = "esquemas-algoritmicos"
+p = '''¿Qué tres pasos tiene un algoritmo de divide y vencerás (<i>divide and conquer</i>)?'''
+r = '''Dividir el problema, resolver cada parte y combinar las soluciones.'''
+fuente = "A5"
+pag = 6
+cita = '''Una vez resueltos los subproblemas se necesita un método para combinarlos'''
+
+[[nota]]
+id = "eda-052"
+tema = "esquemas-algoritmicos"
+p = '''¿Por qué divide y vencerás funciona mal si los subproblemas se solapan?'''
+r = '''Porque resuelve lo mismo varias veces, como en Fibonacci.'''
+fuente = "A5"
+pag = 6
+cita = '''Cada subproblema puede resolverse independietemente de los'''
+
+[[nota]]
+id = "eda-053"
+tema = "esquemas-algoritmicos"
+p = '''¿Qué hace un algoritmo voraz (<i>greedy</i>)?'''
+r = '''Elige en cada paso lo que parece mejor en ese momento y nunca rectifica.'''
+fuente = "A5"
+pag = 22
+cita = '''Las decisiones tomadas nunca se revisan'''
+
+[[nota]]
+id = "eda-054"
+tema = "esquemas-algoritmicos"
+p = '''¿Encuentra siempre la solución óptima un algoritmo voraz?'''
+r = '''No. A veces da una peor, o no encuentra ninguna aunque exista.'''
+fuente = "A5"
+pag = 19
+cita = '''Puede que no encuentren solución incluso cuando el problema sí la tiene'''
+
+[[nota]]
+id = "eda-055"
+tema = "esquemas-algoritmicos"
+p = '''Con monedas de 1, 6, 12, 24 y 30, ¿cómo paga 48 un algoritmo voraz, y cuál es el óptimo?'''
+r = '''El voraz usa 30 + 12 + 6. El óptimo es 24 + 24.'''
+fuente = "A5"
+pag = 26
+cita = '''El esquema voraz proporciona solución pero no siempre óptima'''
+
+[[nota]]
+id = "eda-056"
+tema = "esquemas-algoritmicos"
+p = '''En el problema de la mochila (<i>knapsack</i>), ¿qué objeto elige primero un algoritmo voraz si se pueden partir?'''
+r = '''El de mayor valor por kilo. Así la solución es óptima.'''
+fuente = "A5"
+pag = 29
+cita = '''objeto cuyo valor por unidad de peso sea el mayor posible'''
+
+[[nota]]
+id = "eda-057"
+tema = "esquemas-algoritmicos"
+p = '''¿Por qué el método voraz falla en la mochila si los objetos no se pueden partir?'''
+r = '''Porque puede dejar hueco. Con 6 kg, coge uno de 5 kg (11 €) en vez de dos de 3 kg (12 €).'''
+fuente = "A5"
+pag = 33
+cita = '''El algoritmo voraz solo incluirá en la mochila el primer objeto con un'''
+
+[[nota]]
+id = "eda-058"
+tema = "esquemas-algoritmicos"
+p = '''¿Cómo se demuestra que un algoritmo voraz no es óptimo?'''
+r = '''Con un contraejemplo. Demostrar que sí lo es suele ser más difícil.'''
+fuente = "A5"
+pag = 34
+cita = '''Se puede optar con contraejemplos para demostrar que no proporciona'''
+
+[[nota]]
+id = "eda-059"
+tema = "esquemas-algoritmicos"
+p = '''¿En qué se diferencian el <i>backtracking</i> y un algoritmo voraz?'''
+r = '''El <i>backtracking</i> deshace decisiones y prueba otras. El voraz nunca vuelve atrás.'''
+fuente = "A5"
+pag = 36
+cita = '''se añaden y eliminan candidatos a la solución probando'''
+
+[[nota]]
+id = "eda-060"
+tema = "esquemas-algoritmicos"
+p = '''¿Qué es podar (<i>prune</i>) en <i>backtracking</i>?'''
+r = '''Abandonar una solución parcial en cuanto se ve que no puede funcionar.'''
+fuente = "A5"
+pag = 40
+cita = '''un árbol de soluciones, descartando (podando) aquellas ramas que'''
+
+[[nota]]
+id = "eda-061"
+tema = "esquemas-algoritmicos"
+p = '''En el problema de las ocho reinas, ¿qué se hace si una reina no cabe en ninguna fila de su columna?'''
+r = '''Se vuelve a la columna anterior y se prueba otra fila para esa reina.'''
+fuente = "A5"
+pag = 40
+cita = '''Si no se encunentra posición segura para la reina i, retroceder'''
+examen = '''EX | 2002, prácticas'''
+
+[[nota]]
+id = "eda-062"
+tema = "esquemas-algoritmicos"
+p = '''En un tablero, ¿cómo se sabe si dos casillas están en la misma diagonal?'''
+r = '''Su fila menos su columna da lo mismo, o su fila más su columna.'''
+fuente = "A5"
+pag = 47
+cita = '''Si se restan las coordenadas de las celdas que forman una diagonal'''
+
+[[nota]]
+id = "eda-063"
+tema = "esquemas-algoritmicos"
+p = '''¿Cómo se usa el <i>backtracking</i> para encontrar la mejor solución y no una cualquiera?'''
+r = '''Recorriendo todas las soluciones y guardando la mejor.'''
+fuente = "A5"
+pag = 54
+cita = '''puede utilizarse para'''
+
+[[nota]]
+id = "eda-064"
+tema = "tad"
+p = '''¿Qué diferencia hay entre un tipo abstracto de datos (TAD) y una estructura de datos?'''
+r = '''El TAD dice qué operaciones hay. La estructura de datos, cómo se guardan los datos.'''
+fuente = "A6"
+pag = 6
+cita = '''Para implementar el modelo matemático de un TAD se emplean las'''
+
+[[nota]]
+id = "eda-065"
+tema = "tad"
+p = '''¿Qué se gana al usar un TAD solo a través de sus operaciones?'''
+r = '''Que se puede cambiar su implementación sin tocar el resto del programa.'''
+fuente = "A6"
+pag = 8
+cita = '''El cambio de una implementación por otra no debe cambiar la'''
+
+[[nota]]
+id = "eda-066"
+tema = "tad"
+p = '''¿En qué se diferencian una pila (<i>stack</i>) y una cola (<i>queue</i>)?'''
+r = '''De la pila sale el último que entró (LIFO). De la cola, el primero (FIFO).'''
+fuente = "A6"
+pag = 45
+cita = '''primer elemento que entra es el primero en salir'''
+examen = '''EX | 2002, problema 2b'''
+
+[[nota]]
+id = "eda-067"
+tema = "tad"
+p = '''¿Qué operaciones básicas tiene una pila?'''
+r = '''Crearla vacía, insertar (<i>push</i>), suprimir (<i>pop</i>), ver el tope y saber si está vacía.'''
+fuente = "A6"
+pag = 34
+cita = '''Las operaciones básicas que tipicamente'''
+examen = '''EX | 1998, problema 4'''
+
+[[nota]]
+id = "eda-068"
+tema = "tad"
+p = '''¿Cómo se comprueba con una pila si los paréntesis de una expresión están equilibrados?'''
+r = '''Se apila cada apertura. Cada cierre debe corresponder a la del tope, y al final la pila debe quedar vacía.'''
+fuente = "A6"
+pag = 36
+cita = '''Se trata de comprobar que los símbolos que aparecen en la expresión'''
+
+[[nota]]
+id = "eda-069"
+tema = "tad"
+p = '''¿Qué es mejor en un array que en una lista enlazada (<i>linked list</i>)?'''
+r = '''Ir directamente al elemento \(i\): \(O(1)\), frente a \(O(n)\).'''
+fuente = "A6"
+pag = 15
+cita = '''Permite recorrer la lista con facilidad y agregar nuevos elementos al final'''
+
+[[nota]]
+id = "eda-070"
+tema = "tad"
+p = '''¿Qué es mejor en una lista enlazada que en un array?'''
+r = '''Insertar y borrar en medio, porque no hay que desplazar los demás elementos.'''
+fuente = "A6"
+pag = 19
+cita = '''Se evitan los desplazamientos de elementos de la lista en las'''
+
+[[nota]]
+id = "eda-071"
+tema = "tad"
+p = '''¿Para qué sirve el nodo ficticio (<i>dummy node</i>) de una lista enlazada?'''
+r = '''Para que insertar o borrar al principio no sea un caso especial.'''
+fuente = "A6"
+pag = 26
+cita = '''evita el tratamiento de'''
+
+[[nota]]
+id = "eda-072"
+tema = "tad"
+p = '''¿Por qué una cola en un array se hace circular?'''
+r = '''Para reutilizar los huecos que dejan al principio los elementos que salen.'''
+fuente = "A6"
+pag = 49
+cita = '''Solución: implementación como matriz circular'''
+
+[[nota]]
+id = "eda-073"
+tema = "tad"
+p = '''¿Cómo se añade al final de una lista enlazada sin recorrerla?'''
+r = '''Guardando también un puntero al último nodo.'''
+fuente = "A6"
+pag = 31
+cita = '''dos punteros, uno al nodo ficticio, y otro al último nodo'''
+
+[[nota]]
+id = "eda-074"
+tema = "tad"
+p = '''¿Cuándo conviene una pila en un array y cuándo en una lista enlazada?'''
+r = '''En un array, si el tamaño máximo es conocido y pequeño. Si no, en una lista.'''
+fuente = "A6"
+pag = 38
+cita = '''Es la mejor opción si el tamaño máximo de las variables pila no es muy'''
+
+[[nota]]
+id = "eda-075"
+tema = "arboles"
+p = '''¿En qué se diferencian la profundidad y la altura de un nodo?'''
+r = '''La profundidad se cuenta desde la raíz. La altura, hasta la hoja más lejana por debajo.'''
+fuente = "B1"
+pag = 6
+cita = '''número de aristas en el camino más largo desde'''
+
+[[nota]]
+id = "eda-076"
+tema = "arboles"
+p = '''¿Cuántos caminos hay de la raíz de un árbol a un nodo?'''
+r = '''Exactamente uno.'''
+fuente = "B1"
+pag = 6
+cita = '''En un árbol hay exactamente un camino de la raíz a cada nodo'''
+
+[[nota]]
+id = "eda-077"
+tema = "arboles"
+p = '''¿Cuándo se visita la raíz en los recorridos preorden, inorden y postorden?'''
+r = '''Antes que los subárboles, entre ellos y después de ellos.'''
+fuente = "B1"
+pag = 18
+cita = '''Los tres métodos se diferencian en el orden en que se visite la raíz'''
+
+[[nota]]
+id = "eda-078"
+tema = "arboles"
+p = '''La raíz A tiene hijos B y C, y B tiene hijos D y E. ¿Cuál es su recorrido en postorden?'''
+r = '''D, E, B, C, A.'''
+fuente = "B1"
+pag = 21
+cita = '''Recorrer en POST-ORDEN el subárbol izquierdo'''
+
+[[nota]]
+id = "eda-079"
+tema = "arboles"
+p = '''La raíz A tiene hijos B y C, y B tiene hijos D y E. ¿Cuál es su recorrido en inorden?'''
+r = '''D, B, E, A, C.'''
+fuente = "B1"
+pag = 20
+cita = '''Recorrer en EN-ORDEN el subárbol derecho'''
+
+[[nota]]
+id = "eda-080"
+tema = "arboles"
+p = '''¿Qué estructura se usa para recorrer un árbol por niveles?'''
+r = '''Una cola: se saca un nodo, se visita y se meten sus hijos.'''
+fuente = "B1"
+pag = 22
+cita = '''Una posible implementación puede efectuarse utilizando una cola'''
+
+[[nota]]
+id = "eda-081"
+tema = "arboles"
+p = '''¿Cómo se escribe \((A+B)\cdot C\) en notación postfija?'''
+r = '''<code>AB+C*</code>'''
+fuente = "B1"
+pag = 14
+cita = '''Representación de expresiones aritméticas'''
+
+[[nota]]
+id = "eda-082"
+tema = "arboles"
+p = '''¿Qué es un árbol binario casi completo?'''
+r = '''El que tiene todos los niveles llenos salvo quizá el último, que se llena de izquierda a derecha.'''
+fuente = "B1"
+pag = 25
+cita = '''bajo, el cual se llena de izquierda a derecha'''
+
+[[nota]]
+id = "eda-083"
+tema = "arboles"
+p = '''¿Qué alturas mínima y máxima puede tener un árbol binario de 7 nodos?'''
+r = '''Mínima 2, si está completo. Máxima 6, si es una lista.'''
+fuente = "B1"
+pag = 26
+cita = '''Altura máxima'''
+ampliar = '''La diapositiva da la máxima como N, pero contando aristas es N − 1'''
+
+[[nota]]
+id = "eda-084"
+tema = "arboles-de-busqueda"
+p = '''¿Qué condición cumple un árbol binario de búsqueda (<i>binary search tree</i>)?'''
+r = '''En cada nodo, las claves de la izquierda son menores y las de la derecha, mayores.'''
+fuente = "B5"
+pag = 3
+cita = '''Todas las claves, si las hay, en el subárbol izquierdo de la raíz preceden a la'''
+
+[[nota]]
+id = "eda-085"
+tema = "arboles-de-busqueda"
+p = '''¿Qué recorrido de un árbol binario de búsqueda da las claves ordenadas?'''
+r = '''El inorden.'''
+fuente = "B5"
+pag = 4
+cita = '''El recorrido en orden de un árbol binario de búsqueda da lugar a una clasificación'''
+
+[[nota]]
+id = "eda-086"
+tema = "arboles-de-busqueda"
+p = '''¿Qué pasa si se insertan claves ya ordenadas en un árbol binario de búsqueda?'''
+r = '''Que queda como una lista, y buscar cuesta \(O(n)\).'''
+fuente = "B5"
+pag = 12
+cita = '''La inserción ordenada de claves en un a.b.b. produce un árbol largo sin'''
+
+[[nota]]
+id = "eda-087"
+tema = "arboles-de-busqueda"
+p = '''¿Cuánto cuesta de media buscar en un árbol binario de búsqueda construido al azar?'''
+r = '''\(O(\log n)\).'''
+fuente = "B5"
+pag = 22
+cita = '''Por tanto la profundidad esperada de cualquier nodo es'''
+
+[[nota]]
+id = "eda-088"
+tema = "arboles-de-busqueda"
+p = '''¿Cómo se borra un nodo con dos hijos de un árbol binario de búsqueda?'''
+r = '''Se sustituye por el mayor de su subárbol izquierdo (o el menor del derecho) y se borra ese.'''
+fuente = "B5"
+pag = 17
+cita = '''buscar nodo mas derecha de subárbol izquierdo'''
+
+[[nota]]
+id = "eda-089"
+tema = "arboles-de-busqueda"
+p = '''¿Qué es un árbol AVL?'''
+r = '''Un árbol binario de búsqueda en el que las alturas de los dos subárboles de cada nodo se diferencian como mucho en 1.'''
+fuente = "B5"
+pag = 23
+cita = '''La altura del subárbol izquierdo de'''
+
+[[nota]]
+id = "eda-090"
+tema = "arboles-de-busqueda"
+p = '''¿Qué es el factor de equilibrio (<i>balance factor</i>) de un nodo?'''
+r = '''La altura de su subárbol derecho menos la del izquierdo. En un AVL es −1, 0 o 1.'''
+fuente = "B5"
+pag = 24
+cita = '''Valores posibles para factor de equilibrio en un árbol balanceado'''
+
+[[nota]]
+id = "eda-091"
+tema = "arboles-de-busqueda"
+p = '''Se insertan 1, 2 y 3 en un AVL. ¿Qué rotación hace falta y cuál es la raíz?'''
+r = '''Una simple. La raíz pasa a ser 2.'''
+fuente = "B5"
+pag = 38
+cita = '''Rotación DERECHA DERECHA'''
+
+[[nota]]
+id = "eda-092"
+tema = "arboles-de-busqueda"
+p = '''Se insertan 3, 1 y 2 en un AVL. ¿Qué rotación hace falta y cuál es la raíz?'''
+r = '''Una doble (izquierda-derecha). La raíz pasa a ser 2.'''
+fuente = "B5"
+pag = 40
+cita = '''Rotación IZQUIERDA DERECHA'''
+
+[[nota]]
+id = "eda-093"
+tema = "arboles-de-busqueda"
+p = '''¿Cuántos reequilibrios pueden hacer falta en un AVL al insertar, y cuántos al borrar?'''
+r = '''Al insertar, como mucho uno. Al borrar, puede haber uno en cada nivel hasta la raíz.'''
+fuente = "B5"
+pag = 46
+cita = '''A diferencia del algoritmo de inserción en árboles balanceados'''
+
+[[nota]]
+id = "eda-094"
+tema = "monticulos"
+p = '''¿Qué dos condiciones cumple un montículo (<i>heap</i>) de mínimos?'''
+r = '''Es un árbol binario casi completo y cada padre es menor o igual que sus hijos.'''
+fuente = "B2"
+pag = 5
+cita = '''la clave en el padre de n es menor (o igual) que la clave de n'''
+
+[[nota]]
+id = "eda-095"
+tema = "monticulos"
+p = '''¿Está ordenado el array de un montículo?'''
+r = '''No. Solo se sabe que el mínimo está en la raíz.'''
+fuente = "B2"
+pag = 7
+cita = '''El elemento con valor mínimo siempre se encuentra en la raíz'''
+
+[[nota]]
+id = "eda-096"
+tema = "monticulos"
+p = '''En un montículo guardado en un array desde la posición 1, ¿dónde están los hijos y el padre del elemento 5?'''
+r = '''Los hijos, en las posiciones 10 y 11. El padre, en la 2.'''
+fuente = "B2"
+pag = 7
+cita = '''Para cualquier elemento en la posición i de la matriz, el hijo izquierdo está'''
+
+[[nota]]
+id = "eda-097"
+tema = "monticulos"
+p = '''¿Cómo se inserta un elemento en un montículo?'''
+r = '''Se pone al final y sube mientras sea menor que su padre.'''
+fuente = "B2"
+pag = 10
+cita = '''El nuevo elemento se filtra en el montículo hasta encontrar su posición'''
+
+[[nota]]
+id = "eda-098"
+tema = "monticulos"
+p = '''¿Cómo se saca el mínimo de un montículo?'''
+r = '''Se pone el último en la raíz y baja, cambiándose con su hijo menor, hasta su sitio.'''
+fuente = "B2"
+pag = 14
+cita = '''En otro caso se intercambia el hueco con el menor de sus dos hijos'''
+
+[[nota]]
+id = "eda-099"
+tema = "monticulos"
+p = '''Se inserta el 1 en el montículo [2, 4, 3]. ¿Cómo queda?'''
+r = '''[1, 2, 3, 4]'''
+fuente = "B2"
+pag = 10
+cita = '''Añadir un nuevo nodo (hueco) en la siguiente posición disponible del'''
+
+[[nota]]
+id = "eda-100"
+tema = "monticulos"
+p = '''¿Cuánto cuestan insertar y sacar el mínimo en un montículo?'''
+r = '''\(O(\log n)\), porque se recorre como mucho la altura del árbol.'''
+fuente = "B2"
+pag = 22
+cita = '''largo de un camino de longitud máxima'''
+
+[[nota]]
+id = "eda-101"
+tema = "monticulos"
+p = '''¿Cuánto cuesta convertir un array de \(n\) elementos en un montículo?'''
+r = '''\(O(n)\), si se hacen bajar los nodos internos empezando por los últimos.'''
+fuente = "B2"
+pag = 18
+cita = '''Realizar un filtrado descendente de todos los nodos internos para'''
+
+[[nota]]
+id = "eda-102"
+tema = "monticulos"
+p = '''¿Cómo ordena Heapsort?'''
+r = '''Construye un montículo y saca el mínimo (o el máximo) \(n\) veces. Es \(O(n\log n)\).'''
+fuente = "B2"
+pag = 21
+cita = '''Construir un montículo binario de n elementos'''
+
+[[nota]]
+id = "eda-103"
+tema = "monticulos"
+p = '''¿Qué es una cola de prioridad (<i>priority queue</i>)?'''
+r = '''Una en la que sale primero el elemento más prioritario, no el más antiguo.'''
+fuente = "B2"
+pag = 3
+cita = '''Buscar, devolver y eliminar el elemento con valor mínimo'''
+
+[[nota]]
+id = "eda-104"
+tema = "conjuntos-disjuntos"
+p = '''¿Qué dos operaciones ofrece una estructura de conjuntos disjuntos (<i>union-find</i>)?'''
+r = '''Buscar en qué conjunto está un elemento y unir dos conjuntos.'''
+fuente = "B3"
+pag = 7
+cita = '''une los conjuntos que contienen a'''
+
+[[nota]]
+id = "eda-105"
+tema = "conjuntos-disjuntos"
+p = '''En conjuntos disjuntos guardados como árboles, ¿cómo se sabe si dos elementos están juntos?'''
+r = '''Subiendo desde cada uno hasta su raíz: si es la misma, lo están.'''
+fuente = "B3"
+pag = 14
+cita = '''raíz para nombrar al conjunto'''
+
+[[nota]]
+id = "eda-106"
+tema = "conjuntos-disjuntos"
+p = '''¿Por qué la unión por altura cuelga el árbol más bajo del más alto?'''
+r = '''Para que la altura no crezca más de lo necesario. Así buscar cuesta \(O(\log n)\).'''
+fuente = "B3"
+pag = 21
+cita = '''el árbol de menor altura se hace subárbol del más'''
+
+[[nota]]
+id = "eda-107"
+tema = "conjuntos-disjuntos"
+p = '''¿Qué es la compresión de caminos (<i>path compression</i>)?'''
+r = '''Al buscar un elemento, se cuelgan directamente de la raíz todos los nodos del camino.'''
+fuente = "B3"
+pag = 29
+cita = '''Todo nodo en el camino de x a la raíz cambia su padre por la raíz'''
+
+[[nota]]
+id = "eda-108"
+tema = "conjuntos-disjuntos"
+p = '''¿Cuánto cuestan las operaciones de conjuntos disjuntos con unión por rango y compresión de caminos?'''
+r = '''Casi un tiempo constante cada una, de media.'''
+fuente = "B3"
+pag = 32
+cita = '''en cualquier situación práctica que podamos imaginar se'''
+
+[[nota]]
+id = "eda-109"
+tema = "grafos"
+p = '''¿Cuánto espacio ocupan una matriz y unas listas de adyacencia, con \(n\) vértices y \(a\) aristas?'''
+r = '''La matriz, \(n^2\). Las listas, \(n + a\).'''
+fuente = "B4"
+pag = 19
+cita = '''Requieren un espacio proporcional a la suma del número vértices y de arcos'''
+
+[[nota]]
+id = "eda-110"
+tema = "grafos"
+p = '''¿Cuándo conviene una matriz de adyacencia en vez de listas?'''
+r = '''Cuando hay muchas aristas o se pregunta a menudo si existe una concreta.'''
+fuente = "B4"
+pag = 19
+cita = '''Puede ser útil en aquellos algoritmos que necesiten saber si un arco determinado está'''
+
+[[nota]]
+id = "eda-111"
+tema = "grafos"
+p = '''¿En qué se diferencian los recorridos en anchura (<i>BFS</i>) y en profundidad (<i>DFS</i>)?'''
+r = '''En anchura se visitan primero todos los vecinos. En profundidad se sigue un camino hasta el final y se vuelve.'''
+fuente = "B4"
+pag = 21
+cita = '''Se visita un vértice inicial, a continuación todos sus vértices adyacentes'''
+
+[[nota]]
+id = "eda-112"
+tema = "grafos"
+p = '''¿Qué estructura usa cada recorrido de un grafo?'''
+r = '''En anchura, una cola. En profundidad, una pila o la recursividad.'''
+fuente = "B4"
+pag = 24
+cita = '''Algoritmo de recorrido en AMPLITUD'''
+ampliar = '''La versión recursiva en profundidad está en la p. 23'''
+
+[[nota]]
+id = "eda-113"
+tema = "grafos"
+p = '''¿Por qué hay que marcar los vértices visitados al recorrer un grafo?'''
+r = '''Porque se puede llegar a un vértice por varios caminos, y con ciclos no se acabaría nunca.'''
+fuente = "B4"
+pag = 20
+cita = '''Un vértice puede encontrarse varias veces en el recorrido'''
+
+[[nota]]
+id = "eda-114"
+tema = "grafos"
+p = '''¿Qué recorrido da el camino más corto en un grafo sin pesos?'''
+r = '''El recorrido en anchura, porque visita los vértices por orden de distancia.'''
+fuente = "B4"
+pag = 41
+cita = '''La cola garantiza que no se procesan vértices de longitud de camino'''
+
+[[nota]]
+id = "eda-115"
+tema = "grafos"
+p = '''¿Qué es una ordenación topológica (<i>topological sort</i>)?'''
+r = '''Una lista de los vértices en la que cada uno va antes que aquellos a los que lleva. Sirve para ordenar tareas con dependencias.'''
+fuente = "B4"
+pag = 26
+cita = '''Consiste en la clasificación de los vértices de un grafo dirigido'''
+
+[[nota]]
+id = "eda-116"
+tema = "grafos"
+p = '''¿Por qué un grafo con ciclos no tiene ordenación topológica?'''
+r = '''Porque cada vértice del ciclo tendría que ir antes que los demás.'''
+fuente = "B4"
+pag = 26
+cita = '''No es posible la ordenación topológica si el grafo tiene ciclos'''
+
+[[nota]]
+id = "eda-117"
+tema = "grafos"
+p = '''¿Cómo se obtiene una ordenación topológica?'''
+r = '''Se saca un vértice al que no llegue ninguna arista, se quitan las suyas y se repite.'''
+fuente = "B4"
+pag = 27
+cita = '''Encontrar un vértice cualquiera, v, con grado de entrada cero'''
+
+[[nota]]
+id = "eda-118"
+tema = "grafos"
+p = '''¿Qué mejora usar un montículo en Dijkstra, y cuándo?'''
+r = '''Pasa de \(O(n^2)\) a \(O(a\log n)\). Conviene si hay pocas aristas.'''
+fuente = "B4"
+pag = 53
+cita = '''El tamaño del montículo puede llegar a coincidir con el número de'''
+
+[[nota]]
+id = "eda-119"
+tema = "grafos"
+p = '''¿En qué se diferencian los algoritmos de Prim y Kruskal?'''
+r = '''Prim hace crecer un solo árbol. Kruskal añade la arista más barata de todo el grafo si no forma un ciclo.'''
+fuente = "B4"
+pag = 55
+cita = '''Selecciona en cada paso la arista más corta que todavía no se haya'''
+
+[[nota]]
+id = "eda-120"
+tema = "grafos"
+p = '''¿Cómo sabe Kruskal si una arista formaría un ciclo?'''
+r = '''Con conjuntos disjuntos: lo forma si sus dos extremos ya están en el mismo.'''
+fuente = "B4"
+pag = 62
+cita = '''Si los vértices que conecta esa arista están en el mismo conjunto'''
+
+[[nota]]
+id = "eda-121"
+tema = "grafos"
+p = '''¿De qué tipo son los algoritmos de Prim y Kruskal?'''
+r = '''Voraces, y siempre encuentran el óptimo.'''
+fuente = "B4"
+pag = 55
+cita = '''Dos estrategias voraces'''
+
+[[nota]]
+id = "eda-122"
+tema = "archivos-y-hash"
+p = '''¿Cómo se mide el coste de un algoritmo que trabaja con datos en disco?'''
+r = '''En bloques leídos y escritos, porque el disco es mucho más lento que la memoria.'''
+fuente = "B6"
+pag = 5
+cita = '''el número de veces que se lee/escribe un bloque'''
+
+[[nota]]
+id = "eda-123"
+tema = "archivos-y-hash"
+p = '''¿Por qué un índice de un archivo ordenado puede ser más pequeño que el de uno desordenado?'''
+r = '''Porque basta una entrada por bloque. Si está desordenado hace falta una por registro.'''
+fuente = "B6"
+pag = 12
+cita = '''No es necesaria una entrada por cada registro'''
+
+[[nota]]
+id = "eda-124"
+tema = "archivos-y-hash"
+p = '''¿Por qué solo puede haber un índice primario en un archivo?'''
+r = '''Porque los registros solo pueden estar ordenados por una clave. Los demás índices son secundarios.'''
+fuente = "B6"
+pag = 13
+cita = '''El fichero solo puede estar ordenado respecto a una de las claves'''
+
+[[nota]]
+id = "eda-125"
+tema = "archivos-y-hash"
+p = '''¿Qué hace una función <i>hash</i> en una tabla?'''
+r = '''Convierte una clave en la posición donde se guarda.'''
+fuente = "B6"
+pag = 17
+cita = '''convierte la clave de un registro en una'''
+
+[[nota]]
+id = "eda-126"
+tema = "archivos-y-hash"
+p = '''¿Qué debe cumplir una buena función <i>hash</i> para una tabla?'''
+r = '''Ser rápida de calcular y repartir las claves de forma uniforme.'''
+fuente = "B6"
+pag = 19
+cita = '''que asigne direcciones de la forma'''
+
+[[nota]]
+id = "eda-127"
+tema = "archivos-y-hash"
+p = '''Con \(h(k) = k \bmod 7\), ¿chocan las claves 17 y 24?'''
+r = '''Sí, las dos van a la posición 3. Es una colisión (<i>collision</i>).'''
+fuente = "B6"
+pag = 20
+cita = '''mayor uniformidad si N número primo'''
+
+[[nota]]
+id = "eda-128"
+tema = "archivos-y-hash"
+p = '''¿Qué dos formas hay de resolver las colisiones de una tabla <i>hash</i>?'''
+r = '''Guardar los elementos en una zona aparte, enlazados, o buscar otro hueco en la propia tabla.'''
+fuente = "B6"
+pag = 21
+cita = '''Métodos que almacenan los registros desbordados en el espacio'''
+
+[[nota]]
+id = "eda-129"
+tema = "archivos-y-hash"
+p = '''¿Qué problema tiene guardar las colisiones en el siguiente hueco libre?'''
+r = '''Que se forman zonas llenas y cada vez hay que mirar más posiciones.'''
+fuente = "B6"
+pag = 25
+cita = '''cualquier cubo con espacio libre está expuesto a la invasión por'''
+
+[[nota]]
+id = "eda-130"
+tema = "archivos-y-hash"
+p = '''¿Qué se hace cuando una tabla <i>hash</i> se llena demasiado?'''
+r = '''Se amplía y se vuelven a repartir los elementos (<i>rehashing</i>). Es caro, pero ocurre pocas veces.'''
+fuente = "B6"
+pag = 27
+cita = '''Las operaciones de expansión y reducción originan reasignación de'''
+
+[[nota]]
+id = "eda-132"
+tema = "archivos-y-hash"
+p = '''¿Cómo se ordena un archivo que no cabe en memoria?'''
+r = '''Se ordenan trozos en memoria y luego se fusionan (<i>external merge sort</i>).'''
+fuente = "B6"
+pag = 40
+cita = '''Paso previo que lea grupos de k registros, los ordene en memoria'''
+
+[[nota]]
+id = "eda-133"
+tema = "arboles-b"
+p = '''¿Por qué se usan árboles B en disco y no árboles binarios?'''
+r = '''Porque cada nodo ocupa un bloque con muchas claves. El árbol es más bajo y se lee menos veces el disco.'''
+fuente = "B7"
+pag = 3
+cita = '''subárboles como unidades a las que se accede en bloques'''
+
+[[nota]]
+id = "eda-134"
+tema = "arboles-b"
+p = '''En un árbol B de orden \(m\), según esta asignatura, ¿cuántas claves tiene un nodo que no es la raíz?'''
+r = '''Entre \(m\) y \(2m\).'''
+fuente = "B7"
+pag = 4
+cita = '''Cada nodo o página, excepto la raíz, tiene como mínimo m claves'''
+
+[[nota]]
+id = "eda-135"
+tema = "arboles-b"
+p = '''¿En qué se diferencian un árbol B y un árbol B+?'''
+r = '''En el B+ todas las claves están en las hojas. En el B, cada clave aparece una sola vez, en cualquier nodo.'''
+fuente = "B7"
+pag = 21
+cita = '''Los valores posibles de la clave aparecen una sola vez'''
+
+[[nota]]
+id = "eda-136"
+tema = "arboles-b"
+p = '''¿Por qué un árbol B+ es bueno para buscar un rango de valores?'''
+r = '''Porque sus hojas están enlazadas en orden.'''
+fuente = "B7"
+pag = 7
+cita = '''se utiliza para encadenar los nodos hoja según el orden de la clave'''
+
+[[nota]]
+id = "eda-137"
+tema = "arboles-b"
+p = '''¿Qué pasa al insertar una clave en una hoja llena de un árbol B+?'''
+r = '''La hoja se divide en dos y sube una clave al padre, que también puede dividirse.'''
+fuente = "B7"
+pag = 11
+cita = '''Crear un nuevo nodo hoja y pasar a él la mitad de las claves del nodo'''
+
+[[nota]]
+id = "eda-138"
+tema = "arboles-b"
+p = '''¿Cuándo aumenta la altura de un árbol B+?'''
+r = '''Cuando se divide la raíz. Por eso todas las hojas siguen al mismo nivel.'''
+fuente = "B7"
+pag = 11
+cita = '''dividir la raíz, el árbol adquiere un nivel más y aumenta su altura'''
+
+[[nota]]
+id = "eda-139"
+tema = "arboles-b"
+p = '''¿Qué se hace si una hoja de un árbol B+ se queda con muy pocas claves?'''
+r = '''Toma alguna de una hoja hermana o, si esta tampoco tiene de sobra, se fusionan.'''
+fuente = "B7"
+pag = 17
+cita = '''Si el nodo hermano tiene el número mínimo de claves'''
