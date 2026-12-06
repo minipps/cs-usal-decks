@@ -1207,3 +1207,210 @@ r = '''Para no desperdiciar espacio: los ficheros pequeños, que son la mayoría
 fuente = "L14"
 pag = 52
 cita = '''minimizar la pérdida de espacio que suponen los esquemas indizados'''
+
+[[nota]]
+id = "operativos-125"
+tema = "ficheros"
+p = '''En ext2, ¿qué pasos sigue el sistema para abrir <code>/etc/passwd</code>?'''
+r = '''Lee el nodo-i de la raíz, cuyo número es conocido (el 2). En sus datos busca la entrada <code>etc</code> y su número de nodo-i, y lo lee. Allí busca <code>passwd</code>, lee su nodo-i y, tras comprobar los permisos en cada paso, sigue sus punteros a los bloques.'''
+fuente = "L15"
+pag = 18
+cita = '''que siempre suele ser un número conocido'''
+
+[[nota]]
+id = "operativos-126"
+tema = "ficheros"
+p = '''¿Qué indica cada entrada de la FAT?'''
+r = '''Qué pasa con su clúster: 0 si está libre, un valor especial si está reservado, defectuoso o es el último del fichero, y si no, el número del siguiente clúster del fichero.'''
+fuente = "L15"
+pag = 25
+cita = '''si es un 0, pues indicará que el cluster, que es el bloque lógico, está libre'''
+
+[[nota]]
+id = "operativos-127"
+tema = "ficheros"
+p = '''¿Qué indica el número de FAT12, FAT16 y FAT32?'''
+r = '''Los bits de cada entrada de la tabla, que limitan cuántos clústeres se pueden direccionar.'''
+fuente = "L15"
+pag = 26
+cita = '''FAT 12, FAT 16, FAT 32'''
+
+[[nota]]
+id = "operativos-128"
+tema = "ficheros"
+p = '''Un fichero empieza en el clúster 2. La FAT dice: 2 → F, F → 4, 4 → 6, y 6 es fin de fichero. ¿Qué clústeres ocupa y en qué orden?'''
+r = '''2, F, 4 y 6.'''
+fuente = "L15"
+pag = 35
+cita = '''Y del 4 nos dice que el siguiente es el 6'''
+
+[[nota]]
+id = "operativos-129"
+tema = "ficheros"
+p = '''En la FAT original de MS-DOS, ¿qué limitaba la entrada de directorio al nombre de un fichero?'''
+r = '''8 caracteres de nombre y 3 de extensión (8.3). Los nombres largos llegaron después, con una extensión compatible.'''
+fuente = "L15"
+pag = 31
+cita = '''solamente podía tener un tamaño de 8 bytes y la extensión de 3'''
+
+[[nota]]
+id = "operativos-130"
+tema = "ficheros"
+p = '''Tras un apagón, ¿qué garantiza recuperar NTFS por estar orientado a transacciones? ¿Y qué no?'''
+r = '''Que las estructuras del sistema de ficheros vuelvan a un estado consistente. No garantiza los datos de los usuarios: para eso hacen falta copias de seguridad.'''
+fuente = "L15"
+pag = 37
+cita = '''son los datos del sistema de ficheros, no los datos de los usuarios'''
+
+[[nota]]
+id = "operativos-131"
+tema = "ficheros"
+p = '''¿Para qué sirven los flujos (<i>streams</i>) múltiples de un fichero NTFS?'''
+r = '''Un fichero puede tener varios flujos de bytes. Por ejemplo, un servidor Windows guarda así los ficheros de Mac, con su parte de datos y su parte de recursos.'''
+fuente = "L15"
+pag = 38
+cita = '''En NTFS es posible definir múltiples flujos de datos para un único fichero'''
+
+[[nota]]
+id = "operativos-132"
+tema = "ficheros"
+p = '''En NTFS, ¿dónde se guardan los datos de un fichero muy pequeño?'''
+r = '''Dentro de su propia fila de la tabla maestra de ficheros (<i>MFT</i>), como un atributo más, sin bloques de datos aparte.'''
+fuente = "L15"
+pag = 45
+cita = '''En una fila de la tabla maestra puede incluirse todo un fichero, incluso sus datos, si es pequeño'''
+
+[[nota]]
+id = "operativos-133"
+tema = "ficheros"
+p = '''¿Qué diferencia hay entre montar un sistema de ficheros en UNIX y asignarle una letra en MS-DOS?'''
+r = '''En UNIX se injerta en un directorio (el punto de montaje) del árbol único. En MS-DOS cada volumen es un árbol aparte con su letra.'''
+fuente = "L15"
+pag = 48
+cita = '''lo único que tenemos que hacer es disponer de un punto de montaje'''
+
+[[nota]]
+id = "operativos-134"
+tema = "ficheros"
+p = '''En UNIX, ¿qué permiso hace falta para borrar un fichero?'''
+r = '''Escritura en el directorio que lo contiene. Los permisos del propio fichero no cuentan, porque borrar es quitar una entrada del directorio.'''
+fuente = "L15"
+pag = 53
+cita = '''el permiso para borrar un fichero depende no de los permisos del fichero'''
+
+[[nota]]
+id = "operativos-135"
+tema = "ficheros"
+p = '''¿Qué indican los números mayor y menor de un fichero de dispositivo en UNIX?'''
+r = '''El mayor, el tipo de dispositivo (su driver): por ejemplo, 3 para las particiones de un disco. El menor, cuál en concreto: 1 para <code>hda1</code>, 2 para <code>hda2</code>…'''
+fuente = "L15"
+pag = 58
+cita = '''me está diciendo que estoy haciendo referencia a particiones de disco'''
+
+[[nota]]
+id = "operativos-136"
+tema = "ficheros"
+p = '''¿Para qué existe <code>ioctl</code> si un dispositivo ya se maneja con <code>read</code> y <code>write</code>?'''
+r = '''Para operaciones que no son leer ni escribir: cambiar el modo de un terminal, expulsar un CD…'''
+fuente = "L15"
+pag = 56
+cita = '''como son IOCTL'''
+
+[[nota]]
+id = "operativos-137"
+tema = "ficheros"
+p = '''¿Por qué crear ficheros de dispositivo con <code>mknod</code> suele estar reservado a <code>root</code>?'''
+r = '''Porque basta con repetir los números mayor y menor de una partición para tener acceso en bruto a ella, saltándose los permisos de sus ficheros.'''
+fuente = "L15"
+pag = 60
+cita = '''Normalmente tendremos que ser root para poder utilizarla'''
+
+[[nota]]
+id = "operativos-138"
+tema = "interbloqueo"
+p = '''¿Qué diferencia hay entre detectar y evitar los interbloqueos?'''
+r = '''Al detectar, se dan los recursos siempre que estén libres y se comprueba después si hay interbloqueo. Al evitar, antes de cada asignación se comprueba que no pueda llevar a uno (algoritmo del banquero).'''
+fuente = "L1"
+pag = 14
+cita = '''yo dejo evolucionar a mi sistema y en el momento en el que hay interbloqueo, lo detecto'''
+
+[[nota]]
+id = "operativos-139"
+tema = "interbloqueo"
+p = '''En el grafo de asignación de recursos, ¿implica interbloqueo un ciclo? Distingue entre una y varias instancias por recurso.'''
+r = '''Con una instancia por recurso, sí. Con varias, el ciclo es necesario pero no suficiente: otro proceso puede soltar una instancia y romperlo.'''
+fuente = "L1"
+pag = 15
+cita = '''sin ciclos no hay interbloqueos, pero con ciclos no sabemos'''
+
+[[nota]]
+id = "operativos-140"
+tema = "interbloqueo"
+p = '''¿En qué consiste el algoritmo de detección de interbloqueos con varias instancias?'''
+r = '''Buscar un proceso cuya solicitud quepa en los disponibles, suponer que acaba y devuelve lo que tiene, y repetir. Si así terminan todos, no hay interbloqueo; los que quedan están interbloqueados.'''
+fuente = "L1"
+pag = 23
+cita = '''Consiste en ir satisfaciendo a los procesos en sus peticiones y recuperando los recursos'''
+
+[[nota]]
+id = "operativos-141"
+tema = "interbloqueo"
+p = '''Disponibles: 0 barcos y 1 buzón. P1 pide 2 buzones, P2 pide 1 barco y P3 pide 2 buzones. ¿Hay interbloqueo? ¿Y si P3 pidiera solo 1 buzón, teniendo P3 asignados 1 barco y 1 buzón?'''
+r = '''Sí: no se puede atender a ninguno. En el segundo caso no: P3 acaba y libera su barco y su buzón, luego P2 y luego P1 (secuencia segura P3, P2, P1).'''
+fuente = "L1"
+pag = 22
+cita = '''no se puede satisfacer la petición de ninguno de los procesos'''
+
+[[nota]]
+id = "operativos-142"
+tema = "interbloqueo"
+p = '''Instancias \(I = (2, 1, 1)\). Asignación: P1 tiene \((1,0,0)\), P2 \((1,1,0)\) y P3 \((0,0,1)\). ¿Cuánto vale el vector de disponibles?'''
+r = '''\(D = I - \sum A = (0, 0, 0)\): todo está asignado.'''
+fuente = "L1"
+pag = 29
+cita = '''Eso es, 000, muy bien, es 000'''
+
+[[nota]]
+id = "operativos-143"
+tema = "interbloqueo"
+p = '''Banquero con 5 buzones. Máximos: P1 5, P2 2, P3 3. Asignados: P1 2, P2 1, P3 1. ¿Es seguro el estado? ¿Qué pasa si se da el buzón libre a P3?'''
+r = '''Es seguro: queda 1 libre y basta para lo que le falta a P2 (1). Luego P3 y luego P1 (secuencia P2, P3, P1). Si se da el buzón a P3, quedan 0 y nadie puede llegar a su máximo: estado inseguro.'''
+fuente = "L2"
+pag = 8
+cita = '''Nuestra secuencia segura sería P2, P3 y P1'''
+
+[[nota]]
+id = "operativos-144"
+tema = "interbloqueo"
+p = '''Banquero con 2 barcos y 5 buzones. Máximos: P1 (1,2), P2 (1,5), P3 (2,3). Asignados: P1 (1,0), P2 (0,2), P3 (1,1). Busca una secuencia segura.'''
+r = '''Disponibles (0,2): solo cabe P1, que libera y deja (1,2). Luego P3, que deja (2,3). Por último P2: secuencia P1, P3, P2.'''
+fuente = "L2"
+pag = 16
+cita = '''Es la única secuencia segura que podemos tener'''
+
+[[nota]]
+id = "operativos-145"
+tema = "interbloqueo"
+p = '''Antes de aplicar el banquero, ¿cuándo son consistentes las matrices del sistema?'''
+r = '''Cuando ningún máximo supera las instancias que existen y ninguna asignación supera el máximo de su proceso.'''
+fuente = "L2"
+pag = 17
+cita = '''Un sistema es consistente cuando los valores de las matrices son coherentes'''
+
+[[nota]]
+id = "operativos-146"
+tema = "interbloqueo"
+p = '''Con el algoritmo del banquero, un proceso pide un recurso que está libre. ¿Se le concede siempre?'''
+r = '''No: solo si el estado resultante sigue siendo seguro. Si no, el proceso espera aunque el recurso esté libre.'''
+fuente = "L2"
+pag = 19
+cita = '''Solamente se concede si, teniendo en cuenta el máximo, podemos tener una secuencia segura'''
+
+[[nota]]
+id = "operativos-147"
+tema = "interbloqueo"
+p = '''Al pasar el grafo de recursos a matrices para el banquero, ¿qué arcos cuentan para la matriz de máximos?'''
+r = '''Todos: los de asignación, los de solicitud y los de reserva (lo que puede llegar a pedir).'''
+fuente = "L2"
+pag = 20
+cita = '''En la matriz de máximos habrá un 1 si hay un arco de cualquier tipo'''
