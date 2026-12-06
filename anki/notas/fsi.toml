@@ -12,6 +12,7 @@ X14 = "Examenes/Fundamentos en Sistemas Inteligentes/Exámenes/Febrero 2014.pdf"
 P1 = "Examenes/Fundamentos en Sistemas Inteligentes/Exámenes/Preguntas1.pdf"
 TU = "Examenes/Fundamentos en Sistemas Inteligentes/tutoría8-1-2016.rtf"
 P2 = "Examenes/Fundamentos en Sistemas Inteligentes/Exámenes/Preguntas2.pdf"
+PP = "Examenes/Fundamentos en Sistemas Inteligentes/Exámenes/Potenciales preguntas.docx"
 
 [[nota]]
 id = "fsi-001"
@@ -561,3 +562,158 @@ r = '''<code>1</code> y <code>(2 3)</code>.'''
 fuente = "LI"
 pag = 7
 cita = '''rest siempre devuelve una lista'''
+
+[[nota]]
+id = "fsi-055"
+tema = "busqueda"
+p = '''Frente a programar directamente la solución de un problema, ¿qué gana y qué pierde un método de IA?'''
+r = '''Gana flexibilidad: resuelve problemas cuyo procedimiento se desconoce y admite cambios en el enunciado sin reprogramar. Pierde eficiencia.'''
+fuente = "R"
+pag = 1
+cita = '''Los métodos por I.A son menos eficientes, pero permiten solucionar problemas cuyo procedimiento de solución es desconocido'''
+
+[[nota]]
+id = "fsi-056"
+tema = "busqueda"
+p = '''¿Qué es un sistema de producción conmutativo?'''
+r = '''Aquel en el que el resultado no depende del orden en que se apliquen las reglas.'''
+fuente = "R"
+pag = 2
+cita = '''El proceso de solución no depende del orden de aplicación de reglas'''
+
+[[nota]]
+id = "fsi-057"
+tema = "busqueda"
+p = '''¿En qué dos situaciones vuelve atrás normalmente el <i>backtracking</i>?'''
+r = '''Al llegar a un estado repetido (un bucle) o a un estado sin salida, donde no se puede aplicar ninguna regla.'''
+fuente = "R"
+pag = 2
+cita = '''las condiciones de backtrack son estados repetidos (bucles) o estados sin salida'''
+
+[[nota]]
+id = "fsi-058"
+tema = "busqueda"
+p = '''¿Qué ventaja tiene la exploración de grafos frente al <i>backtracking</i>, si es más compleja?'''
+r = '''Guarda todas las reglas aplicadas en un grafo en vez de olvidar los caminos abandonados, y se adapta mejor a espacios de búsqueda grandes.'''
+fuente = "R"
+pag = 2
+cita = '''es más aplicable a espacios de búsqueda'''
+
+[[nota]]
+id = "fsi-059"
+tema = "sistemas-expertos"
+p = '''En encadenamiento hacia delante se pueden disparar varias reglas a la vez. ¿Con qué criterios se resuelve el conflicto?'''
+r = '''Por ejemplo: la primera regla que se cumple, la de más prioridad, la más específica o la que usa el hecho añadido más recientemente.'''
+fuente = "PP"
+pag = 3
+cita = '''Regla más específica'''
+tags = ["sin-contrastar"]
+
+[[nota]]
+id = "fsi-060"
+tema = "sistemas-expertos"
+p = '''¿Para qué tareas encaja mejor el encadenamiento hacia delante que el hacia atrás?'''
+r = '''Planificación, monitorización e interpretación: parten de los datos disponibles y deducen todo lo que pueden.'''
+fuente = "R"
+pag = 4
+cita = '''Son adecuados para tareas de planificación, monitorización e interpretación'''
+
+[[nota]]
+id = "fsi-061"
+tema = "sistemas-expertos"
+p = '''En el razonamiento bayesiano de PROSPECTOR, ¿qué miden los factores LS y LN de una regla?'''
+r = '''LS (suficiencia) mide cuánto apoya la hipótesis que la evidencia esté presente: \(\frac{P(E \mid H)}{P(E \mid \neg H)}\). LN (necesidad), cuánto la debilita que falte: \(\frac{P(\neg E \mid H)}{P(\neg E \mid \neg H)}\). Si valen 1, la evidencia no influye.'''
+fuente = "PP"
+pag = 4
+cita = '''añadir todo lo de los grados de suficiencia y necesidad'''
+ampliar = '''<a href="https://www.dcc.fc.up.pt/~ltorgo/Papers/RCIL/RCIL-3.2.html">PROSPECTOR: LS y LN</a>.'''
+
+[[nota]]
+id = "fsi-062"
+tema = "agentes"
+p = '''¿Cuándo es episódico (<i>episodic</i>) el ambiente de un agente?'''
+r = '''Cuando lo bien que actúa depende solo del momento actual y no de lo anterior, así que no necesita planificar a futuro.'''
+fuente = "R"
+pag = 5
+cita = '''Episódico: si la calidad de actuación depende sólo del momento actual'''
+
+[[nota]]
+id = "fsi-063"
+tema = "agentes"
+p = '''¿Cuándo es estático (<i>static</i>) el ambiente de un agente?'''
+r = '''Cuando no cambia mientras el agente decide qué hacer. Si cambia, es dinámico.'''
+fuente = "R"
+pag = 5
+cita = '''Estático: si el ambiente será modificado mientras el agente toma acción'''
+ampliar = '''Russell y Norvig, <i>Artificial Intelligence: A Modern Approach</i>, cap. 2.3.'''
+
+[[nota]]
+id = "fsi-064"
+tema = "agentes"
+p = '''En un agente basado en reglas, ¿qué diferencia hay entre reglas sincrónicas y diacrónicas?'''
+r = '''Las sincrónicas relacionan hechos de un mismo instante. Las diacrónicas describen cómo cambia el mundo de un instante al siguiente.'''
+fuente = "X12"
+pag = 1
+cita = '''Las reglas diacrónicas muestran evolución temporal, mientras que las reglas sincrónicas reflejan'''
+examen = '''X12 | Cuestión 1.4'''
+tags = ["sin-contrastar"]
+
+[[nota]]
+id = "fsi-065"
+tema = "redes-neuronales"
+p = '''En el modelo de neurona de Rumelhart y McClelland, ¿qué representa el peso sináptico \(w_{ij}\)?'''
+r = '''La intensidad de la interacción entre la neurona presináptica \(j\) y la postsináptica \(i\). Un peso positivo excita y uno negativo inhibe.'''
+fuente = "R"
+pag = 7
+cita = '''representa la intensidad de la interacción entre la neurona presináptica j y la postsináptica i'''
+examen = '''X13 | Pregunta 4'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Artificial_neuron">Artificial neuron</a>.'''
+
+[[nota]]
+id = "fsi-066"
+tema = "redes-neuronales"
+p = '''¿Qué caracteriza a la neurona de McCulloch-Pitts?'''
+r = '''Entradas binarias y una función de activación escalón, así que su salida es 0 o 1.'''
+fuente = "R"
+pag = 7
+cita = '''La Neurona de McCulloch-Pitts tiene entradas binarias y la función de activación es la función escalón'''
+
+[[nota]]
+id = "fsi-067"
+tema = "redes-neuronales"
+p = '''¿Qué diferencia hay entre una red heteroasociativa y una autoasociativa?'''
+r = '''La heteroasociativa asocia un patrón A con otro distinto B. La autoasociativa asocia A consigo mismo, para recuperarlo aunque llegue con ruido.'''
+fuente = "R"
+pag = 9
+cita = '''Heteroasociativas (asoacian un patrón de entrada A con otro B) o autoasociativas'''
+
+[[nota]]
+id = "fsi-068"
+tema = "redes-neuronales"
+p = '''Según el teorema de Kolmogorov, ¿cuántas neuronas ocultas necesita una red de 3 capas con \(n\) entradas para implementar cualquier función continua?'''
+r = '''\(2n + 1\).'''
+fuente = "R"
+pag = 10
+cita = '''n elementos de entrada, m de salida y 2n+1 en la capa oculta'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Arnold_representation_theorem">Kolmogorov–Arnold representation theorem</a>.'''
+
+[[nota]]
+id = "fsi-069"
+tema = "redes-neuronales"
+p = '''¿En qué consiste el aprendizaje competitivo (<i>competitive learning</i>)?'''
+r = '''Las neuronas compiten por cada entrada: gana la de pesos más parecidos y solo ella acerca sus pesos a esa entrada (<i>winner-take-all</i>).'''
+fuente = "R"
+pag = 11
+cita = '''En este tipo de redes se utiliza el aprendizaje competitivo'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Competitive_learning">Competitive learning</a>.'''
+
+[[nota]]
+id = "fsi-070"
+tema = "redes-neuronales"
+p = '''En un mapa autoorganizado (<i>SOM</i>), ¿cómo cambian el radio de vecindad y el factor de aprendizaje durante el entrenamiento?'''
+r = '''Ambos decrecen: al principio se ajustan muchas neuronas a la vez y mucho; al final, pocas y poco.'''
+fuente = "X12"
+pag = 1
+cita = '''Además, tanto el factor de aprendizaje “a” como R(t) van decreciendo a medida que avanza el entrenamiento'''
+examen = '''X12 | Cuestión 1.3'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Self-organizing_map">Self-organizing map</a>.'''

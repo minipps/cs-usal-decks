@@ -36,7 +36,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] Fundamentos físicos (62/70)
 - [x] Derecho informático (58/60)
 - [x] OGE (40/40)
-- [x] FSI (54/70): slides for Tema 1 only
+- [x] FSI (70/70): slides for Tema 1 only; Temas 2-5 from `Resumen.docx`, with the web filling its TODOs (competitive learning, LS/LN)
 - [x] Programación: Prog I+II (34), Prog III + IGU (30), Avanzada + iOS (23), Animación (10)
 
 ## Errors found in the sources
@@ -136,6 +136,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | OGE `Ing Inf T-7 Dir Estrategica.pdf` p10 | The franchisor resells the products to the franchisors | To the franchisees |
 | FSI `T1 FSI.Introduccion2021.pdf` p9 (slides) | X1 ∨ X2 ≡ X2 ∨ X2 | X1 ∨ X2 ≡ X2 ∨ X1 |
 | FSI `Resumen.docx` p3 (own notes) | g(n) estimates the cost to the goal and h(n) is the cost so far | The other way round |
+| FSI `Resumen.docx` p5 (own notes) | An environment is static if it changes while the agent acts | If it doesn't change |
 | FSI `Enero 2013 Resuelto.docx` p2 (student-solved) | The columns for breadth-first and depth-first search | Swapped, as a note in the document says |
 | FSI `Preguntas1.pdf` p1 (student-solved) | With h(n) = 0, A isn't A* | It is: 0 never overestimates |
 | Prog I `PI 07 Punteros. (v.1617).pdf` p10 (slides) | `*lista+1` increments the first element | It only computes the value plus 1 (checked by running it) |
