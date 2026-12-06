@@ -29,7 +29,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] Computadores I+II (90/90)
 - [x] Periféricos (40/40)
 - [x] Sistemas distribuidos (130/130)
-- [x] Sistemas operativos (200/70, over target with permission): SSOO I from `Resumen SSOOI.docx` and the solved questions; SSOO II from the 2020 online lectures, transcribed with `uv run anki/transcribe.py anki/transcripciones FILE...` (Whisper large-v3; transcripts are gitignored because they name students, and the build reads them from `anki/transcripciones/`). The lectures start at Tema 4, so Temas 1-3 of the [syllabus](https://diaweb.usal.es/diaweb/asignaturas/asignatura.jsp?cod_asignatura=101119&cod_curso_academico=2026&cod_titulacion=211) come from the SSOO I question banks and textbook links. Still missing: readers-writers and producer-consumer
+- [x] Sistemas operativos (200/70, over target with permission): SSOO I from `Resumen SSOOI.docx` and the solved questions; SSOO II from the 2020 online lectures, transcribed with `uv run anki/transcribe.py anki/transcripciones FILE...` (Whisper large-v3). The transcripts are committed in `anki/transcripciones/` with students' and lab teachers' names replaced by `[nombre]`; `Juan` and `Pep` in Teoria13-14 are example file names. Re-running the script skips files that exist, so anonymize anything it regenerates. The lectures start at Tema 4, so Temas 1-3 of the [syllabus](https://diaweb.usal.es/diaweb/asignaturas/asignatura.jsp?cod_asignatura=101119&cod_curso_academico=2026&cod_titulacion=211) come from the SSOO I question banks and textbook links. Still missing: readers-writers and producer-consumer
 - [x] Administración de sistemas (30/30)
 - [x] Bases de datos (147/150)
 - [x] Señales y sistemas (77/80)
