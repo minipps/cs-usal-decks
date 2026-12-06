@@ -31,7 +31,7 @@ You want Anki decks built from your whole degree (`UNI/`): your notes, teachers'
 Decks are named `USAL::Matemáticas::Cálculo`, and so on. Targets are ceilings: I won't pad a deck to reach one.
 
 **Known gaps**
-- **Operativos:** I found only one set of topic slides (`T2-Procesos.pdf`), plus your summary and student-answered questions. The real source is the recorded lectures. Transcribing just those is the best later addition.
+- **Operativos:** I found only one set of topic slides (`T2-Procesos.pdf`), plus your summary and student-answered questions. The real source is the recorded lectures, now transcribed for SSOO II (see `anki/README.md`).
 - **FSI:** only Tema 1 has slides. The rest relies on your summary and old exams.
 - **Álgebra:** I found no old exams, so problem sheets take their place.
 

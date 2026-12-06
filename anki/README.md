@@ -29,7 +29,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] Computadores I+II (90/90)
 - [x] Periféricos (40/40)
 - [x] Sistemas distribuidos (130/130)
-- [x] Sistemas operativos (67/70): almost no slides, mostly from the summary and solved questions
+- [x] Sistemas operativos (200/70, over target with permission): SSOO I from `Resumen SSOOI.docx` and the solved questions; SSOO II from the 2020 online lectures, transcribed with `uv run anki/transcribe.py anki/transcripciones FILE...` (Whisper large-v3; transcripts are gitignored because they name students, and the build reads them from `anki/transcripciones/`). The lectures start at Tema 4, so Temas 1-3 of the [syllabus](https://diaweb.usal.es/diaweb/asignaturas/asignatura.jsp?cod_asignatura=101119&cod_curso_academico=2026&cod_titulacion=211) come from the SSOO I question banks and textbook links. Still missing: readers-writers and producer-consumer
 - [x] Administración de sistemas (30/30)
 - [x] Bases de datos (147/150)
 - [x] Señales y sistemas (77/80)
@@ -112,6 +112,9 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 | Distribuidos exam 2022, question 3 (student-solved) | P3 sends a NACK because P2 is missing messages | P3 is missing nothing, so it sends no NACK |
 | Distribuidos exam 2022, question 6 (student-solved) | With few writes, R = 9 and W = 5 | Small R and large W, as the teacher's correction says |
 | Operativos T2-Procesos, p. 55 (slides) | Ctrl+C sends SIGTERM | SIGINT |
+| Operativos SSOO Teoria13, min. 26 (lecture) | A directory's two minimum hard links are "." and ".." | Its entry in the parent and "." |
+| Operativos SSOO Teoria14, min. 10 (lecture) | The archive bit is set when the file hasn't changed | It is set when the file changes |
+| Operativos SSOO Teoria15, min. 50 (lecture) | Past the grace period of a soft quota, files are deleted | The soft limit is enforced like a hard one; nothing is deleted |
 | `Resumen SSOOI.docx`, p. 12 (own notes) | A larger `nice` value gives more priority | Less priority |
 | `Preguntas largas.pdf`, p. 2 (student-solved) | `wait` adds one to a semaphore and `signal` subtracts one | The other way round |
 | `Preguntas cortas.pdf`, p. 5, question 39 (student-solved) | The TLB works thanks to the resident set | Thanks to locality |

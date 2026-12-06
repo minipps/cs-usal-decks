@@ -7,6 +7,7 @@ QC = "#APUNTES UNI/2º CURSO/1º CUATRI/SSOO I/Preguntas cortas.pdf"
 QL = "#APUNTES UNI/2º CURSO/1º CUATRI/SSOO I/Preguntas largas.pdf"
 E16 = "#APUNTES UNI/2º CURSO/1º CUATRI/SSOO I/Preguntas examen 21.pdf"
 E12 = "#APUNTES UNI/2º CURSO/1º CUATRI/SSOO I/Preguntas Examen SS.OO Ene12.pdf"
+TS = "#APUNTES UNI/2º CURSO/1º CUATRI/SSOO I/Test.pdf"
 PR = "#APUNTES UNI/3Tercero/Segundo Cuatri/AdSys/Procesos.pdf"
 # SSOO II lectures (spring 2020), transcribed with anki/transcribe.py; pag N = minute N-1
 L1 = "../anki/transcripciones/SSOO Teoria1.txt"
@@ -24,7 +25,6 @@ L12 = "../anki/transcripciones/SSOO Teoria12.txt"
 L13 = "../anki/transcripciones/SSOO Teoria13.txt"
 L14 = "../anki/transcripciones/SSOO Teoria14.txt"
 L15 = "../anki/transcripciones/SSOO Teoria15.txt"
-L330 = "../anki/transcripciones/SSOO 3-30.txt"
 
 [[nota]]
 id = "operativos-001"
@@ -1729,3 +1729,170 @@ r = '''Los bloques de cada fichero están dispersos por el disco, y leerlo exige
 fuente = "L8"
 pag = 34
 cita = '''hacer que mi disco no esté'''
+
+[[nota]]
+id = "operativos-183"
+tema = "entrada-salida"
+p = '''Las pistas exteriores de un disco tienen más sectores que las interiores. ¿Cómo lo oculta la controladora, y qué hace con los sectores defectuosos?'''
+r = '''Ofrece al sistema una geometría uniforme ficticia y traduce internamente a la real. Los sectores defectuosos los marca y los sustituye por otros, sin que el sistema lo note.'''
+fuente = "L9"
+pag = 13
+cita = '''una geometría uniforme ficticia'''
+
+[[nota]]
+id = "operativos-184"
+tema = "entrada-salida"
+p = '''¿Qué graba el formateo físico (a bajo nivel) de un disco en cada sector?'''
+r = '''Una cabecera con el número de sector, el espacio para los datos y el código de control de errores.'''
+fuente = "L9"
+pag = 15
+cita = '''El formateo físico de un disco consiste precisamente en eso'''
+
+[[nota]]
+id = "operativos-185"
+tema = "entrada-salida"
+p = '''Un programa llama a <code>fscanf</code> y el dato no está en memoria. Resume el camino de la lectura.'''
+r = '''<code>fscanf</code> llama a <code>read</code>; el software independiente del dispositivo bloquea el proceso y, si el bloque no está en memoria, llama al driver; el driver pide a la controladora (cabeza, cilindro, sector); la controladora lee, corrige errores y pasa los datos a memoria, probablemente por DMA; una interrupción avisa al driver, y el aviso sube hasta desbloquear el proceso.'''
+fuente = "L9"
+pag = 23
+cita = '''Probablemente, como digo, a través de un sistema de DMA'''
+
+[[nota]]
+id = "operativos-186"
+tema = "entrada-salida"
+p = '''¿Qué significan IDE, PATA y SATA?'''
+r = '''IDE (<i>Integrated Drive Electronics</i>, o ATA): la controladora va integrada en el propio disco. PATA es la versión antigua, que transmite en paralelo; SATA transmite en serie.'''
+fuente = "L9"
+pag = 25
+cita = '''por eso se denomina PATA'''
+
+[[nota]]
+id = "operativos-187"
+tema = "concurrencia"
+p = '''¿Qué condiciones debe cumplir una solución al problema de la sección crítica?'''
+r = '''Que no haya dentro más procesos de los permitidos (exclusión mutua); que un proceso detenido fuera de la sección crítica no afecte a los demás; que ninguno se quede dentro indefinidamente; y que, si hay sitio, se entre sin demora.'''
+fuente = "TS"
+pag = 14
+cita = '''La interrupcion de un proceso fuera de la/s seccion/es critica/s no debe afectar a los demas'''
+
+[[nota]]
+id = "operativos-188"
+tema = "concurrencia"
+p = '''¿Qué garantizan los algoritmos de Dekker y de Peterson, y qué inconveniente conservan?'''
+r = '''Exclusión mutua sin interbloqueo ni inanición, usando solo variables compartidas (Peterson simplifica Dekker para dos procesos). Pero esperan con espera ocupada: el proceso gasta CPU comprobando en bucle si puede entrar.'''
+fuente = "QL"
+pag = 2
+cita = '''Peterson desarrollo el primer algoritmo que fue una'''
+ampliar = '''<a href="https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf">OSTEP: cerrojos</a>'''
+
+[[nota]]
+id = "operativos-189"
+tema = "concurrencia"
+p = '''¿Por qué los monitores garantizan la exclusión mutua?'''
+r = '''Solo un proceso puede estar ejecutando dentro del monitor a la vez; los demás que lo llaman quedan suspendidos hasta que quede libre. La garantiza el lenguaje, no el programador.'''
+fuente = "QC"
+pag = 7
+cita = '''Porque solo un proceso puede estar ejecutandose en el monitor'''
+
+[[nota]]
+id = "operativos-190"
+tema = "concurrencia"
+p = '''Con paso de mensajes, ¿cómo dejas que hasta 3 procesos estén a la vez en su sección crítica?'''
+r = '''Un buzón común con 3 mensajes. Para entrar se recibe uno (si no hay, se espera) y al salir se devuelve. Funciona como un semáforo iniciado a 3.'''
+fuente = "QC"
+pag = 3
+cita = '''Poniendo un buzon en comun con 3 mensajes'''
+
+[[nota]]
+id = "operativos-191"
+tema = "concurrencia"
+p = '''Un semáforo tiene 2 procesos en la sección crítica y 3 bloqueados esperando. ¿Cuánto vale, si se permiten valores negativos?'''
+r = '''−3. Un valor negativo cuenta los procesos bloqueados en su cola.'''
+fuente = "TS"
+pag = 16
+cita = '''Tenemos 1 semaforo, 3 procesos esperando'''
+
+[[nota]]
+id = "operativos-192"
+tema = "concurrencia"
+p = '''¿Es incorrecto un programa concurrente que puede dar salidas distintas con los mismos datos?'''
+r = '''No necesariamente. Es no determinista, porque la salida depende del orden de ejecución, y eso lo hace más difícil de analizar, pero puede estar bien.'''
+fuente = "QL"
+pag = 2
+cita = '''que existan varias posibilidades de salida NO significa'''
+
+[[nota]]
+id = "operativos-193"
+tema = "interbloqueo"
+p = '''En la prevención de interbloqueos, ¿sobre qué condición no se puede actuar, y por qué?'''
+r = '''La exclusión mutua: es parte del problema, porque hay recursos que por naturaleza no se pueden compartir.'''
+fuente = "QC"
+pag = 4
+cita = '''En la exclusion mutua porque es algo intrinseco del problema'''
+
+[[nota]]
+id = "operativos-194"
+tema = "interbloqueo"
+p = '''Prevención de interbloqueos: ¿qué inconveniente tiene romper cada condición: retener y esperar, no expropiación y espera circular?'''
+r = '''Retener y esperar (pedirlo todo de golpe): bajo rendimiento y posible inanición.<br>No expropiación: no todos los recursos se pueden expropiar sin más.<br>Espera circular (pedir en orden): recursos mal aprovechados.'''
+fuente = "TS"
+pag = 16
+cita = '''Cual es la desventaja de evitar la espera circular'''
+tags = ["sin-contrastar"]
+
+[[nota]]
+id = "operativos-195"
+tema = "interbloqueo"
+p = '''¿Cómo se sale de un interbloqueo ya producido?'''
+r = '''Cancelando procesos (todos los implicados, o uno a uno con algún criterio hasta salir) o expropiando recursos. Si siempre pierde el mismo proceso, puede sufrir inanición.'''
+fuente = "QC"
+pag = 4
+cita = '''Ir cancelando uno a uno los'''
+
+[[nota]]
+id = "operativos-196"
+tema = "interbloqueo"
+p = '''¿Qué información debe dar cada proceso por adelantado para evitar interbloqueos (banquero)?'''
+r = '''Cuántas instancias de cada recurso puede llegar a usar como máximo.'''
+fuente = "TS"
+pag = 16
+cita = '''El numero de instancias maximo de cada recurso que cada proceso puede llegar a'''
+
+[[nota]]
+id = "operativos-197"
+tema = "interbloqueo"
+p = '''¿Cuándo se puede ejecutar el algoritmo de detección de interbloqueos?'''
+r = '''Cada vez que no se puede atender una petición, periódicamente o cuando el uso de CPU baja de cierto umbral. Cuanto más a menudo, antes se detecta, pero más cuesta.'''
+fuente = "TS"
+pag = 16
+cita = '''Cada cuando se invoca el algoritmo de deteccion de interbloqueos'''
+
+[[nota]]
+id = "operativos-198"
+tema = "concurrencia"
+p = '''Para usar un buzón como semáforo binario, ¿cómo deben ser el envío y la recepción, bloqueantes o no?'''
+r = '''Recepción bloqueante (hace de <code>wait</code>: si no hay mensaje, espera) y envío no bloqueante (hace de <code>signal</code>). El buzón se inicia con un mensaje.'''
+fuente = "E12"
+pag = 2
+cita = '''En un semáforo binario que se utiliza el paso de mensajes es necesario'''
+ampliar = '''Stallings, <i>Sistemas operativos</i>, cap. 5: paso de mensajes'''
+
+[[nota]]
+id = "operativos-199"
+tema = "concurrencia"
+p = '''Barbero dormilón con N sillas: ¿qué semáforos y variables usa la solución clásica, y qué hace un cliente que llega?'''
+r = '''<code>clientes</code> (0), <code>barbero</code> (0), un <code>mutex</code> (1) y un contador <code>esperando</code>. El cliente coge el mutex: si hay silla libre, incrementa <code>esperando</code>, hace <code>signal(clientes)</code> (despierta al barbero), suelta el mutex y hace <code>wait(barbero)</code>; si no, suelta el mutex y se va. El barbero repite <code>wait(clientes)</code>, decrementa <code>esperando</code> con el mutex y hace <code>signal(barbero)</code>.'''
+fuente = "E12"
+pag = 1
+cita = '''Pseudocodigo de la barberia'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Sleeping_barber_problem">Wikipedia: barbero dormilón</a>'''
+
+[[nota]]
+id = "operativos-200"
+tema = "entrada-salida"
+p = '''Verdadero o falso: un búfer evita la saturación con un productor de datos de flujo continuo.'''
+r = '''Falso. Un búfer es finito: absorbe ráfagas, pero si la entrada supera siempre a la salida acaba lleno igualmente.'''
+fuente = "L7"
+pag = 3
+cita = '''esto no es una solución aceptable cuando el flujo de datos de entrada supera el flujo de desagüe'''
+examen = "E12 | Pregunta 14"
