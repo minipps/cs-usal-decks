@@ -1513,3 +1513,219 @@ r = '''231. Tras escribir 2, \(S = 0\). Para escribir 3 antes que 1, P2 hace <co
 fuente = "L4"
 pag = 21
 cita = '''La de es imposible, porque nos quedamos bloqueados por todos los lados'''
+
+[[nota]]
+id = "operativos-159"
+tema = "entrada-salida"
+p = '''Ordena de arriba abajo las capas que atraviesa una lectura de disco pedida por una aplicación.'''
+r = '''Aplicación de usuario → software independiente del dispositivo → driver (manejador del dispositivo) → manejador de interrupciones → controladora → dispositivo. El resultado sube por las mismas capas, avisado por una interrupción.'''
+fuente = "L5"
+pag = 13
+cita = '''suele ser nuestro software independiente de dispositivo'''
+
+[[nota]]
+id = "operativos-160"
+tema = "entrada-salida"
+p = '''¿Qué tipos de registros tiene la controladora de un dispositivo para hablar con la CPU?'''
+r = '''De entrada (datos del dispositivo a la CPU), de salida (de la CPU al dispositivo), de estado (cómo está) y de control (órdenes de la CPU).'''
+fuente = "L5"
+pag = 4
+cita = '''dispositivos de control mediante los cuales la CPU actúa sobre el propio dispositivo'''
+
+[[nota]]
+id = "operativos-161"
+tema = "entrada-salida"
+p = '''¿Por qué son los drivers una fuente habitual de problemas de seguridad?'''
+r = '''Se añaden al núcleo, se ejecutan en modo supervisor con acceso a todo y suelen estar poco probados.'''
+fuente = "L5"
+pag = 10
+cita = '''son causa probable de problemas de seguridad'''
+
+[[nota]]
+id = "operativos-162"
+tema = "entrada-salida"
+p = '''¿Por qué son caras las llamadas al sistema de E/S?'''
+r = '''Atraviesan varias capas, pasan al menos una vez de modo usuario a supervisor, sufren interrupciones y copian datos entre el espacio del usuario y el del sistema.'''
+fuente = "L5"
+pag = 20
+cita = '''las llamadas al sistema por entrada y salida son muy costosas'''
+
+[[nota]]
+id = "operativos-163"
+tema = "entrada-salida"
+p = '''¿Qué es un driver fantasma y cómo se defienden los sistemas operativos?'''
+r = '''Un driver sin dispositivo, escrito solo para ejecutar código en modo supervisor (a veces malicioso). Muchos sistemas exigen drivers firmados digitalmente.'''
+fuente = "L5"
+pag = 22
+cita = '''los denominados driver fantasma'''
+
+[[nota]]
+id = "operativos-164"
+tema = "entrada-salida"
+p = '''¿En qué se diferencian un dispositivo de bloques y uno de caracteres? Pon un ejemplo de cada.'''
+r = '''De bloques: transmite bloques de tamaño fijo, direccionables y con acceso aleatorio (disco). De caracteres: un flujo de caracteres sin direcciones ni acceso aleatorio (módem, teclado).'''
+fuente = "L6"
+pag = 5
+cita = '''la información se transmite en bloques de igual tamaño'''
+
+[[nota]]
+id = "operativos-165"
+tema = "entrada-salida"
+p = '''¿Qué es un dispositivo compartible y qué uno exclusivo? Pon un ejemplo de cada.'''
+r = '''Compartible: varios procesos lo usan a la vez (pantalla). Exclusivo: solo uno a la vez (impresora clásica).'''
+fuente = "L6"
+pag = 7
+cita = '''Los dispositivos compartibles son los que pueden ser usados simultáneamente'''
+
+[[nota]]
+id = "operativos-166"
+tema = "entrada-salida"
+p = '''¿Qué cuatro cosas hay que escribir para programar un driver?'''
+r = '''1. La función de carga (y la de descarga).<br>2. Las funciones para cada llamada sobre su fichero especial (<code>open</code>, <code>read</code>, <code>write</code>, <code>ioctl</code>, <code>close</code>…).<br>3. Las manejadoras de las interrupciones del dispositivo.<br>4. El registro del driver, para que el núcleo sepa a qué dispositivo corresponde.'''
+fuente = "L6"
+pag = 10
+cita = '''tendremos también que registrar el driver'''
+
+[[nota]]
+id = "operativos-167"
+tema = "entrada-salida"
+p = '''¿Qué patrón de diseño encaja con el software de E/S independiente del dispositivo, y por qué?'''
+r = '''La fábrica abstracta (<i>abstract factory</i>): se programa contra una interfaz general («impresora»: imprimir, ver estado…) y cada fabricante da su implementación concreta.'''
+fuente = "L6"
+pag = 16
+cita = '''el patrón de fábrica abstracta'''
+
+[[nota]]
+id = "operativos-168"
+tema = "entrada-salida"
+p = '''¿Cómo suelen ser las llamadas al sistema de E/S, bloqueantes o no? ¿Qué exige la otra opción?'''
+r = '''Bloqueantes: el proceso espera hasta que la E/S termina. Con las no bloqueantes hay que comprobar después si terminó, por ejemplo por sondeo (<i>polling</i>).'''
+fuente = "L6"
+pag = 21
+cita = '''lo normal es que las llamadas al sistema que generemos sean de tipo bloqueantes'''
+
+[[nota]]
+id = "operativos-169"
+tema = "entrada-salida"
+p = '''¿Qué gana el búfer doble frente al simple?'''
+r = '''Mientras el dispositivo vacía un búfer, la CPU llena el otro, y luego se intercambian. Con uno solo hay que esperar a que se vacíe para volver a llenarlo.'''
+fuente = "L7"
+pag = 7
+cita = '''lo que puedo hacer es que lleno'''
+
+[[nota]]
+id = "operativos-170"
+tema = "entrada-salida"
+p = '''¿Qué es el <i>spooling</i> y qué problema resuelve?'''
+r = '''<i>Simultaneous Peripheral Operations On-Line</i>: los trabajos para un dispositivo exclusivo (impresora) se dejan en un área del disco y el dispositivo los saca a su ritmo. Así parece que hay varias impresoras y la CPU no espera.'''
+fuente = "L7"
+pag = 11
+cita = '''El spooling es una técnica en la cual el ordenador mete trabajos en un buffer'''
+
+[[nota]]
+id = "operativos-171"
+tema = "entrada-salida"
+p = '''E/S programada frente a E/S dirigida por interrupciones: ¿qué hace la CPU mientras el dispositivo no está listo?'''
+r = '''Programada: sondea (<i>polling</i>) al dispositivo en espera ocupada, sin hacer nada útil. Por interrupciones: sigue con otro trabajo y el dispositivo la interrumpe cuando está listo.'''
+fuente = "L7"
+pag = 12
+cita = '''Tiene su base en el sondeo'''
+
+[[nota]]
+id = "operativos-172"
+tema = "entrada-salida"
+p = '''Un programa de cálculo puro comparte CPU con otro que hace E/S. ¿Qué porcentaje de CPU tendrá, más o menos, si el otro usa E/S programada? ¿Y si usa interrupciones?'''
+r = '''Con E/S programada, cerca del 50%: el otro se queda la mitad sondeando. Con interrupciones, cerca del 100%: el otro apenas usa CPU.'''
+fuente = "L7"
+pag = 24
+cita = '''Sería muy probable que tuviera un porcentaje cercano al 100%'''
+
+[[nota]]
+id = "operativos-173"
+tema = "entrada-salida"
+p = '''Alguien teclea 2 caracteres por segundo y procesar cada tecla cuesta 0,1 ms con E/S por interrupciones. ¿Qué porcentaje de CPU necesita el programa?'''
+r = '''0,02 %. Por segundo gasta \(2 \cdot 0{,}1\ \text{ms} = 0{,}2\ \text{ms}\), y \(0{,}2/1000 = 0{,}0002\).'''
+fuente = "L8"
+pag = 9
+cita = '''Realmente mi CPU lo que está gastando es 0.02%'''
+
+[[nota]]
+id = "operativos-174"
+tema = "entrada-salida"
+p = '''¿De qué tres tiempos se compone el tiempo de acceso a un disco magnético, y cuál suele ser el mayor?'''
+r = '''Búsqueda (llevar la cabeza a la pista), latencia rotacional (esperar a que el sector pase bajo la cabeza) y transferencia. El de búsqueda suele ser el mayor.'''
+fuente = "L8"
+pag = 30
+cita = '''Normalmente de todos suele ser el más largo'''
+
+[[nota]]
+id = "operativos-175"
+tema = "entrada-salida"
+p = '''En un disco magnético, ¿qué son el sector, el clúster y el cilindro?'''
+r = '''Sector: la unidad física mínima de transferencia, una porción de pista.<br>Clúster: un grupo de sectores consecutivos que el sistema maneja como unidad lógica.<br>Cilindro: las pistas del mismo radio en todos los platos.'''
+fuente = "L8"
+pag = 27
+cita = '''el cilindro es el conjunto de las pistas de igual radio'''
+
+[[nota]]
+id = "operativos-176"
+tema = "entrada-salida"
+p = '''¿Qué ventaja y qué inconveniente tiene la planificación de disco FCFS (primero en llegar, primero en ser servido)?'''
+r = '''Es la más fácil de programar, pero la cabeza recorre mucho y rinde poco.'''
+fuente = "L8"
+pag = 40
+cita = '''Pues la ventaja es que es el más fácil de programar'''
+
+[[nota]]
+id = "operativos-177"
+tema = "entrada-salida"
+p = '''¿Qué hace la planificación de disco SSTF (<i>shortest seek time first</i>) y cuál es su problema?'''
+r = '''Atiende siempre la petición más cercana a la cabeza. Recorre poco, pero puede causar inanición: si llegan peticiones sin parar en una zona, las pistas lejanas nunca se atienden.'''
+fuente = "L8"
+pag = 42
+cita = '''No es óptimo porque puede llevar a inanición'''
+
+[[nota]]
+id = "operativos-178"
+tema = "entrada-salida"
+p = '''¿Cómo funciona la planificación de disco SCAN (ascensor) y qué resuelve frente a SSTF?'''
+r = '''La cabeza barre en un sentido hasta el extremo del disco, atendiendo lo que encuentra, y luego vuelve en el contrario. Evita la inanición, porque acaba pasando por todas las pistas. A cambio, repasa pistas sin necesidad.'''
+fuente = "L8"
+pag = 45
+cita = '''evita esa inanición que teníamos antes'''
+
+[[nota]]
+id = "operativos-179"
+tema = "entrada-salida"
+p = '''¿En qué se diferencian SCAN de N pasos y FSCAN?'''
+r = '''SCAN de N pasos reparte las peticiones en colas de longitud N y aplica SCAN a cada una. FSCAN usa dos colas: atiende una mientras la otra se llena.'''
+fuente = "L8"
+pag = 46
+cita = '''Mientras una se va llenando, la otra se va sirviendo'''
+
+[[nota]]
+id = "operativos-180"
+tema = "entrada-salida"
+p = '''¿Qué cambia C-SCAN respecto a SCAN, y qué gana?'''
+r = '''Solo atiende en un sentido: al llegar al extremo salta al otro y sigue en el mismo sentido. El tiempo de espera es más uniforme.'''
+fuente = "L8"
+pag = 49
+cita = '''Ventaja, el tiempo de espera es más uniforme'''
+
+[[nota]]
+id = "operativos-181"
+tema = "entrada-salida"
+p = '''¿Qué cambian LOOK y C-LOOK respecto a SCAN y C-SCAN?'''
+r = '''La cabeza no llega al extremo del disco: da la vuelta (o salta) en la última petición de ese sentido, y no recorre pistas de más.'''
+fuente = "L8"
+pag = 49
+cita = '''sigue hasta que no haya más peticiones en esa dirección'''
+
+[[nota]]
+id = "operativos-182"
+tema = "entrada-salida"
+p = '''¿Qué es un disco fragmentado y por qué desfragmentarlo acelera la lectura?'''
+r = '''Los bloques de cada fichero están dispersos por el disco, y leerlo exige muchas búsquedas. Desfragmentar los junta en bloques contiguos.'''
+fuente = "L8"
+pag = 34
+cita = '''hacer que mi disco no esté'''
