@@ -1414,3 +1414,102 @@ r = '''Todos: los de asignación, los de solicitud y los de reserva (lo que pued
 fuente = "L2"
 pag = 20
 cita = '''En la matriz de máximos habrá un 1 si hay un arco de cualquier tipo'''
+
+[[nota]]
+id = "operativos-148"
+tema = "concurrencia"
+p = '''¿Qué tiene un <i>mutex</i> de Windows que no tiene un semáforo de UNIX?'''
+r = '''Propietario: solo el hilo que lo cogió puede soltarlo. Un semáforo lo puede incrementar cualquier proceso.'''
+fuente = "L3"
+pag = 7
+cita = '''existe el concepto de posesión'''
+
+[[nota]]
+id = "operativos-149"
+tema = "concurrencia"
+p = '''En la cena de los filósofos, ¿por qué no hay interbloqueo si unos cogen primero el tenedor izquierdo y otros el derecho?'''
+r = '''Para interbloquearse todos tendrían que tener un tenedor y esperar el otro en círculo, y el orden mezclado rompe la espera circular. Con cinco filósofos no es equitativa: alguno compite menos y come más.'''
+fuente = "L3"
+pag = 12
+cita = '''esta solución no produce interbloqueo, aunque no es equitativa'''
+
+[[nota]]
+id = "operativos-150"
+tema = "concurrencia"
+p = '''En la cena de los cinco filósofos, ¿qué consigue un semáforo «sala» iniciado a 4?'''
+r = '''Que coman a la vez como mucho cuatro. Siempre hay un tenedor libre, así que al menos uno consigue los dos y no hay interbloqueo.'''
+fuente = "L3"
+pag = 30
+cita = '''El semáforo sala se inicia al número máximo de filósofos que pueden entrar'''
+
+[[nota]]
+id = "operativos-151"
+tema = "concurrencia"
+p = '''En la cena de los filósofos, ¿importa el orden en que se sueltan los tenedores (los <code>signal</code>)?'''
+r = '''No para el interbloqueo: este se produce al esperar (<code>wait</code>), y soltar nunca bloquea.'''
+fuente = "L3"
+pag = 36
+cita = '''el interbloqueo se va a producir en los'''
+
+[[nota]]
+id = "operativos-152"
+tema = "concurrencia"
+p = '''En UNIX, ¿qué procesos pueden usar una tubería sin nombre? ¿Y una con nombre (FIFO)?'''
+r = '''La sin nombre, solo los que la heredan con <code>fork</code> de quien la creó. La FIFO tiene una entrada de directorio, así que la puede abrir cualquier proceso con permisos.'''
+fuente = "L3"
+pag = 38
+cita = '''solo pueden acceder a ella los procesos que la hayan heredado'''
+
+[[nota]]
+id = "operativos-153"
+tema = "concurrencia"
+p = '''¿Cuándo se bloquea un proceso que usa una tubería?'''
+r = '''Al escribir, si el búfer está lleno. Al leer, si está vacío.'''
+fuente = "L3"
+pag = 38
+cita = '''Si el buffer asignado está lleno el proceso que escribe se puede quedar bloqueado'''
+
+[[nota]]
+id = "operativos-154"
+tema = "concurrencia"
+p = '''¿Qué operación ofrecen los semáforos System V de UNIX además de <code>wait</code> y <code>signal</code>?'''
+r = '''Esperar a que el semáforo valga cero (<code>semop</code> con valor 0). Además, <code>wait</code> y <code>signal</code> pueden restar o sumar más de 1 de golpe.'''
+fuente = "L3"
+pag = 41
+cita = '''Es esperar a que el semáforo valga cero'''
+
+[[nota]]
+id = "operativos-155"
+tema = "concurrencia"
+p = '''¿Por qué no conviene sincronizar procesos con señales?'''
+r = '''Son asíncronas (no se sabe cuándo llegan), no tienen prioridades ni cola, y no se acumulan: varias iguales pendientes cuentan como una.'''
+fuente = "L3"
+pag = 42
+cita = '''Siempre os desaconsejamos intentar hacer un control de concurrencia con señales'''
+
+[[nota]]
+id = "operativos-156"
+tema = "concurrencia"
+p = '''En Windows, cuando un objeto pasa a señalado, ¿cuántos hilos de los que esperan se despiertan?'''
+r = '''Todos, salvo con <i>mutex</i> y semáforos, que despiertan solo a uno.'''
+fuente = "L3"
+pag = 44
+cita = '''se desbloquean todos los hilos que estuvieran esperando por él, salvo'''
+
+[[nota]]
+id = "operativos-157"
+tema = "concurrencia"
+p = '''En Windows, ¿cuándo pasan a señalados un hilo y un semáforo?'''
+r = '''El hilo, cuando termina (así se espera a que acabe). El semáforo, cuando su valor es mayor que cero.'''
+fuente = "L3"
+pag = 43
+cita = '''los hilos pasan a estar señalados cuando terminan su ejecución'''
+
+[[nota]]
+id = "operativos-158"
+tema = "concurrencia"
+p = '''Semáforo \(S = 1\). P0: <code>wait(S); print 1; signal(S)</code>. P1: <code>wait(S); print 2</code>. P2: <code>signal(S); wait(S); print 3</code>. ¿Cuál de estas salidas es imposible: 123, 132, 213 o 231?'''
+r = '''231. Tras escribir 2, \(S = 0\). Para escribir 3 antes que 1, P2 hace <code>signal</code> y <code>wait</code> y deja \(S\) otra vez en 0. P0 se bloquea para siempre y el 1 nunca sale.'''
+fuente = "L4"
+pag = 21
+cita = '''La de es imposible, porque nos quedamos bloqueados por todos los lados'''
