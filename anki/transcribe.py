@@ -3,11 +3,14 @@
 # dependencies = ["faster-whisper", "nvidia-cublas-cu12", "nvidia-cudnn-cu12"]
 # ///
 """Transcribe lectures for anki/transcripciones. Run: uv run anki/transcribe.py OUTDIR FILE..."""
-import sys, os, glob, site
+import sys, os, glob, site, subprocess
+import numpy as np
 from pathlib import Path
-for d in site.getsitepackages():  # cuBLAS/cuDNN from the nvidia-* wheels
-    for lib in glob.glob(f"{d}/nvidia/*/lib"):
-        os.environ["LD_LIBRARY_PATH"] = lib + ":" + os.environ.get("LD_LIBRARY_PATH", "")
+if "NVIDIA_WHEELS" not in os.environ:  # cuBLAS/cuDNN from the nvidia-* wheels; the loader reads the path only at startup
+    libs = [l for d in site.getsitepackages() for l in glob.glob(f"{d}/nvidia/*/lib")]
+    os.environ["LD_LIBRARY_PATH"] = ":".join(libs + [os.environ.get("LD_LIBRARY_PATH", "")])
+    os.environ["NVIDIA_WHEELS"] = "1"
+    os.execv(sys.executable, [sys.executable, *sys.argv])
 from faster_whisper import WhisperModel, BatchedInferencePipeline
 
 out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
@@ -18,7 +21,10 @@ for f in sys.argv[2:]:
     dst = out / (Path(f).stem + ".txt")
     if dst.exists():
         continue
-    segs, _ = pipe.transcribe(f, language="es", batch_size=16, initial_prompt=PROMPT, vad_filter=True)
+    pcm = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", f, "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
+                         check=True, capture_output=True).stdout  # PyAV's decoder breaks across versions
+    audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768
+    segs, _ = pipe.transcribe(audio, language="es", batch_size=4, initial_prompt=PROMPT, vad_filter=True)
     pages, cur = [[]], 0
     for s in segs:
         while int(s.start // 60) > cur:

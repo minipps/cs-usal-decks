@@ -8,6 +8,23 @@ QL = "#APUNTES UNI/2º CURSO/1º CUATRI/SSOO I/Preguntas largas.pdf"
 E16 = "#APUNTES UNI/2º CURSO/1º CUATRI/SSOO I/Preguntas examen 21.pdf"
 E12 = "#APUNTES UNI/2º CURSO/1º CUATRI/SSOO I/Preguntas Examen SS.OO Ene12.pdf"
 PR = "#APUNTES UNI/3Tercero/Segundo Cuatri/AdSys/Procesos.pdf"
+# SSOO II lectures (spring 2020), transcribed with anki/transcribe.py; pag N = minute N-1
+L1 = "../anki/transcripciones/SSOO Teoria1.txt"
+L2 = "../anki/transcripciones/SSOO Teoria2.txt"
+L3 = "../anki/transcripciones/SSOO Teoria3.txt"
+L4 = "../anki/transcripciones/SSOO Teoria4.txt"
+L5 = "../anki/transcripciones/SSOO Teoria5.txt"
+L6 = "../anki/transcripciones/SSOO Teoria6.txt"
+L7 = "../anki/transcripciones/SSOO Teoria7.txt"
+L8 = "../anki/transcripciones/SSOO Teoria8.txt"
+L9 = "../anki/transcripciones/SSOO Teoria9.txt"
+L10 = "../anki/transcripciones/SSOO Teoria10.txt"
+L11 = "../anki/transcripciones/SSOO Teoria11.txt"
+L12 = "../anki/transcripciones/SSOO Teoria12.txt"
+L13 = "../anki/transcripciones/SSOO Teoria13.txt"
+L14 = "../anki/transcripciones/SSOO Teoria14.txt"
+L15 = "../anki/transcripciones/SSOO Teoria15.txt"
+L330 = "../anki/transcripciones/SSOO 3-30.txt"
 
 [[nota]]
 id = "operativos-001"
@@ -783,3 +800,410 @@ r = '''Una no referenciada y no modificada: probablemente no se usará pronto y 
 fuente = "RS"
 pag = 20
 cita = '''no modificada y no referenciada'''
+
+[[nota]]
+id = "operativos-080"
+tema = "entrada-salida"
+p = '''¿Qué tolerancia a fallos tiene RAID 0 y para qué sirve entonces?'''
+r = '''Ninguna: si falla un disco se pierden sus bandas. Sirve para ganar velocidad, porque reparte las bandas (<i>strips</i>) entre varios discos que trabajan en paralelo.'''
+fuente = "L10"
+pag = 3
+cita = '''la tolerancia a fallos es nula'''
+
+[[nota]]
+id = "operativos-081"
+tema = "entrada-salida"
+p = '''En RAID 1 (espejo), ¿por qué las lecturas pueden ir hasta el doble de rápido y las escrituras no?'''
+r = '''Al leer, dos bandas distintas se pueden sacar a la vez, una de cada copia. Al escribir, hay que actualizar las dos copias.'''
+fuente = "L10"
+pag = 4
+cita = '''tenemos hasta el doble en lecturas'''
+
+[[nota]]
+id = "operativos-082"
+tema = "entrada-salida"
+p = '''¿Por qué RAID 2 no se usa en la práctica?'''
+r = '''Porque su código Hamming necesita muchos discos de control: en el ejemplo, tres para cuatro de datos.'''
+fuente = "L10"
+pag = 8
+cita = '''Tres discos adicionales solamente para el almacenaje'''
+
+[[nota]]
+id = "operativos-083"
+tema = "entrada-salida"
+p = '''En RAID 3, los discos de datos guardan 0, ?, 0 y 1, y la paridad es 0. Si falla el segundo disco, ¿qué contenía?'''
+r = '''1: es el XOR de todo lo que queda, \(0 \oplus 0 \oplus 1 \oplus 0 = 1\).'''
+fuente = "L10"
+pag = 18
+cita = '''B0 en este caso vale 0, B2 vale 0, B3 vale 1 y la paridad valía 0'''
+
+[[nota]]
+id = "operativos-084"
+tema = "entrada-salida"
+p = '''¿Qué es trabajar en modo reducido en un RAID con paridad?'''
+r = '''Seguir funcionando con un disco estropeado, calculando sus datos con la paridad y los demás discos.'''
+fuente = "L10"
+pag = 19
+cita = '''Eso es lo que se denomina trabajar en modo reducido'''
+
+[[nota]]
+id = "operativos-085"
+tema = "entrada-salida"
+p = '''En RAID 4, al modificar una banda, ¿hace falta leer todas las demás para recalcular la paridad?'''
+r = '''No. Basta con la paridad vieja, el dato viejo y el nuevo: \(P' = P \oplus D \oplus D'\).'''
+fuente = "L10"
+pag = 21
+cita = '''No hay que leer las otras bandas para poder actualizar la paridad'''
+
+[[nota]]
+id = "operativos-086"
+tema = "entrada-salida"
+p = '''¿Qué problema de RAID 4 resuelve RAID 5?'''
+r = '''En RAID 4 todas las escrituras pasan por el único disco de paridad, que es un cuello de botella. RAID 5 reparte la paridad entre todos los discos.'''
+fuente = "L10"
+pag = 23
+cita = '''es repartir la paridad entre todos los discos'''
+
+[[nota]]
+id = "operativos-087"
+tema = "entrada-salida"
+p = '''¿Qué aporta RAID 6 sobre RAID 5, y a qué precio?'''
+r = '''Una segunda paridad, Q, con la que sobrevive al fallo de dos discos. Las escrituras son algo más lentas, porque actualizan dos paridades.'''
+fuente = "L10"
+pag = 24
+cita = '''sino cuando fallan dos'''
+
+[[nota]]
+id = "operativos-088"
+tema = "entrada-salida"
+p = '''Para reemplazar bloques de la caché de disco, ¿qué diferencia hay entre LRU y LFU?'''
+r = '''LRU echa el bloque usado hace más tiempo; LFU, el que se ha usado menos veces. Uno mira el tiempo y el otro la frecuencia.'''
+fuente = "L10"
+pag = 34
+cita = '''Uno tiene en cuenta la frecuencia y el otro tiene en cuenta el tiempo'''
+
+[[nota]]
+id = "operativos-089"
+tema = "entrada-salida"
+p = '''En el <i>buffer cache</i> de UNIX, ¿qué indica el bit sucio (<i>dirty</i>) de un bloque?'''
+r = '''Que tiene datos sin escribir en disco (escritura retardada), así que hay que volcarlos antes de reutilizar el bloque.'''
+fuente = "L10"
+pag = 37
+cita = '''Es lo que se denomina escritura demorada o también retardada'''
+
+[[nota]]
+id = "operativos-090"
+tema = "entrada-salida"
+p = '''El <i>buffer cache</i> reparte los bloques en colas hash según el resto de dividir entre 3. ¿En qué cola va el bloque 34, y para qué sirven las colas?'''
+r = '''En la de resto 1. Dividir una lista larga en varias cortas hace más rápido encontrar un bloque.'''
+fuente = "L10"
+pag = 39
+cita = '''Al dividirlo por 3, tengo un resto de 1'''
+
+[[nota]]
+id = "operativos-091"
+tema = "entrada-salida"
+p = '''¿Por qué un bloque libre del <i>buffer cache</i> conserva los datos del último bloque de disco que tuvo?'''
+r = '''Porque si se vuelve a pedir ese bloque antes de reutilizarlo, se aprovecha sin leer el disco.'''
+fuente = "L11"
+pag = 5
+cita = '''Aun a pesar de estar libres, contienen información del último bloque'''
+
+[[nota]]
+id = "operativos-092"
+tema = "entrada-salida"
+p = '''¿Por qué podía perder datos un UNIX que se apagaba de golpe, y qué orden fuerza a evitarlo?'''
+r = '''Por la escritura retardada: los bloques sucios del <i>buffer cache</i> solo se vuelcan a disco de vez en cuando. <code>sync</code> fuerza el volcado.'''
+fuente = "L11"
+pag = 10
+cita = '''como por ejemplo la orden sync'''
+
+[[nota]]
+id = "operativos-093"
+tema = "entrada-salida"
+p = '''Si el área de intercambio (<i>swap</i>) es un fichero, ¿por qué conviene que sus bloques sean consecutivos en disco?'''
+r = '''Para transferir muchas páginas de golpe sin mover el brazo del disco. Linux no admite ficheros de swap con huecos.'''
+fuente = "L11"
+pag = 16
+cita = '''es conveniente que los bloques que forman el fichero sean consecutivos en disco'''
+
+[[nota]]
+id = "operativos-094"
+tema = "entrada-salida"
+p = '''¿Qué es la HAL (<i>hardware abstraction layer</i>) de Windows?'''
+r = '''La capa con el código dependiente del hardware: interfaces de E/S, interrupciones y demás. El resto del núcleo y los drivers no tocan el hardware directamente.'''
+fuente = "L11"
+pag = 23
+cita = '''que contiene código dependiente del hardware que controla las interfaces'''
+
+[[nota]]
+id = "operativos-095"
+tema = "entrada-salida"
+p = '''En Windows, ¿qué es un IRP?'''
+r = '''Un paquete de petición de E/S (<i>I/O request packet</i>): qué función se invoca, sus parámetros y el dispositivo. Se pasa al driver de la cima de la pila, que lo completa o lo pasa al siguiente.'''
+fuente = "L12"
+pag = 3
+cita = '''se conoce como IRP'''
+
+[[nota]]
+id = "operativos-096"
+tema = "entrada-salida"
+p = '''En un driver de Windows, ¿qué se hace en la rutina de interrupción y qué se deja para una DPC (<i>deferred procedure call</i>)?'''
+r = '''En la rutina, solo lo urgente. El resto se encola como DPC y se ejecuta cuando baja el nivel de interrupción (IRQL).'''
+fuente = "L12"
+pag = 8
+cita = '''solamente lo más urgente se hace en la propia rutina de interrupción y el resto se pospone'''
+
+[[nota]]
+id = "operativos-097"
+tema = "entrada-salida"
+p = '''En el modelo WDM de Windows, ¿qué hace un driver de filtro?'''
+r = '''Se coloca por encima o por debajo del driver funcional en la pila y transforma los datos que pasan.'''
+fuente = "L12"
+pag = 13
+cita = '''y que transforman los datos. Pueden situarse por encima o por debajo de los drivers funcionales'''
+
+[[nota]]
+id = "operativos-098"
+tema = "entrada-salida"
+p = '''¿Qué contiene el MBR (<i>master boot record</i>) de un disco?'''
+r = '''En 512 bytes: el código del cargador, la tabla de particiones con cuatro entradas y una firma final que indica que es válido.'''
+fuente = "L12"
+pag = 23
+cita = '''Este sector mide exactamente 512 bytes y contiene'''
+
+[[nota]]
+id = "operativos-099"
+tema = "entrada-salida"
+p = '''Con particiones MBR, ¿cómo se tienen más de cuatro particiones?'''
+r = '''Una de las cuatro se declara extendida, y dentro se crean particiones lógicas, enlazadas en una lista de MBR secundarios.'''
+fuente = "L12"
+pag = 26
+cita = '''a través de una lista enlazada de Master Boot Records secundarios'''
+
+[[nota]]
+id = "operativos-100"
+tema = "entrada-salida"
+p = '''¿Por qué un disco con particiones MBR no pasa de 2 TB?'''
+r = '''Porque las entradas usan sectores de 32 bits y cada sector tiene 512 bytes: \(2^{32} \cdot 512 = 2\) TiB.'''
+fuente = "L12"
+pag = 33
+cita = '''El tamaño máximo de una unidad era los 2 teras'''
+
+[[nota]]
+id = "operativos-101"
+tema = "entrada-salida"
+p = '''¿Qué mejora GPT (<i>GUID partition table</i>) respecto a MBR?'''
+r = '''Al menos 128 particiones, direccionamiento lógico de bloques (LBA) en vez de cilindro-cabeza-sector, discos enormes y una copia de la tabla al final del disco.'''
+fuente = "L12"
+pag = 35
+cita = '''Y permite un mínimo de 128'''
+
+[[nota]]
+id = "operativos-102"
+tema = "entrada-salida"
+p = '''¿Para qué lleva un disco GPT un MBR protector (<i>protective MBR</i>)?'''
+r = '''Para que las herramientas antiguas vean una sola partición que ocupa todo el disco, y no lo tomen por un disco vacío y lo sobrescriban.'''
+fuente = "L12"
+pag = 36
+cita = '''garantiza que las herramientas antiguas no confundan la GPT con unidades sin particiones'''
+
+[[nota]]
+id = "operativos-103"
+tema = "ficheros"
+p = '''¿Qué ventaja da una organización de directorios en árbol para aislar a un usuario o proceso? ¿Cómo se aprovecha en UNIX?'''
+r = '''Se le puede asignar un subárbol sin acceso fuera de él. <code>chroot</code> cambia el directorio raíz de un proceso y de sus hijos, creando una «jaula».'''
+fuente = "L13"
+pag = 8
+cita = '''se puede asignar un sub-árbol a un usuario o un proceso sin que pueda haber acceso fuera de él'''
+
+[[nota]]
+id = "operativos-104"
+tema = "ficheros"
+p = '''¿Qué permite un sistema de ficheros de grafo acíclico que no permite un árbol?'''
+r = '''Que un mismo fichero esté en varios directorios sin copiarlo, así que tiene varias rutas. Lo que no admite son ciclos.'''
+fuente = "L13"
+pag = 10
+cita = '''se permite cualquier tipo de conexión siempre que no se'''
+
+[[nota]]
+id = "operativos-105"
+tema = "ficheros"
+p = '''¿Qué inconveniente tiene un sistema de ficheros de grafo general, con ciclos?'''
+r = '''Las búsquedas y las copias de seguridad se complican: un recorrido puede dar vueltas sin fin por las rutas infinitas.'''
+fuente = "L13"
+pag = 17
+cita = '''el diseño es más complicado'''
+
+[[nota]]
+id = "operativos-106"
+tema = "ficheros"
+p = '''En UNIX, ¿qué datos de un fichero no están en su nodo-i (<i>inode</i>), y dónde se guardan?'''
+r = '''Solo el nombre. Los directorios guardan parejas de nombre y número de nodo-i.'''
+fuente = "L13"
+pag = 20
+cita = '''todo menos el nombre'''
+
+[[nota]]
+id = "operativos-107"
+tema = "ficheros"
+p = '''Un fichero tiene dos enlaces duros y se borra uno con <code>rm</code>. ¿Se liberan sus datos?'''
+r = '''No: el contador de enlaces del nodo-i baja a 1. Los datos solo se liberan cuando no queda ningún enlace duro.'''
+fuente = "L13"
+pag = 26
+cita = '''Realmente, un fichero está eliminado de verdad cuando no queden enlaces duros a él'''
+
+[[nota]]
+id = "operativos-108"
+tema = "ficheros"
+p = '''En UNIX, ¿cuántos enlaces duros tiene como mínimo un directorio, y cuáles son?'''
+r = '''Dos: su entrada en el directorio padre y su propia entrada <code>.</code>. Cada subdirectorio suma uno más con su <code>..</code>.'''
+fuente = "L13"
+pag = 27
+cita = '''Como mínimo, ¿cuántos enlaces duros contiene un directorio'''
+ampliar = '''<a href="https://www.gnu.org/software/findutils/manual/html_node/find_html/Hard-Links.html">GNU find: hard links</a>.'''
+
+[[nota]]
+id = "operativos-109"
+tema = "ficheros"
+p = '''¿Por qué se dice que UNIX y MS-DOS usan un grafo cíclico restringido? ¿Qué rompe esa restricción?'''
+r = '''Los únicos ciclos con enlaces duros son las entradas <code>.</code> y <code>..</code>. Los enlaces simbólicos, que guardan una ruta, sí permiten ciclos de cualquier tipo.'''
+fuente = "L13"
+pag = 34
+cita = '''Los sistemas de fichero habituales suelen ser de grafo cíclico'''
+
+[[nota]]
+id = "operativos-110"
+tema = "ficheros"
+p = '''¿Por qué es mejor cargar un fichero de un proyecto con una ruta relativa que con una absoluta?'''
+r = '''La relativa depende solo del directorio actual, así que sigue valiendo en otro ordenador. La absoluta probablemente no existe allí.'''
+fuente = "L14"
+pag = 4
+cita = '''Si utilizáis una ruta relativa'''
+
+[[nota]]
+id = "operativos-111"
+tema = "ficheros"
+p = '''¿Para qué sirve el bit de archivo (<i>archive bit</i>) de MS-DOS?'''
+r = '''El sistema lo activa cuando se modifica el fichero, y el programa de copias lo desactiva al copiarlo. Si está activo, hace falta una copia nueva.'''
+fuente = "L14"
+pag = 11
+cita = '''Es el ejemplo típico del bit de archivado de MS-DOS'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Archive_bit">Archive bit</a>.'''
+
+[[nota]]
+id = "operativos-112"
+tema = "ficheros"
+p = '''Un fichero de 1 byte, ¿cuánto ocupa en disco? ¿Cómo se llama el espacio que sobra?'''
+r = '''Una entrada de directorio y un bloque (o clúster) entero. El resto del bloque se desperdicia: es fragmentación interna.'''
+fuente = "L14"
+pag = 16
+cita = '''El nombre al que se le da este tipo de problema es fragmentación interna'''
+
+[[nota]]
+id = "operativos-113"
+tema = "ficheros"
+p = '''¿Por qué es más lento leer un fichero cuyos bloques están dispersos por el disco?'''
+r = '''Porque las cabezas tienen que moverse a muchas zonas distintas (fragmentación externa). Desfragmentar junta los bloques de cada fichero.'''
+fuente = "L14"
+pag = 17
+cita = '''tengo que acceder a diferentes zonas de disco'''
+
+[[nota]]
+id = "operativos-114"
+tema = "ficheros"
+p = '''¿Qué guarda la asignación contigua por fichero, y cuál es su peor inconveniente?'''
+r = '''Solo el bloque inicial y la longitud. El peor inconveniente es que hay que saber el tamaño al crearlo: si el fichero crece, puede no caber. Además provoca fragmentación externa.'''
+fuente = "L14"
+pag = 22
+cita = '''Necesitamos conocer de antemano, en tiempo de creación, cuánto mide mi fichero'''
+
+[[nota]]
+id = "operativos-115"
+tema = "ficheros"
+p = '''¿Qué inconvenientes tiene la asignación enlazada, en la que cada bloque apunta al siguiente?'''
+r = '''Leer el bloque \(n\) obliga a recorrer los \(n-1\) anteriores, así que el acceso aleatorio es lento. Además es frágil: un puntero roto pierde el resto del fichero.'''
+fuente = "L14"
+pag = 24
+cita = '''tenemos un bajo rendimiento para un acceso no secuencial'''
+
+[[nota]]
+id = "operativos-116"
+tema = "ficheros"
+p = '''¿Qué mejora una FAT (<i>file allocation table</i>) respecto a guardar el enlace al final de cada bloque?'''
+r = '''Reúne todos los enlaces en una tabla, que se puede tener en memoria: el acceso aleatorio sigue la cadena sin leer los bloques de datos.'''
+fuente = "L14"
+pag = 25
+cita = '''es aguardar una tabla para todos los enlaces de disco'''
+
+[[nota]]
+id = "operativos-117"
+tema = "ficheros"
+p = '''¿Qué ventaja tiene la asignación indexada sobre la enlazada, y qué se hace si el índice no cabe en un bloque?'''
+r = '''Permite ir directo a cualquier bloque del fichero. Si el índice es muy grande, se usa indexación doble o triple: entradas que apuntan a otros bloques de índice.'''
+fuente = "L14"
+pag = 30
+cita = '''El acceso directo, es decir, acceder directamente a uno de los bloques del fichero, es posible y rápido'''
+
+[[nota]]
+id = "operativos-118"
+tema = "ficheros"
+p = '''Un disco de 1 GiB tiene bloques de 1 KiB. ¿Cuánto ocupa el mapa de bits de bloques libres?'''
+r = '''Un bit por bloque: \(2^{30} / 2^{10} = 2^{20}\) bits, que son 128 KiB.'''
+fuente = "L14"
+pag = 34
+cita = '''y tendremos que dividirlo por el tamaño del bloque'''
+
+[[nota]]
+id = "operativos-119"
+tema = "ficheros"
+p = '''¿Por qué es más sencillo gestionar el espacio libre con una lista que los datos de un fichero?'''
+r = '''Porque todos los bloques libres valen igual: no hace falta acceso aleatorio, basta con coger el primero de la lista.'''
+fuente = "L14"
+pag = 37
+cita = '''nos da igual coger el primero o el último de esa lista'''
+
+[[nota]]
+id = "operativos-120"
+tema = "ficheros"
+p = '''¿Qué hace el sistema de ficheros virtual (<i>VFS</i>) en UNIX, y por qué se parece al sistema nativo?'''
+r = '''Todas las llamadas sobre ficheros pasan por él, y oculta las diferencias entre los sistemas montados. Se parece al nativo (ext2) para no añadir sobrecarga en el caso más común.'''
+fuente = "L14"
+pag = 39
+cita = '''ocultar las peculiaridades del resto de sistemas'''
+
+[[nota]]
+id = "operativos-121"
+tema = "ficheros"
+p = '''¿Qué diferencia hay entre un bloque físico y uno lógico, y quién traduce entre ellos?'''
+r = '''El físico es el que maneja la controladora del disco; el lógico, la unidad que ve el sistema (equivale al clúster). El driver de disco traduce los lógicos a físicos.'''
+fuente = "L14"
+pag = 42
+cita = '''traducir los bloques lógicos a bloques físicos'''
+
+[[nota]]
+id = "operativos-122"
+tema = "ficheros"
+p = '''En ext2, ¿por qué se repite el superbloque en cada grupo de bloques?'''
+r = '''Porque tiene la información global del sistema de ficheros (bloques, nodos-i, tamaño de bloque…): si se estropea una copia, quedan otras.'''
+fuente = "L14"
+pag = 43
+cita = '''se repite en cada grupo debido a su importancia'''
+
+[[nota]]
+id = "operativos-123"
+tema = "ficheros"
+p = '''¿Cómo apunta un nodo-i de ext2 a los bloques de su fichero?'''
+r = '''Con 12 entradas directas a los primeros bloques, y luego una indirecta simple, una doble y una triple.'''
+fuente = "L14"
+pag = 50
+cita = '''se reservan 12 entradas para señalar a los primeros 12 bloques del fichero'''
+
+[[nota]]
+id = "operativos-124"
+tema = "ficheros"
+p = '''¿Por qué mezcla ext2 entradas directas e indirectas en vez de usar solo un índice grande?'''
+r = '''Para no desperdiciar espacio: los ficheros pequeños, que son la mayoría, se apañan con las directas; solo los grandes gastan bloques de índice.'''
+fuente = "L14"
+pag = 52
+cita = '''minimizar la pérdida de espacio que suponen los esquemas indizados'''
