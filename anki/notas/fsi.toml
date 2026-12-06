@@ -717,3 +717,62 @@ pag = 1
 cita = '''Además, tanto el factor de aprendizaje “a” como R(t) van decreciendo a medida que avanza el entrenamiento'''
 examen = '''X12 | Cuestión 1.3'''
 ampliar = '''<a href="https://en.wikipedia.org/wiki/Self-organizing_map">Self-organizing map</a>.'''
+
+[[nota]]
+id = "fsi-071"
+tema = "redes-neuronales"
+p = '''En una red neuronal jerárquica, ¿cómo se reparten el trabajo las capas?'''
+r = '''Cada capa reconoce ciertas características, cada vez más globales según se avanza: por ejemplo, bordes, luego formas y luego objetos. Las conexiones son escasas y locales.'''
+fuente = "R"
+pag = 12
+cita = '''a medida que se avanza por las capas esas características son cada vez más globales'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Neocognitron">Neocognitron</a>.'''
+
+[[nota]]
+id = "fsi-072"
+tema = "redes-neuronales"
+p = '''¿Qué se le exige a una red recurrente para que sea útil, partiendo de cualquier estado inicial?'''
+r = '''Que converja a un estado estable en vez de oscilar sin fin.'''
+fuente = "R"
+pag = 12
+cita = '''Dado cualquier estado inicial, debe converger a un estado estable'''
+
+[[nota]]
+id = "fsi-073"
+tema = "redes-neuronales"
+p = '''¿Cómo funciona una red de Hopfield como memoria asociativa?'''
+r = '''Los patrones guardados son estados estables de la red. Si recibe uno incompleto o con ruido, la red evoluciona hasta el patrón guardado más parecido.'''
+fuente = "X12"
+pag = 2
+cita = '''Recurrentes (Hopfield)'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Hopfield_network">Hopfield network</a>.'''
+
+[[nota]]
+id = "fsi-074"
+tema = "redes-neuronales"
+p = '''¿Qué problema intentan resolver las redes ART (<i>adaptive resonance theory</i>)?'''
+r = '''El dilema estabilidad-plasticidad: aprender patrones nuevos sin olvidar los que ya sabe.'''
+fuente = "X12"
+pag = 2
+cita = '''Jerárquicas (ART – Teoría de Resonancia Adaptativa)'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Adaptive_resonance_theory">Adaptive resonance theory</a>.'''
+
+[[nota]]
+id = "fsi-075"
+tema = "redes-neuronales"
+p = '''En una red ART, ¿qué pasa si la categoría más parecida a una entrada no supera el parámetro de vigilancia?'''
+r = '''Se descarta y se prueba otra. Si ninguna basta, se crea una categoría nueva. Una vigilancia alta da categorías más numerosas y finas.'''
+fuente = "X12"
+pag = 2
+cita = '''Jerárquicas (ART – Teoría de Resonancia Adaptativa)'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Adaptive_resonance_theory">Adaptive resonance theory</a>.'''
+
+[[nota]]
+id = "fsi-076"
+tema = "redes-neuronales"
+p = '''En una red de base radial (<i>RBF</i>), ¿de qué depende la salida de una neurona oculta?'''
+r = '''De la distancia entre la entrada y el centro de la neurona, normalmente con una gaussiana. Solo responde a entradas cercanas a su centro.'''
+fuente = "R"
+pag = 12
+cita = '''Funciones de base radial (RBF)'''
+ampliar = '''<a href="https://en.wikipedia.org/wiki/Radial_basis_function_network">Radial basis function network</a>.'''

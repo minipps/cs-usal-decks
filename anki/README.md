@@ -36,7 +36,7 @@ To import: run `uv run anki/build.py`, then open `anki/usal.apkg` in Anki. Re-im
 - [x] Fundamentos físicos (62/70)
 - [x] Derecho informático (58/60)
 - [x] OGE (40/40)
-- [x] FSI (70/70): slides for Tema 1 only; Temas 2-5 from `Resumen.docx`, with the web filling its TODOs (competitive learning, LS/LN)
+- [x] FSI (76/76, over target: ART, Hopfield and hierarchical nets were only skipped in one year): slides for Tema 1 only; Temas 2-5 from `Resumen.docx`, with the web filling its TODOs (competitive learning, LS/LN)
 - [x] Programación: Prog I+II (34), Prog III + IGU (30), Avanzada + iOS (23), Animación (10)
 
 ## Errors found in the sources
