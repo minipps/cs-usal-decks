@@ -22,8 +22,11 @@ def norm(s):
 
 @lru_cache(None)
 def pages(src):
-    """Text of each page. Anything that isn't a PDF goes through LibreOffice first."""
+    """Text of each page. Anything that isn't a PDF goes through LibreOffice first.
+    Lecture transcripts (.txt) are split by form feeds: page N holds minute N-1."""
     path = UNI / src
+    if path.suffix == ".txt":
+        return [norm(p) for p in path.read_text().split("\f")[:-1]]
     if path.suffix.lower() != ".pdf":
         out = HERE / ".cache" / hashlib.md5(path.read_bytes()).hexdigest()
         if not list(out.glob("*.pdf")):
@@ -73,7 +76,8 @@ MODEL = genanki.Model(
 
 
 def source_html(n):
-    out = f"{html.escape(n['fuente'])}, p. {n['pag']}<br>«{html.escape(n['cita'])}»"
+    where = f"min. {n['pag'] - 1}" if n["fuente"].endswith(".txt") else f"p. {n['pag']}"
+    out = f"{html.escape(n['fuente'])}, {where}<br>«{html.escape(n['cita'])}»"
     if n.get("examen"):
         out += f"<br>Preguntado en: {html.escape(n['examen'])}"
     return out

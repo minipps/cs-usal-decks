@@ -674,3 +674,112 @@ pag = 24
 cita = '''La máquina virtual de Java (JVM), que ejecuta el bytecode compilado'''
 examen = '''E16 | Pregunta 9'''
 ampliar = '''<a href="https://en.wikipedia.org/wiki/Virtual_machine">Wikipedia: máquina virtual</a>'''
+
+[[nota]]
+id = "operativos-068"
+tema = "planificacion"
+p = '''¿Qué decide cada nivel de planificación: largo, medio y corto plazo?'''
+r = '''Largo: qué procesos se admiten en el sistema. Medio: cuáles se suspenden a disco y cuáles vuelven. Corto: a cuál de los listos se da la CPU ahora.'''
+fuente = "RS"
+pag = 8
+cita = '''Medio plazo: Es la gestión de la suspensión de los procesos'''
+
+[[nota]]
+id = "operativos-069"
+tema = "planificacion"
+p = '''En tiempo real, ¿qué diferencia hay entre un plazo rígido (<i>hard</i>) y uno flexible (<i>soft</i>)?'''
+r = '''El rígido se tiene que cumplir siempre; el flexible conviene cumplirlo, pero fallarlo no es un error del sistema.'''
+fuente = "RS"
+pag = 11
+cita = '''rígidos, donde el proceso esta obligado a cumplirlos o flexibles'''
+
+[[nota]]
+id = "operativos-070"
+tema = "planificacion"
+p = '''En Linux, ¿qué diferencia hay entre <code>SCHED_FIFO</code> y <code>SCHED_RR</code>?'''
+r = '''Las dos son clases de tiempo real. <code>SCHED_RR</code> reparte la CPU por cuantos entre los hilos de igual prioridad; <code>SCHED_FIFO</code> deja a cada hilo hasta que la cede o se bloquea.'''
+fuente = "RS"
+pag = 12
+cita = '''SCHED_RR: Tiempo real con Round Robin'''
+ampliar = '''<code>man 7 sched</code>.'''
+
+[[nota]]
+id = "operativos-071"
+tema = "planificacion"
+p = '''En Windows, ¿qué rangos de prioridad usan los hilos de tiempo real y los de usuario?'''
+r = '''Tiempo real: 16 a 31, fija. Prioridad variable (aplicaciones): 0 a 15.'''
+fuente = "RS"
+pag = 13
+cita = '''Tiempo real (prioridad 16-31)'''
+
+[[nota]]
+id = "operativos-072"
+tema = "planificacion"
+p = '''¿Por qué Windows sube la prioridad a un hilo que termina una E/S y se la baja al que agota su cuanto?'''
+r = '''Para favorecer a los interactivos y limitados por E/S, que usan poco la CPU, frente a los que la acaparan.'''
+fuente = "RS"
+pag = 13
+cita = '''premia hilos de prioridad variable con E/S y castiga a los hilos que agotan su cuanto'''
+
+[[nota]]
+id = "operativos-073"
+tema = "memoria"
+p = '''¿Qué gana y qué pierde el enlazado dinámico (<i>dynamic linking</i>) frente al estático?'''
+r = '''Gana espacio: las bibliotecas comunes no se copian en cada ejecutable. Pierde algo de rendimiento al resolver las referencias al cargar o ejecutar.'''
+fuente = "RS"
+pag = 14
+cita = '''Los ficheros serán más pequeños, pero habrá una pérdida de rendimiento ligera'''
+
+[[nota]]
+id = "operativos-074"
+tema = "memoria"
+p = '''¿Por qué no sirve la carga absoluta en un sistema multiprogramado?'''
+r = '''Porque el programa solo funciona en una dirección fija, y no se puede reservar una zona distinta para cada programa. Con carga reubicable puede ir a cualquier sitio.'''
+fuente = "RS"
+pag = 14
+cita = '''Carga reubicable: El código usa referencias relativas'''
+
+[[nota]]
+id = "operativos-075"
+tema = "memoria"
+p = '''¿Qué ventaja tiene la segmentación paginada frente a la segmentación pura?'''
+r = '''Cada segmento se guarda en páginas, así que no hace falta un hueco contiguo y desaparece la fragmentación externa. Se conserva la división lógica en segmentos.'''
+fuente = "RS"
+pag = 17
+cita = '''Consiste en segmentos donde la unidad de memoria es la página'''
+
+[[nota]]
+id = "operativos-076"
+tema = "memoria"
+p = '''¿Qué diferencia hay entre la paginación por demanda pura y la prepaginación?'''
+r = '''La pura solo carga la página que provocó el fallo. La prepaginación carga además otras, apostando a que se usarán pronto.'''
+fuente = "RS"
+pag = 19
+cita = '''La prepaginación carga alguna página más para intentar prevenir futuros fallos'''
+
+[[nota]]
+id = "operativos-077"
+tema = "memoria"
+p = '''¿Qué diferencia hay entre un reemplazo de páginas local y uno global?'''
+r = '''En el local, la víctima es un marco del propio proceso que falla. En el global, cualquier marco de memoria, aunque sea de otro proceso.'''
+fuente = "RS"
+pag = 21
+cita = '''Global: Sale un marco cualquiera'''
+
+[[nota]]
+id = "operativos-078"
+tema = "memoria"
+p = '''Con la estrategia PFF (<i>page fault frequency</i>), ¿qué se hace si los fallos de página llegan muy seguidos? ¿Y si llegan muy espaciados?'''
+r = '''Muy seguidos: se amplía el conjunto residente. Muy espaciados: se reduce, porque el proceso tiene marcos de sobra.'''
+fuente = "RS"
+pag = 21
+cita = '''se amplía el conjunto residente'''
+
+[[nota]]
+id = "operativos-079"
+tema = "memoria"
+p = '''En el algoritmo del reloj mejorado, ¿qué página es la víctima preferida y por qué?'''
+r = '''Una no referenciada y no modificada: probablemente no se usará pronto y no hay que escribirla en disco.'''
+fuente = "RS"
+pag = 20
+cita = '''no modificada y no referenciada'''
